@@ -1,0 +1,187 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Voice cast",
+  "description": "data/voice_cast.json. Role -> Aryice voice (scp-voice-caster). Tools also enforce: NARRATOR=orbit, stable voices only, no role uses orbit, no shared voices unless allowed.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "episode",
+    "updated_at",
+    "allow_shared_voices",
+    "roles",
+    "pronunciations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "episode": {
+      "type": "string",
+      "pattern": "^SCP-[A-Za-z0-9-]+$"
+    },
+    "updated_at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T"
+    },
+    "allow_shared_voices": {
+      "type": "boolean"
+    },
+    "roles": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^(NARRATOR|ROLE_[A-Z0-9_]+)$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "voice",
+          "status"
+        ],
+        "properties": {
+          "voice": {
+            "enum": [
+              "breeze",
+              "juniper",
+              "maple",
+              "shimmer",
+              "vale",
+              "harp",
+              "glimmer",
+              "cove",
+              "ember",
+              "orbit",
+              "ridge",
+              "reef",
+              "fathom"
+            ]
+          },
+          "status": {
+            "enum": [
+              "proposed",
+              "approved"
+            ]
+          },
+          "alternates": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "profile_vi": {
+            "type": "string"
+          },
+          "rationale_vi": {
+            "type": "string"
+          },
+          "approved_at": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "pronunciations": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "auditions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "role",
+          "line_id",
+          "text",
+          "created_at",
+          "results"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "role": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "line_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "text": {
+            "type": "string"
+          },
+          "created_at": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T"
+          },
+          "results": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "voice",
+                "file",
+                "wav",
+                "duration_s",
+                "text_match",
+                "verdict"
+              ],
+              "properties": {
+                "voice": {
+                  "type": "string"
+                },
+                "file": {
+                  "type": "string"
+                },
+                "wav": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "duration_s": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "text_match": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "verdict": {
+                  "enum": [
+                    null,
+                    "preferred",
+                    "acceptable",
+                    "rejected"
+                  ]
+                },
+                "notes": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Incremented on every save; writers must hold the revision they loaded (optimistic lock)"
+    }
+  },
+  "$id": "voice-cast.schema.json"
+}

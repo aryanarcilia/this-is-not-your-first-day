@@ -218,6 +218,54 @@ assistant proposal as user approval.
   in the inspected source tools tree. No live generation run; FFmpeg absent
   from PATH at import time.
 
+- 2026-11-28: CENTRAL DATA CONTRACT (user request: everything must later be
+  manageable from one web app). Skill `.agents/skills/scp-studio-data/` is
+  authoritative; supersedes the CSV/voice-only layouts below.
+  - Decision: file-based JSON document store per episode under
+    `production/SCP-XXXX/data/` (episode, script/partNN spine, voice_cast,
+    voice/partNN, images, sounds, assets, derived index), schemas in
+    `tools/studio/schemas/`, writes only via `tools/studio/studio_store.py`
+    (validation, atomic write, optimistic `revision` lock, index rebuild).
+    SQLite deferred: files stay source of truth; a web app wraps the library
+    or indexes the files.
+  - Stable line IDs: `studio.py sync-script` keeps IDs through edits, inserts,
+    deletions and moves (tested); removed IDs reserved. All domains link by
+    scene/line ID; staleness derived from `text_hash`.
+  - Refactored: voice_tool (cast/audition/synth/review/report on the spine),
+    new image_tool (replaces CSV generate_batch.py), sfx_tool (cue/search/
+    select/reject/fetch/list on sounds.json + assets.json; music cues manual
+    with --add-asset). CSV templates archived in `templates/archive/`.
+  - SCP-6820 migrated: data/episode.json, data/script/part01.json (57 lines,
+    10 scenes), data/voice_cast.json (NARRATOR=orbit approved; 2026-11-28
+    orbit/fathom audition recorded, not listened to). `studio.py validate`: OK.
+    No images, sound cues, assets or production takes exist yet.
+  - Offline tests: 47 passing. Live read-only checks: SFX search (3 sources),
+    Aryice status, voice dry-run.
+  - Script Markdown format is now part of the contract (see skill).
+
+- 2026-11-28: Voice data moved to JSON for a future review-studio UI:
+  `voice/parts/partNN.json` (scenes with notes/coverage; segments with EN
+  spoken text, `text_marked` redaction positions, VI meaning; takes; review
+  state; orphans) + derived `voice/manifest.json`; schemas in
+  `tools/voice/schema/`. Commands now sync/synth/review/report (CSV export and
+  VOICE_TAKES.csv retired before any take existed). Skill
+  `.agents/skills/scp-voice-producer/` runs extract → assign → render → review;
+  re-sync after script edits keeps unchanged takes, marks revised lines stale,
+  archives removed ones. SCP-6820 part01 synced (57 segments, 10 scenes, all
+  with VI); no cast, no production takes.
+
+- 2026-11-28: Voice production tooling added. NARRATOR fixed to `orbit`;
+  other roles: stable Aryice voices only (12-voice pool), cast per character
+  by skill `.agents/skills/scp-voice-caster/`, approved by user in
+  `voice/VOICE_CAST.json` before rendering. Tool `tools/voice/voice_tool.py`
+  (status/export/audition/synth, offline tests); API key read at runtime from
+  Aryice config (not stored in project). `production/VOICE_LIBRARY.md` holds
+  listening notes + recurring-character registry. Live test: SCP-6820 part01
+  exported (57 segments: NARRATOR 33, GENEVIEVE 13, O5_8 5, GEARS 3, PHMD 3;
+  9,771 chars) and a 2-voice audition (orbit, fathom; match 1.000; mono
+  24 kHz) — not listened to, not a casting decision. No VOICE_CAST.json, no
+  production takes yet. OPEN: rights for monetised use of Aryice/ChatGPT voices.
+
 - 2026-11-28: SFX search/download added. Sources: TiếngĐộng.com (primary,
   Vietnamese queries, rights unverified), Mixkit SFX (backup, English 1-2 word
   tags, WAV), Wikimedia Commons (backup, per-file CC license, MP3 transcode for

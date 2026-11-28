@@ -26,14 +26,23 @@ and sample scripts do not override it.
   `.agents/skills/scp-teaser-director/SKILL.md`. It does not write the main story.
 - One folder per SCP (episode file layout, 2026-11-28):
   `research/SCP-XXXX/` (notes.md, inbox/ for user-pasted sources, sources/scp-wiki/, sources/reddit/);
-  `production/SCP-XXXX/` (EPISODE_BRIEF.md, INTRO_vN.md, voice/, assets/ — media layout,
-  IDs and manifest per `production/ASSET_LAYOUT.md`);
+  `production/SCP-XXXX/` (EPISODE_BRIEF.md, INTRO_vN.md, data/, voice/, assets/ — layout
+  and IDs per `production/ASSET_LAYOUT.md`);
   `scripts-en/SCP-XXXX/` (outline.md, partNN-review.md, partNN-overlap-report.txt, archive/).
   Never write episode files loose in `scripts-en/` or `production/`.
   New SCP: start from `templates/NEW_SCP_SESSION_PROMPTS.md` (3 clean sessions).
+- Structured production data (script spine, voice, images, sounds, assets,
+  stages) lives in `production/SCP-XXXX/data/*.json`, schema-validated and
+  written only through tools, per `.agents/skills/scp-studio-data/SKILL.md`
+  (future web app). Read it before building or changing any tool. Run
+  `python3 tools/studio/studio.py validate` after data changes.
 - AI images fill visual gaps only after search: use
   `.agents/skills/scp-image-prompter/SKILL.md`; user approves each prompt batch
   before any gateway call. Generated images are illustrations, not evidence.
+- Voice: cast with `.agents/skills/scp-voice-caster/SKILL.md`, produce with
+  `.agents/skills/scp-voice-producer/SKILL.md` (JSON per part). NARRATOR is always `orbit`;
+  other roles use stable Aryice voices chosen per character, user-approved
+  before rendering.
 - SFX/ambience for INTRO or body: `.agents/skills/scp-sound-finder/SKILL.md`;
   user selects candidates before download. Music is manual (brief only).
 - Active workflow: `production/WORKFLOW.md`. Aryice Voice, then whole-episode

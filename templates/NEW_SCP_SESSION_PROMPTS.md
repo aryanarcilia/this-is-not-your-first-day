@@ -19,6 +19,13 @@ Mặc định của kênh
 - Thoại: diễn từng vai (ID vai cho tới khi chọn giọng). Vạch đen ███ trong thoại: một tiếng nhiễu
   cố định. (Đổi nếu tập này khác.)
 - File theo quy ước AGENTS.md: research/SCP-XXXX/notes.md, production/SCP-XXXX/, scripts-en/SCP-XXXX/.
+- Dữ liệu có cấu trúc: production/SCP-XXXX/data/ theo .agents/skills/scp-studio-data/SKILL.md.
+  Phiên 1 chạy `python3 tools/studio/studio.py init --episode SCP-XXXX`. Phiên 3, sau mỗi part:
+  `studio.py sync-script scripts-en/SCP-XXXX/partNN-review.md --episode SCP-XXXX` rồi `studio.py validate`.
+- Định dạng kịch bản review (bắt buộc để trích xuất): cảnh `## M05 — tiêu đề`; ghi chú
+  `**Giải thích cảnh:**` / `**Coverage:**`; mỗi câu đọc `**NARRATOR:**` hoặc `**ROLE_TEN:**` trên
+  một dòng; bản dịch `> ...` ngay dưới; cue không đọc trong ngoặc vuông (`[REDACTION SFX]`,
+  `[AUDIO_SCENE ID: ...]` đứng riêng một dòng).
 Riêng tập này
 - [Series / vị trí trong series, có cần đoạn giới thiệu series trước INTRO không]
 - [Hướng hình, màu, cảm giác âm thanh user muốn cho INTRO]

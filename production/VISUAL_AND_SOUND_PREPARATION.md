@@ -48,9 +48,11 @@ approved shot count. Do not assume any armed encounter occurs in its source.
 ### Avoiding repetition
 
 Do not promise absolute uniqueness. Track actual recurrence and judge it.
-Maintain `production/ASSET_LIBRARY.csv` when assets are first acquired:
-asset ID, local path, source URL, creator, license/evidence path, keywords,
-episode/scene uses, last use, permitted edits and credit text.
+Register every acquired or generated file in the episode's `data/assets.json`
+(through the tools or `studio.py asset`). Record its ID, path, source, creator,
+license and evidence, credit text, status, and its uses by scene and line ID.
+A cross-episode library with the same schema is planned but not built yet
+(`production/ASSET_LAYOUT.md`).
 
 For each episode, map scenes to assets before bulk downloading/generating.
 Record shot purpose, view/variation, narrative state and previous use.
@@ -109,9 +111,9 @@ Local image utilities: `tools/image-generation/generate_image.py` and
 They generate images and make simple motion derivatives; neither searches
 external image libraries. When search leaves a real gap, use the
 `scp-image-prompter` skill: per-episode Visual Bible, draft prompts in
-`production/SCP-XXXX/IMAGE_PROMPTS.csv`, user approval of the batch, then
-`tools/image-generation/generate_batch.py`, then per-image inspection and
-ASSET_MANIFEST entries. Never call the gateway before batch approval. Image search still needs web/approved source
+`data/images.json` via `tools/image-generation/image_tool.py`, user approval of
+the batch, generation, per-image inspection, then keep/reject (kept images are
+registered in `data/assets.json`). Never call the gateway before batch approval. Image search still needs web/approved source
 research and per-file rights checks. Do not claim a search CLI was imported.
 
 ## Sound storytelling
@@ -163,13 +165,14 @@ Create these under `production/SCP-XXXX/` when producing an episode:
 
 | Deliverable | Required contents |
 |---|---|
-| `SCENE_ASSET_MAP.md` | INTRO/body scene IDs, voice segment, visual purpose, asset IDs, expected duration, economical/enhanced treatment, coverage gaps |
-| `ASSET_MANIFEST.csv` | Filenames, source/creator, license and evidence, acquisition/clearance status, scene uses and alternatives |
-| `VISUAL_BIBLE.md`, `IMAGE_PROMPTS.csv` | Only if images are generated: episode style/anchors (user-approved) and prompt manifest with draft/approved/generated/kept status |
+| `SCENE_ASSET_MAP.md` | INTRO/body scene IDs, line IDs, visual purpose, asset IDs, expected duration, economical/enhanced treatment, coverage gaps |
+| `data/assets.json` | Every media file: provenance, license and evidence, clearance status, uses by scene/line ID (written by tools / `studio.py asset`) |
+| `data/images.json`, `data/sounds.json` | AI image requests and sound cues with candidates, each with its approval/selection state |
+| `VISUAL_BIBLE.md` | Only if images are generated: the episode's style, palette and hero anchors (user-approved) |
 | `VFX_CUE_SHEET.md` | Effects per scene, operations/layers, purpose, timing, fallback and test status |
 | `SOUND_CUE_SHEET.md` | Ambience/Foley/SFX IDs, narration gaps, relative timing, perspective, music interaction and source status |
 | `CAPCUT_HANDOFF.md` | Assembly order, editable layers, transitions, audio resume points and unresolved checks |
-| `assets/visuals/`, `assets/sfx/`, `assets/ambience/`, `assets/music/`, `assets/license-evidence/`, `voice/` | Actual files only, each type split into `found/`, `generated/`, `derived/`; IDs, names and manifest columns per `production/ASSET_LAYOUT.md` |
+| `assets/visuals/`, `assets/sfx/`, `assets/ambience/`, `assets/music/`, `assets/license-evidence/`, `voice/` | Actual files only, each type split into `found/`, `generated/`, `derived/`; IDs and names per `production/ASSET_LAYOUT.md` |
 
 Keep production instructions out of clean TTS text. In the master script,
 use a marker such as `[AUDIO_SCENE ACT-01: provisional 12 s; no narration]`,

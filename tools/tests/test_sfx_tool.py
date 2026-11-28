@@ -1,19 +1,12 @@
 """Offline checks for sfx_tool.py; no network (fetch functions are mocked)."""
 
-import csv
-import importlib.util
-import io
-import json
-import sys
-import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-ROOT = Path(__file__).resolve().parents[1] / "audio-library"
-spec = importlib.util.spec_from_file_location("sfx_tool", ROOT / "sfx_tool.py")
-sfx = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(sfx)
+from studio_fixture import TempRepo, load_tool, run, store
+
+sfx = load_tool("sfx_tool", "audio-library/sfx_tool.py")
 
 TIENGDONG = """<li class="audio-play-item"><button onclick="playPauseAudio('a-1', 'https://tiengdong.com/wp-content/uploads/cua-sat.mp3')"></button>
 <div class="title-link-col">
@@ -80,71 +73,83 @@ class ParserTests(unittest.TestCase):
             sfx.audio_extension(b"<html>")
 
 
-class FetchTests(unittest.TestCase):
-    def make(self, directory, **override):
-        episode = Path(directory) / "production" / "SCP-0000"
-        episode.mkdir(parents=True)
-        row = {c: "" for c in sfx.CANDIDATE_COLUMNS}
-        row.update(cue_id="ADD2", candidate_id="ADD2-C01", source="mixkit", title="Door",
-                   license="Mixkit Sound Effects Free License", license_class="ok", creator="Mixkit",
-                   page_url="https://mixkit.co/x", download_url="https://assets.mixkit.co/active_storage/sfx/1/1.wav",
-                   status="selected", asset_id="SFX-ADD2-01")
-        row.update(override)
-        path = episode / "SFX_CANDIDATES.csv"
-        sfx.write_csv(path, [row], sfx.CANDIDATE_COLUMNS)
-        return path
+class FlowTests(unittest.TestCase):
+    def setUp(self):
+        self.repo = TempRepo()
 
-    def run_fetch(self, path, *extra):
-        with patch.object(sys, "argv", ["sfx_tool.py", "fetch", str(path), *extra]), \
-                patch("sys.stdout", new_callable=io.StringIO), patch("sys.stderr", new_callable=io.StringIO):
-            try:
-                sfx.main()
-            except SystemExit as exc:
-                return exc
-        return None
+    def tearDown(self):
+        self.repo.close()
 
-    def test_selected_row_downloaded_with_sidecar_and_manifest(self):
-        with tempfile.TemporaryDirectory() as d:
-            path = self.make(d)
-            wav = b"RIFF\0\0\0\0WAVEfmt " + b"\0" * 32
-            with patch.object(sfx, "fetch_bytes", return_value=(wav, "audio/wav")), patch.object(sfx.time, "sleep"):
-                self.assertIsNone(self.run_fetch(path))
-            found = path.parent / "assets/sfx/found"
-            self.assertEqual((found / "SFX-ADD2-01.wav").read_bytes(), wav)
-            meta = json.loads((found / "SFX-ADD2-01.source.json").read_text())
-            self.assertEqual(meta["source"], "mixkit")
-            self.assertFalse(meta["music"])
-            rows = list(csv.DictReader((path.parent / "ASSET_MANIFEST.csv").open()))
-            self.assertEqual(rows[0]["asset_id"], "SFX-ADD2-01")
-            self.assertEqual(rows[0]["status"], "downloaded")
-            self.assertEqual(sfx.read_csv(path)[0]["status"], "downloaded")
+    def s(self, *argv):
+        return run(sfx, *argv)
 
-    def test_amb_prefix_goes_to_ambience(self):
-        with tempfile.TemporaryDirectory() as d:
-            path = self.make(d, asset_id="AMB-INTRO-01")
-            wav = b"RIFF\0\0\0\0WAVEfmt " + b"\0" * 32
-            with patch.object(sfx, "fetch_bytes", return_value=(wav, "audio/wav")):
-                self.run_fetch(path)
-            self.assertTrue((path.parent / "assets/ambience/found/AMB-INTRO-01.wav").exists())
+    def cue(self, kind="sfx"):
+        return self.s("cue", "--episode", "SCP-0000", "--id", "ADD2-01", "--kind", kind, "--scene-id", "M05",
+                      "--line-ids", "P01-M05-002", "--brief-vi", "Tiếng nhiễu cố định", "--query-vi", "nhiễu", "--query-en", "static")
 
-    def test_bad_selection_rejected_without_network(self):
-        with tempfile.TemporaryDirectory() as d:
-            path = self.make(d, asset_id="door1", license_class="reject")
-            with patch.object(sfx, "fetch_bytes") as fetch:
-                self.assertIsNotNone(self.run_fetch(path))
-                fetch.assert_not_called()
+    def search(self, results):
+        with patch.object(sfx, "search_source", side_effect=lambda source, q, limit: results.get(source, [])), \
+                patch.object(sfx.time, "sleep"):
+            return self.s("search", "--episode", "SCP-0000", "--cue", "ADD2-01")
 
-    def test_existing_asset_not_overwritten(self):
-        with tempfile.TemporaryDirectory() as d:
-            path = self.make(d)
-            found = path.parent / "assets/sfx/found"
-            found.mkdir(parents=True)
-            (found / "SFX-ADD2-01.mp3").write_bytes(b"original")
-            with patch.object(sfx, "fetch_bytes") as fetch:
-                self.assertIsNotNone(self.run_fetch(path))
-                fetch.assert_not_called()
-            self.assertEqual((found / "SFX-ADD2-01.mp3").read_bytes(), b"original")
-            self.assertEqual(sfx.read_csv(path)[0]["status"], "failed")
+    def item(self, source, url, lic="ok", duration="2"):
+        return {"source": source, "title": f"{source} static", "duration_s": duration, "license": "L",
+                "license_class": lic, "creator": "c", "page_url": "https://p", "preview_url": url, "download_url": url}
+
+    def test_search_select_fetch_registers_asset(self):
+        self.cue()
+        mix = "https://assets.mixkit.co/active_storage/sfx/1/1.wav"
+        out, code = self.search({"mixkit": [self.item("mixkit", mix)],
+                                 "commons": [self.item("commons", "https://upload.wikimedia.org/wikipedia/commons/a.wav", lic="reject"),
+                                             self.item("commons", "https://upload.wikimedia.org/wikipedia/commons/b.wav", duration="900")]})
+        self.assertEqual(code, 0, out)
+        cue = self.repo.load("sounds")["cues"][0]
+        self.assertEqual([c["source"] for c in cue["candidates"]], ["mixkit"])      # NC/ND and too-long dropped
+        self.assertEqual((cue["status"], cue["candidates"][0]["duration_s"]), ("shortlisted", 2.0))
+        self.assertNotEqual(self.s("select", "--episode", "SCP-0000", "--cue", "ADD2-01", "--candidate", "C01",
+                                   "--asset-id", "AMB-X-01")[1], 0)              # kind mismatch
+        self.s("select", "--episode", "SCP-0000", "--cue", "ADD2-01", "--candidate", "C01", "--asset-id", "SFX-ADD2-01")
+        wav = b"RIFF\0\0\0\0WAVEfmt " + b"\0" * 32
+        with patch.object(sfx, "fetch_bytes", return_value=(wav, "audio/wav")), patch.object(sfx.time, "sleep"):
+            out, code = self.s("fetch", "--episode", "SCP-0000")
+        self.assertEqual(code, 0, out)
+        asset = self.repo.load("assets")["assets"][0]
+        self.assertEqual((asset["id"], asset["type"], asset["path"], asset["request"]),
+                         ("SFX-ADD2-01", "sfx", "production/SCP-0000/assets/sfx/found/SFX-ADD2-01.wav",
+                          {"kind": "sound", "id": "ADD2-01"}))
+        cue = self.repo.load("sounds")["cues"][0]
+        self.assertEqual((cue["status"], cue["asset_ids"], cue["candidates"][0]["status"]),
+                         ("fulfilled", ["SFX-ADD2-01"], "downloaded"))
+        self.assertEqual(store.validate_episode("SCP-0000"), [])
+
+    def test_existing_file_not_overwritten(self):
+        self.cue()
+        self.search({"mixkit": [self.item("mixkit", "https://assets.mixkit.co/active_storage/sfx/1/1.wav")]})
+        self.s("select", "--episode", "SCP-0000", "--cue", "ADD2-01", "--candidate", "C01", "--asset-id", "SFX-ADD2-01")
+        found = self.repo.root / "production/SCP-0000/assets/sfx/found"
+        found.mkdir(parents=True)
+        (found / "SFX-ADD2-01.mp3").write_bytes(b"original")
+        with patch.object(sfx, "fetch_bytes") as fetch:
+            self.assertNotEqual(self.s("fetch", "--episode", "SCP-0000")[1], 0)
+            fetch.assert_not_called()
+        self.assertEqual((found / "SFX-ADD2-01.mp3").read_bytes(), b"original")
+        self.assertEqual(self.repo.load("sounds")["cues"][0]["candidates"][0]["status"], "failed")
+
+    def test_music_is_manual(self):
+        self.cue("music")
+        self.assertEqual(self.repo.load("sounds")["cues"][0]["status"], "manual")
+        with patch.object(sfx, "search_source") as search:
+            self.assertNotEqual(self.search({})[1], 0)
+            search.assert_not_called()
+        self.assertNotEqual(self.s("cue", "--episode", "SCP-0000", "--id", "ADD2-01", "--add-asset", "MUS-X-01")[1], 0)
+        song = self.repo.root / "production/SCP-0000/assets/music/found/MUS-X-01.mp3"
+        song.parent.mkdir(parents=True)
+        song.write_bytes(b"ID3")
+        run(load_tool("studio_cli2", "studio/studio.py"), "asset", "--episode", "SCP-0000", "--id", "MUS-X-01", "--path", str(song))
+        self.s("cue", "--episode", "SCP-0000", "--id", "ADD2-01", "--add-asset", "MUS-X-01")
+        cue = self.repo.load("sounds")["cues"][0]
+        self.assertEqual((cue["status"], cue["asset_ids"]), ("fulfilled", ["MUS-X-01"]))
+        self.assertEqual(store.validate_episode("SCP-0000"), [])
 
 
 if __name__ == "__main__":

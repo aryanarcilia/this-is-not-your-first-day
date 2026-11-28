@@ -1,0 +1,222 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Script part (the ID spine)",
+  "description": "data/script/partNN.json, extracted from scripts-en/SCP-XXXX/partNN-review.md by studio.py sync-script. Markdown stays the authored source; this is its structured mirror that every other domain references by scene/line ID.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "episode",
+    "updated_at",
+    "part",
+    "source",
+    "scenes",
+    "lines",
+    "removed"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "episode": {
+      "type": "string",
+      "pattern": "^SCP-[A-Za-z0-9-]+$"
+    },
+    "updated_at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T"
+    },
+    "part": {
+      "type": "string",
+      "pattern": "^P[0-9]{2,}$"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "path",
+        "sha256",
+        "synced_at"
+      ],
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string"
+        },
+        "synced_at": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T"
+        }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "order",
+          "title",
+          "notes_vi",
+          "coverage",
+          "source_line",
+          "cues"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "order": {
+            "type": "integer"
+          },
+          "title": {
+            "type": "string"
+          },
+          "notes_vi": {
+            "type": "string"
+          },
+          "coverage": {
+            "type": "string"
+          },
+          "source_line": {
+            "type": "integer"
+          },
+          "cues": {
+            "type": "array",
+            "description": "Standalone production markers in the scene, e.g. [AUDIO_SCENE ACT-01: ...]",
+            "items": {
+              "type": "object",
+              "required": [
+                "kind",
+                "label",
+                "text",
+                "source_line"
+              ],
+              "properties": {
+                "kind": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                },
+                "source_line": {
+                  "type": "integer"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "lines": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/line"
+      }
+    },
+    "removed": {
+      "type": "array",
+      "description": "Lines deleted from the script; IDs stay reserved",
+      "items": {
+        "allOf": [
+          {
+            "$ref": "#/$defs/line"
+          },
+          {
+            "type": "object",
+            "required": [
+              "removed_at"
+            ]
+          }
+        ]
+      }
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Incremented on every save; writers must hold the revision they loaded (optimistic lock)"
+    }
+  },
+  "$defs": {
+    "line": {
+      "type": "object",
+      "required": [
+        "id",
+        "order",
+        "scene",
+        "role",
+        "text",
+        "text_marked",
+        "text_vi",
+        "source_text",
+        "text_hash",
+        "redactions",
+        "chars",
+        "source_line",
+        "first_synced_at",
+        "text_changed_at"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^P[0-9]{2,}-[A-Z]+[0-9]*[A-Za-z]?-[0-9]{3}$",
+          "description": "Stable opaque ID: assigned once, kept across re-syncs even if the line moves or is revised; never reused"
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "scene": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string",
+          "pattern": "^(NARRATOR|ROLE_[A-Z0-9_]+)$"
+        },
+        "text": {
+          "type": "string",
+          "description": "Spoken English (what TTS reads)"
+        },
+        "text_marked": {
+          "type": "string",
+          "description": "Display text with [REDACTION] marks"
+        },
+        "text_vi": {
+          "type": "string",
+          "description": "Vietnamese meaning from '>' lines"
+        },
+        "source_text": {
+          "type": "string"
+        },
+        "text_hash": {
+          "type": "string",
+          "description": "hash(role + text); consumers compare it to detect stale work"
+        },
+        "redactions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "chars": {
+          "type": "integer"
+        },
+        "source_line": {
+          "type": "integer"
+        },
+        "first_synced_at": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T"
+        },
+        "text_changed_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  "$id": "script-part.schema.json"
+}

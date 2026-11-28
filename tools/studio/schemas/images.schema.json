@@ -1,0 +1,211 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Image requests",
+  "description": "data/images.json. AI image requests (scp-image-prompter): prompt drafts, user approval, generation attempts, review. Kept images are registered in assets.json.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "episode",
+    "updated_at",
+    "visual_bible",
+    "requests"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "episode": {
+      "type": "string",
+      "pattern": "^SCP-[A-Za-z0-9-]+$"
+    },
+    "updated_at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T"
+    },
+    "visual_bible": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "requests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "scene_id",
+          "line_ids",
+          "purpose_vi",
+          "search_note",
+          "aspect_ratio",
+          "prompt",
+          "status",
+          "attempts",
+          "asset_id",
+          "notes",
+          "created_at",
+          "updated_at"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^IMG-[A-Z0-9]+(-[A-Z0-9]+)*$"
+          },
+          "scene_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "line_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "purpose_vi": {
+            "type": "string"
+          },
+          "search_note": {
+            "type": "string"
+          },
+          "aspect_ratio": {
+            "enum": [
+              "1:1",
+              "2:3",
+              "3:2",
+              "3:4",
+              "4:3",
+              "4:5",
+              "5:4",
+              "9:16",
+              "16:9",
+              "21:9"
+            ]
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "draft",
+              "approved",
+              "generated",
+              "failed",
+              "kept",
+              "rejected"
+            ],
+            "description": "draft = prompt awaits user approval; approved = ready to generate; generated = latest attempt awaits review"
+          },
+          "attempts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "n",
+                "prompt",
+                "model",
+                "file",
+                "sidecar",
+                "width",
+                "height",
+                "sha256",
+                "created_at",
+                "status",
+                "error",
+                "notes"
+              ],
+              "properties": {
+                "n": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "prompt": {
+                  "type": "string"
+                },
+                "model": {
+                  "type": "string"
+                },
+                "file": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "sidecar": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "width": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "height": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "sha256": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "created_at": {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}T"
+                },
+                "status": {
+                  "enum": [
+                    "generated",
+                    "failed",
+                    "kept",
+                    "rejected"
+                  ]
+                },
+                "error": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "notes": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "asset_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          },
+          "created_at": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T"
+          },
+          "updated_at": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T"
+          }
+        }
+      }
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Incremented on every save; writers must hold the revision they loaded (optimistic lock)"
+    }
+  },
+  "$id": "images.schema.json"
+}

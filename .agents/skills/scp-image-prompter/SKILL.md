@@ -1,6 +1,6 @@
 ---
 name: scp-image-prompter
-description: Turn an approved SCP episode script/scene map into AI image prompts for scenes where no suitable found image exists - search-first gate, a per-episode Visual Bible (style chosen per episode), verbatim hero anchors for consistency, spoiler/identity guards, a reviewable IMAGE_PROMPTS.csv manifest, batch generation through the local 9router gateway only after user approval, and post-generation inspection. Use when the user asks to "tạo ảnh", "gen ảnh", "tạo prompt ảnh", fill visual gaps, make images for a scene/INTRO, or when stage-5 visual preparation finds scenes with no usable asset. Not for thumbnails' text layout, diagrams, document/text cards or video generation.
+description: Turn an approved SCP episode script/scene map into AI image prompts for scenes where no suitable found image exists - search-first gate, a per-episode Visual Bible (style chosen per episode), verbatim hero anchors for consistency, spoiler/identity guards, reviewable requests in data/images.json, batch generation through the local 9router gateway only after user approval, and post-generation inspection. Use when the user asks to "tạo ảnh", "gen ảnh", "tạo prompt ảnh", fill visual gaps, make images for a scene/INTRO, or when stage-5 visual preparation finds scenes with no usable asset. Not for thumbnails' text layout, diagrams, document/text cards or video generation.
 ---
 
 # SCP Image Prompter
@@ -97,64 +97,86 @@ captions] + [lighting + palette hex] + [atmosphere/texture] + [constraints] +
 - Prefer framings that tolerate cropping: the gateway returned ~1376×768 for
   16:9 in testing, below 1080p. Avoid planning deep zooms/crops on these.
 
-## 4. Manifest and approval
+## 4. Record drafts and get approval
 
-Write rows to `production/SCP-XXXX/IMAGE_PROMPTS.csv` (template:
-`templates/IMAGE_PROMPTS_TEMPLATE.csv`), all `status=draft`:
+Data contract: `.agents/skills/scp-studio-data/SKILL.md`. Requests live in
+`production/SCP-XXXX/data/images.json`. Write them only through the tool.
+Put each prompt in a text file first if it is long.
 
-| column | content |
-|---|---|
-| `prompt_id` | `IMG-<scene>-<nn>` e.g. `IMG-INTRO-01`; a retry is a new ID with `-v2` |
-| `scene_id`, `voice_segment` | link to SCENE_ASSET_MAP / script |
-| `purpose` | Vietnamese: what the viewer must understand from this image |
-| `search_note` | what was searched and why it failed |
-| `aspect_ratio` | `16:9` unless the scene needs another |
-| `output` | `production/SCP-XXXX/assets/visuals/generated/<prompt_id>.png` |
-| `prompt` | the full, self-contained English prompt |
-| `status` | `draft` → `approved` → `generated`/`failed` → `kept`/`rejected`/`replaced` |
-| `result_path`, `generated_at` | filled by the batch tool |
-| `notes` | review remarks, rejection reasons, anchor version |
+```sh
+python3 tools/image-generation/image_tool.py request --episode SCP-XXXX --id IMG-M05-01 \
+  --scene-id M05 --line-ids P01-M05-001 P01-M05-002 \
+  --purpose-vi "Cho thấy quy mô cỗ máy trước kích hoạt" \
+  --search-note "Wiki: không có ảnh toàn cảnh; Pexels/Pixabay: nhà máy hiện đại có logo" \
+  --prompt-file <scratch>/IMG-M05-01.txt
+```
 
-Then show the user **in Vietnamese**: a compact table (ID, cảnh, vì sao phải
-tạo, mô tả ngắn hình sẽ ra) and the path of the CSV holding full prompts.
-State how many API calls the batch will make. Wait. The user may approve all,
-some, or request edits. Only then set the approved rows to `approved`.
+Rules:
+- IDs look like `IMG-<scene>-<nn>`, for example `IMG-INTRO-01`.
+- `scene_id` and `line_ids` must exist in `data/script/` (`INTRO` is allowed
+  before the INTRO has a script part).
+- A new request starts as `draft`. **Any later prompt change sets it back to `draft`.**
+
+Then show the user, **in Vietnamese**:
+- a compact table: ID, cảnh, vì sao phải tạo, mô tả ngắn hình sẽ ra;
+- where the full prompts are (`image_tool.py list`, or `images.json`);
+- how many API calls the batch will make.
+
+Wait. The user may approve all requests, some of them, or ask for edits. Record
+only what they approved:
+
+```sh
+python3 tools/image-generation/image_tool.py approve --episode SCP-XXXX IMG-M05-01 IMG-M05-02
+```
 
 ## 5. Generate
 
 ```sh
-python3 tools/image-generation/generate_batch.py production/SCP-XXXX/IMAGE_PROMPTS.csv --dry-run
-python3 tools/image-generation/generate_batch.py production/SCP-XXXX/IMAGE_PROMPTS.csv
+python3 tools/image-generation/image_tool.py generate --episode SCP-XXXX --dry-run
+python3 tools/image-generation/image_tool.py generate --episode SCP-XXXX [--only IMG-...]
 ```
 
-`--only IMG-...` limits the run. The tool never overwrites, writes a
-provenance `.md` sidecar per image, and updates the manifest after each row.
-Gateway: local 9router (`localhost:20128`), default model
-`ag/gemini-3.1-flash-image`, key from the ignored project `.env`. Do not
-switch to another paid/external service without asking. A local URL does
-not mean local inference; the router may forward prompts upstream.
+The tool makes one attempt per approved request. It writes
+`assets/visuals/generated/<ID>-aNN.<ext>` with a `.md` provenance sidecar,
+never overwrites, and records each attempt (model, size, sha256) in `images.json`.
 
-## 6. Inspect every image, then record
+Gateway details:
+- local 9router at `localhost:20128`;
+- default model `ag/gemini-3.1-flash-image`;
+- key from the ignored project `.env`.
+
+Do not switch to another paid or external service without asking. A local URL
+does not mean local inference: the router may forward prompts upstream.
+
+## 6. Inspect every image, then record the verdict
 
 View each file (Read tool) before reporting it. Check:
 
-- matches the job and narrative state; no spoiler/forbidden element leaked;
-- hero matches its anchor and earlier kept images (shape, colour, scale);
+- it matches the job and the narrative state, and no spoiler or forbidden element leaked;
+- the hero matches its anchor and the earlier kept images (shape, colour, scale);
 - artifacts: pseudo-text or signage, warped geometry, duplicated parts,
-  stray people/faces, logos, watermark-like marks;
-- palette/light within the Bible; works at the planned crop/size.
+  stray people or faces, logos, watermark-like marks;
+- palette and light stay within the Bible, and the image works at the planned crop/size.
 
-Mark `kept` or `rejected` with a reason. For a retry, revise the prompt
-(name the fix in `notes`) as a new `-v2` row → draft → approval again,
-unless the user pre-approved retries for that batch. Never overwrite a file.
+Propose a verdict and let the user confirm it. Then record it:
 
-Folder layout, IDs and manifest columns: `production/ASSET_LAYOUT.md`.
-Generated files stay in `assets/visuals/generated/`; crops, upscales and
-motion versions go to `assets/visuals/derived/` with `parent_id` set.
+```sh
+image_tool.py review --episode SCP-XXXX --id IMG-M05-01 --keep --note "..."            # registers asset IMG-M05-01 in data/assets.json
+image_tool.py review --episode SCP-XXXX --id IMG-M05-01 --reject --revise --note "chữ giả trên biển"   # back to draft
+image_tool.py review --episode SCP-XXXX --id IMG-M05-01 --drop --note "dùng ảnh wiki thay"
+```
 
-For kept images, add rows to `production/SCP-XXXX/ASSET_MANIFEST.csv`
-(source: AI-generated, model, sidecar path, license: "provider terms not
-verified" unless checked) and link them in `SCENE_ASSET_MAP.md`. Report
-honestly: prompts written ≠ images generated ≠ images inspected/kept. At
-upload time remind the user to decide on YouTube's synthetic-content
-disclosure for photoreal images; do not decide it for them.
+After `--revise`, rewrite the prompt with `request`, which puts it back to draft,
+and get approval again. The only exception is a batch where the user approved
+retries in advance. Earlier attempts stay in the history and their files are
+never overwritten.
+
+Crops, upscales and motion versions are derived assets. Put them in
+`assets/visuals/derived/` and register them with
+`studio.py asset --id IMG-M05-01-CROP --origin derived --parent IMG-M05-01 --path ...`.
+Link the scene use in `SCENE_ASSET_MAP.md`.
+
+Report honestly. These are different states: prompts drafted, approved,
+images generated, inspected, kept. At upload time, remind the user to decide on
+YouTube's synthetic-content disclosure for photoreal images. Do not decide it
+for them.

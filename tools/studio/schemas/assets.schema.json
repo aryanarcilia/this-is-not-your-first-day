@@ -1,0 +1,280 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Media asset registry",
+  "description": "data/assets.json. Every media file the edit may use (found, generated, derived, recorded), its provenance, license, status and uses. Voice takes live in data/voice/.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "episode",
+    "updated_at",
+    "assets"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "episode": {
+      "type": "string",
+      "pattern": "^SCP-[A-Za-z0-9-]+$"
+    },
+    "updated_at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "type",
+          "origin",
+          "path",
+          "sidecar",
+          "parent_id",
+          "request",
+          "source",
+          "license",
+          "tech",
+          "status",
+          "uses",
+          "notes",
+          "created_at",
+          "updated_at"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(IMG|CLIP|SFX|AMB|MUS)-[A-Za-z0-9]+(-[A-Za-z0-9]+)*$"
+          },
+          "type": {
+            "enum": [
+              "image",
+              "clip",
+              "sfx",
+              "ambience",
+              "music"
+            ]
+          },
+          "origin": {
+            "enum": [
+              "found",
+              "generated",
+              "derived",
+              "recorded"
+            ]
+          },
+          "path": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "sidecar": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "parent_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "request": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "required": [
+              "kind",
+              "id"
+            ],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "image",
+                  "sound"
+                ]
+              },
+              "id": {
+                "type": "string"
+              }
+            }
+          },
+          "source": {
+            "type": "object",
+            "required": [
+              "site",
+              "page_url",
+              "file_url",
+              "creator"
+            ],
+            "properties": {
+              "site": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "page_url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "file_url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "creator": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          },
+          "license": {
+            "type": "object",
+            "required": [
+              "name",
+              "class",
+              "evidence",
+              "credit_text"
+            ],
+            "properties": {
+              "name": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "class": {
+                "enum": [
+                  "ok",
+                  "sharealike",
+                  "unverified",
+                  "reject",
+                  "generated"
+                ]
+              },
+              "evidence": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "credit_text": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          },
+          "tech": {
+            "type": "object",
+            "properties": {
+              "mime": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "bytes": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "sha256": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "width": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "height": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "duration_s": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              }
+            }
+          },
+          "status": {
+            "enum": [
+              "candidate",
+              "missing",
+              "downloaded",
+              "generated",
+              "inspected",
+              "cleared",
+              "rejected"
+            ]
+          },
+          "uses": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "scene_id",
+                "line_ids",
+                "note"
+              ],
+              "properties": {
+                "scene_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "line_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "note": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "notes": {
+            "type": "string"
+          },
+          "created_at": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T"
+          },
+          "updated_at": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T"
+          }
+        }
+      }
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Incremented on every save; writers must hold the revision they loaded (optimistic lock)"
+    }
+  },
+  "$id": "assets.schema.json"
+}

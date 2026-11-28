@@ -1,0 +1,70 @@
+{
+  "title": "",
+  "docs": {
+    "brief": "production/SCP-6820/EPISODE_BRIEF.md",
+    "intro": [
+      "production/SCP-6820/INTRO_v1.md"
+    ],
+    "visual_bible": null,
+    "outline": "scripts-en/SCP-6820/outline.md",
+    "research_notes": "research/SCP-6820/notes.md"
+  },
+  "parts": [
+    {
+      "part": "P01",
+      "script_path": "scripts-en/SCP-6820/part01-review.md",
+      "status": "draft",
+      "note_vi": ""
+    }
+  ],
+  "stages": {
+    "research": {
+      "status": "unknown",
+      "note_vi": "",
+      "updated_at": null
+    },
+    "outline": {
+      "status": "unknown",
+      "note_vi": "",
+      "updated_at": null
+    },
+    "intro": {
+      "status": "unknown",
+      "note_vi": "",
+      "updated_at": null
+    },
+    "script": {
+      "status": "unknown",
+      "note_vi": "",
+      "updated_at": null
+    },
+    "voice": {
+      "status": "unknown",
+      "note_vi": "",
+      "updated_at": null
+    },
+    "visuals": {
+      "status": "unknown",
+      "note_vi": "",
+      "updated_at": null
+    },
+    "sound": {
+      "status": "unknown",
+      "note_vi": "",
+      "updated_at": null
+    },
+    "edit": {
+      "status": "unknown",
+      "note_vi": "",
+      "updated_at": null
+    },
+    "qa": {
+      "status": "unknown",
+      "note_vi": "",
+      "updated_at": null
+    }
+  },
+  "schema_version": 1,
+  "episode": "SCP-6820",
+  "updated_at": "2026-11-28T14:44:32+00:00"
+}

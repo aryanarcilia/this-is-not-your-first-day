@@ -1,6 +1,6 @@
 ---
 name: scp-sound-finder
-description: Find and download sound effects and ambience for an SCP episode's INTRO or main body - turn sound cues (SOUND_CUE_SHEET, INTRO beat map, sound-led beats) into Vietnamese + English search queries, search TiếngĐộng.com, then Mixkit and Wikimedia Commons as backups, shortlist candidates in SFX_CANDIDATES.csv for the user to audition, download only the selected files with provenance and manifest rows. Music is handled manually: write a music brief and placeholders, never download music. Use when the user asks to "tìm SFX", "tìm tiếng động", "tải âm thanh", "sound cho intro/cảnh", fill a SOUND_CUE_SHEET, or when stage-5 preparation needs sounds. Not for voice/TTS, sound mixing, or generating audio.
+description: Find and download sound effects and ambience for an SCP episode's INTRO or main body - turn sound cues (SOUND_CUE_SHEET, INTRO beat map, sound-led beats) into Vietnamese + English search queries, search TiếngĐộng.com, then Mixkit and Wikimedia Commons as backups, shortlist candidates in data/sounds.json for the user to audition, download only the selected files with provenance and register them in data/assets.json. Music is handled manually: write a music brief and placeholders, never download music. Use when the user asks to "tìm SFX", "tìm tiếng động", "tải âm thanh", "sound cho intro/cảnh", fill a SOUND_CUE_SHEET, or when stage-5 preparation needs sounds. Not for voice/TTS, sound mixing, or generating audio.
 ---
 
 # SCP Sound Finder
@@ -53,62 +53,89 @@ Write the queries from the physical source of the sound, not from its mood.
   recordings of speech and soundwalks. Keep `--max-duration` low for short effects.
 - Try 2-3 variants for each cue before declaring a gap. Note what was tried.
 
-## 3. Search and shortlist
+## 3. Register the cue, search, shortlist
+
+Data contract: `.agents/skills/scp-studio-data/SKILL.md`. Cues and candidates
+live in `production/SCP-XXXX/data/sounds.json`. Write them only through the tool.
 
 ```sh
-python3 tools/audio-library/sfx_tool.py search --query "<en>" --query-vi "<vi>" \
-  --episode SCP-XXXX --cue <CUE> --limit 6 --max-duration <s>
+python3 tools/audio-library/sfx_tool.py cue --episode SCP-XXXX --id ADD2-01 --kind sfx \
+  --scene-id M05 --line-ids P01-M05-012 --brief-vi "Tiếng nhiễu ngắn cố định cho mọi vạch ẩn" \
+  --query-vi "tiếng nhiễu" --query-en "static" --max-duration 3
+python3 tools/audio-library/sfx_tool.py search --episode SCP-XXXX --cue ADD2-01 [--query ... --query-vi ...] [--limit 6]
+python3 tools/audio-library/sfx_tool.py list --episode SCP-XXXX
 ```
 
-This appends rows (status `candidate`) to `production/SCP-XXXX/SFX_CANDIDATES.csv`.
-NC/ND licenses are dropped automatically. You cannot hear the files. Judge only
-from the title, duration, tags and license, and say so. Prune clearly wrong rows to
-`rejected` with a reason (wrong object, voice or music inside, too short to loop).
+Search appends candidates (`C01`, `C02`…) to the cue and drops NC/ND licenses
+and results longer than `max_duration_s`. You cannot hear the files. Judge
+only from the title, duration, tags and license, and say so. Reject clearly
+wrong candidates with a reason (wrong object, voice or music inside, too short
+to loop):
+`sfx_tool.py reject --episode SCP-XXXX --cue ADD2-01 --candidates C03 C05 --note "..."`.
 
-Present the shortlist to the user in Vietnamese, 2-4 candidates per cue, with:
-the cue, why each candidate might fit, duration, source, license class, and the
-`preview_url` to listen to. Ranking preference when the fit is similar:
-`ok` licenses (Mixkit, Commons CC0/PD/CC BY) before tiengdong `unverified`,
-and both before `sharealike`. TiếngĐộng stays first for searching, because it is
-easiest to search in Vietnamese.
+Present the shortlist to the user in Vietnamese, 2-4 candidates per cue. For
+each, give the cue, why the candidate might fit, its duration, source and
+license class, and the `preview_url` to listen to.
 
-## 4. Fetch the selection
+When the fit is similar, rank in this order:
+1. `ok` licenses (Mixkit, Commons CC0/PD/CC BY);
+2. TiếngĐộng `unverified`;
+3. `sharealike`.
 
-The user picks. Set `status=selected` and assign `asset_id` (`SFX-<cue>-<nn>` or
-`AMB-<scene>-<nn>`; the prefix decides the folder). Then run:
+TiếngĐộng is still searched first, because it is the easiest to search in Vietnamese.
+
+## 4. Record the user's pick and fetch
+
+Only the user picks. Record the pick with an asset ID. The prefix must match
+the cue kind: `SFX-` for sfx, `AMB-` for ambience.
 
 ```sh
-python3 tools/audio-library/sfx_tool.py fetch production/SCP-XXXX/SFX_CANDIDATES.csv --dry-run
-python3 tools/audio-library/sfx_tool.py fetch production/SCP-XXXX/SFX_CANDIDATES.csv
+python3 tools/audio-library/sfx_tool.py select --episode SCP-XXXX --cue ADD2-01 --candidate C02 --asset-id SFX-ADD2-01
+python3 tools/audio-library/sfx_tool.py fetch --episode SCP-XXXX --dry-run
+python3 tools/audio-library/sfx_tool.py fetch --episode SCP-XXXX
 ```
 
-Report the files saved. The user must still listen to them: `downloaded` does
-not mean usable or cleared. After listening, the user decides the `ASSET_MANIFEST.csv`
-status (`inspected` / `cleared` / `rejected`). Link each asset in `SOUND_CUE_SHEET.md`.
+Fetch downloads the file to `assets/<sfx|ambience>/found/<ASSET_ID>.<ext>`.
+It also writes a `.source.json` sidecar, saves Commons license evidence, and
+registers the asset in `data/assets.json` with status `downloaded`. The cue
+becomes `fulfilled`.
 
-Rights reminders, as reported, never resolved silently:
-- tiengdong: no explicit license. Credit the site and check YouTube's copyright
-  check at upload.
-- Mixkit: the user must confirm the Sound Effects Free License text in a browser
-  once; record the date in `progress/CURRENT_STATE.md`.
-- Commons: give the credit text from the sidecar. BY-SA needs a user decision
+The user must still listen. `downloaded` does not mean usable or cleared.
+Record the user's verdict after listening:
+`studio.py asset --episode SCP-XXXX --id SFX-ADD2-01 --status inspected|cleared|rejected --note "..."`.
+If no candidate works, run `sfx_tool.py reject ... --gap`.
+
+Rights reminders. Report these; never resolve them silently:
+- TiếngĐộng: no explicit license. Credit the site, and check YouTube's
+  copyright check at upload.
+- Mixkit: the user must confirm the Sound Effects Free License text in a
+  browser once. Record the date in `progress/CURRENT_STATE.md`.
+- Commons: use the credit text in `assets.json`. BY-SA needs a user decision
   before use.
 
 ## 5. Gaps and music
 
 If no source has a usable sound, offer one of these instead of forcing a bad match:
-- a simpler layer (room tone plus one impact),
-- CapCut's built-in library as a manual search (name the search terms),
-- an edit (pitch/stretch in CapCut, kept as a `derived/` file).
+- a simpler layer (room tone plus one impact);
+- CapCut's built-in library as a manual search (name the search terms);
+- an edit (pitch or stretch in CapCut), registered as a `derived` asset with a `parent_id`.
 
 Do not generate audio unless the user asks.
 
-**Music is manual (user decision 2026-11-28).** For each music need, write a
-brief: cue/section, function, tempo/energy curve, instruments to favour or avoid,
-length, where it must drop to silence, interaction with voice, and suggested search
-terms and sites. Add `MUS-...` rows to `ASSET_MANIFEST.csv` with status `missing`.
+**Music is manual (user decision 2026-11-28).** For each music need, register a
+cue with `--kind music`. Its status is `manual`, and the tool refuses to search
+or download for it. Put the brief in `--brief-vi`:
+- function, and tempo/energy curve;
+- instruments to favour or avoid, and length;
+- where it must drop to silence, and how it interacts with the voice;
+- suggested search terms and sites.
+
 Tell the user where to drop the file (`assets/music/found/<MUS-ID>.<ext>`) and
-what license evidence to save. Never search-and-download music with the tool.
+what license evidence to save. When the file arrives, register it:
+`studio.py asset --episode SCP-XXXX --id MUS-BODY-01 --path <file> --license "..." --evidence <file> --use-scene M05`,
+then link it to the cue:
+`sfx_tool.py cue --episode SCP-XXXX --id <CUE> --add-asset MUS-BODY-01`. The cue
+then becomes `fulfilled`.
 
 ## Honesty
 

@@ -1,30 +1,37 @@
 # Image generation for video projects
 
-## Generation from an approved prompt manifest (added 2026-11-28)
+## Episode workflow: `image_tool.py` (data contract: scp-studio-data)
 
-Episode flow: search found media first → the `scp-image-prompter` skill
-(`.agents/skills/scp-image-prompter/SKILL.md`) writes
-`production/SCP-XXXX/IMAGE_PROMPTS.csv` with `status=draft` → user approves
-the batch → rows set to `approved` → run:
+Search for found media first. Then the `scp-image-prompter` skill records the
+requests in `production/SCP-XXXX/data/images.json` through `image_tool.py`:
 
 ```sh
-python3 tools/image-generation/generate_batch.py production/SCP-XXXX/IMAGE_PROMPTS.csv --dry-run
-python3 tools/image-generation/generate_batch.py production/SCP-XXXX/IMAGE_PROMPTS.csv [--only IMG-...]
+python3 tools/image-generation/image_tool.py request  --episode SCP-XXXX --id IMG-M05-01 --scene-id M05 \
+        --line-ids P01-M05-001 --purpose-vi "..." --search-note "..." --prompt-file prompt.txt   # -> draft
+python3 tools/image-generation/image_tool.py approve  --episode SCP-XXXX IMG-M05-01             # user's approval only
+python3 tools/image-generation/image_tool.py generate --episode SCP-XXXX [--only IDs] [--dry-run]
+python3 tools/image-generation/image_tool.py review   --episode SCP-XXXX --id IMG-M05-01 --keep | --reject [--revise] | --drop
+python3 tools/image-generation/image_tool.py list     --episode SCP-XXXX
 ```
 
-Only `approved` rows are sent; outputs must sit under
-`production/SCP-XXXX/assets/visuals/generated/`. Each row goes through
-`generate_image.py` (no overwrite, ratio check, provenance sidecar); the
-manifest is updated after every row (`generated` / `failed`). Re-running is
-safe. Template: `templates/IMAGE_PROMPTS_TEMPLATE.csv`.
+- `generate` sends only `approved` requests, one attempt each, through
+  `generate_image.py`. That script refuses to overwrite, checks the aspect
+  ratio and writes a `.md` sidecar.
+- Each attempt is saved as `assets/visuals/generated/<ID>-aNN.<ext>`, and its
+  model, size and sha256 are recorded in `images.json`.
+- Changing a prompt sets the request back to `draft`, so it needs approval again.
+- `review --keep` registers the image as asset `<ID>` in `data/assets.json`.
+- `generate_image.py` and `still_to_motion.py` are unchanged copies from the
+  philosophy project (their own docs are below).
 
-Configured state (2026-11-28): project-root `.env` (chmod 600, git-ignored)
-holds `IMAGE_GEN_API_KEY`, copied at the user's request from the philosophy
-project. `.env.example` lists the keys. Gateway: 9router at
-`localhost:20128`; default model `ag/gemini-3.1-flash-image`. One live smoke
-test succeeded (returned JPEG 1376×768 for 16:9; saved to the session
-scratchpad, not to the project). The image model is not listed by
-`/v1/models` but works on `/v1/images/generations`.
+Configured state (2026-11-28):
+- The project-root `.env` (chmod 600, git-ignored) holds `IMAGE_GEN_API_KEY`,
+  copied at the user's request from the philosophy project. `.env.example`
+  lists the keys.
+- Gateway: 9router at `localhost:20128`; default model `ag/gemini-3.1-flash-image`.
+- One live smoke test succeeded. It returned a 1376×768 JPEG for 16:9 and was
+  saved to the session scratchpad, not to the project.
+- The image model is not listed by `/v1/models`, but it works on `/v1/images/generations`.
 
 Offline tests: `python3 -m unittest discover -s tools/tests -p 'test_image*.py'`.
 

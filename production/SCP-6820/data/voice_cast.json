@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "episode": "SCP-6820",
+  "updated_at": "2026-11-28T14:47:37+00:00",
+  "allow_shared_voices": false,
+  "roles": {
+    "NARRATOR": {
+      "voice": "orbit",
+      "status": "approved",
+      "rationale_vi": "Giọng dẫn cố định của kênh (quyết định user 2026-11-28)",
+      "approved_at": "2026-11-28T14:47:37+00:00"
+    }
+  },
+  "pronunciations": {},
+  "auditions": [
+    {
+      "id": "AUD-20261128-212810",
+      "role": "ROLE_GEARS",
+      "line_id": "P01-M07-002",
+      "text": "And your department has found that correlation for?",
+      "created_at": "2026-11-28T14:28:10+00:00",
+      "results": [
+        {
+          "voice": "orbit",
+          "file": "production/SCP-6820/voice/auditions/ROLE_GEARS/ROLE_GEARS-orbit-20261128-212810.aac",
+          "wav": "production/SCP-6820/voice/auditions/ROLE_GEARS/ROLE_GEARS-orbit-20261128-212810.wav",
+          "duration_s": null,
+          "text_match": 1.0,
+          "verdict": null,
+          "notes": "tool smoke test; not listened to"
+        },
+        {
+          "voice": "fathom",
+          "file": "production/SCP-6820/voice/auditions/ROLE_GEARS/ROLE_GEARS-fathom-20261128-212810.aac",
+          "wav": "production/SCP-6820/voice/auditions/ROLE_GEARS/ROLE_GEARS-fathom-20261128-212810.wav",
+          "duration_s": null,
+          "text_match": 1.0,
+          "verdict": null,
+          "notes": "tool smoke test; not listened to"
+        }
+      ]
+    }
+  ]
+}

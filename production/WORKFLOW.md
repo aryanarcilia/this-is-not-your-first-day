@@ -2,6 +2,9 @@
 
 Updated: 2026-11-28. Governing scope: `production/EDITORIAL_CONTRACT.md`.
 Default: detailed narrative retelling, not a condensed video essay.
+Structured data for every stage: `production/SCP-XXXX/data/` per
+`.agents/skills/scp-studio-data/SKILL.md` (start with `studio.py init`; check
+with `studio.py validate`).
 Previous workflow preserved in `production/archive/WORKFLOW_before_narrative_correction.md`.
 
 ## 1. Research the complete dossier
@@ -37,11 +40,15 @@ Mark planned sound-led gaps now; they cannot erase important causal information.
 Map every material source unit to scenes; log duplication/omissions explicitly.
 No runtime or word cap. Estimate duration only after the complete draft.
 Do not call a partial script, table or outline the complete master.
-After narrative approval, export matching clean per-role English voice text.
+After narrative approval: `studio.py part --status approved`, then
+`studio.py sync-script` builds the stable-ID line spine (`data/script/partNN.json`).
 
 ## 4. Produce and check dry voice in Aryice Voice
 
-Follow `production/VOICE_WORKFLOW.md`; do not assume undocumented app features.
+Follow `production/VOICE_WORKFLOW.md` and `.agents/skills/scp-voice-caster/SKILL.md`:
+narrator `orbit`; other roles cast from stable voices, user-approved, then
+`.agents/skills/scp-voice-producer/SKILL.md` (spine → synth → review, takes in
+`data/voice/partNN.json`); the user listens to every take.
 Keep dry takes, role assignments, pronunciation and retake records.
 Keep pauses, mix instructions and effect tags out of clean speech inputs.
 Long episodes may use recording sessions; do not shorten story to fit a session.

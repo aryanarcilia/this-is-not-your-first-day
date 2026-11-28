@@ -30,3 +30,11 @@ production/**/assets/**/*.ogg
 production/**/voice/raw/
 production/**/voice/edited/
 production/**/capcut/**/*.mp4
+
+# Voice audio (takes, auditions, shared samples); CSV/JSON logs stay tracked
+production/**/voice/**/*.aac
+production/**/voice/**/*.wav
+production/**/voice/**/*.mp3
+production/**/voice/**/*.m4a
+production/_shared/voice-samples/*.aac
+production/_shared/voice-samples/*.wav
