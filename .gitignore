@@ -1,0 +1,32 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Episode media binaries (manifests, .md sidecars, CSVs stay tracked)
+# Layout: production/ASSET_LAYOUT.md. Git is not a media backup.
+production/**/assets/**/*.png
+production/**/assets/**/*.jpg
+production/**/assets/**/*.jpeg
+production/**/assets/**/*.webp
+production/**/assets/**/*.gif
+production/**/assets/**/*.mp4
+production/**/assets/**/*.mov
+production/**/assets/**/*.webm
+production/**/assets/**/*.wav
+production/**/assets/**/*.mp3
+production/**/assets/**/*.flac
+production/**/assets/**/*.aif
+production/**/assets/**/*.aiff
+production/**/assets/**/*.m4a
+production/**/assets/**/*.ogg
+production/**/voice/raw/
+production/**/voice/edited/
+production/**/capcut/**/*.mp4

@@ -71,8 +71,10 @@ motion, intended use and acceptable substitute. Prefer suitable wiki imagery
 with per-file checks; then rights-documented external media, self-created
 diagrams/recordings, and targeted image generation if needed.
 
-Candidate repositories include Wikimedia Commons for visual material and
-Freesound for sound components. Check each file, not merely the repository:
+Candidate repositories include Wikimedia Commons for visual material. For
+SFX/ambience use `tools/audio-library/sfx_tool.py` via the `scp-sound-finder`
+skill (TiếngĐộng.com, Mixkit, Commons). Freesound's API is non-commercial-only
+for free use, so it is not used by the tool. Check each file, not merely the repository:
 
 - https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia
 - https://freesound.org/help/faq/
@@ -105,7 +107,11 @@ or Free/Pro availability; check the installed catalog before promising them.
 Local image utilities: `tools/image-generation/generate_image.py` and
 `tools/image-generation/still_to_motion.py`; read their README before use.
 They generate images and make simple motion derivatives; neither searches
-external image libraries. Image search still needs web/approved source
+external image libraries. When search leaves a real gap, use the
+`scp-image-prompter` skill: per-episode Visual Bible, draft prompts in
+`production/SCP-XXXX/IMAGE_PROMPTS.csv`, user approval of the batch, then
+`tools/image-generation/generate_batch.py`, then per-image inspection and
+ASSET_MANIFEST entries. Never call the gateway before batch approval. Image search still needs web/approved source
 research and per-file rights checks. Do not claim a search CLI was imported.
 
 ## Sound storytelling
@@ -159,10 +165,11 @@ Create these under `production/SCP-XXXX/` when producing an episode:
 |---|---|
 | `SCENE_ASSET_MAP.md` | INTRO/body scene IDs, voice segment, visual purpose, asset IDs, expected duration, economical/enhanced treatment, coverage gaps |
 | `ASSET_MANIFEST.csv` | Filenames, source/creator, license and evidence, acquisition/clearance status, scene uses and alternatives |
+| `VISUAL_BIBLE.md`, `IMAGE_PROMPTS.csv` | Only if images are generated: episode style/anchors (user-approved) and prompt manifest with draft/approved/generated/kept status |
 | `VFX_CUE_SHEET.md` | Effects per scene, operations/layers, purpose, timing, fallback and test status |
 | `SOUND_CUE_SHEET.md` | Ambience/Foley/SFX IDs, narration gaps, relative timing, perspective, music interaction and source status |
 | `CAPCUT_HANDOFF.md` | Assembly order, editable layers, transitions, audio resume points and unresolved checks |
-| `assets/visuals/`, `assets/sfx/`, `assets/ambience/`, `assets/license-evidence/` | Actual acquired files only; preserve originals separately from derivatives |
+| `assets/visuals/`, `assets/sfx/`, `assets/ambience/`, `assets/music/`, `assets/license-evidence/`, `voice/` | Actual files only, each type split into `found/`, `generated/`, `derived/`; IDs, names and manifest columns per `production/ASSET_LAYOUT.md` |
 
 Keep production instructions out of clean TTS text. In the master script,
 use a marker such as `[AUDIO_SCENE ACT-01: provisional 12 s; no narration]`,

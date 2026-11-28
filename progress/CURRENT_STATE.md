@@ -67,6 +67,10 @@ assistant proposal as user approval.
 
 ## Confirmed user direction
 
+- 2026-11-28: User confirmed the current setup ("chốt"): per-SCP folder layout, 3-session
+  workflow (`templates/NEW_SCP_SESSION_PROMPTS.md`), rerun rules (part N → session 3 only; INTRO
+  change → session 2; new sources/major decision → session 1). SCP-6820 part01 has 3 generic
+  secondary-only 5-grams (class/XK wording); optional minor fix prompt was given, not run.
 - 2026-11-28: Folder clean-up (user request). Everything per-SCP now lives in one folder per
   area; paths in older entries below are historical:
   `research/SCP-6820/` = notes.md (was research/SCP-6820.md), inbox/ (was research/inbox/SCP-6820/),
@@ -213,6 +217,35 @@ assistant proposal as user approval.
   neither is an image-search tool. No standalone image-search script found
   in the inspected source tools tree. No live generation run; FFmpeg absent
   from PATH at import time.
+
+- 2026-11-28: SFX search/download added. Sources: TiếngĐộng.com (primary,
+  Vietnamese queries, rights unverified), Mixkit SFX (backup, English 1-2 word
+  tags, WAV), Wikimedia Commons (backup, per-file CC license, MP3 transcode for
+  Ogg). Rejected: Pixabay (403, no audio API), Freesound API (non-commercial
+  free tier), BBC SFX (non-commercial). Tool `tools/audio-library/sfx_tool.py`
+  (search/fetch, offline tests), skill `.agents/skills/scp-sound-finder/`.
+  User selects candidates before download. Music: manual, brief + MUS
+  placeholders only. Live-tested: search on all 3 sources and one fetch per
+  source into the session scratchpad (not the project). OPEN: user to confirm
+  Mixkit Sound Effects Free License text once in a browser (not machine-readable).
+  No SCP-6820 sounds selected or downloaded yet.
+
+- 2026-11-28: Media layout fixed for all types in `production/ASSET_LAYOUT.md`:
+  `production/SCP-XXXX/assets/<visuals|sfx|ambience|music>/<found|generated|derived>/`,
+  `voice/{scripts,raw,edited}/`, typed IDs (IMG/CLIP/SFX/AMB/MUS/VO) as
+  filenames, one ASSET_MANIFEST.csv for all media
+  (`templates/ASSET_MANIFEST_TEMPLATE.csv`). Media binaries git-ignored;
+  git is not a media backup. Both disks ~98% full at decision time.
+
+- 2026-11-28: AI image generation added for visual gaps. Decisions: search
+  found media first; style chosen per episode via `VISUAL_BIBLE.md`; user
+  approves each prompt batch before generation; default model
+  `ag/gemini-3.1-flash-image` via local 9router. Added skill
+  `.agents/skills/scp-image-prompter/`, `tools/image-generation/generate_batch.py`
+  (+ offline tests), `templates/IMAGE_PROMPTS_TEMPLATE.csv`, `.gitignore`,
+  `.env` (key copied from philosophy project, ignored) and `.env.example`.
+  One smoke-test image generated (scratchpad only). No SCP-6820 Visual Bible,
+  prompts or production images exist yet.
 
 - 2026-11-28: Add whole-episode visual/footage, VFX and SFX preparation
   AFTER Aryice Voice production (step 4), before CapCut assembly.

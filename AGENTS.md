@@ -26,10 +26,16 @@ and sample scripts do not override it.
   `.agents/skills/scp-teaser-director/SKILL.md`. It does not write the main story.
 - One folder per SCP (episode file layout, 2026-11-28):
   `research/SCP-XXXX/` (notes.md, inbox/ for user-pasted sources, sources/scp-wiki/, sources/reddit/);
-  `production/SCP-XXXX/` (EPISODE_BRIEF.md, INTRO_vN.md, voice/, assets/);
+  `production/SCP-XXXX/` (EPISODE_BRIEF.md, INTRO_vN.md, voice/, assets/ — media layout,
+  IDs and manifest per `production/ASSET_LAYOUT.md`);
   `scripts-en/SCP-XXXX/` (outline.md, partNN-review.md, partNN-overlap-report.txt, archive/).
   Never write episode files loose in `scripts-en/` or `production/`.
   New SCP: start from `templates/NEW_SCP_SESSION_PROMPTS.md` (3 clean sessions).
+- AI images fill visual gaps only after search: use
+  `.agents/skills/scp-image-prompter/SKILL.md`; user approves each prompt batch
+  before any gateway call. Generated images are illustrations, not evidence.
+- SFX/ambience for INTRO or body: `.agents/skills/scp-sound-finder/SKILL.md`;
+  user selects candidates before download. Music is manual (brief only).
 - Active workflow: `production/WORKFLOW.md`. Aryice Voice, then whole-episode
   visual/VFX/SFX preparation, then CapCut. Never imply media has been made.
 - `progress/CURRENT_STATE.md` records decisions and actual completion.

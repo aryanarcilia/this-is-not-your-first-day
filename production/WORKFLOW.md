@@ -54,6 +54,10 @@ Use economical coherent scene kits without reducing narrative coverage.
 Prepare music/ambience/SFX and sound-led sequences against dry voice.
 Use `production/CAPCUT_EFFECTS_GUIDE.md` and label unverified effect names.
 Record acquisition, reuse, source/license evidence and unresolved rights.
+Where search finds no suitable image, use `.agents/skills/scp-image-prompter/SKILL.md`:
+draft prompts → user approves the batch → generate via local 9router → inspect.
+SFX/ambience: `.agents/skills/scp-sound-finder/SKILL.md` (TiếngĐộng → Mixkit →
+Commons; user auditions and selects before download). Music: manual, brief only.
 
 ## 6. Assemble in CapCut
 

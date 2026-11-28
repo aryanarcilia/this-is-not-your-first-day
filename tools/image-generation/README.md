@@ -1,5 +1,33 @@
 # Image generation for video projects
 
+## Generation from an approved prompt manifest (added 2026-11-28)
+
+Episode flow: search found media first → the `scp-image-prompter` skill
+(`.agents/skills/scp-image-prompter/SKILL.md`) writes
+`production/SCP-XXXX/IMAGE_PROMPTS.csv` with `status=draft` → user approves
+the batch → rows set to `approved` → run:
+
+```sh
+python3 tools/image-generation/generate_batch.py production/SCP-XXXX/IMAGE_PROMPTS.csv --dry-run
+python3 tools/image-generation/generate_batch.py production/SCP-XXXX/IMAGE_PROMPTS.csv [--only IMG-...]
+```
+
+Only `approved` rows are sent; outputs must sit under
+`production/SCP-XXXX/assets/visuals/generated/`. Each row goes through
+`generate_image.py` (no overwrite, ratio check, provenance sidecar); the
+manifest is updated after every row (`generated` / `failed`). Re-running is
+safe. Template: `templates/IMAGE_PROMPTS_TEMPLATE.csv`.
+
+Configured state (2026-11-28): project-root `.env` (chmod 600, git-ignored)
+holds `IMAGE_GEN_API_KEY`, copied at the user's request from the philosophy
+project. `.env.example` lists the keys. Gateway: 9router at
+`localhost:20128`; default model `ag/gemini-3.1-flash-image`. One live smoke
+test succeeded (returned JPEG 1376×768 for 16:9; saved to the session
+scratchpad, not to the project). The image model is not listed by
+`/v1/models` but works on `/v1/images/generations`.
+
+Offline tests: `python3 -m unittest discover -s tools/tests -p 'test_image*.py'`.
+
 ## Import into this project (2026-11-28)
 
 Copied `generate_image.py`, `still_to_motion.py` and this original README from

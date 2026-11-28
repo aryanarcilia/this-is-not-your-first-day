@@ -1,0 +1,3 @@
+asset_id,type,origin,path,parent_id,source_url,creator,license,license_evidence,status,scene_uses,credit_text,notes
+IMG-INTRO-01,image,generated,production/SCP-XXXX/assets/visuals/generated/IMG-INTRO-01.jpg,,,ag/gemini-3.1-flash-image,"AI-generated; provider terms not verified",production/SCP-XXXX/assets/visuals/generated/IMG-INTRO-01.md,inspected,INTRO-02,,example row - delete
+SFX-ADD2-03,sfx,found,production/SCP-XXXX/assets/sfx/found/SFX-ADD2-03.wav,,https://freesound.org/...,<creator>,CC0,production/SCP-XXXX/assets/license-evidence/SFX-ADD2-03.pdf,cleared,"ADD1;ADD2;ADD3",,example row - delete

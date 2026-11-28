@@ -1,0 +1,2 @@
+prompt_id,scene_id,voice_segment,purpose,search_note,aspect_ratio,output,prompt,status,result_path,generated_at,notes
+IMG-INTRO-01,INTRO-02,,"Ví dụ: cho khán giả thấy quy mô cỗ máy trước khi kích hoạt","Wiki: không có ảnh toàn cảnh; Pexels/Pixabay: chỉ có nhà máy hiện đại có logo",16:9,production/SCP-XXXX/assets/visuals/generated/IMG-INTRO-01.png,"<full English prompt>",draft,,,"example row - delete"

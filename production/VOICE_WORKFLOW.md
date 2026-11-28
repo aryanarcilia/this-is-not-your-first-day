@@ -16,7 +16,10 @@ Updated: 2026-11-27.
 - Keep narrator and dialogue roles identifiable without inventing voice names.
 - Use Aryice Voice for voice production; do not assume its API, controls,
   export formats, backend or model without inspecting documentation or code.
-- Retain original audio separately from edited takes so narration is replaceable.
+- Retain original audio separately from edited takes so narration is replaceable:
+  `production/SCP-XXXX/voice/raw/` (as exported) vs `voice/edited/`, takes named
+  `VO-<ROLE>-<part>-<segment>-t<nn>.wav` and logged in `voice/VOICE_TAKES.csv`
+  (see `production/ASSET_LAYOUT.md`).
 - Check pronunciation and continuity before handing audio to CapCut.
 - Record the actual backend/model and applicable voice rights when known.
   User ownership of the app does not by itself establish third-party rights.

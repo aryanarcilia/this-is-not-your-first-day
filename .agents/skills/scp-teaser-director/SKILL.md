@@ -61,6 +61,10 @@ Rules that follow from this:
   with search keywords and a site (Pexels, Pixabay, Mixkit, CapCut's library,
   the user's existing assets). Do not design a shot around footage that
   probably does not exist (e.g. a specific POV move) - if unsure, search.
+  For INTRO sounds, scout with `.agents/skills/scp-sound-finder/SKILL.md`
+  (`tools/audio-library/sfx_tool.py search`, no download without user
+  selection); for missing images, `.agents/skills/scp-image-prompter/SKILL.md`.
+  Music stays manual: give a music brief, not a download.
 - Let **sound and cutting** carry the escalation (per-clip volume ladders,
   shorter intervals, stronger preset effects) instead of animation.
 - Escalation in picture by **swapping clips or stepping a preset's strength
