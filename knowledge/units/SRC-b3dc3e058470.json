@@ -1,0 +1,1452 @@
+{
+  "source": {
+    "id": "SRC-b3dc3e058470",
+    "path": "SCP-6183/SCP-6183.docx",
+    "sha256": "d25d5a7dc40cf75e20660f523b5e039e9f937003ee5cdb68d1724154fe4b354f",
+    "bytes": 49440,
+    "text_sha256": "fea722b77181638f54e9674688f1e67c698cf29299e6cb896d65d7adb215a749",
+    "unit_count": 129,
+    "parts": [
+      {
+        "name": "word/document.xml",
+        "paragraphs": 156,
+        "tables": 0,
+        "drawings": 0
+      },
+      {
+        "name": "word/endnotes.xml",
+        "paragraphs": 2,
+        "tables": 0,
+        "drawings": 0
+      },
+      {
+        "name": "word/footnotes.xml",
+        "paragraphs": 2,
+        "tables": 0,
+        "drawings": 0
+      }
+    ],
+    "extracted_not_read": true
+  },
+  "units": [
+    {
+      "id": "P0001",
+      "part": "word/document.xml",
+      "xml_paragraph": 1,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6183",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0002",
+      "part": "word/document.xml",
+      "xml_paragraph": 3,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "\nAdmonition, có thể tạm dịch là “Lời răng” hoặc “Án văn”, là một tuyển tập nhiều câu truyện, được viết dưới sự hợp tác của nhiều tác giả, với nội dung chủ yếu gồm tác phẩm SCP, phác họa một Tổ Chức đầy tài năng, đầy tự tin, cố gắng quản thúc những thứ không thể bị quản thúc và đạt được những điều nhân loại khó lòng vươn tới. Nơi mà Tổ chức, dùng danh nghĩa bảo vệ thế giới, để che giấu lòng kiêu ngạo đang dâng trào bên trong họ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0003",
+      "part": "word/document.xml",
+      "xml_paragraph": 4,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Các câu chuyện trong Admonition được chia thành hai mạch: chính truyện và phụ truyện. Nếu chính truyện là trục cốt lõi, thì các phụ truyện đóng vai trò mở rộng thế giới, định hình dòng thời gian và bối cảnh của toàn bộ series. Và hôm nay, chúng ta sẽ cùng bước vào một trong những phụ truyện ấy.\n\nSCP-6183 – HỘP ĐEN",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0004",
+      "part": "word/document.xml",
+      "xml_paragraph": 6,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trước khi đi vào nội dung, có một vài lưu ý quan trọng về tài liệu này. Đây là một SCP có liên hệ mật thiết với Phòng ban Xóa bỏ cùng những khái niệm xoay quanh nó. Vì vậy, tôi khuyến nghị bạn nên xem trước video về Xóa bỏ trên kênh để có được trải nghiệm trọn vẹn hơn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0005",
+      "part": "word/document.xml",
+      "xml_paragraph": 7,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trong bối cảnh dòng thời gian của Admonition, tài liệu này có thể được xem như tiền truyện của toàn bộ các câu chuyện khác. Những sự kiện được ghi lại ở đây diễn ra trước tất cả những phần còn lại của series. Do đó, nếu các bạn đã từng biết về các câu truyện khác của series, chẳng hạn như SCP-6820, thì hãy nên lưu ý điều này, để tránh sự nhầm lẫn và xáo trộn về các sự kiện đã diễn ra.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0006",
+      "part": "word/document.xml",
+      "xml_paragraph": 9,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6183 được phát hiện sau một cuộc điều tra vào sự cố cơ sở dữ liệu, trong đó toàn bộ các vùng nhớ từng chứa các dữ bị xóa không thể ghi đè dữ liệu mới được. Những nghiên cứu của Ban Quản Lý Hồ Sơ Và Bảo Mật Thông Tin về những bộ phận hư hỏng này đã phát hiện ra một bản sao lưu vĩnh cửu các dữ liệu bị xóa được lưu trữ trên một máy chủ bí mật của Tổ Chức (được định danh là SCP-6183-A) và được cho là do \"phòng ban Xóa bỏ\" sở hữu, đặt tại tầng hầm thứ 48 của Điểm-19, một tầng không hề tồn tại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0007",
+      "part": "word/document.xml",
+      "xml_paragraph": 10,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6183-A tiếp nhận khoảng 1% các tài liệu SCP được loại bỏ khỏi cơ sở lưu trữ chính của tổ chức, bất kể thiết bị có kết nối internet hay điện năng không, ví dụ như khi được đặt trong một Trường Cách Biệt Điện-Từ Faraday.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0008",
+      "part": "word/document.xml",
+      "xml_paragraph": 11,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Gần như mọi bản thể SCP-6183-A-1 được quan sát đều đã bị hư hại nặng, thường ở mức không thể truy cập được. Tuy nhiên, việc xem xét kỹ càng từng bản thể đã phát hiện ra các thông điệp rõ ràng được ẩn giấu bên trong. Thật không may, các thông điệp này đã bị hư hỏng và không thể truy cập tại thời điểm hiện tại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0009",
+      "part": "word/document.xml",
+      "xml_paragraph": 12,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6183 hiện đang nằm dưới sự theo dõi của Phòng ban khai trừ dị thể và phòng ban hiện thân học. Được biết rằng, sự tham gia của hiện thân học là do sự yêu cầu đặc biệt từ nhân sự thuộc phòng ban xoá bỏ trong quá trình nghiên cứu dị thể. Cho các bạn nào chưa biết thì Hiện thân học là một phòng ban nhỏ chuyên nghiên cứu các thực thể essophysical (tạm dịch là hiện thân vật lý) và các sự kiện hiện tượng liên quan. Thuật ngữ “essophysical” được dùng để chỉ những hiện thân vật lý của các khái niệm. ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0010",
+      "part": "word/document.xml",
+      "xml_paragraph": 13,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Dự án nghiên cứu SCP-6183 có sự tham gia của các cơ sở bao gồm điểm 01, điểm 17, điểm 19 và một điểm được đánh dấu là bị xoá, thứ có thể được suy đoán chính là một phần của điểm-6768 hay còn gọi là trạm nghiên cứu Mnemosyne. Trưởng dự án nghiên cứu, là giám đốc phòng ban khai trừ dị thể Calvin Bold.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0011",
+      "part": "word/document.xml",
+      "xml_paragraph": 14,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Quy trình quản thúc đặc biệt của SCP-6183 nhìn chung khá ngắn gọn, gần như không đề cập đến biện pháp cụ thể. Nguyên nhân là bởi chính Tổ Chức cũng không thể xác định liệu những nỗ lực quản thúc hiện tại có thực sự hiệu quả hay không.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0012",
+      "part": "word/document.xml",
+      "xml_paragraph": 15,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tài liệu giải thích rằng sự quản thúc kém hiệu quả này là do SCP-6183 không hoàn toàn tồn tại trong phân mảng có thể tiếp cận của biến thể không gian pha hiện tại. Nghe khá là phức tạp và khó hiểu. Nói một cách đơn giản: SCP-6183 không thật sự hiện diện trong vùng không–thời gian mà Tổ Chức đang hoạt động. Hay hiểu nôm nay, dị thể không nằm trong thực tại và dòng thời gian hiện tại của tổ chức. Do đó, tổ chức hoàn toàn không thể tiếp cận trực tiếp với dị thể. Việc này cũng dẫn đến hệ luỵ là tổ chức cũng không thể đánh giá được quy mô cũng như mức độ hiểm hoạ của dị thể này.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0013",
+      "part": "word/document.xml",
+      "xml_paragraph": 16,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tuy vậy, Tổ Chức vẫn nhấn mạnh rằng việc tìm ra một phương tiện để giám sát và quản thúc SCP-6183 là vô cùng cấp thiết, và cần được thực hiện sớm nhất có thể — bất kể những lợi ích tiềm năng, mà sự tồn tại của dị thể này có thể mang lại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0014",
+      "part": "word/document.xml",
+      "xml_paragraph": 17,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bởi vì tất cả các file thông tin liên quan đến mô tả trực tiếp về dị thể đã “bị hỏng”, và hoàn toàn không thể truy cập. Nên bản chất của SCP-6183 cũng hoàn toàn là một mảng không mờ mịt. Dù vậy, việc tìm hiểu về dị thể cũng không phải là bất khả thi vì vẫn còn các phụ lục của tài liệu. Phụ lục đầu tiên là biên bản về một cuộc họp về vấn đề khai trừ dị thể, tại điểm 01, với sự tham gia của các thành viên bao gồm O5-8, Giám  đốc phòng ban khai trừ dị thể Calvin Bold, giám đốc phòng ban phân tích Simon Pietryka và giám đốc khu xử lý chất thải dị thường Ilse Reynders.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0015",
+      "part": "word/document.xml",
+      "xml_paragraph": 18,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cuộc họp được mở đầu bởi Giám đốc Pietrykau, ông cảm ơn mọi người đã có mặt. O5-8 giải thích rằng chỉ có vài người tham dự vì Hội đồng O5 đang quá tải công việc.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0016",
+      "part": "word/document.xml",
+      "xml_paragraph": 19,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Pietrykau nhanh chóng vào thẳng vấn đề: số lượng Dị thể mới được phát hiện đã tăng hơn bốn mươi bốn phần trăm trong thập kỷ qua. Theo phân tích của Tiến sĩ Reynders, nguyên nhân không nằm ở riêng một Dị thể nào, mà là sự lan truyền tự nhiên của Dị tính. Dị thể sinh ra Dị thể; không gian phi-euclid, huyền thuật sư tự do, sinh vật lai tạo… tất cả đang góp phần vào một “Cuộc Bùng Nổ Dị thường” có thể dẫn đến Viễn cảnh Cấp-NMK — “Kết thúc Trật tự Bình thường.” Một viễn cảnh mà Dị thể, thông qua sức ảnh hưởng áp đảo lên thực tại, số lượng quá mức kiểm soát, hoặc kết hợp giữa nhiều yếu tố khác nhau, làm cho Sự Bình thường và việc duy trì Bức màn là bất khả thi.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0017",
+      "part": "word/document.xml",
+      "xml_paragraph": 20,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trước tình hình đó, Giám đốc Bold cho rằng việc “khai trừ” có thể là lựa chọn duy nhất, bởi Tổ Chức không còn đủ tài nguyên để quản thúc toàn diện. Nhưng cả ông và Reynders đều đồng ý: quy trình này tốn kém, phức tạp, và tỷ lệ thành công đã giảm hơn hai mươi lăm phần trăm trong ba năm qua.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0018",
+      "part": "word/document.xml",
+      "xml_paragraph": 21,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "O5-8 hỏi nguyên nhân, Pietrykau đáp: “Vấn đề nằm ở thống kê. Các Dị thể và những thế lực Dị thường đã thích nghi với cách làm việc của chúng ta.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0019",
+      "part": "word/document.xml",
+      "xml_paragraph": 22,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ngay khi nhóm bắt đầu bàn về một chiến dịch lan truyền nhận thức, một sự kiện lạ xảy ra. Một tờ giấy được chuyển đến O5-8… nhưng không ai trong phòng đưa cả.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0020",
+      "part": "word/document.xml",
+      "xml_paragraph": 23,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mọi người lặng đi. Một cánh tay lơ lửng vừa trao tài liệu cho O5-8, rồi biến mất.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0021",
+      "part": "word/document.xml",
+      "xml_paragraph": 24,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "O5-8 lập tức kích hoạt báo động, gọi một đội xử lý lan truyền nhận thức và khử nhận thức độc. Có vẻ như họ vừa nhận được thư khẩn cấp.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0022",
+      "part": "word/document.xml",
+      "xml_paragraph": 25,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cuộc họp tiết lộ vấn đề mà tổ chức đang gặp phải, tổ chức đang bị quá tải bởi việc bùng nổ số lượng các dị thường. Việc tìm đến giải pháp khai trừ dị thể là việc cần thiết nếu muốn tiếp tục duy trì tổ chức, tuy nhiên giải pháp này lại phát sinh vấn đề mới đó là việc khai trừ dị thể không hề dễ dàng và rất tốn kém. Mỗi dị thể cần một phương pháp đặc biệt và việc xử lý chất thải dị thường sau khi khai trừ cũng là cả một vấn đề. Khi cuộc họp đang diễn ra, thì một nhân sự xoá bỏ đã xuất hiện và gửi một thông điệp, có vẻ đây là lần đầu tiên tổ chức ở dòng thời gian này tiếp xúc với phòng ban xoá bỏ, dù cuộc gặp gỡ khá là kì quặc có vẻ họ đã thành công kết nối với nhau.\n",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0023",
+      "part": "word/document.xml",
+      "xml_paragraph": 26,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Vậy giải pháp cho vấn đề là gì? Tổ chức cần giảm số lượng dị thể và họ cục tẩy mạnh nhất của họ đã xuất hiện – đó là phòng ban xoá bỏ. Một sự kết hợp hoàn hảo, hoặc ít nhất tổ chức đã nghĩ vậy. Sau đó tổ chức đã có nhiều tiếp xúc hơn với phòng ban xoá bỏ thông qua một đơn vị khác của tổ chức là phòng ban Hiện thân học với người đại diện là giám đốc phòng ban – Genevieve.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0024",
+      "part": "word/document.xml",
+      "xml_paragraph": 28,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đã có hai cuộc gặp mặt giữa Genevieve và nhân sự xoá bỏ diễn ra và cả hai đều kết thúc không mấy tốt đẹp.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0025",
+      "part": "word/document.xml",
+      "xml_paragraph": 30,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cuộc họp đầu giữa cả hai được diễn ra sau sự kiện về cuộc họp khai trừ dị thể, khi tờ giấy mà O5-8 nhận được là một yêu cầu hỗ trợ được chỉ đích danh cho phòng ban hiện thân học của Genevieve.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0026",
+      "part": "word/document.xml",
+      "xml_paragraph": 31,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cuộc họp bắt đầu với sự căng thẳng khi Giám đốc Genevieve tức giận chỉ trích một nhân sự xoá bỏ (đang trong hình dạng của một cái đầu lơ lửng) vì đã làm hỏng buổi phỏng vấn tuyển dụng của bà.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0027",
+      "part": "word/document.xml",
+      "xml_paragraph": 32,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mục đích của nhân sự xoá bỏ là cầu viện hỗ trợ giải quyết một vấn đề liên quan đến một cơ sở dữ liệu, tất nhiên là cơ sở dữ liệu ở đây không phải là cái server chứa đầy hồ sơ của tổ chức mà là một thứ to lớn hơn theo góc nhìn của các nhân sự xoá bỏ. Chúng ta sẽ được giải thích về nó sau.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0028",
+      "part": "word/document.xml",
+      "xml_paragraph": 33,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Genevieve nói rằng mình từ chối tham gia, cho rằng đó không phải là trách nhiệm của phòng ban bà, bởi vì sự cố kia xảy ra ở phía bên kia của rào chắn. Để làm rõ một chút thì rào chắn hay bản gốc là Barrier, chính là sự ngăn cách giữa dòng thời gian thực và vùng nằm ngoài vùng nhận thức của nhân loại hay theo góc nhìn của xoá bỏ là vùng xám, nơi mà các mảnh vỡ dữ liệu bị xoá tồn tại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0029",
+      "part": "word/document.xml",
+      "xml_paragraph": 34,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tuy nhiên, nhân sự xoá bỏ kiên nhẫn giải thích rằng  do vấn đề vượt ngoài tầm nhận thức của bà nên nó khó mà giải thích để bà hiểu được. Dưới sức ép của Genevieve, nhân sự xoá bỏ tiết lộ rằng những thứ bị xóa vẫn còn tồn tại, nằm ngoài tầm với, và đang \" quằn quại trong đau đớn, rực cháy, gào thét không ngừng…\". Sau đó nó nói ra một điều mà bản ghi không thể lưu giữ nhưng Genevieve trong bản ghi thì có thể nghe được.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0030",
+      "part": "word/document.xml",
+      "xml_paragraph": 35,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Genevieve gắt gỏng đổ lỗi cho phòng ban xoá bỏ và Rào chắn (Barrier). Nhân sự xoá bỏ vẫn nhẹ nhàng khẳng định vấn đề phải được xử lý từ phía Genevieve và hỏi quyết định của bà là gì.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0031",
+      "part": "word/document.xml",
+      "xml_paragraph": 36,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tất cả đều im lặng. Sự im lặng này không phải là do giám đốc Genevieve không trả lời mà là do miệng của bà đã… bị xoá. Có vẻ như câu trả lời của Genevieve  không phải thứ mà phòng ban xoá bỏ muốn nghe. Cái đầu tiếp tục thì thầm với Genevieve rằng “Bà ta không hề có quyền lựa chọn ở đây” và lại thêm một khoảng lặng kéo dài. Genevieve cố hét lên nhưng không thể phát ra âm thanh nào cả. Còn nhân sự xoá bỏ lúc này thì chỉ càu nhàu rằng, Genevieve cần phải hét lên như thế đâu dù bản thân bà ta không thể tạo ra bất kì tiếng động nào nữa. Và tại đây bản ghi kết thúc. ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0032",
+      "part": "word/document.xml",
+      "xml_paragraph": 38,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Phụ lục tiếp theo được ghi nhận tại một phòng hội nghị không rõ tại điểm đã bị xoá.\nTrong buổi phỏng vấn, Giám đốc Genevieve cố gắng tìm hiểu về bản chất của nhân sự xoá bỏ, và “phòng ban” mà hắn thuộc về. Khi được hỏi về nguồn gốc, nhân sự này bắt đầu giải thích bằng những từ ngữ khó hiểu đến mức gần như vô nghĩa. Hắn nói về những thứ như là các lực cân bằng, đối nghịch nhau xuất phát từ các lực cân bằng hơn và đối nghịch nhau hơn. Dù, hắn cũng không dám gọi sự hiện diện của bản thân là “xuất hiện\" theo bất cứ cách nào — và dĩ nhiên, Genevieve hoàn toàn không thể hiểu nổi.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0033",
+      "part": "word/document.xml",
+      "xml_paragraph": 39,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bà yêu cầu hắn nói rõ ràng hơn. Lúc này, nhân sự xoá bỏ đáp rằng: đáng lẽ hắn và phòng ban của hắn, đã không phải có mặt ở đây, nếu không vì cái sự cố cơ sở dữ liệu chết tiệt kia. Đó là nhiệm vụ của bọn họ. Vì bọn họ không nên tồn tại nên mới tồn tại. Họ vốn đã có thể quay trở lại nơi mà họ thuộc về — nơi mà hắn gọi là Bạch Gian.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0034",
+      "part": "word/document.xml",
+      "xml_paragraph": 40,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Genevieve cau mày. “Bạch Gian?” — khái niệm đó hoàn toàn xa lạ. Sau đó, nhân sự xoá bỏ bắt đầu giải thích thêm, bằng một giọng đều đều:",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0035",
+      "part": "word/document.xml",
+      "xml_paragraph": 41,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Bạch Gian là một khoảng không-thời gian thay thế, trống rỗng, nơi các nhân sự xoá bỏ như bọn họ sinh sống.\nHãy tưởng tượng nó như một vũ trụ song song, được tạo nên từ hư vô — và vô số rác thải đa không gian trôi dạt từ các dòng thời gian khác nhau cùng đổ về.\nPhần hư vô ấy gọi là Bạch Gian.\nCòn phần rác thải, họ gọi chúng là là Hộp Đen…\nCả hai kết hợp lại tạo thành mọi thứ không phải là thực tại — thứ mà phòng ban xoá bỏ gọi là Vùng Xám.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0036",
+      "part": "word/document.xml",
+      "xml_paragraph": 42,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Theo lời hắn, Vùng Xám là nơi các nhân sự xoá bỏ tồn tại, còn thực tại và dòng thời gian, là nơi Genevieve đang sống. Khi cả hai hợp lại, chúng tạo thành Cơ Sở Dữ Liệu.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0037",
+      "part": "word/document.xml",
+      "xml_paragraph": 43,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Dù vẫn còn hàng loạt câu hỏi về khái niệm này, Genevieve buộc phải tạm dừng, chuyển hướng sang một vấn đề khác: nguồn gốc của chính hắn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0038",
+      "part": "word/document.xml",
+      "xml_paragraph": 44,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhân sự xoá bỏ im lặng một lúc lâu.Sau đó hắn bắt đầu kể rằng, ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0039",
+      "part": "word/document.xml",
+      "xml_paragraph": 45,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hẳn bảo mình lớn lên ở Center, Nebraska trong những năm tám mươi. Ký ức mà hắn có được sớm nhất là … ăn mừng sinh nhật mình. và không nhớ mình mấy tuổi",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0040",
+      "part": "word/document.xml",
+      "xml_paragraph": 47,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Genevieve cảm thán rằng bà tưởng phải có gì đó bất thường hơn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0041",
+      "part": "word/document.xml",
+      "xml_paragraph": 49,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sau đó hắn lại tiếp tục, hắn nói mình lớn lên Pensacola, hắn là một con cá mút đá",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0042",
+      "part": "word/document.xml",
+      "xml_paragraph": 51,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "hắn nhớ mình từng sinh ra ở nhiều nơi khác nhau, trong nhiều thời điểm khác nhau, trong nhiều giới tính, thậm chí trong nhiều dạng sống khác nhau — như người, hoặc có khi là cá... Và ngay khi nói nhiều đến điều đó, cơ thể hắn – hay đúng hơn là cái đầu lơ lửng kia– bắt đầu biến dạng liên tục, như thể đang bị kéo căng và giành giựt giữa nhiều bản thể khác nhau cùng lúc.\n\nGenevieve cố giữ bình tĩnh và hỏi rõ hơn rằng rốt cuộc, hắn đang muốn nói điều gì? Vì theo bà việc hắn kể là đang ám chỉ điều gì đó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0043",
+      "part": "word/document.xml",
+      "xml_paragraph": 52,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhưng hắn không trả lời mà tự lầm bầm rằng “Tôi có rất nhiều ngày sinh nhật. Rất nhiều ký ức đầu tiên. Và một ngày nào đó... tôi sẽ có cả của bà.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0044",
+      "part": "word/document.xml",
+      "xml_paragraph": 53,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Không khí trong phòng lúc này lập tức trở nên lạnh lẽo. Genevieve vô thức kéo dãn khoảng cách theo bản năng, còn cái đầu kia bắt đầu run rẩy, mắt đảo liên tục về mọi hướng — như một chương trình bị lỗi, không thể kiểm soát chính mình.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0045",
+      "part": "word/document.xml",
+      "xml_paragraph": 54,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Chúng tôi... đã bị xoá.” — hắn thì thầm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0046",
+      "part": "word/document.xml",
+      "xml_paragraph": 55,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Genevieve dồn dập truy vấn: “Ai xoá anh? Ai ra lệnh?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0047",
+      "part": "word/document.xml",
+      "xml_paragraph": 56,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhưng hắn chỉ phản hồi bằng: [TRUY VẤN: BỊ TỪ CHỐI]",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0048",
+      "part": "word/document.xml",
+      "xml_paragraph": 57,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ngay sau đó, giọng nói của hắn biến mất. Rồi đến hình dạng, rồi cả sự tồn tại. Cuối cùng buổi phỏng vấn kết thúc trong im lặng — khi chính nhân sự xoá bỏ cũng bị xoá bỏ khỏi thực tại..",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0049",
+      "part": "word/document.xml",
+      "xml_paragraph": 58,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Được rồi, có lẽ tới đây nhiều bạn sẽ cảm thấy hơi mơ hồ, nên hãy để tôi tóm tắt và giải thích lại những gì đã xảy ra một cách rõ ràng nhất.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0050",
+      "part": "word/document.xml",
+      "xml_paragraph": 59,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trước hết, cần nhắc lại rằng các sự kiện của SCP-6183 diễn ra trước những phần khác trong series Admonition, như SCP-6820 – Thử nghiệm tiêu huỷ hay SCP-6747 – Thuyết Hỗn Mang. Vì vậy, khi ghép nối dòng thời gian, bạn nên chú ý điểm này để tránh nhầm lẫn — chẳng hạn như việc tại sao Tổ Chức vẫn còn quản thúc SCP-682, trong khi ở SCP-6820, nó đã “thăng hoa” thành một thực thể thần thánh.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0051",
+      "part": "word/document.xml",
+      "xml_paragraph": 60,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ở phần mở đầu, tài liệu mô tả hàng loạt vấn đề mà Tổ Chức đang phải đối mặt trong dòng thời gian của Admonition, cũng như cung cấp nhiều thông tin cần thiết cho phần sau của tài liệu.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0052",
+      "part": "word/document.xml",
+      "xml_paragraph": 61,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thứ nhất, là tình trạng quá tải nghiêm trọng do số lượng dị thể bùng nổ trên toàn cầu, trong khi các biện pháp khai trừ dị thể lại tỏ ra không hiệu quả. Vấn đề này được sẽ dẫn đến một “giải pháp cực kì thông mình” ở phần sau — thứ mà Tổ Chức tin rằng có thể giúp họ kiểm soát vấn đề bùng phát dị thể này trong tương lại. Chúng ta tạm thời gác lại và nói sâu hơn ở phần sau.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0053",
+      "part": "word/document.xml",
+      "xml_paragraph": 62,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thứ hai, đó là bản chất của SCP-6183 là gì ? Dù không có thông tin mô tả chính thức nhưng theo như sự giải thích của các nhân sự xoá bỏ thì chúng ta có thể xác định được bản chất của SCP-6183 - Hộp đen, chính là các mảnh dữ liệu đã bị xoá nhưng vẫn chưa được ghi đè đang trôi nổi trên vùng xám trong cơ sở dữ liệu. Nhưng điều này vẫn chưa giải thích được cho sự xuất hiện SCP-6183-A. Có lẽ chúng ta sẽ cần thêm thông tin.\n\nThứ ba, sự cố cơ sở dữ liệu mà nhân sự xoá bỏ yêu cầu sự giúp đỡ từ tổ chức là gì? Theo như phòng ban xoá bỏ thì sự cố này là vấn đề này dù phát sinh ở rào chắn nơi mà phòng ban xoá bỏ tồn tại nhưng nó không thể được giải quyết từ phía của họ, mà cần đến sự hỗ trợ của tổ chức từ phía thực tại. Nhưng đến giờ vẫn chưa có thông tin gì được đề cập đến nó. Do đó chúng ta sẽ tiếp tục với phần sau của tài liệu để làm rõ hơn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0054",
+      "part": "word/document.xml",
+      "xml_paragraph": 65,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thông tin tiếp theo trong tài liệu, được đánh dấu là Phụ lục số 10 — Thử nghiệm ban đầu SCP-6183-C. Tổ Chức đã tìm ra một giải pháp cho vấn đề quá tải trong công tác quản thúc các dị thể, vốn được nhắc đến ở phần đầu tài liệu. Còn nhớ sự việc miệng của Genevieve bị “xoá” khi bà ta cố tình từ chối yêu cầu của Phòng Ban Xoá Bỏ chứ? Thay vì tiếp tục sử dụng các quy trình khai trừ dị thể truyền thống — tốn kém, mất thời gian và gây ra lượng lớn chất thải dị thường — Tổ Chức đã quyết định thử nghiệm khả năng “xoá bỏ thực tại” của Phòng Ban Xoá Bỏ, và định danh quy trình này là SCP-6183-C. Quy trình SCP-6183-C đáp ứng hoàn hảo yêu cầu về việc giảm số lượng dị thể cần quản thúc và vấn đề chất thải dị thường sau khi khai trừ mà tổ chức đang đau đầu, ngoài ra chi phí cho việc này là hoàn toàn không đáng kể bởi nó được  thực hiện bởi phòng ban xoá bỏ - những kẻ mà thậm chí còn không ăn uống hay nghĩ ngơi trong quá trình làm việc. ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0055",
+      "part": "word/document.xml",
+      "xml_paragraph": 66,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sau khi quy trình SCP-6183-C được thiết lập, Tổ Chức bắt đầu tiến hành hàng loạt thử nghiệm nhằm đánh giá khả năng xoá bỏ của nó trên nhiều loại dị thể khác nhau.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0056",
+      "part": "word/document.xml",
+      "xml_paragraph": 67,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ban đầu tổ chức tiến thành các thử nghiệm với những vật thể không quá nguy hiểm như Vật thể Dị thường số 1 là Một chiếc đèn không thể phá hủy được cất trong văn phòng Ts. Rights. Sau đó , tổ chức tiến hành thử nghiệm dị thể là sinh vật sống, với đối tượng thử nghiệm là SCP-352, còn được gọi là Baba Yaga, là một sinh vật giống người trông giống với vẻ ngoài là một người phụ nữ rất già, gầy gò, không xác định được tuổi tác và chủng tộc có sở thích ăn thịt trẻ em. Trong cả hai lần, kết quả đều rất thành công khi vật thể hoàn toàn bị xoá bỏ và đây  cũng là một bước đầu đầy hứa hẹn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0057",
+      "part": "word/document.xml",
+      "xml_paragraph": 68,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ở tiếp theo, thử nghiệm 044, đối tượng được chọn là SCP-3333, đây là một dị tượng không gian nằm trong trạm canh lửa Suntop ở Rừng Quốc gia Núi Baker/Snoqualmie, bang Washington, Hoa Kỳ, và có các thực thể được sinh ra bên trong có thể giết chết hoặc giả dạng thành người khác. Kết quả được ghi nhận là Vật thể bị xoá bỏ thành công, cùng với quá trình này cho thấy mười hai nhân sự tại Tiền Đồn Giám Sát Lâm Thời-3333 đã từng bị giết và thay thế bởi các bản thể SCP-3333-1 — điều mà Tổ Chức hoàn toàn không hề hay biết. Giám đốc Calvin Bold nhận định rằng, dù SCP-6183-C sử dụng chính dữ liệu của Tổ Chức để xác định mục tiêu, nó vẫn có thể nhận biết những dị thường mà hệ thống thông tin không ghi nhận. Điều này củng cố giả thuyết của Giám đốc Genevieve rằng SCP-6183-C thực thi quá trình xoá bỏ ở mức độ khái niệm, chứ không chỉ đơn thuần về mặt vật lý.\n\nCuối cùng, khi tin rằng mọi yếu tố đã được kiểm soát, Tổ Chức quyết định đưa đối tượng mà họ căm ghét và ám ảnh nhất vào bàn thử nghiệm — thử nghiệm không tám một. Mục tiêu: xoá bỏ hoàn toàn ét-xi-pi sáu tám hai, bò sát khó bị tiêu diệt.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0058",
+      "part": "word/document.xml",
+      "xml_paragraph": 69,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Kết quả ban đầu vượt ngoài mong đợi. Đối tượng đã bị xoá sạch. Mọi người đều cho rằng cuối cùng, ác mộng đã kết thúc.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0059",
+      "part": "word/document.xml",
+      "xml_paragraph": 70,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhưng… đây là Tổ Chức ét-xi-pi. Sáu giờ sau, ét-xi-pi sáu tám hai tái xuất hiện — tại một hệ thống hang động ở Trung Quốc, ngay trong khu vực quản thúc của ét-xi-pi năm năm ba, bướm pha lê. Loài sinh vật này là một quần thể bướm có cơ thể cấu thành từ tinh thể, và chính sự xuất hiện của sáu tám hai đã lập tức gây ra một vụ vi phạm quản thúc nghiêm trọng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0060",
+      "part": "word/document.xml",
+      "xml_paragraph": 71,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cùng thời điểm ấy, toàn bộ một trăm hai mươi lăm cá thể ét-xi-pi năm năm ba, tại điểm ba bảy đồng loạt biến mất mà không để lại bất kỳ dấu vết nào.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0061",
+      "part": "word/document.xml",
+      "xml_paragraph": 72,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mười sáu tiếng sau, khi ét-xi-pi sáu tám hai bị tái quản thúc, cơ thể của nó đã thay đổi. Lớp vảy dày trên da đã hóa thành cấu trúc tinh thể trong suốt, tương tự như cơ thể của ét-xi-pi năm năm ba, và trên lưng nó — một cặp cánh phấn lấp lánh đang đập nhẹ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0062",
+      "part": "word/document.xml",
+      "xml_paragraph": 73,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Genevieve, khi xem lại dữ liệu, đã để lại ghi chú rằng, Liệu ét-xi-pi sáu tám hai, có thể tự tái lập bản thân bằng cách ghi đè chính nó lên một dị thể khác? Và họ cần phải nghiên cứu lại điều này.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0063",
+      "part": "word/document.xml",
+      "xml_paragraph": 74,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Dù vậy, không lâu sau đó, thử nghiệm không tám hai được tiến hành với ét-xi-pi sáu tám hai — một lần nữa.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0064",
+      "part": "word/document.xml",
+      "xml_paragraph": 75,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Vâng, một lần nữa, sau khi họ vừa trao cho con bò sát đó một cơ thể tinh thể và đôi cánh bướm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0065",
+      "part": "word/document.xml",
+      "xml_paragraph": 77,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Kết quả, đối tượng lại bị xoá bỏ hoàn toàn. Nhưng ngay sau đó, toàn bộ khu vực chịu tác động của ét-xi-pi bốn ngàn mất kết nối hoàn toàn, và mọi sự sống bên trong được xem là đã bị tiêu diệt.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0066",
+      "part": "word/document.xml",
+      "xml_paragraph": 79,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Để giải thích ngắn gọn: ét-xi-pi bốn ngàn là một khu rừng tồn tại như một tiểu thế giới — nơi trú ngụ của một chủng tộc được gọi là các tiên nữ. Khi ai đó sử dụng tên hoặc danh hiệu nhất quán để gọi ét-xi-pi bốn ngàn, hoặc bất kỳ người, địa điểm hay vật thể nào bên trong nó, các sinh vật này sẽ xuất hiện trong thế giới thực.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0067",
+      "part": "word/document.xml",
+      "xml_paragraph": 81,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hậu quả của sự cố này là, từ thời điểm đó, ét-xi-pi sáu tám hai đã phát triển thêm một khả năng mới — tương tự như ét-xi-pi bốn ngàn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0068",
+      "part": "word/document.xml",
+      "xml_paragraph": 83,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Kể từ đây, mọi thông tin liên quan đến ét-xi-pi sáu tám hai đều phải được ghi chép và đề cập bằng những tên gọi khác nhau, không được trùng lặp, hoặc bằng những từ ngữ không mang bất kỳ giá trị thực tại nào, nhằm tránh kích hoạt khả năng mới của nó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0069",
+      "part": "word/document.xml",
+      "xml_paragraph": 85,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sau sự việc, Giám đốc Calvin Bold đã đưa ra kết luận quyết định rằng, Đây là một sai lầm nghiêm trọng. Ông ra lệnh từ chối toàn bộ các đề xuất sử dụng ét-xi-pi sáu một tám ba c để xoá bỏ “con thằn lằn đó”, đồng thời khẳng định rằng việc này không mang lại bất kỳ lợi ích nào, dù nó còn tồn tại hay không.\nCuối cùng, thử nghiệm thứ 112 được thực hiện với SCP-5789 — một dị thể mang bản chất toán học gồm tập hợp hữu hạn các con số không hề tồn tại trong hệ thống toán học. Việc xoá bỏ thành công đối tượng, chứng minh rằng SCP-6183-C hoạt động trong không gian khái niệm trừu tượng và tấn công dị thể ở múc độ khái niệm , tuy nhiên bản chất chính xác của không gian này vẫn chưa được xác định.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0070",
+      "part": "word/document.xml",
+      "xml_paragraph": 86,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sau một loạt các thử nghiệm dù có được thành công ban đầu nhưng tổ chức cũng phải lãnh một số hậu quả nhưng bởi vì mọi thứ vẫn nằm trong tầm kiểm soát nên họ cũng xem nó như một số vấn đề phát sinh. Tuy nhiên, đã có một vài thứ bắt đầu vượt ngoài tầm kiểm soát của tổ chức.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0071",
+      "part": "word/document.xml",
+      "xml_paragraph": 87,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một loạt hiện tượng dị thường đã tác động lên các cơ sở của tổ chức và được ghi nhận trong một file phụ lục đính kèm trong hồ sơ. Dù rằng dữ liệu của file này đã bị hư hỏng một phần nhưng khi chắp nối thì chúng ta có được nội dung như sau.\n\nHiện tượng dị thường được định danh là SCP-6183-B, là một chuỗi hiện tượng bất thường ảnh hưởng trực tiếp đến các lối di chuyển nội bộ như hành lang và cầu thang trong mọi cơ sở của Tổ Chức trên toàn cầu. Hiện tượng này khiến một số lượng chưa xác định các cấu trúc nói trên đột ngột biến mất hoàn toàn cùng với phần nội thất bên trong của chúng. Do đó, số lượng thương vong, không gian không thể sử dụng, và thiệt hại cụ thể về con người và tài sản, cho cả cả khu vực thông thường và các cơ sở an ninh của tổ chức vẫn chưa thể ước tính đầy đủ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0072",
+      "part": "word/document.xml",
+      "xml_paragraph": 88,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đáng chú ý, tần suất xuất hiện của những không gian bị hiện tượng này chiếm dụng đang gia tăng nhanh chóng, dường như tỷ lệ thuận với các thử nghiệm bên trên.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0073",
+      "part": "word/document.xml",
+      "xml_paragraph": 89,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Các phân tích viên của Tổ Chức dự đoán hiện tượng SCP-6183-B sẽ tiếp tục phát triển theo hướng mất ổn định cấu trúc, khiến nhiều cơ sở không thể vận hành bình thường. Nếu tình trạng này tiếp diễn, nó có thể dẫn đến sự sụp đổ hàng loạt của các khu vực cơ sở hạ tầng và trong trường hợp xấu nhất, một phần hệ thống của Tổ Chức có nguy cơ ngừng tồn tại hoàn toàn",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0074",
+      "part": "word/document.xml",
+      "xml_paragraph": 90,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "\nBản ghi sự cố hộp đen.\n\nMọi chuyện bắt đầu khi một Dị thể kiến trúc phi-euclid được phát hiện bên trong một Căn Nhà Kỳ Bí Winchester ở San Jose, California, Hoa Kỳ. Hệ thống định danh tự động của Tổ Chức đã gán dị thể vào mã định danh trống đang có là SCP-3333.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0075",
+      "part": "word/document.xml",
+      "xml_paragraph": 91,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ba ngày sau khi được gán định danh, một chiếc cửa sổ xuất hiện dưới tầng hầm của SCP-3333 mới và hiện lên khung cảnh của Rừng Quốc Gia Núi Baker-Snoqualmie ở Washington, Hoa Kỳ. Hiện tượng này dẫn tới quá trình khám xét thêm về Dị thể, từ đó phát hiện ra một chiếc cửa sập xuất hiện trên trần nhà tầng thượng của SCP-3333 hiện tại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0076",
+      "part": "word/document.xml",
+      "xml_paragraph": 92,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhận ra những đặc điểm tượng đồng liên tục xuất hiện giữa SCP-3333 và  Toà tháp dị thể đã bị xoá từ thử nghiệm số 44 – từ giờ sẽ được định danh là SCP-3333-D, Giám đốc Calvin Bold sử dụng SCP-6183-C để xóa bỏ SCP-3333 trước khi bất cứ bản thể SCP-3333-1 xuất hiện.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0077",
+      "part": "word/document.xml",
+      "xml_paragraph": 93,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Theo như ghi chú của Giám đốc Calvin Bold, Ông hy vọng rằng vụ Dị thể bị xóa ghi đè phần nào lên Dị thể khác sẽ chỉ xảy ra với SCP-682, nhưng thử nghiệm này có vẻ đang nói điều ngược lại. Tất nhiên họ sẽ không may mắn đến vậy.\n\nNhóm nghiên cứu đã thông báo cho RAISA để họ sửa đổi thuật toán phân loại SCP để ngăn các SCP tương lai bị gán vào mã định danh SCP đã bị xóa bỏ. Hy vọng việc này sẽ ngăn các sự cố tương tự xảy ra.Hoặc ít nhất, coi đây là giải pháp tạm thời.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0078",
+      "part": "word/document.xml",
+      "xml_paragraph": 94,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tuy nhiên mọi thứ đã không dừng lại, ngay sau đó các sự cố liên quan đến  cơ sở dữ liệu liên tục xảy ra. Có thứ gì đó đã phá hoại cơ sở dữ liệu của Tổ Chức. Các chỉnh sửa thì bị đảo ngược, tệp tài liệu thì bị lỗi hoặc bỗng dưng bị xóa. Dữ liệu bị tác động và hộp đen xuất hiện ở nơi có thông tin quan trọng mới điền vào từ hôm qua. Và có khi ngay cả bản ghi sự cố này, cũng không lưu vào được tài liệu SCP-6183.\n\nSau bản ghi sự cố này, cơ sở dữ liệu của tổ chức đã bị hư hỏng nghiêm trọng, dẫn đến tình trạng mất mát dữ liệu trên phạm vi lớn. Các dữ liệu của tài liệu xảy ra lỗi ngày càng nghiêm trọng và liên tục biến mất. Tính đến thời điểm tài liệu này còn có thể sử dụng. sự cố cuối cùng  và duy nhất còn lại chỉ là một dòng ghi chú nhỏ: Đây là cách mọi thứ kết thúc, đúng không? Và thông tin về người ghi chú cũng đã hoàn toàn bị xoá.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0079",
+      "part": "word/document.xml",
+      "xml_paragraph": 99,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sau cùng khi các vấn đề ngày càng nghiêm trọng  và tổ chức đang ngày càng lâm vào khủng hoảng, họ quyết định phải làm gì đó và Để có thêm thông tin về SCP-6183, Tổ Chức đã tiến hành một cuộc khám phá xuống hệ thống đường hầm ngầm của khu vực được cho là Trạm Nghiên Cứu Mnemosyne. Một nhân sự Cấp-D, mã số D – sáu một tám ba, được trang bị một camera gắn vai, một đèn đeo đầu, một đèn pin công suất cao, cùng các thiết bị ghi âm và truyền tín hiệu. Anh ta được nối với một dây thu hồi và được cử xuống đường dẫn tới tầng hầm thứ bốn mươi tám của Điểm-19, theo hướng dẫn  được cung cấp bởi các đặc vụ Xóa Bỏ.\n\nSau đây là Bản ghi nhật kí tóm tắt về cuộc Khám Phá Trạm Nghiên Cứu Mnemosyne của tổ chức.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0080",
+      "part": "word/document.xml",
+      "xml_paragraph": 101,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<Camera của D – sáu một tám ba bật lên. Một lúc sau, đối tượng thiết lập liên lạc thành công, và được hướng dẫn phương pháp định vị để xác định Trạm Nghiên Cứu Mnemosyne. Camera ghi lại hình ảnh nội thất một trong các tầng hầm truy cập bảo dưỡng của Điểm-19. Khung cảnh chỉ được chiếu sáng vài mét phía trước trước khi ánh sáng vụt tắt.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0081",
+      "part": "word/document.xml",
+      "xml_paragraph": 102,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "D – sáu một tám ba khẽ buông một tiếng: “Yeesh.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0082",
+      "part": "word/document.xml",
+      "xml_paragraph": 103,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Từ đầu dây liên lạc, Bộ chỉ huy lên tiếng, nhắc anh làm theo hướng dẫn và không chiếu đèn pin vào mắt. D – sáu một tám ba đáp lại với giọng bông đùa, nói rằng anh không ngu đến mức đó, rồi bảo nên bắt đầu nhanh để kịp xem phim Coco trong phòng tập thể. Bộ chỉ huy cắt lời, yêu cầu giữ trình tự quy định và nhấn mạnh rằng nhiệm vụ có ưu tiên cao hơn buổi xem phim của anh.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0083",
+      "part": "word/document.xml",
+      "xml_paragraph": 104,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<D – sáu một tám ba tiến tới cuối hành lang và nhìn thấy một cánh cửa gỗ đơn độc. Ở phía sau là một cầu thang dẫn xuống tầng hầm thứ bốn mươi tám. Bức tường và sàn không làm từ bê tông như thường thấy mà từ gạch khan và ván lát mỏng.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0084",
+      "part": "word/document.xml",
+      "xml_paragraph": 105,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Anh nhận xét rằng khu vực này khác hẳn phía trên, trông giống một ngôi nhà bình thường.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0085",
+      "part": "word/document.xml",
+      "xml_paragraph": 106,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<D – sáu một tám ba chiếu đèn pin vào bóng tối; việc này tỏ ra không hiệu quả.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0086",
+      "part": "word/document.xml",
+      "xml_paragraph": 107,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Anh nói thấy lạnh, cái lạnh ngấm vào người khiến anh run rẩy. Bộ chỉ huy xác nhận đã ghi nhận và hỏi có điều gì đáng chú ý không. D – sáu một tám ba trả lời rằng có nghe thấy tiếng ù ù, nhưng không rõ từ đâu. Anh dừng lại một lúc; cả hai mic đều không thu được âm thanh lạ. Bộ chỉ huy cho biết không có tín hiệu gì được ghi nhận.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0087",
+      "part": "word/document.xml",
+      "xml_paragraph": 108,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<D – sáu một tám ba tiến vào bóng tối. Đèn pin chỉ soi được một khoảng đường kính một mét quanh anh. Ở cuối cầu thang là một cánh cửa khác, mở ra một căn phòng không rõ kích thước, không có nguồn sáng.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0088",
+      "part": "word/document.xml",
+      "xml_paragraph": 109,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Anh nhận xét rằng nơi này im ắng đến lạ thường. Âm thanh ù ù biến mất khiến anh thấy bồn chồn, như thể sự yên tĩnh kia quá mức bình thường. Bộ chỉ huy yêu cầu tiếp tục di chuyển xuống tầng bốn mươi tám.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0089",
+      "part": "word/document.xml",
+      "xml_paragraph": 110,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "D – sáu một tám ba, đáp lại bằng giọng pha chút mỉa mai, nói chính họ là người đòi “làm theo trình tự” và phàn nàn rằng sự tĩnh lặng khiến anh không yên lòng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0090",
+      "part": "word/document.xml",
+      "xml_paragraph": 111,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<Đối tượng di chuyển xung quanh căn phòng, trần nhà vượt quá tầm quay của thiết bị. Bên trong được lót thảm, không có đồ đạc. D – sáu một tám ba chỉ vào một thiết bị chiếu sáng kính mờ, không có công tắc. Anh đưa tay vào trong thiết bị rồi rút ra.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0091",
+      "part": "word/document.xml",
+      "xml_paragraph": 112,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Không đèn, không có dây,” anh nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0092",
+      "part": "word/document.xml",
+      "xml_paragraph": 113,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<Khi đi đến phía bên kia căn phòng, đối tượng phát hiện một hành lang dẫn đến một lối rẽ trái và tiếp tục ra ngoài tầm nhìn. Camera ghi lại một cầu thang thẳng, được chiếu sáng bằng ánh đèn dàn thành bậc. Ánh sáng đó không bị ảnh hưởng bởi hiện tượng tác động lên đèn pin và đèn đầu của D – sáu một tám ba mất tác dụng. Anh kiểm tra dây nối rồi tiếp tục di chuyển.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0093",
+      "part": "word/document.xml",
+      "xml_paragraph": 114,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "D – sáu một tám ba nhận xét dây vẫn ổn, vẫn là “dây cứu sinh” của anh. Anh nói đùa rằng chỉ cần xong nhiệm vụ này là được quay lại xem Coco và uống nước táo tươi mỗi thứ Năm. Bộ chỉ huy nhắc rằng hôm nay mới là thứ Tư. Anh đáp lại bằng giọng cợt nhả, và họ trao đổi ngắn trước khi anh trở lại thái độ nghiêm túc.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0094",
+      "part": "word/document.xml",
+      "xml_paragraph": 115,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Anh nhận xét rằng nơi này quá sạch, không một mẩu rác, và nói rằng tiếng ù anh nghe khi nãy dường như không hẳn là âm thanh, mà là một cảm giác — thứ gì đó trong bóng tối đặc quánh hơn không khí, rung trong ngực mỗi lần hít thở. Bộ chỉ huy dặn anh báo lại nếu thấy chóng mặt.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0095",
+      "part": "word/document.xml",
+      "xml_paragraph": 116,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<Đối tượng không phản hồi, nhưng vẫn tiếp tục di chuyển. Liên lạc bị gián đoạn trong vài giây. Khi kết nối khôi phục, tín hiệu nhiễu nặng.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0096",
+      "part": "word/document.xml",
+      "xml_paragraph": 117,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Giọng anh vang lên méo mó: “–như đầu tôi bị kẹp trong cái ê-tô… toàn kim với đinh nhọn…”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0097",
+      "part": "word/document.xml",
+      "xml_paragraph": 118,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bộ chỉ huy hỏi lại, anh đáp với giọng đau đớn, than rằng đầu đau đến mức không suy nghĩ được, rồi đột ngột hoảng hốt: “Tay tôi! Nó hóa thành sáp nến… có cả bấc trong ngón giữa… tôi không cảm nhận được gì cả! Cái quái gì thế này!?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0098",
+      "part": "word/document.xml",
+      "xml_paragraph": 119,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bộ chỉ huy yêu cầu giữ nguyên hiện trạng, thông báo sẽ kích hoạt dây thu hồi và dặn anh không làm gì thêm với các ngón tay. D – sáu một tám ba cầu xin được kéo ra ngoài, nói rằng anh vẫn có thể xem Coco nếu về kịp. Bộ chỉ huy xác nhận việc kéo sẽ bắt đầu sau năm giây.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0099",
+      "part": "word/document.xml",
+      "xml_paragraph": 120,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<Bộ chỉ huy kích hoạt dây thu hồi. Thiết bị cuốn dây hoạt động, nhưng không có lực kéo, dây không căng. Không ghi nhận âm thanh di chuyển từ mic của D – sáu một tám ba.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0100",
+      "part": "word/document.xml",
+      "xml_paragraph": 121,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bộ chỉ huy hỏi anh có còn nối dây không. Anh trả lời chậm chạp, dường như mất tập trung. Bộ chỉ huy yêu cầu kiểm tra lại. Sau vài giây im lặng, dây cáp được thu hoàn toàn, vẫn kết nối với bộ đồ cấp phát cho anh, nhưng trống rỗng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0101",
+      "part": "word/document.xml",
+      "xml_paragraph": 122,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bộ chỉ huy gọi tên, giọng anh đáp lại, đầy hoảng sợ, nài nỉ được kéo lên. Họ thông báo đã thu hồi được bộ đồ, hỏi anh có tháo ra không. Anh phủ nhận. Khi được hỏi tình trạng, anh đáp chậm: “Ờ… có một vấn đề. Phần thân trên của tôi biến mất rồi. Tôi bị thế từ khi nào nhỉ?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0102",
+      "part": "word/document.xml",
+      "xml_paragraph": 123,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bộ chỉ huy nhận thấy anh không có vẻ hoảng hốt. Anh thừa nhận mình từng hoảng, nhưng giờ thì không, vì “đã biến thành sáp nến và… mì sợi dẹt.” Khi được hỏi, anh giải thích rằng “mì sợi dẹt” là một loại mì Ý, rồi tiếp tục, giọng ngày càng rời rạc. Anh nói cảm giác như thời gian không trôi bình thường, rằng anh có thể thấy ▃ ▊ ▄ ▜▜ ▏▆ ▜▞ ▍▐ ▂▚▟, và nó cũng thấy được anh. Giọng Bộ chỉ huy trong tai khi thì chậm như sên, khi thì nhanh đến mức không nghe rõ, rồi lại im bặt. Anh bảo rằng mình không ở một mình — có “mảnh vỡ” của bản thân và của người khác, lơ lửng trong những đám mây đen.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0103",
+      "part": "word/document.xml",
+      "xml_paragraph": 124,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Anh nói: “Cậu thấm đẫm chúng, và chúng tràn ngập không gian bị tẩy trắng. Xóa bỏ. Giống như một câu đố hàng ngàn mảnh bị mất, cất trong cùng một chiếc hộp. Một câu đố có thể ghép được, nhưng bức tranh chỉ là chắp vá. Tôi cảm nhận được hàng trăm ở đây. Tất cả đều chờ đợi. Chờ cái chết — nhưng cái chết không bao giờ đến. Cấu trúc bị thiếu sót. Chiếc bánh đã vỡ. Chiếc gương phản chiếu ảnh âm. Những thế lực ngang bằng và đối nghịch… Sao mà quen thế nhỉ? Tôi là ai?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0104",
+      "part": "word/document.xml",
+      "xml_paragraph": 125,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bộ chỉ huy hỏi anh có thể di chuyển không. Anh nói có, rồi lại không chắc. Anh nói có thể đi đến cầu thang, nhưng nếu rời khỏi hành lang này, anh sẽ mất các “mảnh ghép” của chính mình — và điều đó đau đớn. Anh nói mình đã bị “đánh dấu”, không thể rời đi, “không phải theo cách này.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0105",
+      "part": "word/document.xml",
+      "xml_paragraph": 126,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bộ chỉ huy hỏi ý anh là gì. D – sáu một tám ba đáp, giọng kỳ lạ, rằng anh “sắp được thăng chức.” Khi Bộ chỉ huy nhắc rằng nhân sự Cấp-D không thể được thăng chức, anh chỉ cười và nói: “Càng thêm lý do để chấp nhận. Họ giao cho tôi một nhiệm vụ siêu quan trọng.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0106",
+      "part": "word/document.xml",
+      "xml_paragraph": 127,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bộ chỉ huy hỏi cụ thể chi tiết nhiệm vụ của anh là gì, và câu trả lời chỉ ngắn gọn là: “Đưa thư.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0107",
+      "part": "word/document.xml",
+      "xml_paragraph": 128,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<Tín hiệu thu âm bị ngắt ngay sau đó và không thể tái thiết lập. Qua phân tích hậu khám phá, một số khung hình bị lỗi nặng đã được thu hồi từ đoạn ghi video. D – sáu một tám ba, tên khai sinh là [BỊ XÓA], được xếp loại Mất tích trong nhiệm vụ. Mọi nỗ lực liên lạc khác đều thất bại hoặc không ổn định.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0108",
+      "part": "word/document.xml",
+      "xml_paragraph": 133,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Các thử nghiệm và thông tin trên có thể giúp chúng ta trả lời hai câu hỏi đã được đặt ra ở phần trước.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0109",
+      "part": "word/document.xml",
+      "xml_paragraph": 134,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thứ nhất là câu hỏi về giải pháp mà tổ chức đã sử dụng thay cho các biện pháp khai trừ dị thể thông thường — đó chính là ét-xi-pi sáu một tám ba c, hay còn gọi là quy trình xoá bỏ dị thể, được thực hiện bởi phòng ban xoá bỏ.\nMặc dù cơ chế cụ thể của quy trình này không được tiết lộ đầy đủ, nhưng từ những dữ liệu trong tài liệu, chúng ta có thể đưa ra một số suy đoán hợp lý:\nQuy trình này có thể là một phương pháp tấn công và loại bỏ dị thể ở mức độ khái niệm. Việc xoá bỏ một đối tượng cũng đồng nghĩa với việc xoá đi mọi thứ liên quan đến đối tượng đó. Có lẽ, phương pháp mà phòng ban xoá bỏ sử dụng chính là chuyển thông tin về SCP cần bị xoá sang phía bên kia của rào chắn, nơi nó sẽ được đánh dấu là “đã xoá”, kéo theo toàn bộ dữ liệu và thực thể liên quan cũng bị xoá theo, giống như hiệu ứng domino. Và các dị thể SCP-6183-A chính là nơi lưu trữ các dữ tài liệu đã bị xoá bỏ kia.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0110",
+      "part": "word/document.xml",
+      "xml_paragraph": 135,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thứ hai, như lời của các nhân sự xoá bỏ, trong Vùng Xám — nơi họ tồn tại — chỉ có hai phần:",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0111",
+      "part": "word/document.xml",
+      "xml_paragraph": 136,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Phần hư vô, gọi là bạch gian, và",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0112",
+      "part": "word/document.xml",
+      "xml_paragraph": 137,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Phần rác dữ liệu bị xoá, đang chờ được ghi đè, gọi là hộp đen.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0113",
+      "part": "word/document.xml",
+      "xml_paragraph": 138,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Để dễ hình dung, Vùng Xám giống như một chiếc túi rác khổng lồ: đống rác bị ném vào đó là hộp đen, còn phần không gian trống chưa bị lấp đầy bởi rác chính là bạch gian.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0114",
+      "part": "word/document.xml",
+      "xml_paragraph": 139,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Do đó, câu hỏi “ét-xi-pi sáu một tám ba là gì” giờ đây đã có câu trả lời rõ ràng:\nét-xi-pi sáu một tám ba, hay hộp đen, chính là rác thải không gian từ đa vũ trụ — những mảnh vụn còn sót lại của dữ liệu đã bị xoá bỏ, nhưng chưa được ghi đè, bởi các tác giả SCP.\nChúng còn là các SCP từng bị xoá trong các thử nghiệm của tổ chức. Và nếu mở rộng suy luận, ét-xi-pi sáu một tám ba còn có thể được xem là chính phòng ban xoá bỏ, bởi như đã biết, phòng ban xoá bỏ được hình thành từ những mảnh dữ liệu bị xoá đó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0115",
+      "part": "word/document.xml",
+      "xml_paragraph": 140,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Còn về ét-xi-pi sáu một tám ba a, những máy chủ hư hỏng được phát hiện chính là hiện thân vật chất của các dữ liệu đã bị xoá, biểu hiện ra thực tại của tổ chức. Những máy chủ ấy như những chiếc hộp đen chứa đựng thông tin của các mảnh dữ liệu đã bị xoá, bị hư hỏng nghiêm trọng và được quản lý bởi phòng ban xoá bỏ.\nCác tài liệu được tìm thấy trong đó là những tài liệu từng bị xoá khỏi cơ sở dữ liệu chính của tổ chức, tức là những phần còn sót lại từ các thử nghiệm bị loại bỏ, nay được hiển hiện trong thực tại dưới dạng các kho lưu trữ hư hỏng, đại diện cho những mảnh dữ liệu đã bị xoá bỏ — vô nghĩa, nhưng vẫn tồn tại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0116",
+      "part": "word/document.xml",
+      "xml_paragraph": 141,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "\nVà cuối cùng, hiện tượng dị thường liên quan đến cơ sở dữ liệu mà phòng ban xoá bỏ đã đề cập đến là gì?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0117",
+      "part": "word/document.xml",
+      "xml_paragraph": 142,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Điều này, dĩ nhiên, chỉ dựa trên suy đoán của tôi, kết hợp với những thông tin góp nhặt trên internet.\nHiện tượng dị thường ấy chính là sự tích tụ quá mức của các mảnh dữ liệu bị xoá — hay nói cách khác, chính là các “hộp đen” — và chính sự tích tụ này đã gây ra mối đe doạ cho tương lai.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0118",
+      "part": "word/document.xml",
+      "xml_paragraph": 143,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Khi phòng ban xoá bỏ nhận ra, rằng các dữ liệu bị xoá đang tràn lan, làm suy yếu rào chắn và đe doạ đến sự tồn tại của toàn bộ cơ sở dữ liệu, và nguyên nhân gây ra điều này là từ việc tổ chức sử dụng SCP-6183-C, để xoá các dị thể. Sau đó, phòng ban xoá bỏ, hướng dẫn tổ chức gửi nhân sự của mình, đó là  D - sáu một tám , đến nghiên cứu Mnemosyne. Khi anh ta tiến vào vùng bị xoá, anh ta trở thành một nhân sự xoá bỏ, và được phòng ban xoá bỏ xem như người liên lạc, và dùng anh ta để gửi cảnh báo về hiện tượng dị thường này cho tổ chức. Nhưng khi đó, ở dòng thời gian này, mọi thứ đã quá muộn. Do đó D – sáu một tám ba, đã quay về một thời điểm trong quá khứ để gửi thông diệp cho tổ chức. Nhưng khi nhân sự xoá bỏ và tiếp xúc với dòng thời gian, họ sẽ nhanh chóng bị tan rã cả thể chất lẫn tình thần, đo đó họ có thể cũng đã mất đi các mảnh kí ức cần thiết, cũng như mục đích thật sự về việc quay về quá khứ. Bằng chứng là việc ở các buổi họp với Genevieve, nhân sự xoá bỏ liên tục gặp sự cố và thậm chí là bị xoá khỏi thực tại. Khi tổ chức gặp phòng ban xoá bỏ, họ lại hợp tác để sử dụng ét-xi-pi sáu một tám ba c, thay thế cho các biện pháp khai trừ dị thể thông thường.  Tuy nhiên, điều này cũng đồng nghĩa rằng tổ chức đã phớt lờ cảnh báo của phòng ban xoá bỏ, và quy trình xoá bỏ kia, tiếp tục làm trầm trọng thêm tình trạng quá tải của các hộp đen trong Vùng Xám. Kết quả là, hiện tượng dị thường này vẫn không được giải quyết, buộc phòng ban xoá bỏ phải gửi cảnh báo ngược về quá khứ — điều này tạo nên một vòng lặp thời gian.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0119",
+      "part": "word/document.xml",
+      "xml_paragraph": 144,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bạn có thể thắc mắc: tại sao phòng ban xoá bỏ không trực tiếp nói rõ điều này cho tổ chức?\nCâu trả lời nằm ở sự cách biệt và phân tầng của thế giới.\nThế giới ở tầng thấp hơn không thể hiểu hay nhận biết được tầng cao hơn.\nNhững nhân sự trong thực tại của tổ chức không thể nhận thức được những gì nằm ngoài không gian khái niệm của họ, và việc đề cập đến các tác nhân xoá bỏ — hay chính là những “tác giả SCP” — nằm ngoài phạm vi truy cập của cả tổ chức lẫn phòng ban xoá bỏ.\nChính vì vậy, mỗi khi được hỏi về nguồn gốc, các nhân sự xoá bỏ luôn chỉ có thể trả lời bằng một dòng duy nhất: truy cập – bị từ chối.”\n\nTheo lý thuyết về dòng thời gian song song - Parallel Timeline, việc mỗi lần D – sáu một tám ba, quay về quá khứ, thì dòng thời gian ở đó sẽ phân nhánh và sinh ra một dòng thời gian song song. Và tổ chức đã thực hiện vô số thử nghiệm xoá bỏ ở các dòng thời gian mới được sinh ra này, tương tự như trong tài liệu vừa xem, làm số lượng hợp đen tiếp tục gia tăng, việc càng nhiều dòng thời gian mới được sinh ra từ các vòng lặp, thì sự trần trọng của vấn đề về quá tải hộp đen càng tăng, và đến một lúc nào đó cơ sở dữ liệu sẽ sụp đổ nếu tình trạng này không được giải quyết.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0120",
+      "part": "word/document.xml",
+      "xml_paragraph": 145,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ngoài ra, sự sụp đổ của tổ chức ở cấp độ khái niệm còn đến từ chính quy trình ét-xi-pi sáu một tám ba c.\nBởi lẽ, mỗi lần xoá bỏ một dị thể, quy trình này cũng vô tình xoá đi cả những thành phần không dị thường liên quan đến nó.\nVí dụ, nếu hồ sơ ghi nhận rằng một SCP alpha được giam giữ trong phòng quản thúc số 1, thì khi SCP alpha bị xoá bỏ, phòng số 1 cũng sẽ biến mất theo, vì nó được hình thành gắn liền với SCP đó trong không gian khái niệm. ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0121",
+      "part": "word/document.xml",
+      "xml_paragraph": 146,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tất nhiên đó chỉ là ví dụ, và thực tế trong tài liệu, điều kiện để bị ảnh hưởng bởi hiệu ứng dây chuyền này là khắc khe hơn nhiều, bởi vì nếu theo logic đó thì chỉ cần xoá một SCP nào đó bất kì, cả tổ chức cũng sẽ biến mất, nhưng đó là cách lý giải cho dị thường SCP-6183-B hoạt động.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0122",
+      "part": "word/document.xml",
+      "xml_paragraph": 147,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Càng nhiều SCP bị xoá, tác động lên tổ chức càng nghiêm trọng, dẫn đến sự mất mát dần của các phần cấu trúc trong chính hệ thống tổ chức.\nĐiều này giải thích tại sao ảnh hưởng của ét-xi-pi sáu một tám ba b lại chủ yếu tác động lên các cơ sở của tổ chức.\nNếu quá trình này tiếp diễn, tổ chức sẽ tự xoá bỏ chính mình trước khi họ kịp nhận ra điều đó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0123",
+      "part": "word/document.xml",
+      "xml_paragraph": 148,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "\nTài liệu này cuối cùng rồi cũng chỉ có hai kết cục dành cho tổ chức.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0124",
+      "part": "word/document.xml",
+      "xml_paragraph": 149,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Kết cục thứ nhất là vòng lặp vô tận, nơi tổ chức tự huỷ diệt chính mình, rồi phòng ban xoá bỏ lại quay về quá khứ để cảnh báo và cố gắng ngăn chặn. nhưng sự xuất hiện của họ là chính là nguyên nhân gây ra thảm hoạ, do việc cung cấp quy trình xoá bỏ SCP-6183-C.\nChuỗi sự kiện ấy lặp đi lặp lại, tạo ra vô số dòng thời gian thay thế, và mỗi lần như vậy, sự tích tụ của các hộp đen ở vùng xám lại ngày càng lớn hơn, khiến tình trạng quá tải dữ liệu trở nên không thể cứu vãn và sụp đổ hoàn toàn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0125",
+      "part": "word/document.xml",
+      "xml_paragraph": 150,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Kết cục thứ hai là khi, bằng một cách nào đó, D - sáu một tám ba — lúc này đã trở thành một phần của phòng ban xoá bỏ — quay trở lại quá khứ trong một dòng thời gian khác và thành công trong việc ngăn cản tổ chức sử dụng ét-xi-pi sáu một tám ba c để xoá bỏ dị thể.\nNhờ đó, tổ chức được cứu và có thể tiếp tục tồn tại, bước sang giai đoạn mới, và các sự kiện tiếp theo của Anomition tiếp tục xảy ra.\n\nTại sao chúng ta có thể kết luận như thế? Ở cuối tài liệu, sau khi D - sáu một tám ba mất tích, tổ chức đã thu hồi được hình ảnh từ địa điểm cuối cùng nơi đối tượng xuất hiện.\nKhi chúng ta nhấp vào xem hình ảnh đó, toàn bộ tài liệu về ét-xi-pi sáu một tám ba sẽ từ từ mờ dần, rồi biến mất, và chỉ còn lại: “Bị xoá – không tồn tại.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0126",
+      "part": "word/document.xml",
+      "xml_paragraph": 151,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Điều này cho biết rằng, ét-xi-pi sáu một tám ba đã không còn tồn tại sau khi D - sáu một tám ba trở về quá khứ.\nNếu theo kết cục thứ nhất, điều đó có nghĩa là toàn bộ dòng thời gian trong tài liệu ét-xi-pi sáu một tám ba đang đọ, đã sụp đổ và bị xoá bỏ, nên tài liệu mà chúng ta vừa xem cũng đã bị xoá và không còn tồn tại. Hình ảnh bị hư hại còn sót lại chỉ là một mảnh nhỏ của dòng thời gian đã bị xoá, không còn ý nghĩa.\nNgược lại, nếu kết cục thứ hai là sự thật — nếu D - sáu một tám ba đã thành công — thì việc tổ chức không sử dụng phòng ban xoá bỏ để khai trừ dị thể đồng nghĩa với việc toàn bộ sự kiện trong tài liệu ét-xi-pi sáu một tám ba chưa bao giờ xảy ra, và vì thế, tài liệu ấy cũng hoàn toàn không tồn tại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0127",
+      "part": "word/document.xml",
+      "xml_paragraph": 152,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tôi biết có thể nhiều bạn sẽ cảm thấy chưa thoả mãn khi không có một kết cục rõ ràng, nhưng đó chính là nét đặc trưng và độc đáo của những tài liệu liên quan đến xoá bỏ.\nTrong tài liệu này còn rất nhiều chi tiết chưa được nhắc đến, và hoàn toàn có thể khai thác thêm, nhưng tôi không muốn video trở nên quá dài. Đo đó chúng ta sẽ chỉ dừng lại tại đây.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0128",
+      "part": "word/document.xml",
+      "xml_paragraph": 153,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nếu có điểm nào bạn chưa hiểu rõ hoặc muốn trao đổi thêm, hãy để lại bình luận để tôi biết.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0129",
+      "part": "word/document.xml",
+      "xml_paragraph": 154,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cảm ơn các bạn đã theo dõi đến đây.\nXin chào, và hẹn gặp lại trong video tiếp theo.",
+      "tracked_changes": false
+    }
+  ]
+}

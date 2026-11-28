@@ -1,0 +1,87 @@
+# Prompt mẫu cho một SCP mới (3 phiên)
+
+Tạo 2026-11-28 từ quy trình đã chạy cho SCP-6820. Thay `SCP-XXXX` bằng số SCP, điền khối
+"QUYẾT ĐỊNH" rồi dán **một lần** vào mỗi phiên mới. Chạy theo thứ tự 1 → 2 → 3, mỗi phiên một
+cửa sổ mới. Chỉ phiên 1 được đọc nguồn thứ cấp (declass Reddit…), và phiên 1 không viết lời kể.
+
+Chuẩn bị trước:
+- Bài gốc: lưu bản chụp vào `research/SCP-XXXX/sources/scp-wiki/` (txt + html), hoặc để phiên 1 tải.
+- Nguồn cộng đồng: dán vào `research/SCP-XXXX/inbox/` theo `research/INBOX_GUIDE.md`.
+
+## Khối quyết định (điền cho từng tập)
+
+```
+QUYẾT ĐỊNH ĐÃ CÓ CHO SCP-XXXX (áp dụng, không hỏi lại):
+Mặc định của kênh
+- Kể lại chi tiết theo production/EDITORIAL_CONTRACT.md; lời kể/thoại tiếng Anh gốc; bản review có
+  bản dịch nghĩa tiếng Việt NGAY DƯỚI mỗi đoạn tiếng Anh.
+- Người dựng làm một mình bằng CapCut, không chuyên: tài sản có sẵn, cắt theo âm, preset.
+- Thoại: diễn từng vai (ID vai cho tới khi chọn giọng). Vạch đen ███ trong thoại: một tiếng nhiễu
+  cố định. (Đổi nếu tập này khác.)
+- File theo quy ước AGENTS.md: research/SCP-XXXX/notes.md, production/SCP-XXXX/, scripts-en/SCP-XXXX/.
+Riêng tập này
+- [Series / vị trí trong series, có cần đoạn giới thiệu series trước INTRO không]
+- [Hướng hình, màu, cảm giác âm thanh user muốn cho INTRO]
+- [Những gì INTRO không được lộ]
+- [Quyết định riêng về tiết lộ trong thân bài]
+```
+
+## Phiên 1: research và kế hoạch (được đọc nguồn thứ cấp, KHÔNG viết lời kể)
+
+```
+Bắt đầu SCP-XXXX.
+[dán khối QUYẾT ĐỊNH]
+
+Đọc theo AGENTS.md: production/EDITORIAL_CONTRACT.md, production/WORKFLOW.md, knowledge/README.md,
+knowledge/STYLE_SYNTHESIS.md, dossier liên quan trong knowledge/episodes/, research/RESEARCH_SOURCE_WORKFLOW.md.
+Đọc TRỌN bài gốc (research/SCP-XXXX/sources/scp-wiki/ hoặc tải về đó, ghi nguồn và ngày). Sau đó mới đọc
+nguồn cộng đồng trong research/SCP-XXXX/inbox/ để kiểm tra mình hiểu đúng. Kiểm thuật ngữ trên trang
+hướng dẫn của wiki.
+
+Đầu ra (chỉ ghi chú và kế hoạch, KHÔNG có câu lời kể hay chữ trên màn hình viết sẵn):
+1. research/SCP-XXXX/notes.md: phạm vi đã đọc; bản đồ từng đơn vị nguồn (ngày trong truyện, thứ tự trình bày,
+   nhân vật, hành động, kết quả, độ chắc chắn); nhận định của nguồn cộng đồng ghi dạng "cần kiểm/đã kiểm",
+   không chép câu chữ, ví dụ, biệt danh hay thứ tự đi bài của họ.
+2. production/SCP-XXXX/EPISODE_BRIEF.md: khối quyết định + spoiler ceiling cho INTRO + reveal plan +
+   danh sách manh mối cần gieo và nơi trả.
+3. scripts-en/SCP-XXXX/outline.md: phần/cảnh theo nguồn, chỗ dừng tự nhiên, chế độ thoại; chưa có lời kể.
+Trả lời user bằng tiếng Việt.
+```
+
+## Phiên 2: INTRO (và đoạn mở trước INTRO nếu có), KHÔNG mở nguồn thứ cấp
+
+```
+Thiết kế INTRO cho SCP-XXXX bằng skill .agents/skills/scp-teaser-director (đi đúng từng bước của SKILL.md).
+[dán khối QUYẾT ĐỊNH]
+
+Được đọc: bài gốc research/SCP-XXXX/sources/scp-wiki/, research/SCP-XXXX/notes.md,
+production/SCP-XXXX/EPISODE_BRIEF.md, scripts-en/SCP-XXXX/outline.md, knowledge/ (NARRATOR_MOVES_EN.md
+và các đoạn kịch bản cũ skill chỉ định), analysis/INTRO_REFERENCE_REVIEW.md. Được tìm stock/âm thanh
+trên web và xem file thật.
+CẤM mở: research/SCP-XXXX/inbox/, mọi declass/giải thích cộng đồng (kể cả trên web).
+
+Đầu ra: production/SCP-XXXX/INTRO_v1.md theo output contract của skill (đoạn mở nếu có, hai phương án,
+đề xuất một, bàn giao kỹ thuật, tài sản có trạng thái, bản ít công, bản ngắn, QA 3 nhóm).
+Sau khi viết: chạy python3 tools/originality/check_overlap.py production/SCP-XXXX/INTRO_v1.md
+<bài gốc .txt> <từng file trong research/SCP-XXXX/inbox/> (công cụ đọc thay bạn; các file này PHẢI có trong
+lệnh, lệnh cấm chỉ áp dụng cho việc bạn đọc), ghi kết quả cuối file.
+Trả lời user bằng tiếng Việt.
+```
+
+## Phiên 3: kịch bản phần NN, KHÔNG mở nguồn thứ cấp
+
+```
+Viết bản review lời kể phần NN của SCP-XXXX theo templates/NARRATIVE_RETELLING.md (cả mục Gates).
+[dán khối QUYẾT ĐỊNH]
+
+Trước khi viết: AGENTS.md → EDITORIAL_CONTRACT → knowledge/README → STYLE_SYNTHESIS →
+NARRATOR_MOVES_EN.md → CORPUS_REGISTER → dossier liên quan; đọc TRỌN bài gốc; đọc research/SCP-XXXX/notes.md,
+production/SCP-XXXX/EPISODE_BRIEF.md, scripts-en/SCP-XXXX/outline.md; đọc các đoạn kịch bản cũ cùng
+chức năng và ghi số P trong header.
+CẤM mở: research/SCP-XXXX/inbox/, mọi declass/giải thích cộng đồng.
+
+Phạm vi: theo outline (phần NN). Đầu ra: scripts-en/SCP-XXXX/partNN-review.md; chạy
+python3 tools/originality/check_overlap.py scripts-en/SCP-XXXX/partNN-review.md <bài gốc .txt>
+<từng file trong research/SCP-XXXX/inbox/> và lưu vào scripts-en/SCP-XXXX/partNN-overlap-report.txt.
+Các file nguồn thứ cấp PHẢI có trong lệnh: công cụ đọc thay bạn; lệnh cấm chỉ áp dụng cho việc bạn đọc. Trả lời user bằng tiếng Việt.
+```

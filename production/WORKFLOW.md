@@ -1,0 +1,71 @@
+# Current production workflow
+
+Updated: 2026-11-28. Governing scope: `production/EDITORIAL_CONTRACT.md`.
+Default: detailed narrative retelling, not a condensed video essay.
+Previous workflow preserved in `production/archive/WORKFLOW_before_narrative_correction.md`.
+
+## 1. Research the complete dossier
+
+First read `knowledge/README.md` and `knowledge/STYLE_SYNTHESIS.md`, then
+classify the episode on separate presentation-form, continuity and source-
+version axes using `knowledge/CORPUS_REGISTER.md` and relevant episode
+dossiers. Select evidence by narrative problem, not just the same SCP number
+or two historical samples. Record exact text/AV scope. If relevant sources
+remain partial, mark the style comparison provisional.
+Read the primary article, including revised files, addenda, logs, tables,
+footnotes and ending material. Check `research/SCP-XXXX/inbox/` for supplied sources.
+Apply `research/RESEARCH_SOURCE_WORKFLOW.md` for retrieval and provenance.
+Create a per-unit coverage map and distinguish fiction dates from reveal order.
+Verify linked dependencies needed for the script; mark gaps rather than invent.
+Community explanation can help interpretation but never replaces primary text.
+
+## 2. Develop the detailed outline and INTRO
+
+Use `templates/NARRATIVE_RETELLING.md`. Plan each material event, exchange,
+experiment and consequence; no fixed beat count or sample-of-tests limit.
+Explain flashbacks, term introductions, revised knowledge and spoiler boundaries.
+Use the INTRO director skill for two topic-specific atmospheric proposals.
+Keep INTRO approval separate from story completeness; neither implies the other.
+Review the narrative plan with the user, not a compulsory thesis or runtime.
+
+## 3. Write and review the full English script
+
+Write all narration and dialogue in readable continuous prose, with clear
+Vietnamese scene explanations and review notes outside the spoken text.
+Follow `production/DIALOGUE_HANDLING.md`; paraphrase in detail when appropriate.
+Mark planned sound-led gaps now; they cannot erase important causal information.
+Map every material source unit to scenes; log duplication/omissions explicitly.
+No runtime or word cap. Estimate duration only after the complete draft.
+Do not call a partial script, table or outline the complete master.
+After narrative approval, export matching clean per-role English voice text.
+
+## 4. Produce and check dry voice in Aryice Voice
+
+Follow `production/VOICE_WORKFLOW.md`; do not assume undocumented app features.
+Keep dry takes, role assignments, pronunciation and retake records.
+Keep pauses, mix instructions and effect tags out of clean speech inputs.
+Long episodes may use recording sessions; do not shorten story to fit a session.
+
+## 5. Prepare whole-episode visuals, VFX and sound
+
+Follow `production/VISUAL_AND_SOUND_PREPARATION.md` for BOTH INTRO and main body.
+Map each scene to actual assets or explicit acquisition placeholders.
+Use economical coherent scene kits without reducing narrative coverage.
+Prepare music/ambience/SFX and sound-led sequences against dry voice.
+Use `production/CAPCUT_EFFECTS_GUIDE.md` and label unverified effect names.
+Record acquisition, reuse, source/license evidence and unresolved rights.
+
+## 6. Assemble in CapCut
+
+Follow actual voice and designed sound timing, not an old sample timeline.
+Keep speech, atmosphere, SFX and music separable. Check audio-only comprehension.
+Do not claim app testing, playback, generated assets or rendering without doing it.
+
+## 7. Full QA and release preparation
+
+Check complete source coverage, chronology/reveals, dialogue fidelity,
+pronunciation, readable review text, audiovisual continuity and credits.
+Verify real asset/voice permissions and rendered output before release claims.
+No implicit purchase, upload or publication authorization.
+Track unresolved checks and actual production effort; older throughput estimates
+are not a reason to cut the story.

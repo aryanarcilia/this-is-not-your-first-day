@@ -1,0 +1,642 @@
+{
+  "date": "2026-11-28",
+  "scope": "Semantic reading of archived text, not audiovisual inspection. Previously read passages carried forward from session handoff.",
+  "sources": [
+    {
+      "id": "SRC-fdad1c85d299",
+      "path": "CASE COLOURLESS GREEN/CASE COLOURLESS GREEN - SCP Foundation.html",
+      "status": "partial",
+      "ranges": [
+        [
+          375,
+          386
+        ]
+      ],
+      "method": "Inspected article body start and extracted English source paragraphs to verify YLFFD; not a full article read",
+      "av_reviewed": false,
+      "caveat": "HTML extraction retains markup/embedded content; the full article/addenda were not reviewed."
+    },
+    {
+      "id": "SRC-6a49039ce00e",
+      "path": "CASE COLOURLESS GREEN/CASE COLOURLESS GREEN - Vietnamese.txt",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          173
+        ]
+      ],
+      "method": "Read in two complete chunks; full semantic coverage",
+      "av_reviewed": false,
+      "caveat": "Vietnamese translation; compare quotations and uncertain terminology to English primary source."
+    },
+    {
+      "id": "SRC-ba7f113cae27",
+      "path": "CASE COLOURLESS GREEN/CASE COLOURLESS GREEN.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          87
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction; analytical notes in episodes dossiers",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-ea153be59975",
+      "path": "CASE COLOURLESS GREEN/CASE COLOURLESS GREEN.txt",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          173
+        ]
+      ],
+      "method": "Read all extracted lines in two chunks; complete source text",
+      "av_reviewed": false,
+      "caveat": "Contains a short excerpt of the English source, not proof the complete SCP-3125 article was read."
+    },
+    {
+      "id": "SRC-bbfbf4d10cc9",
+      "path": "CASE COLOURLESS GREEN/READING CASE COLOURLESS GREEN.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          81
+        ]
+      ],
+      "method": "Compared exact matching paragraphs with main script and semantically inspected every changed paragraph",
+      "av_reviewed": false,
+      "caveat": "Variant coverage is complete by match-plus-diff; not a line-by-line independent reread."
+    },
+    {
+      "id": "SRC-09416e124992",
+      "path": "CASE COLOURLESS GREEN/Script.docx",
+      "status": "empty",
+      "ranges": [],
+      "method": "Inventory/extraction only; any historical snippets do not count as full reading",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-df71842cace8",
+      "path": "CASE COLOURLESS GREEN/Trước khi bắt đầu.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          81
+        ]
+      ],
+      "method": "Compared all paragraphs to reading version; semantically inspected the sole changed paragraph",
+      "av_reviewed": false,
+      "caveat": "Near-exact copy; provenance/production status unknown."
+    },
+    {
+      "id": "SRC-ff2d9f54e75d",
+      "path": "Department of Deletion/SCP-6768.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          22
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-741ddd5c249b",
+      "path": "Department of Deletion/script-reading.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          33
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-fbf9d084d47c",
+      "path": "Department of Deletion/script.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          19
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-d1b07af435d3",
+      "path": "Fresh Hell/SCP Fresh Hell Script.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          98
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-92430d9787e5",
+      "path": "Ojai/script.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          95
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction; analytical notes in episodes dossiers",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-a10155d2847e",
+      "path": "Phản truyền nhận thức/Introductory Antimemetics/Script.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          89
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-4c4ff224bd2b",
+      "path": "Phản truyền nhận thức/SCP-055/Mã vật thể.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          136
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-6e6468af2b50",
+      "path": "SCP-3125/script.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          62
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-bc8dd4c9cec7",
+      "path": "SCP-3211/Voice/Tai lieu gốc/Incident/script-base.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          98
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-e99955275716",
+      "path": "SCP-3211/script-base.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          68
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-a9bc20b00900",
+      "path": "SCP-3211/script-her.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          96
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-48c94bd7ad7a",
+      "path": "SCP-3393/script.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          16
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-fd17c81452e8",
+      "path": "SCP-5555/Script.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          404
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction; detailed observations carried forward from session handoff; dossier saved in knowledge/episodes",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-d42a530e6b4f",
+      "path": "SCP-5555/Script_Reading.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          268
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction; detailed observations carried forward from session handoff; dossier saved in knowledge/episodes",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-a4faa5e6023c",
+      "path": "SCP-6061/Script.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction",
+      "av_reviewed": false,
+      "caveat": "Complete supplied fragment only; main episode absent from this text."
+    },
+    {
+      "id": "SRC-f6dce822aad5",
+      "path": "SCP-6183/SCP-6183-bak.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          36
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction; analytical notes in episodes dossiers",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-b3dc3e058470",
+      "path": "SCP-6183/SCP-6183.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          129
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction; analytical notes in episodes dossiers",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-363c45cc58a6",
+      "path": "SCP-6183/explain-part-1.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          246
+        ]
+      ],
+      "method": "Full semantic reading of community explanation translation",
+      "av_reviewed": false,
+      "caveat": "Secondary analysis/translation, not channel narration or independent author interview."
+    },
+    {
+      "id": "SRC-95f2bf339144",
+      "path": "SCP-6488/explain-en.md",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          601
+        ]
+      ],
+      "method": "Full semantic reading in four complete chunks",
+      "av_reviewed": false,
+      "caveat": "Community declass; explicitly summarizes and omits source dialogue to fit two parts. Host interpretations are not primary canon."
+    },
+    {
+      "id": "SRC-a5804a90ab86",
+      "path": "SCP-6488/explain-vi.md",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          309
+        ]
+      ],
+      "method": "Verified full text against near-identical DOCX translation via token-level comparison; all differing spans inspected",
+      "av_reviewed": false,
+      "caveat": "Near-identical translation duplicate; zero-width formatting differences only."
+    },
+    {
+      "id": "SRC-817ce45fd634",
+      "path": "SCP-6488/explain.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          297
+        ]
+      ],
+      "method": "Verified full text against near-identical Vietnamese MD via token-level comparison; all differing spans inspected",
+      "av_reviewed": false,
+      "caveat": "Near-identical translation duplicate; not an independent analysis."
+    },
+    {
+      "id": "SRC-31111bf19e9f",
+      "path": "SCP-6488/script.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          188
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction; analytical notes in episodes dossiers",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-c3f9127f4a67",
+      "path": "SCP-6488/script_reading.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          157
+        ]
+      ],
+      "method": "Compared exact matching paragraphs to main script and semantically inspected every changed paragraph",
+      "av_reviewed": false,
+      "caveat": "Major rewrite relative to main, not TTS cleanup; comparison report in knowledge/comparisons."
+    },
+    {
+      "id": "SRC-4486d9c9d70c",
+      "path": "SCP-6659/SCP-6659.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          160
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-5b0ff9872cfc",
+      "path": "SCP-6747/SCRIP INTRO.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          12
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction",
+      "av_reviewed": false,
+      "caveat": "INTRO design document only, not main episode or observed final cut."
+    },
+    {
+      "id": "SRC-167418878378",
+      "path": "SCP-6747/script.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          192
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction; detailed observations carried forward from session handoff; dossier saved in knowledge/episodes",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-c94a2c081a23",
+      "path": "SCP-6747/script_backup.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          193
+        ]
+      ],
+      "method": "Compared matching paragraphs to main and inspected the only split/changed paragraph",
+      "av_reviewed": false,
+      "caveat": "Near-identical backup; filename does not establish chronology or finality."
+    },
+    {
+      "id": "SRC-4bbd9e562c28",
+      "path": "SCP-6747/script_reading.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          187
+        ]
+      ],
+      "method": "Compared exact matching paragraphs to main and semantically inspected all changed paragraphs",
+      "av_reviewed": false,
+      "caveat": "Material reveal-order and content changes; not assumed to be final."
+    },
+    {
+      "id": "SRC-53c3a8ddc3fb",
+      "path": "Unforgettable, That's What You Are/Script.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          106
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-dca24e6e5331",
+      "path": "Wild Light/wild_light.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          403
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction; detailed observations carried forward from session handoff; dossier saved in knowledge/episodes",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-229f61900389",
+      "path": "Wild Light/wild_light_script.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          402
+        ]
+      ],
+      "method": "Compared exact matching paragraphs to main and semantically inspected all changed paragraphs",
+      "av_reviewed": false,
+      "caveat": "Alternate version; filename alone does not establish final cut."
+    },
+    {
+      "id": "SRC-ad791584d83e",
+      "path": "Your Last First Day/Script.docx",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          79
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction",
+      "av_reviewed": false,
+      "caveat": ""
+    },
+    {
+      "id": "SRC-f2a706b64464",
+      "path": "Your Last First Day/introduction.txt",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "method": "Full semantic reading of citable extraction",
+      "av_reviewed": false,
+      "caveat": "Two-line intro text, not complete episode."
+    },
+    {
+      "id": "SRC-6cfb531330f3",
+      "path": "Your Last First Day/source.txt",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          160
+        ]
+      ],
+      "method": "Read remaining lines 80-160; full text read in this and prior continuation",
+      "av_reviewed": false,
+      "caveat": "Original English text of YLFFD; line-based extraction."
+    },
+    {
+      "id": "SRC-21933b66bb65",
+      "path": "Your Last First Day/trans.txt",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          88
+        ]
+      ],
+      "method": "Compared to edited translation; inspected every changed word and verified matching spans",
+      "av_reviewed": false,
+      "caveat": "Translation variant; match-plus-diff semantic coverage, not independent reread."
+    },
+    {
+      "id": "SRC-a8e4dc2c5218",
+      "path": "Your Last First Day/trans_edited.txt",
+      "status": "read_full_text",
+      "ranges": [
+        [
+          1,
+          89
+        ]
+      ],
+      "method": "Compared against main translation; inspected all changed words and verified matching spans",
+      "av_reviewed": false,
+      "caveat": "Translation variant; contains at least one introduced typo and is not presumed final."
+    }
+  ],
+  "av_segment_reviews": [
+    {
+      "media": "NotThatThing/SCP/SCP-6747/Out/SCP-6747-introduction.mov",
+      "range_s": [
+        0,
+        63.43
+      ],
+      "draft": "~/Movies/CapCut/User Data/Projects/com.lveditor.draft/SCP-6747/draft_info.json",
+      "note": "Draft edited after export; layer order matches, timings differ 2-4 s."
+    },
+    {
+      "media": "NotThatThing/SCP/Department of Deletion/Out/Department of Deletions.mov",
+      "range_s": [
+        0,
+        35
+      ],
+      "draft": "/Volumes/PLExt/Capcut/CapCut Drafts/Department of Deletions(2)/draft_content.json",
+      "note": ""
+    },
+    {
+      "media": "NotThatThing/SCP/SCP-6659/Out/SCP-6659.mov",
+      "range_s": [
+        0,
+        50
+      ],
+      "draft": "/Volumes/PLExt/Capcut/CapCut Drafts/SCP-6659(3)/draft_content.json",
+      "note": "User confirmed the pre-final-line hinge is a relative, not absolute, silence."
+    },
+    {
+      "media": "NotThatThing/SCP/SCP-6488/Out/SCP-6488-Full.mov",
+      "range_s": [
+        73,
+        125
+      ],
+      "draft": "~/Movies/CapCut/User Data/Projects/com.lveditor.draft/SCP-6488/draft_info.json",
+      "note": ""
+    }
+  ],
+  "av_segment_reviews_scope": "2026-11-28. Signal-level measurement of INTRO segments only (frames 2-8 fps, cuts, loudness, bass, spectrum, tempo, phrase timing) plus read-only CapCut draft dumps; tools in tools/intro_analysis/. Not a full watch/listen; does not set any source's av_reviewed to true. Findings: analysis/INTRO_REFERENCE_REVIEW.md."
+}

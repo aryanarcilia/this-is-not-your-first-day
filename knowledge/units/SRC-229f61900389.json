@@ -1,0 +1,4443 @@
+{
+  "source": {
+    "id": "SRC-229f61900389",
+    "path": "Wild Light/wild_light_script.docx",
+    "sha256": "7ecd6db501bb353e6655160fe2679e593276c3b371ede6c68cbfcc3ed6c9f69b",
+    "bytes": 52099,
+    "text_sha256": "4de7ef5b3fbcfb5491c0c8ca25c4f302c05ee06008d4abe84879669c72f8e4cb",
+    "unit_count": 402,
+    "parts": [
+      {
+        "name": "word/document.xml",
+        "paragraphs": 404,
+        "tables": 0,
+        "drawings": 0
+      }
+    ],
+    "extracted_not_read": true
+  },
+  "units": [
+    {
+      "id": "P0001",
+      "part": "word/document.xml",
+      "xml_paragraph": 1,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "WILD LIGHT",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0002",
+      "part": "word/document.xml",
+      "xml_paragraph": 2,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Phòng họp nằm trong Đơn vị Lưu trữ “S167 00 1006”, chính là hộp sọ của một cá thể [read as english] SCP-2256 Cryptomorpha gigantes chết sau khi sinh. Đây là một loài kaizu có kích cỡ khổng lồ với chiều cao lên đến 1000 mét và sở hữu khả năng nguỵ trang phản nhận thức sơ khai, khiến chúng không thể được ghi nhớ bởi các sinh vật có tri giác.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0003",
+      "part": "word/document.xml",
+      "xml_paragraph": 3,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Khoang rỗng bên trong hộp sọ đã được khoét thành một căn phòng Vegas kiểu mẫu — một nơi mà những gì xảy ra bên trong sẽ mãi nằm lại ở đó. Nơi mà khi mọi người bước vào, rồi bước ra, nhưng ký ức của họ sẽ bị sàng lọc khi rời đi, khiến họ không còn nhớ gì cả.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0004",
+      "part": "word/document.xml",
+      "xml_paragraph": 4,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chiếc hộp sọ này được thu thập vào khoảng những năm 90. Hiệu ứng ức chế thông tin là sản phẩm phụ của khả năng ngụy trang phản nhận thức tự nhiên của loài này — một hiện tượng khiến những sinh vật cao lớn khổng lồ ấy gần như không thể bị quan sát trong tự nhiên, dù chúng vẫn đứng sừng sững.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0005",
+      "part": "word/document.xml",
+      "xml_paragraph": 5,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đó là hiện tượng mà Tiến sĩ Bartholomew Hughes cùng nhóm của ông đã mất nhiều năm để tìm cách tái tạo. Và giờ họ đã thành công. Họ có thể tổng hợp xương của các cá thể [read as english] SCP-2256, ép đùn nó thành những mảnh tiền chế từ các khung thép. Họ có thể bắt các tấm xương này lại với nhau để tạo thành những chiếc hộp kín hoàn toàn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0006",
+      "part": "word/document.xml",
+      "xml_paragraph": 6,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một lớp cách ly nhân thức thụ động, không cần đến những cỗ máy phức tạp; công nghệ này có tiềm năng rất lớn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0007",
+      "part": "word/document.xml",
+      "xml_paragraph": 7,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chiếc hộp sọ dài bốn mươi lăm mét, rộng mười sáu mét và cao mười lăm mét. Nó nằm ở trung tâm của một khu lưu trữ khổng lồ được xây dựng với mục đích riêng, xung quanh căn phòng là phần còn lại của bộ xương thuộc về cùng một cá thể [read as english] SCP-2256, được sắp xếp thành những cấu trúc hướng tâm cực kỳ tỉ mỉ để tối ưu không gian.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0008",
+      "part": "word/document.xml",
+      "xml_paragraph": 8,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Khu nhà xương khoảng một phần ba diện tích sàn của khu lưu trữ. Phần còn lại là những bồn chứa công nghiệp khổng lồ dùng để giữ các cơ quan nội tạng đã được thu thập của sinh vật này.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0009",
+      "part": "word/document.xml",
+      "xml_paragraph": 9,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một vài trong số đó thực sự là những con tàu, những tàu chở hàng được cải tạo, bên trong chứa mô não và mô da của sinh vật.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0010",
+      "part": "word/document.xml",
+      "xml_paragraph": 10,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sơ đồ mặt bằng của nhà kho khá rõ ràng, vẫn có thể định hướng được dù bầu không khí u ám. Nhưng khi đứng dưới mặt đất và di chuyển bằng chân, nơi này lại trở thành một không gian choáng ngợp và rùng rợn, ngay cả khi đèn huỳnh quang chiếu sáng suốt ngày đêm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0011",
+      "part": "word/document.xml",
+      "xml_paragraph": 11,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tiếng bước chân của Hughes vang vọng  bên trong một hẻm núi nhỏ được tạo nên bởi, bên trái là một chiếc xương chân trước dài cả trăm mét, và bên phải là container thép xanh chứa dạ dày thứ nhất của sinh vật.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0012",
+      "part": "word/document.xml",
+      "xml_paragraph": 12,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Phía trước, chiếc hộp sọ nhìn xuống “hẻm núi” ấy, hướng thẳng về phía ông — một tòa tháp màu trắng vàng ở xa, phủ mờ bởi giàn giáo và những thiết bị quét đã bị bỏ không, còn hai hốc mắt của nó là những khoảng đen trống rỗng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0013",
+      "part": "word/document.xml",
+      "xml_paragraph": 13,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Khi bước đi, Hughes phải liên tục nhắc nhở bản thân rằng tất cả những thứ này đều là phần còn lại của cùng một sinh vật, và thậm chí đây còn chỉ là một trong những cá thể nhỏ nhất trong loài  của nó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0014",
+      "part": "word/document.xml",
+      "xml_paragraph": 14,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Phía sau chiếc hộp sọ, nơi trước kia từng là đốt sống cổ đầu tiên của sinh vật, giờ đây đã được thay bằng một hệ thống khóa khí cơ học phức hợp vô cùng lớn, cùng với một con dốc, vài bậc thang và một khu vực chuẩn bị.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0015",
+      "part": "word/document.xml",
+      "xml_paragraph": 15,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Khu vực chuẩn bị này hoạt động giống như một quầy hải quan thu nhỏ, theo dõi mọi người và mọi vật ra vào Đơn vị Lưu trữ “S167 00 1006”.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0016",
+      "part": "word/document.xml",
+      "xml_paragraph": 16,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mặc dù ký ức của mọi người sẽ bị xóa khi rời khỏi, nhưng các hồ sơ viết tay và dữ liệu điện tử mang ra từ bên trong vẫn phải được xử lý thủ công.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0017",
+      "part": "word/document.xml",
+      "xml_paragraph": 17,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Quy trình tiêu chuẩn là người đầu tiên rời khỏi căn phòng sẽ mang theo các chỉ thị bằng văn bản cho nhân sự lọc thông tin, nói rõ những thông tin nào từ bên trong cần phải bị tẩy xóa, và những gì có thể giữ lại một cách an toàn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0018",
+      "part": "word/document.xml",
+      "xml_paragraph": 18,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thông thường, danh sách thông tin được phép giữ lại là rất ngắn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0019",
+      "part": "word/document.xml",
+      "xml_paragraph": 19,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ở đó có ghế ngồi, máy quét, một máy pha cà phê, một xe đẩy chất đầy dụng cụ vệ sinh, và một chồng lồng dùng để chứa các sinh vật gọi là mầm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0020",
+      "part": "word/document.xml",
+      "xml_paragraph": 20,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đỗ ngay bên ngoài khu vực chuẩn bị còn có một chiếc limousine chống đạn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0021",
+      "part": "word/document.xml",
+      "xml_paragraph": 21,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Những người khác đâu rồi?” Hughes hỏi nhân viên của tổ chức ra đón ông, một người tên Bochner. ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0022",
+      "part": "word/document.xml",
+      "xml_paragraph": 22,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Tôi đâu có đến trễ.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0023",
+      "part": "word/document.xml",
+      "xml_paragraph": 23,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Xin mời đi lối này,” cô nói, dẫn ông tới một chiếc ghế gần máy quét.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0024",
+      "part": "word/document.xml",
+      "xml_paragraph": 24,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes đã trải qua quy trình này cả chục lần, nên ông biết phải đưa tay trái ra. Bochner xé lớp bao của một cảm biến vô trùng dạng vòng tay, rồi kẹp nó quanh cổ tay trái của Hughes, sau đó quan sát màn hình gần đó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0025",
+      "part": "word/document.xml",
+      "xml_paragraph": 25,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Họ đã vào trong gần một giờ trước rồi,” cô nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0026",
+      "part": "word/document.xml",
+      "xml_paragraph": 26,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes nhíu mày. Điều đó không bình thường.\nTại sao họ lại báo cho ông một thời gian bắt đầu khác?\nTại sao họ cần một giờ chuẩn bị trước khi ông tới?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0027",
+      "part": "word/document.xml",
+      "xml_paragraph": 27,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Họ có nói gì không?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0028",
+      "part": "word/document.xml",
+      "xml_paragraph": 28,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Dĩ nhiên là không.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0029",
+      "part": "word/document.xml",
+      "xml_paragraph": 29,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes không hề có chút manh mối nào về việc cuộc họp này nói về điều gì, hay những cuộc họp trước đó nói về điều gì, thậm chí cũng không biết liệu chúng có cùng một chủ đề hay không.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0030",
+      "part": "word/document.xml",
+      "xml_paragraph": 30,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thực ra, Hughes cũng có một vài manh mối.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0031",
+      "part": "word/document.xml",
+      "xml_paragraph": 31,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thời điểm diễn ra các cuộc họp là một trong số đó. Cuộc họp đầu tiên diễn ra vào đầu năm nay, và khi họ bước ra — trong trạng thái mất trí nhớ — mỗi người đều cầm những chỉ dẫn viết tay do chính mình viết cho chính mình, yêu cầu tiếp tục họp mỗi tháng một lần.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0032",
+      "part": "word/document.xml",
+      "xml_paragraph": 32,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Khoảng tháng Mười, các cuộc họp chuyển sang mỗi tuần một lần. Tuần trước họ đã họp ba lần. Và sau thứ Sáu, họ lập ra một lịch mới: từ hôm nay, thứ Hai, họ sẽ họp 90 phút mỗi buổi sáng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0033",
+      "part": "word/document.xml",
+      "xml_paragraph": 33,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một manh mối quan trọng hơn nữa là danh sách những người tham dự.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0034",
+      "part": "word/document.xml",
+      "xml_paragraph": 34,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ngoài Hughes, còn có ba nhà nghiên cứu cấp cao từ chính tổ chức của ông, cùng với giám đốc của điểm 41, Điểm 45 và điểm 167. Người cuối cùng trong số đó là Michael Li, trưởng phân khu phản truyền nhận thức của tổ chức và cũng là cấp trên trực tiếp của Hughes.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0035",
+      "part": "word/document.xml",
+      "xml_paragraph": 35,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes liếc nhìn chiếc xe phía sau mình. Còn có người này nữa. Hoặc người kia. Hughes không chắc chiếc limousine đó thuộc về ai, nhưng danh sách những người trên thế giới có quyền lái một chiếc xe đường phố vào trong một cơ sở lưu trữ của tổ chức là cực kỳ ngắn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0036",
+      "part": "word/document.xml",
+      "xml_paragraph": 36,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "À, nói chính xác hơn thì là mười ba người.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0037",
+      "part": "word/document.xml",
+      "xml_paragraph": 37,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Có một thành viên [english] O5 đang ở trong căn phòng đó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0038",
+      "part": "word/document.xml",
+      "xml_paragraph": 38,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một [english] O5 đang cực kỳ quan tâm đến những cuộc thảo luận bí mật của họ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0039",
+      "part": "word/document.xml",
+      "xml_paragraph": 39,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đây là một diễn biến mới — và không hề nhỏ chút nào về mức độ đáng lo ngại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0040",
+      "part": "word/document.xml",
+      "xml_paragraph": 40,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes gật đầu về phía chiếc xe.\n“Chẳng phải lúc này nơi này phải đầy rẫy vệ sĩ riêng sao?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0041",
+      "part": "word/document.xml",
+      "xml_paragraph": 41,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bochner nhún vai.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0042",
+      "part": "word/document.xml",
+      "xml_paragraph": 42,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Có ai đi vào bên trong đơn vị cùng với [english] O5 không? Vệ sĩ? Có ai ở lại trong xe không?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0043",
+      "part": "word/document.xml",
+      "xml_paragraph": 43,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Không.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0044",
+      "part": "word/document.xml",
+      "xml_paragraph": 44,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes lại liếc nhìn chiếc xe. Kính cửa sổ được dán tối màu, nhưng chắc chắn ít nhất cũng phải có một tài xế sau vô lăng. Nhưng lớp bảo vệ thực sự ở đâu? Có lẽ nó đều vô hình. Vi sinh vật. Những bùa chú huyền thuật bảo vệ. Ông có cảm giác chiếc xe đang nhìn lại mình.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0045",
+      "part": "word/document.xml",
+      "xml_paragraph": 45,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Mở miệng ra, làm ơn.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0046",
+      "part": "word/document.xml",
+      "xml_paragraph": 46,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bochner đặt một chiếc nắp hình đĩa lên đầu Hughes, áp một bộ phát tín hiệu vào vòm miệng của ông, rồi bắn hai xung bức xạ xuyên qua não ông.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0047",
+      "part": "word/document.xml",
+      "xml_paragraph": 47,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Có xâm nhập tâm linh nào không?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0048",
+      "part": "word/document.xml",
+      "xml_paragraph": 48,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bị bộ phát chặn giọng, Hughes cố gắng đáp lại bằng tiếng ậm ờ:\n“Uh ..huh.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0049",
+      "part": "word/document.xml",
+      "xml_paragraph": 49,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cô rút thiết bị ra và vứt bỏ nó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0050",
+      "part": "word/document.xml",
+      "xml_paragraph": 50,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Trong vòng mười hai giờ qua, ông có trải qua giấc ngủ REM không?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0051",
+      "part": "word/document.xml",
+      "xml_paragraph": 51,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông lau miệng. “Có.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0052",
+      "part": "word/document.xml",
+      "xml_paragraph": 52,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Ông có bao nhiêu ngón tay?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0053",
+      "part": "word/document.xml",
+      "xml_paragraph": 53,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Mười.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0054",
+      "part": "word/document.xml",
+      "xml_paragraph": 54,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Đếm cho tôi nghe.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0055",
+      "part": "word/document.xml",
+      "xml_paragraph": 55,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes xòe tay ra và đếm:\n“Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười.”\nNgón cái tay phải của ông là “năm”.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0056",
+      "part": "word/document.xml",
+      "xml_paragraph": 56,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bochner tiêm cho ông một chất giúp cơ thể không đào thải con vi sinh vật, rồi nhấc một sinh vật, như một cái mầm hoặc một cái phôi, ra khỏi một trong những chiếc lồng. Sinh vật nhỏ đó xòe các tua của nó ra, bối rối, rõ ràng không thích bị nhấc lên.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0057",
+      "part": "word/document.xml",
+      "xml_paragraph": 57,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Ngửa đầu ra sau và nhìn lên trần nhà, làm ơn. Mắt mở to. À, và nếu được thì tháo kính ra.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0058",
+      "part": "word/document.xml",
+      "xml_paragraph": 58,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes làm theo, đưa kính cho Bochner để cô quét kiểm tra.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0059",
+      "part": "word/document.xml",
+      "xml_paragraph": 59,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Tôi không thích đoạn này,” ông nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0060",
+      "part": "word/document.xml",
+      "xml_paragraph": 60,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bochner không bình luận gì. Cô đặt con mầm đó lên mắt Hughes, giống như một chiếc mặt nạ ngủ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0061",
+      "part": "word/document.xml",
+      "xml_paragraph": 61,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một cảm giác lạnh và nhớp nháp lan ra khi nó quấn quanh cằm và tóc của ông, rồi các tua của nó gặp nhau sau gáy và bắt đầu đan kết với cột sống của ông.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0062",
+      "part": "word/document.xml",
+      "xml_paragraph": 62,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes chỉ thấy bóng tối trong vài giây đáng lo ngại. Sau đó, một vết lõm hình tròn xuất hiện trên lớp da của con mầm ngay phía trên mắt phải của ông, và ông cảm thấy như một phần não của mình bị lệch vị trí. Rồi một con mắt giả mở ra ở nơi đáng lẽ là con mắt thật của ông đang nằm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0063",
+      "part": "word/document.xml",
+      "xml_paragraph": 63,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhãn cầu giả này lớn gấp khoảng bốn lần mắt thật của ông. Dù chỉ là một mắt, bốn đồng tử của nó vẫn giúp ông có khả năng cảm nhận chiều sâu khá tốt, và ông còn có thể nhìn thấy một phần của phổ tia cực tím.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0064",
+      "part": "word/document.xml",
+      "xml_paragraph": 64,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Con mầm đang hoạt động như một khối lưu trữ trí nhớ ngắn và trung hạn bên ngoài, đồng thời đóng vai trò trung gian giữa ý thức của Bart Hughes và thế giới thực.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0065",
+      "part": "word/document.xml",
+      "xml_paragraph": 65,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Khi cuộc họp kết thúc, con mầm sẽ bị tháo ra và tiêu hủy, cùng với mọi ký ức về cuộc họp.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0066",
+      "part": "word/document.xml",
+      "xml_paragraph": 66,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Còn có nhiều phương pháp gây xoá trí nhớ khác — khí, thuốc tiêm, các kỹ thuật phẫu thuật, hay những nghi thức huyền thuật. Đây đều là những công nghệ an toàn và đã được kiểm chứng để sử dụng đại trà cho công chúng lẫn nhân viên của tổ chức, nhưng tất cả chúng đều hoạt động dựa trên cùng một nguyên tắc cơ bản: kiến thức không mong muốn đã đi vào tâm trí, và sau đó phải bị loại bỏ hoặc bị ức chế.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0067",
+      "part": "word/document.xml",
+      "xml_paragraph": 67,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Những quy trình như vậy không hoàn hảo. Việc xóa ký ức đôi khi để lại những mảnh vụn quan trọng, và thỉnh thoảng chỉ cần chừng đó cũng đủ để con người ghép lại thành một tổng thể nguy hiểm. Đồng thời, các công nghệ tăng cường trí nhớ — tức là những công nghệ giúp ký ức bị ức chế trỗi dậy trở lại — vẫn đang liên tục phát triển.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0068",
+      "part": "word/document.xml",
+      "xml_paragraph": 68,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Những tiến bộ gần đây trong thế hệ tăng cường trí nhớ sinh hóa mới nhất, lớp Z, có vẻ sẽ sớm tạo ra một loại chất khiến mọi kỹ thuật xóa ký ức sau khi sự việc xảy ra trở nên vô nghĩa. Biện pháp xoá trí nhớ duy nhất chống lại lớp Z sẽ là… chặt đầu.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0069",
+      "part": "word/document.xml",
+      "xml_paragraph": 69,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Vì vậy, nếu có thời gian cảnh báo trước, tốt hơn hết là phân tách thông tin về mặt vật lý, tạo ra “khoảng cách không khí” tức là chuyển việc lưu trữ ký ức sang một sinh vật khác hoàn toàn, và không bao giờ để chúng chạm tới tâm trí của bạn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0070",
+      "part": "word/document.xml",
+      "xml_paragraph": 70,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bởi vì không ai có thể ép bạn nhớ lại điều mà bạn thực sự chưa từng trải nghiệm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0071",
+      "part": "word/document.xml",
+      "xml_paragraph": 71,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đây là một lĩnh vực phức tạp và luôn biến đổi, và cũng là một trong số những lĩnh vực mà Hughes là chuyên gia hàng đầu thế giới.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0072",
+      "part": "word/document.xml",
+      "xml_paragraph": 72,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Có những cỗ máy có thể thực hiện cùng nhiệm vụ với con mầm — những mô-đun silicon đeo như tai nghe, kết nối với một cổng cấy phẫu thuật phía sau tai. Nhưng Hughes thà chết còn hơn là kết nối trực tiếp não mình với máy tính, đặc biệt là máy tính do tổ chức chế tạo.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0073",
+      "part": "word/document.xml",
+      "xml_paragraph": 73,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Không ai được phép lấy sóng não của ông.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0074",
+      "part": "word/document.xml",
+      "xml_paragraph": 74,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Khi gia nhập tổ chức ba mươi năm trước, ông đã ghi vào di chúc của mình một điều khoản DNU — Do Not Upload (Không được tải lên).",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0075",
+      "part": "word/document.xml",
+      "xml_paragraph": 75,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mọi người đều nghĩ ông bị điên.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0076",
+      "part": "word/document.xml",
+      "xml_paragraph": 76,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Dĩ nhiên, sử dụng cả con mầm lẫn “Vegas room” cùng lúc thì hơi giống như quá mức cần thiết.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0077",
+      "part": "word/document.xml",
+      "xml_paragraph": 77,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đó lại là một manh mối nữa.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0078",
+      "part": "word/document.xml",
+      "xml_paragraph": 78,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Đồ đạc của ông đã được quét xong,” Bochner nói với ông.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0079",
+      "part": "word/document.xml",
+      "xml_paragraph": 79,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes nhét lại các vật dụng vào túi và cầm lấy chiếc laptop. Đi hơi loạng choạng vì trọng lượng mới trên đầu, ông leo lên cầu thang dẫn tới cửa khóa khí.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0080",
+      "part": "word/document.xml",
+      "xml_paragraph": 80,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "==========*==============",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0081",
+      "part": "word/document.xml",
+      "xml_paragraph": 81,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes sẽ là người đầu tiên thừa nhận rằng một nhân viên tổ chức điển hình có gu thẩm mỹ rất tệ. Một nhân viên của tổ chức điển hình chọn tính năng thô bạo thay vì sự dễ chịu về mặt thẩm mỹ trong một trăm trên một trăm lần, và một tỷ lệ đáng buồn trong số họ thậm chí còn không hiểu được sự khác biệt giữa hai thứ đó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0082",
+      "part": "word/document.xml",
+      "xml_paragraph": 82,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes thấy điều này phản ánh rõ trong kiến trúc và thiết kế nội thất của các tòa nhà và văn phòng của tổ chức, cũng như trong các phòng thí nghiệm và cơ sở lưu trữ, nơi thường tạo ra một bầu không khí u ám, tuyệt vọng như đứng bên bờ vực.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0083",
+      "part": "word/document.xml",
+      "xml_paragraph": 83,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông thấy điều đó trong máy móc, thiết bị, công cụ, thậm chí trong cả lựa chọn phông chữ của họ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0084",
+      "part": "word/document.xml",
+      "xml_paragraph": 84,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Những cạnh sắc lạnh. Màu sắc xung đột. Điều hòa hoạt động kém. Sự vô danh vô tính. Bừa bộn. Ngột ngạt.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0085",
+      "part": "word/document.xml",
+      "xml_paragraph": 85,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Vì thế, nội thất của “S167 00 1006” lại trở thành một bất ngờ thú vị. Hughes thậm chí thở dài nhẹ nhõm. Có vẻ ai đó đã thuê hẳn một nhà thiết kế.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0086",
+      "part": "word/document.xml",
+      "xml_paragraph": 86,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nơi này rộng rãi và hiện đại, được chiếu sáng tốt, với một vài bức tường được sơn bằng những màu phụ sáng rực. Không hề có một mảng bê tông trần nào lộ ra.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0087",
+      "part": "word/document.xml",
+      "xml_paragraph": 87,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“S167 00 1006” không phải là một căn phòng đơn lẻ, mà là một khu phức hợp khép kín bố trí trên hai tầng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0088",
+      "part": "word/document.xml",
+      "xml_paragraph": 88,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ở trung tâm là khu vực họp chính, với trần cao gấp đôi, một chiếc bàn bầu dục dài và những chiếc ghế Herman Miller.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0089",
+      "part": "word/document.xml",
+      "xml_paragraph": 89,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Dọc theo bức tường bên trái là những phòng họp nhỏ hơn, dùng cho các cuộc thảo luận riêng, với tường và cửa kính mờ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0090",
+      "part": "word/document.xml",
+      "xml_paragraph": 90,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Phía trên những phòng đó, đi lên bằng một cầu thang, là khu bếp. Ở phía sau còn có một số phòng khác, nhà vệ sinh và phòng chứa đồ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0091",
+      "part": "word/document.xml",
+      "xml_paragraph": 91,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thảm trải sàn có màu xám và cam, với hoa văn lục giác không lặp lại. Không khí lưu thông tốt, và thoang thoảng mùi cà phê.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0092",
+      "part": "word/document.xml",
+      "xml_paragraph": 92,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Có bốn người đang chờ ông.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0093",
+      "part": "word/document.xml",
+      "xml_paragraph": 93,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Marion Wheeler, người phụ trách điểm 41, đang đi xuống cầu thang từ khu bếp, trên tay cầm một cốc cà phê dùng một lần còn bốc khói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0094",
+      "part": "word/document.xml",
+      "xml_paragraph": 94,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Graves, giám đốc điểm 45, đang ngồi ở bàn họp chính, gõ gì đó trên máy tính xách tay.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0095",
+      "part": "word/document.xml",
+      "xml_paragraph": 95,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Michael Li đứng ở cuối phòng, đang trò chuyện với [english] O5-8.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0096",
+      "part": "word/document.xml",
+      "xml_paragraph": 96,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tất cả họ đều đang đeo con mầm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0097",
+      "part": "word/document.xml",
+      "xml_paragraph": 97,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bốn con mắt khổng lồ của bốn con germ đồng loạt xoay lại nhìn Hughes khi ông bước vào. Hiệu ứng đó cực kỳ khiến người ta bất an.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0098",
+      "part": "word/document.xml",
+      "xml_paragraph": 98,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes cố gắng mỉm cười đáp lại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0099",
+      "part": "word/document.xml",
+      "xml_paragraph": 99,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Ông đến rồi,” [english] O5 8 nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0100",
+      "part": "word/document.xml",
+      "xml_paragraph": 100,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông ta trông… kỳ lạ, ngay cả khi đã tính đến việc ông đang đeo con mầm. Hughes chưa từng gặp một thành viên [english] O5 nào trước đây, và [english] O5 8 hoàn toàn không giống với những gì ông tưởng tượng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0101",
+      "part": "word/document.xml",
+      "xml_paragraph": 101,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông cố không nhìn chằm chằm, nhưng con mầm của ông thì lại rất giỏi trong việc nhìn chằm chằm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0102",
+      "part": "word/document.xml",
+      "xml_paragraph": 102,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Mọi người đã cập nhật xong chưa?” Hughes hỏi.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0103",
+      "part": "word/document.xml",
+      "xml_paragraph": 103,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bản chất của vòng làm việc không đồng bộ là một phần tư đầu của bất kỳ cuộc họp nào trong Vegas room đều được dùng để đọc lại ghi chú từ những cuộc họp trước.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0104",
+      "part": "word/document.xml",
+      "xml_paragraph": 104,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes đoán (và đoán đúng) rằng đã có một buổi họp trước kéo dài một giờ, sau đó mọi người nghỉ uống cà phê, và bây giờ họ quay lại tiếp tục.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0105",
+      "part": "word/document.xml",
+      "xml_paragraph": 105,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Rồi,” [english] O5 8 nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0106",
+      "part": "word/document.xml",
+      "xml_paragraph": 106,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông ta ngồi xuống ghế ở đầu bàn, với Graves ở bên trái.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0107",
+      "part": "word/document.xml",
+      "xml_paragraph": 107,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Li ngồi bên phải, và Wheeler ngồi bên phải của Li.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0108",
+      "part": "word/document.xml",
+      "xml_paragraph": 108,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "[english] O5 8 ra hiệu về một chiếc ghế trống, đối diện với Wheeler. Trên bàn trước chiếc ghế đó có sẵn một tài liệu in, đang chờ Hughes đọc.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0109",
+      "part": "word/document.xml",
+      "xml_paragraph": 109,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes đặt máy tính xách tay xuống, hơi do dự khi tiến lại gần tài liệu.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0110",
+      "part": "word/document.xml",
+      "xml_paragraph": 110,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Ông muốn tôi đọc cái này ngay bây giờ sao?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0111",
+      "part": "word/document.xml",
+      "xml_paragraph": 111,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Cứ dành bao lâu tùy ông.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0112",
+      "part": "word/document.xml",
+      "xml_paragraph": 112,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Nhóm của tôi đâu rồi?” Hughes hỏi. “Chúng ta thiếu ba người.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0113",
+      "part": "word/document.xml",
+      "xml_paragraph": 113,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Đọc tài liệu đi, Tiến sĩ Hughes,” [english] O5 8 nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0114",
+      "part": "word/document.xml",
+      "xml_paragraph": 114,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông ta có vẻ rất vui vẻ. Có lẽ ông ta đang cố tỏ ra vui vẻ để giúp Hughes tạm quên đi ông ta thực sự nắm trong tay bao nhiêu quyền lực và sức mạnh.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0115",
+      "part": "word/document.xml",
+      "xml_paragraph": 115,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Người ta nói tài sản ròng của ông ta về cơ bản là vô hạn. Nhưng ở cấp độ của ông ta thì tiền bạc không còn thực sự quan trọng nữa.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0116",
+      "part": "word/document.xml",
+      "xml_paragraph": 116,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông ta — và những người như ông ta — có thể làm bất cứ điều gì.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0117",
+      "part": "word/document.xml",
+      "xml_paragraph": 117,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes ngồi xuống và bắt đầu đọc.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0118",
+      "part": "word/document.xml",
+      "xml_paragraph": 118,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tài liệu đó là một bài báo khoa học, được cho là do chính Hughes viết, với một số đồng nghiệp nghiên cứu của ông là đồng tác giả, trong đó có hai người lẽ ra đang phải có mặt trong căn phòng ngay lúc này.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0119",
+      "part": "word/document.xml",
+      "xml_paragraph": 119,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes không nhận ra tiêu đề hay nội dung của bài báo, nhưng điều đó không có gì đặc biệt trong lĩnh vực công việc của ông.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0120",
+      "part": "word/document.xml",
+      "xml_paragraph": 120,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Văn bản được viết đúng theo phong cách học thuật trang trọng của chính ông, vì vậy ông không có lý do gì để nghi ngờ tính xác thực của nó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0121",
+      "part": "word/document.xml",
+      "xml_paragraph": 121,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đây là một bài đọc khá nhanh, rất cô đọng và đi thẳng vào vấn đề, được viết cho đối tượng độc giả là các nhà khoa học nghiên cứu nhận thức khác.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0122",
+      "part": "word/document.xml",
+      "xml_paragraph": 122,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trong phần tóm tắt , bài báo công bố việc quan sát được một phức hợp nhận thức hoặc có thể là phản nhận thức mới, cực kỳ mạnh mẽ và nguy hiểm, tạm thời được định danh là [read as english] SCP-3125.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0123",
+      "part": "word/document.xml",
+      "xml_paragraph": 123,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Các tác giả dự định xin phân loại Apollyon cho thực thể này.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0124",
+      "part": "word/document.xml",
+      "xml_paragraph": 124,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Hmm.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0125",
+      "part": "word/document.xml",
+      "xml_paragraph": 125,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Phần nội dung chính của trang đầu tiên mô tả tám hiện tượng khác nhau, phần lớn — nhưng không phải tất cả — đều là dị thường. Trong số những hiện tượng dị thường đó, phần lớn — nhưng cũng không phải tất cả — đã được tổ chức kiểm soát và có mã định danh [read as english] SCP.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0126",
+      "part": "word/document.xml",
+      "xml_paragraph": 126,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chỉ nhìn lướt qua, các hiện tượng này có vẻ hoàn toàn không liên quan đến nhau, cũng không liên quan gì tới [read as english] SCP-3125 được đề xuất.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0127",
+      "part": "word/document.xml",
+      "xml_paragraph": 127,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes nghi rằng chỉ cần vài phút là ông có thể suy ra mối liên hệ ngầm giữa chúng, nhưng ông quyết định đọc tiếp.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0128",
+      "part": "word/document.xml",
+      "xml_paragraph": 128,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông lật tờ giấy lại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0129",
+      "part": "word/document.xml",
+      "xml_paragraph": 129,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Toàn bộ tài liệu chỉ gồm hai mặt của một tờ A4.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0130",
+      "part": "word/document.xml",
+      "xml_paragraph": 130,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mặt còn lại chủ yếu là toán học.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0131",
+      "part": "word/document.xml",
+      "xml_paragraph": 131,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Có một biểu đồ, một phương trình, và một đoạn mô tả kỹ thuật ngắn về hai quy trình biến đổi nhận thức cực kỳ mới lạ, mà các tác giả gọi là khuếch đại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0132",
+      "part": "word/document.xml",
+      "xml_paragraph": 132,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sau đó là—",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0133",
+      "part": "word/document.xml",
+      "xml_paragraph": 133,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "—một thứ giống như jump-scare nhưng ở dạng văn bản.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0134",
+      "part": "word/document.xml",
+      "xml_paragraph": 134,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Có một bước nhảy logic quan trọng, và với Hughes, khoảnh khắc hiểu ra đến đột ngột, thô bạo và đáng sợ đến mức khiến ông giật mình thật sự.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0135",
+      "part": "word/document.xml",
+      "xml_paragraph": 135,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ngay cả khi biết trước từ “Apollyon” đã được nhắc tới, ngay cả khi đã chuẩn bị tinh thần rằng mặt giấy này sẽ chứa điều gì đó cực kỳ khủng khiếp, ông vẫn giật lùi lại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0136",
+      "part": "word/document.xml",
+      "xml_paragraph": 136,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Mẹ nó”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0137",
+      "part": "word/document.xml",
+      "xml_paragraph": 137,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Không ai khác nói gì.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0138",
+      "part": "word/document.xml",
+      "xml_paragraph": 138,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Họ im lặng chờ đợi, như thể đã đoán trước phản ứng này, đợi Hughes thu thập lại suy nghĩ và đưa ra kết luận.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0139",
+      "part": "word/document.xml",
+      "xml_paragraph": 139,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông đọc phần còn lại của bài báo, gần như vừa đọc vừa tự suy ra trước nội dung sắp xuất hiện.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0140",
+      "part": "word/document.xml",
+      "xml_paragraph": 140,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Khi đến cuối tài liệu, cú sốc ban đầu vẫn chưa hề giảm bớt. Quy mô khổng lồ của [read as english] SCP-3125 vượt xa khả năng hiểu hiện tại của ông. Ông mới chỉ liếc thấy nó qua một lỗ khóa.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0141",
+      "part": "word/document.xml",
+      "xml_paragraph": 141,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông sẽ cần thời gian trước máy tính, thử nghiệm với các kết quả để nắm bắt được bản chất của nó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0142",
+      "part": "word/document.xml",
+      "xml_paragraph": 142,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Không.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0143",
+      "part": "word/document.xml",
+      "xml_paragraph": 143,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trước hết ông cần xây dựng các bộ lọc, giống như những chiếc găng tay lót chì, để có thể xử lý tổ hợp ý tưởng “phóng xạ” này một cách tương đối an toàn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0144",
+      "part": "word/document.xml",
+      "xml_paragraph": 144,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông có cảm giác nó có thể đã thoáng nhìn thấy ông.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0145",
+      "part": "word/document.xml",
+      "xml_paragraph": 145,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Phân loại Apollyon được dành cho những dị thể cực kỳ hủy diệt đang hoạt động, gần như không thể bị lưu trữ hay kiểm soát — một thứ còn vượt xa cả Keter.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0146",
+      "part": "word/document.xml",
+      "xml_paragraph": 146,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một dị thể cấp Apollyon là một dị thể gần như chắc chắn cuối cùng sẽ hủy diệt thế giới, bất kể người ta làm gì để ngăn chặn nó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0147",
+      "part": "word/document.xml",
+      "xml_paragraph": 147,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cách duy nhất để tránh viễn cảnh cấp XA đó là một thứ khác — rất có thể là một dị thể Apollyon khác — phá hủy thế giới trước.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0148",
+      "part": "word/document.xml",
+      "xml_paragraph": 148,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mức độ đe dọa tương đối của chúng không được đo bằng tài nguyên lưu trữ vật chất, mà bằng số năm không thể tránh khỏi còn lại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0149",
+      "part": "word/document.xml",
+      "xml_paragraph": 149,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chỉ cần nghĩ nhanh trong đầu, Hughes sẽ đặt con số đó ở mức một chữ số.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0150",
+      "part": "word/document.xml",
+      "xml_paragraph": 150,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Ừ, đúng rồi,” ông nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0151",
+      "part": "word/document.xml",
+      "xml_paragraph": 151,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thật kỳ lạ, cảm giác này lại có phần giải thoát.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0152",
+      "part": "word/document.xml",
+      "xml_paragraph": 152,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Đây chính là thứ sẽ giết chết chúng ta.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0153",
+      "part": "word/document.xml",
+      "xml_paragraph": 153,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông nhìn quanh bàn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0154",
+      "part": "word/document.xml",
+      "xml_paragraph": 154,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Chúng ta đã xin được phân loại Apollyon chưa?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0155",
+      "part": "word/document.xml",
+      "xml_paragraph": 155,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Không,” [english] O5 8 nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0156",
+      "part": "word/document.xml",
+      "xml_paragraph": 156,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Không à?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0157",
+      "part": "word/document.xml",
+      "xml_paragraph": 157,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "[english] O5 8 mỉm cười nhạt.\n“Quan điểm hiện tại trong Hội đồng [english] O5 là phân loại Apollyon giống như một lời thừa nhận thất bại. Nó không tốt cho tinh thần. Nó nuôi dưỡng thái độ buông xuôi.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0158",
+      "part": "word/document.xml",
+      "xml_paragraph": 158,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ngoài các phân loại đặc biệt, thì Keter hiện được xem là cấp cao nhất trong hệ thống. Tất cả các Apollyon hiện có nhiều khả năng sẽ được đánh giá lại và phân loại lại thành Keter trong khoảng một năm tới.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0159",
+      "part": "word/document.xml",
+      "xml_paragraph": 159,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ngoài chuyện đó ra… ông nghĩ sao?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0160",
+      "part": "word/document.xml",
+      "xml_paragraph": 160,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes nói:\n“Ông muốn quy trình quản thúc à? Chúng ta đã nói về chuyện này nhiều lần trước đây rồi, đúng không?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0161",
+      "part": "word/document.xml",
+      "xml_paragraph": 161,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Cứ tưởng tượng đây là lần đầu tiên,” [english] O5 8 nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0162",
+      "part": "word/document.xml",
+      "xml_paragraph": 162,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes nhìn chằm chằm vào tờ giấy với ánh mắt u ám.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0163",
+      "part": "word/document.xml",
+      "xml_paragraph": 163,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Chúng ta có thể tiêu diệt toàn bộ sự sống liên quan đến loài người thông minh,” ông nói.\n“Nếu không còn vật chủ có tri giác nào trong vũ trụ này, thì [read as english] SCP-3125 sẽ không thể hiện thân.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0164",
+      "part": "word/document.xml",
+      "xml_paragraph": 164,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Có một khoảng lặng hơi sững sờ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0165",
+      "part": "word/document.xml",
+      "xml_paragraph": 165,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Đúng,” Wheeler nói.\n“Ông đã đề xuất cách tiếp cận đó trước đây. Và tôi không nghĩ bất kỳ ai ở đây từng hoàn toàn chắc rằng ông có nghiêm túc hay không.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0166",
+      "part": "word/document.xml",
+      "xml_paragraph": 166,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Tôi hoàn toàn nghiêm túc khi nói rằng chúng ta có thể làm được, và hoàn toàn nghiêm túc khi nói rằng nó sẽ hiệu quả,” Hughes nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0167",
+      "part": "word/document.xml",
+      "xml_paragraph": 167,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Tuyên ngôn nhiệm vụ của chúng ta là ‘Lưu trữ, quản thúc và bảo vệ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0168",
+      "part": "word/document.xml",
+      "xml_paragraph": 168,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đến một lúc nào đó chúng ta thật sự nên cân nhắc để thêm vào câu ‘và giữ cho càng nhiều con người sống sót, càng tốt’.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0169",
+      "part": "word/document.xml",
+      "xml_paragraph": 169,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Ngầm hiểu là nhân loại chính là thứ chúng ta bảo vệ,” Graves nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0170",
+      "part": "word/document.xml",
+      "xml_paragraph": 170,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Lưu trữ các dị thường, quản thúc các dị thường, bảo vệ các dị thường.\nNếu hiểu theo cách khác thì nó còn nghĩa là gì nữa?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0171",
+      "part": "word/document.xml",
+      "xml_paragraph": 171,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Chúng ta đang đi lạc chủ đề rồi,” Wheeler nói.\n“Chúng ta sẽ không tiêu diệt toàn bộ sự sống có tri giác.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0172",
+      "part": "word/document.xml",
+      "xml_paragraph": 172,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Chúng ta có thể ngay lập tức chấm dứt và đàn áp toàn bộ nghiên cứu về nhận thức và phản nhận thức trên toàn thế giới,” Hughes nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0173",
+      "part": "word/document.xml",
+      "xml_paragraph": 173,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Chúng ta sẽ phải có hệ thống tháo dỡ toàn bộ lĩnh vực khoa học này mãi mãi.\nDừng mọi thí nghiệm, hủy bỏ toàn bộ nghiên cứu, tẩy não tất cả các nhà nghiên cứu.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0174",
+      "part": "word/document.xml",
+      "xml_paragraph": 174,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nếu không ai chủ động nghiên cứu lĩnh vực này, thì sẽ không ai tìm ra [read as english] SCP-3125.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0175",
+      "part": "word/document.xml",
+      "xml_paragraph": 175,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nó sẽ tiếp tục bị chôn vùi trong những vùng xa xôi nhất của không gian ý niệm, vô thời hạn — giống như chất thải phóng xạ.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0176",
+      "part": "word/document.xml",
+      "xml_paragraph": 176,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông ngẩng lên nhìn trần nhà. Vấn đề này khá thú vị về mặt trí tuệ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0177",
+      "part": "word/document.xml",
+      "xml_paragraph": 177,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Trớ trêu thay, cách thực tế nhất để làm điều đó lại là phát triển một nhận thức nhân tạo.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0178",
+      "part": "word/document.xml",
+      "xml_paragraph": 178,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một nhận thức độc mã hóa ý tưởng rằng, nghiên cứu về nhận thức và phản nhận thức vốn dĩ vô giá trị và nguy hiểm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0179",
+      "part": "word/document.xml",
+      "xml_paragraph": 179,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sau đó tăng cường nó bằng các yếu tố lan truyền mang tính tôn giáo hoặc giả khoa học, rồi phát tán nó ra công chúng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0180",
+      "part": "word/document.xml",
+      "xml_paragraph": 180,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một năm sau khi nó lan ra, chúng ta sẽ tự tay phá bỏ chính các phòng thí nghiệm của mình.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0181",
+      "part": "word/document.xml",
+      "xml_paragraph": 181,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trừ khi khả năng miễn dịch tập thể của phân khu phản truyền nhận thức đối với loại mối đe dọa bên ngoài này đủ mạnh để chống lại áp lực đó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0182",
+      "part": "word/document.xml",
+      "xml_paragraph": 182,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một kịch bản thú vị.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0183",
+      "part": "word/document.xml",
+      "xml_paragraph": 183,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ngay cả khi chúng ta không đi theo hướng đó, chúng ta vẫn nên mô phỏng chiến lược này trong các mô hình chiến tranh giả lập, để xem những kết cục nào có khả năng xảy ra—”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0184",
+      "part": "word/document.xml",
+      "xml_paragraph": 184,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Bart,” Wheeler nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0185",
+      "part": "word/document.xml",
+      "xml_paragraph": 185,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Không, ẩn mình cũng không hiệu quả. Nó có thể được đưa vào từ bên ngoài hoặc tự phát sinh một cách tự nhiên—”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0186",
+      "part": "word/document.xml",
+      "xml_paragraph": 186,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Chúng tôi biết rồi. Bart, chuyện đó đã xảy ra rồi.\n[read as english] SCP-3125 đang hiện thân ngay lúc này.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0187",
+      "part": "word/document.xml",
+      "xml_paragraph": 187,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hãy nhìn vào các dị thể tiền triệu chứng này. Chúng ta đang ở trong thứ ông từng gọi là giai đoạn báo trước.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0188",
+      "part": "word/document.xml",
+      "xml_paragraph": 188,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nó đã ở đây rồi.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0189",
+      "part": "word/document.xml",
+      "xml_paragraph": 189,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Wheeler đang nhắc đến các mô hình dự đoán mà chính Hughes hẳn đã tạo ra trong các cuộc họp trước, những mô hình mà hiện tại ông không có thời gian để làm quen lại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0190",
+      "part": "word/document.xml",
+      "xml_paragraph": 190,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Dù vậy, ông vẫn hiểu.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0191",
+      "part": "word/document.xml",
+      "xml_paragraph": 191,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Và ông ước gì mình không hiểu.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0192",
+      "part": "word/document.xml",
+      "xml_paragraph": 192,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nỗi sợ của ông không đến từ cùng một nơi như phần lớn mọi người.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0193",
+      "part": "word/document.xml",
+      "xml_paragraph": 193,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Quy mô hoàn toàn xa lạ của kẻ thù đủ để khiến đa số người khác tê liệt trong sợ hãi. Chỉ cần đọc lướt qua, [read as english] SCP-3125 trông giống như một cơn ác mộng — nó sẽ biến nền văn minh nhân loại thành thứ gì đó vượt quá khả năng tưởng tượng của Hughes.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0194",
+      "part": "word/document.xml",
+      "xml_paragraph": 194,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhưng điều đó thì gần như là chuyện bình thường mỗi thứ Hai trong công việc này, và dù sao Hughes cũng không có trí tưởng tượng phong phú lắm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0195",
+      "part": "word/document.xml",
+      "xml_paragraph": 195,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông quen thuộc gần như toàn bộ cơ sở dữ liệu [read as english] SCP, và là một chuyên gia hàng đầu thế giới về lưu trữ dị thể.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0196",
+      "part": "word/document.xml",
+      "xml_paragraph": 196,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Những lĩnh vực khoa học mà ông không đạt tới mức thiên tài, thì ông có những đồng nghiệp đáng tin cậy đạt tới mức đó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0197",
+      "part": "word/document.xml",
+      "xml_paragraph": 197,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Với ông, chúng đều là những bài toán đã được giải, những chiếc hộp đã bị khóa kín.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0198",
+      "part": "word/document.xml",
+      "xml_paragraph": 198,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhưng lần này thì khác.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0199",
+      "part": "word/document.xml",
+      "xml_paragraph": 199,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông vẫn có thêm ý tưởng, nhưng về mặt cơ chế, không có cách nào để bắt đầu giải quyết vấn đề.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0200",
+      "part": "word/document.xml",
+      "xml_paragraph": 200,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nếu ông cố gắng hiểu toàn bộ vấn đề, nó sẽ xé nát ông ngay lập tức.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0201",
+      "part": "word/document.xml",
+      "xml_paragraph": 201,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông sẽ phải thiết kế và xây dựng chiếc hộp, trong khi đã ở sẵn bên trong chiếc hộp mà mình đang xây.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0202",
+      "part": "word/document.xml",
+      "xml_paragraph": 202,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông sẽ phải đóng chiếc hộp quanh toàn bộ vũ trụ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0203",
+      "part": "word/document.xml",
+      "xml_paragraph": 203,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes nhìn quanh các bức tường của căn phòng. Chúng có vẻ vẫn đang đứng vững.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0204",
+      "part": "word/document.xml",
+      "xml_paragraph": 204,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Chúng ta có thể trốn trong những đơn vị như thế này suốt phần đời còn lại,” ông nói.\n“Toàn bộ loài người. Trong khi [read as english] SCP-3125 lang thang khắp thực tại của chúng ta mà không bị kiểm soát, như một trận dịch hạch.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0205",
+      "part": "word/document.xml",
+      "xml_paragraph": 205,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tôi tuyên bố đây là mặt ngoài của khu giam giữ. Xong.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0206",
+      "part": "word/document.xml",
+      "xml_paragraph": 206,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Không ai phản ứng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0207",
+      "part": "word/document.xml",
+      "xml_paragraph": 207,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Tôi không nghĩ chúng ta có thể làm được,” ông nói.\n“Nếu [read as english] SCP-3125 đã hoạt động trên danh nghĩa, ngay lúc này, thì trò chơi coi như kết thúc.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0208",
+      "part": "word/document.xml",
+      "xml_paragraph": 208,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tôi không quan tâm việc phân loại Apollyon còn tồn tại hay không, nhưng từ góc nhìn của tôi, dị thể này về mặt chức năng là không thể quản thúc được.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0209",
+      "part": "word/document.xml",
+      "xml_paragraph": 209,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tôi… nhóm của tôi và tôi có thể đã nói điều gì đó khác trong những lần lặp trước. Có thể tôi đang ở trạng thái tinh thần không phù hợp để nhìn ra câu trả lời.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0210",
+      "part": "word/document.xml",
+      "xml_paragraph": 210,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mỗi ngày chúng ta đều là những con người khác nhau.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0211",
+      "part": "word/document.xml",
+      "xml_paragraph": 211,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Không,” [english] O5 8 nói.\n“Lần nào ông cũng nói đúng như vậy.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0212",
+      "part": "word/document.xml",
+      "xml_paragraph": 212,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Vậy là hết rồi sao. Thật sự hết rồi sao?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0213",
+      "part": "word/document.xml",
+      "xml_paragraph": 213,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "[english] O5 8 nói:",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0214",
+      "part": "word/document.xml",
+      "xml_paragraph": 214,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Mục tiêu của tổ chức là bảo vệ. Trong phần lớn các trường hợp, điều này bao gồm việc lưu trữ an toàn các thực thể dị thường; thiết lập các quy trình quản thúc đặc biệt để những thực thể đó có thể được giữ an toàn và vô thời hạn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0215",
+      "part": "word/document.xml",
+      "xml_paragraph": 215,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hướng dẫn tiêu chuẩn là tránh trung hòa chủ động và tránh phá hủy bằng mọi giá.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0216",
+      "part": "word/document.xml",
+      "xml_paragraph": 216,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tất cả mọi người trong căn phòng này đều biết điều đó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0217",
+      "part": "word/document.xml",
+      "xml_paragraph": 217,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tuy nhiên, những quan chức cấp cao của tổ chức như tôi có quyền miễn trừ quy tắc đó trong một số điều kiện rất hẹp.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0218",
+      "part": "word/document.xml",
+      "xml_paragraph": 218,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Và tôi đang sử dụng quyền đó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0219",
+      "part": "word/document.xml",
+      "xml_paragraph": 219,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tôi kết luận rằng trong thực tại của chúng ta, [read as english] SCP-3125 không thể cùng tồn tại với nền văn minh nhân loại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0220",
+      "part": "word/document.xml",
+      "xml_paragraph": 220,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chúng ta sẽ tiêu diệt [read as english] SCP-3125.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0221",
+      "part": "word/document.xml",
+      "xml_paragraph": 221,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Vĩnh viễn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0222",
+      "part": "word/document.xml",
+      "xml_paragraph": 222,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Điều đó có làm thay đổi quan điểm của ông chút nào không?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0223",
+      "part": "word/document.xml",
+      "xml_paragraph": 223,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Quy trình vô hiệu hóa đặc biệt,” Hughes nói với giọng khô khốc. Biểu cảm của ông ta đang xấu đi từng phút một.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0224",
+      "part": "word/document.xml",
+      "xml_paragraph": 224,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "[english]O5 8 nói thêm:\n“Tôi biết việc vô hiệu hóa… thường được xem là dễ hơn so với chỉ đơn thuần giam giữ.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0225",
+      "part": "word/document.xml",
+      "xml_paragraph": 225,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes nói:",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0226",
+      "part": "word/document.xml",
+      "xml_paragraph": 226,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Khi tôi mới gia nhập tổ chức, tôi từng hỏi người cố vấn của mình—ông ấy đã nghỉ hưu từ nhiều năm trước—‘Dị thể lớn nhất mà chúng ta từng giam giữ là gì?’ Ý tôi là, trong phạm vi mà ông ấy được phép biết, dĩ nhiên.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0227",
+      "part": "word/document.xml",
+      "xml_paragraph": 227,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Và ông ấy kể cho tôi nghe về một tin đồn rất cũ mà ông từng nghe được từ những ngày đầu sự nghiệp, khi ông mới bắt đầu làm việc. Tin đồn đó nói rằng các tôn giáo Abraham vốn không phải lúc nào cũng là độc thần. Ban đầu, có ba vị Thượng Đế, được viết hoa chữ G. Và vào một thời điểm nào đó trong khoảng một trăm năm mươi năm trở lại đây, tổ chức đã giết hai trong số họ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0228",
+      "part": "word/document.xml",
+      "xml_paragraph": 228,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tôi đã tin ông ấy. Khi đó tôi còn rất trẻ, thiếu kinh nghiệm, ngây thơ, và gần như là kính phục. Mãi đến nhiều năm sau, khi tôi nhớ lại cuộc trò chuyện đó—và nhận ra rằng tôi chưa từng nghe tin đồn ấy, hay bất cứ điều gì tương tự, từ bất kỳ ai khác—tôi mới hiểu rằng ông ấy đã bịa chuyện với tôi.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0229",
+      "part": "word/document.xml",
+      "xml_paragraph": 229,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Và bây giờ lại thêm vài chục năm nữa trôi qua. Công nghệ tăng cường trí nhớ hiện đại đã tiên tiến hơn thời đó hàng trăm tỷ lần, và chính tôi xây dựng khoảng ba mươi phần trăm trong số đó. Tôi nhìn vào những gì Liên minh Phản nhận thức xử lý mỗi quý, và tôi biết rõ hơn bất kỳ ai trên Trái Đất này điều gì là khả thi và điều gì là không thể, và…”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0230",
+      "part": "word/document.xml",
+      "xml_paragraph": 230,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông dừng lại giữa chừng. Mọi người đều đang chờ ông nói tiếp. Nhưng ông không thể nói ra được. Ông đang ở trong một trạng thái tâm lý sai lệch. Có lẽ ông đang phủ nhận. Có lẽ lời giải là một ý tưởng mà ông không muốn chấp nhận.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0231",
+      "part": "word/document.xml",
+      "xml_paragraph": 231,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thật trớ trêu—.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0232",
+      "part": "word/document.xml",
+      "xml_paragraph": 232,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Tôi đã nói gì? Cứ nói thẳng cho tôi biết.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0233",
+      "part": "word/document.xml",
+      "xml_paragraph": 233,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "[english] O5 8 nói:\n“Nhóm của ông đã đề xuất rằng chỉ vì [read as english] SCP-3125 là mối đe dọa về nhận thức mạnh nhất từng được quan sát, điều đó không có nghĩa nó đứng ở đỉnh của toàn bộ hệ phân cấp. Ông gợi ý rằng có thể tổng hợp một ý tưởng còn mạnh hơn [read as english] SCP-3125 một bậc, được thiết kế đặc biệt để vô hiệu hóa [read as english] SCP-3125, và nằm dưới sự kiểm soát của chúng ta.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0234",
+      "part": "word/document.xml",
+      "xml_paragraph": 234,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một nhận thức khắc chế.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0235",
+      "part": "word/document.xml",
+      "xml_paragraph": 235,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes dè dặt nói:\n“Điều đó sẽ cần… Điều đó có thể… là khả thi. Nhưng nó sẽ nguy hiểm một cách điên rồ. Nó đòi hỏi nguồn lực khổng lồ. Và mười đến hai mươi năm làm việc trong thời gian thực, hoàn toàn không bị gián đoạn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0236",
+      "part": "word/document.xml",
+      "xml_paragraph": 236,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Để tránh bị quan sát, chúng ta sẽ phải niêm phong kín hoàn toàn khỏi vũ trụ bên ngoài trong suốt khoảng thời gian đó. Chúng ta sẽ cần một phòng thí nghiệm lớn cỡ khu nghiên cứu phức hợp. Khoan đã một giây.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0237",
+      "part": "word/document.xml",
+      "xml_paragraph": 237,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Não ông vừa bắt kịp mọi thứ. Ông nhận ra bối cảnh của những điều mình đang nói. Và ông đã làm việc cho tổ chức đủ lâu để hiểu chuyện gì đang xảy ra.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0238",
+      "part": "word/document.xml",
+      "xml_paragraph": 238,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Xong rồi,” ông nói.\n“Phòng thí nghiệm đó… đã được xây xong rồi. Nó đã được xây từ nhiều thập kỷ trước, trong bí mật, và chúng ta đã đưa những nhà nghiên cứu giỏi nhất vào trong đó, và bây giờ công việc đã hoàn thành.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0239",
+      "part": "word/document.xml",
+      "xml_paragraph": 239,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đó là lý do chúng ta họp ở đây, ngay lúc này. Chúng ta sẵn sàng hành động. Chúng ta đang tìm cách để triển khai nhận thức khắc chế đó. Thật tuyệt vời! Nếu tôi đúng, thì điều này thật tuyệt vời. Tôi đúng không?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0240",
+      "part": "word/document.xml",
+      "xml_paragraph": 240,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Bart,” Wheeler nói.\n“Khi ông gia nhập tổ chức, ông đã được dạy rằng sẽ có một ngày ông phải, với rất ít thời gian chuẩn bị, hy sinh phần lớn hoặc toàn bộ sự tồn tại của mình để bảo vệ những gì cần được bảo vệ nhất.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0241",
+      "part": "word/document.xml",
+      "xml_paragraph": 241,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông đã làm việc ở đây ba mươi năm. Và suốt từng ấy thời gian, ông luôn biết rằng sự hy sinh đó một ngày nào đó sẽ đến.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0242",
+      "part": "word/document.xml",
+      "xml_paragraph": 242,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tất cả chúng ta đều được dạy điều giống nhau.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0243",
+      "part": "word/document.xml",
+      "xml_paragraph": 243,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes cảm thấy như thể một cái bóng đang phủ xuống mình. Ông nhìn sang Michael Li, giám đốc của mình, người từ nãy đến giờ vẫn chưa nói gì.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0244",
+      "part": "word/document.xml",
+      "xml_paragraph": 244,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Li nói:\n“Ông nói đúng, phòng thí nghiệm đã được xây xong. Việc xây dựng hoàn tất trong vòng bốn mươi tám giờ qua. Đội thi công đã được xoá trí nhớ và cho giải tán. Nhưng công việc vẫn chưa bắt đầu. Đó là lý do của cuộc họp hôm nay.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0245",
+      "part": "word/document.xml",
+      "xml_paragraph": 245,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes nói:\n“…Đó là nơi nhóm của tôi đang ở.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0246",
+      "part": "word/document.xml",
+      "xml_paragraph": 246,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Đúng, nhóm của ông đang ở đó,” Li nói.\n“Họ đang ở trong boong-ke, chờ ông. Chúng tôi đã chuẩn bị câu chuyện che đậy cho ông rồi. Chúng tôi sẽ giả cái chết của ông. Đến lúc rồi. Ông sẽ xuống đó ngay bây giờ.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0247",
+      "part": "word/document.xml",
+      "xml_paragraph": 247,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Ngay bây giờ à? Không. Tôi… tôi nghi ngờ chuyện đó.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0248",
+      "part": "word/document.xml",
+      "xml_paragraph": 248,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Nhóm của ông đã tình nguyện. Tôi đã tự mình lo cho họ. Họ là những người tốt,” Li nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0249",
+      "part": "word/document.xml",
+      "xml_paragraph": 249,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Quỷ thật,” Hughes nói,\n“tôi chưa bao giờ tình nguyện cho chuyện này.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0250",
+      "part": "word/document.xml",
+      "xml_paragraph": 250,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Wheeler nói:\n“Bart!”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0251",
+      "part": "word/document.xml",
+      "xml_paragraph": 251,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes nói:\n“Bất kỳ phiên bản trước đây nào của tôi mà đồng ý chuyện này thì đúng là một thằng ngu chết tiệt, và tôi không công nhận ý kiến của hắn. Đây là một bản án tù. Tôi không muốn hai mươi năm không được nhìn thấy Mặt Trời. Tôi không muốn bị chôn sống trong công việc. Tôi có…”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0252",
+      "part": "word/document.xml",
+      "xml_paragraph": 252,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông ngừng lại, nhìn xuyên qua mặt bàn, ánh mắt mất tiêu điểm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0253",
+      "part": "word/document.xml",
+      "xml_paragraph": 253,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông định nói: “Tôi có gia đình.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0254",
+      "part": "word/document.xml",
+      "xml_paragraph": 254,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhưng ông không nói ra.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0255",
+      "part": "word/document.xml",
+      "xml_paragraph": 255,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông vẫn còn một người chị gái. Cô ấy cũng làm việc cho tổ chức, giống ông.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0256",
+      "part": "word/document.xml",
+      "xml_paragraph": 256,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhưng ông không thể nói chuyện với cô, và cô cũng không thể nói chuyện với ông.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0257",
+      "part": "word/document.xml",
+      "xml_paragraph": 257,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Họ đã từng thử rồi.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0258",
+      "part": "word/document.xml",
+      "xml_paragraph": 258,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes thử một hướng khác.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0259",
+      "part": "word/document.xml",
+      "xml_paragraph": 259,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Chuyện này… xác suất thành công rất thấp. Khung thời gian thì tệ. Bây giờ là năm 2008. [read as english] SCP-3125 sẽ xuất hiện vào khoảng cuối thập niên 2010—”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0260",
+      "part": "word/document.xml",
+      "xml_paragraph": 260,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Xác suất thành công rất cao,” Graves nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0261",
+      "part": "word/document.xml",
+      "xml_paragraph": 261,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Định nghĩa thế nào là rất cao?” Hughes hỏi.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0262",
+      "part": "word/document.xml",
+      "xml_paragraph": 262,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Hơn năm mươi phần trăm. Nếu là ông.”\nGraves lấy ra một bản báo cáo dày cộp, có lẽ dùng để chứng minh điều đó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0263",
+      "part": "word/document.xml",
+      "xml_paragraph": 263,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes nhìn vào tài liệu. Ông thấy tên mình trên bìa.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0264",
+      "part": "word/document.xml",
+      "xml_paragraph": 264,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chết tiệt thật.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0265",
+      "part": "word/document.xml",
+      "xml_paragraph": 265,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Năm mươi phần trăm là tốt. Nếu ông là bất kỳ ai khác trong căn phòng này, ông đã nắm lấy cơ hội đó bằng cả hai tay.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0266",
+      "part": "word/document.xml",
+      "xml_paragraph": 266,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Graves tiếp tục:\n“Chính ông đã thuyết phục chúng tôi rằng việc này phải được thực hiện. Và ông phải là người ở trung tâm của nó. Ông đã sẵn sàng chấp nhận sự hy sinh đó.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0267",
+      "part": "word/document.xml",
+      "xml_paragraph": 267,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông mở tài liệu đến một trang ở phần cuối. Nhãn cầu của con mầm gắn trên mặt ông lướt nhanh qua trang giấy và tìm đúng đoạn cần thiết.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0268",
+      "part": "word/document.xml",
+      "xml_paragraph": 268,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Cho phép tôi trích lại chính lời của ông:\n‘[read as english] SCP-3125 là một mối đe dọa ở quy mô toàn đa vũ trụ . Nó đe dọa những thực tại lân cận với thực tại của chúng ta. Nó đe dọa các vi vũ trụ bên trong đại vũ trụ của chúng ta. Nó đe dọa những vũ trụ xem vũ trụ của chúng ta như một tác phẩm hư cấu—’”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0269",
+      "part": "word/document.xml",
+      "xml_paragraph": 269,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Cứ coi nó như một bản án tù cũng được, nếu điều đó giúp ông dễ chấp nhận hơn,” [english] O5 8 cắt ngang.\n“Ông có thể rút lại sự đồng ý nếu muốn. Nhưng nơi tiếp theo ông sẽ đến sau cuộc họp này vẫn là boong-ke.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0270",
+      "part": "word/document.xml",
+      "xml_paragraph": 270,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes lại liếc nhìn các bức tường trong phòng.\nÔng để lộ quá rõ mình đang nghĩ gì.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0271",
+      "part": "word/document.xml",
+      "xml_paragraph": 271,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Cửa đã khóa rồi, Tiến sĩ Hughes,” [english] O5 8 nói.\n“Ông không rời khỏi đây cho đến khi chúng ta xong việc.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0272",
+      "part": "word/document.xml",
+      "xml_paragraph": 272,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Câu chuyện che đậy là gì?” Hughes hỏi.\n“Các người định làm thế nào?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0273",
+      "part": "word/document.xml",
+      "xml_paragraph": 273,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Một vụ rò rỉ khí heli trong S167-B03-312,” Graves giải thích.\n“Vụ rò rỉ sẽ là thật. Trong đó đã có một thi thể giả được đặt sẵn, không thể phân biệt với thi thể thật. Chúng tôi đã can thiệp vào lịch trình công khai của ông trong ngày hôm nay. Theo đó thì ông đang ở trong căn phòng đó, chứ không phải ở đây. Còn về—”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0274",
+      "part": "word/document.xml",
+      "xml_paragraph": 274,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Ông ta đang câu giờ đấy,” [english] O5 8 nói với Graves và những người khác.\n“Ông ta không cần phải biết mấy chuyện này.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0275",
+      "part": "word/document.xml",
+      "xml_paragraph": 275,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Hãy nêu tên một người khác đi,” Li đề nghị.\n“Tôi nói nghiêm túc đấy. Trên thế giới này, ngoài ông ra, còn ai có khả năng thực sự giải quyết được vấn đề này? Chúng ta có thể gửi ai đi thay thế?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0276",
+      "part": "word/document.xml",
+      "xml_paragraph": 276,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes không nói gì.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0277",
+      "part": "word/document.xml",
+      "xml_paragraph": 277,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Không có ai cả.\nThực sự là không có ai trên thế giới.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0278",
+      "part": "word/document.xml",
+      "xml_paragraph": 278,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Và ông ta biết mình có thể làm được.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0279",
+      "part": "word/document.xml",
+      "xml_paragraph": 279,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Li tiếp tục ép:\n“Có ai khác không? Dù họ không muốn đi chăng nữa. Ai có những kỹ năng mà chúng ta cần, mà chưa bị nhốt trong kho lưu trữ?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0280",
+      "part": "word/document.xml",
+      "xml_paragraph": 280,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Căn phòng dường như dịch chuyển nhẹ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0281",
+      "part": "word/document.xml",
+      "xml_paragraph": 281,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Li đang đứng dậy.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0282",
+      "part": "word/document.xml",
+      "xml_paragraph": 282,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Wheeler nhìn quanh cảnh giác, tay siết chặt tay vịn ghế. Trong tay cô là một cây bút máy, nắp đã mở. Trông như cô vừa chợt nhớ ra điều gì đó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0283",
+      "part": "word/document.xml",
+      "xml_paragraph": 283,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "[english] O5 8 liếc nhìn Wheeler, khó hiểu trước phản ứng của cô với… dường như là chẳng có gì cả.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0284",
+      "part": "word/document.xml",
+      "xml_paragraph": 284,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hughes không nhận ra điều gì.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0285",
+      "part": "word/document.xml",
+      "xml_paragraph": 285,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Chỉ có tôi thôi,” Hughes nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0286",
+      "part": "word/document.xml",
+      "xml_paragraph": 286,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Chỉ có ông,” Li đáp.\n“Như vậy là đủ với tôi rồi.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0287",
+      "part": "word/document.xml",
+      "xml_paragraph": 287,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Khoan đã,” Wheeler nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0288",
+      "part": "word/document.xml",
+      "xml_paragraph": 288,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Li rút ra một khẩu súng từ hư không.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0289",
+      "part": "word/document.xml",
+      "xml_paragraph": 289,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đồng tử khổng lồ của con mầm gắn trên Hughes co lại thành những chấm tím li ti.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0290",
+      "part": "word/document.xml",
+      "xml_paragraph": 290,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tất cả mọi người trong phòng đều biết:\nđiều này không nằm trong bất kỳ kế hoạch nào.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0291",
+      "part": "word/document.xml",
+      "xml_paragraph": 291,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đó là một khẩu súng thật.\nVà không thể nào ông ta có nó được.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0292",
+      "part": "word/document.xml",
+      "xml_paragraph": 292,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Wheeler bắt đầu đứng bật dậy khỏi ghế.\nKhẩu súng của chính cô bị khóa trong một chiếc hộp bên ngoài.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0293",
+      "part": "word/document.xml",
+      "xml_paragraph": 293,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Li nhắm thẳng vào ngực Bart Hughes và bắn hai phát.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0294",
+      "part": "word/document.xml",
+      "xml_paragraph": 294,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Viên đạn đầu tiên xuyên qua phổi của ông.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0295",
+      "part": "word/document.xml",
+      "xml_paragraph": 295,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Viên thứ hai, bắn ra khi Hughes đang ngã xuống, sượt qua màn hình laptop của ông — thứ chống đạn — rồi dội ngược lên tường phòng họp.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0296",
+      "part": "word/document.xml",
+      "xml_paragraph": 296,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "==============+*====================",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0297",
+      "part": "word/document.xml",
+      "xml_paragraph": 297,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Li quay người, giờ súng nhắm vào [english] O5-8. Ông ta bắn thêm hai phát nữa, mỗi phát đều gây ra một tiếng rít điện tử chói tai cùng luồng sáng xanh lục chói lóa khi lớp kết giới bảo vệ của [english] O5 8 hấp thụ năng lượng của viên đạn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0298",
+      "part": "word/document.xml",
+      "xml_paragraph": 298,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Wheeler lao tới từ phía sau cánh tay cầm súng của Li, một tay đẩy nòng súng lệch lên trên, tay còn lại đâm mạnh cây bút máy vào cổ họng ông ta.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0299",
+      "part": "word/document.xml",
+      "xml_paragraph": 299,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Li giằng co.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0300",
+      "part": "word/document.xml",
+      "xml_paragraph": 300,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Wheeler giật mạnh, xé toạc cổ họng ông ta ra hoàn toàn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0301",
+      "part": "word/document.xml",
+      "xml_paragraph": 301,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Những ngón tay của Li lỏng ra, và Wheeler nhanh chóng tước lấy khẩu súng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0302",
+      "part": "word/document.xml",
+      "xml_paragraph": 302,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Li khục khặc trong đau đớn, loạng choạng lùi lại, tay vô vọng ôm lấy vết thương.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0303",
+      "part": "word/document.xml",
+      "xml_paragraph": 303,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông ta đập đầu — đúng hơn là con “mầm” đang đội trên đầu — vào cánh cửa kính của phòng họp, rồi trượt xuống, để lại một vũng máu đỏ đang loang rộng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0304",
+      "part": "word/document.xml",
+      "xml_paragraph": 304,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hắn đã bị vô hiệu hóa.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0305",
+      "part": "word/document.xml",
+      "xml_paragraph": 305,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Có hai giây mà không có chuyện gì xảy ra.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0306",
+      "part": "word/document.xml",
+      "xml_paragraph": 306,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ánh mắt của [english] O5 8 bắt gặp ánh mắt của Wheeler.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0307",
+      "part": "word/document.xml",
+      "xml_paragraph": 307,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Cô nghĩ sao?” ông hỏi, khẩn cấp.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0308",
+      "part": "word/document.xml",
+      "xml_paragraph": 308,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Michael Li đã bị xâm nhập, tôi không biết bằng cách nào,” Wheeler nói.\nBà mở khóa an toàn khẩu súng, cất nó vào bao, rồi nhảy qua bàn để kiểm tra Hughes.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0309",
+      "part": "word/document.xml",
+      "xml_paragraph": 309,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông ta đã chết, bà nhận ra.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0310",
+      "part": "word/document.xml",
+      "xml_paragraph": 310,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Graves cũng đã chết.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0311",
+      "part": "word/document.xml",
+      "xml_paragraph": 311,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Từ khi nào Graves trúng đạn vậy?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0312",
+      "part": "word/document.xml",
+      "xml_paragraph": 312,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chuyện quái gì vừa xảy ra trong căn phòng này?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0313",
+      "part": "word/document.xml",
+      "xml_paragraph": 313,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Toàn bộ điểm này có thể đã bị xâm nhập từ trên xuống dưới—”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0314",
+      "part": "word/document.xml",
+      "xml_paragraph": 314,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Tôi còn vài câu hỏi tiếp theo,” [english] O5 8 bắt đầu nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0315",
+      "part": "word/document.xml",
+      "xml_paragraph": 315,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một luồng nhiệt và ánh sáng cực mạnh, chết người bắn tới, thiêu cháy bức tường phía sau đầu ông.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0316",
+      "part": "word/document.xml",
+      "xml_paragraph": 316,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông lập tức cúi xuống né tránh.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0317",
+      "part": "word/document.xml",
+      "xml_paragraph": 317,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Wheeler quay người lại tìm nguồn phát, giương súng bằng đôi tay dính đầy máu. Có thứ gì đó đang dùng laser cắt xuyên qua cửa hệ thống khóa khí của đơn vị cách ly. Đó là một tia laser cực mạnh, được điều khiển với độ chính xác như của robot. Mọi thứ diễn ra gần như quá nhanh để mắt thường kịp theo dõi.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0318",
+      "part": "word/document.xml",
+      "xml_paragraph": 318,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Vệ sĩ cá nhân của tôi,” [english] O5 8 nói. “Nó nghe thấy tiếng súng.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0319",
+      "part": "word/document.xml",
+      "xml_paragraph": 319,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Ra lệnh cho nó dừng lại,” Wheeler nói. “Nếu đơn vị này bị phá vỡ, [read as english] SCP-3125 sẽ đến tìm tất cả chúng ta.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0320",
+      "part": "word/document.xml",
+      "xml_paragraph": 320,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Đơn vị này được niêm kín tuyệt đối. Tôi không thể gửi bất kỳ tín hiệu nào ra ngoài cho đến khi cánh cửa mở.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0321",
+      "part": "word/document.xml",
+      "xml_paragraph": 321,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Thế thì có vấn đề rồi—”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0322",
+      "part": "word/document.xml",
+      "xml_paragraph": 322,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cửa airlock tách ra, rồi bị xé toạc thành từng mảnh.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0323",
+      "part": "word/document.xml",
+      "xml_paragraph": 323,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trong khoảng trống đó hiện ra một cỗ máy chiến đấu khổng lồ bọc giáp đen bóng, cúi thấp người để nhìn vào căn phòng. Nó trông hệt như chiếc limousine của [english] O5 8 vừa đứng dậy và bắt đầu bước đi. Vẫn không thể đoán được liệu bên trong có người lái hay không.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0324",
+      "part": "word/document.xml",
+      "xml_paragraph": 324,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Phía sau nó, ở xa xa, Bochner bị cố định, dính chặt vào một chiếc ghế ở khu chờ bằng một khối keo màu cam trong suốt khá lớn. Cô gào lên:",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0325",
+      "part": "word/document.xml",
+      "xml_paragraph": 325,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Cứu tôi với!”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0326",
+      "part": "word/document.xml",
+      "xml_paragraph": 326,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đối với Wheeler, cảm giác như một làn sóng đen tràn qua người cô, đổ vào đơn vị cách ly từ bên ngoài.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0327",
+      "part": "word/document.xml",
+      "xml_paragraph": 327,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cô thả khẩu súng xuống và giơ hai tay lên.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0328",
+      "part": "word/document.xml",
+      "xml_paragraph": 328,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Việc bị bắt gặp đang cầm khẩu súng còn bốc khói chắc chắn sẽ không mang lại hình ảnh tốt, và cô không biết chính xác những thuật toán hay cơ chế nào — con người, điện tử hay thứ gì khác — đang điều khiển cỗ máy đó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0329",
+      "part": "word/document.xml",
+      "xml_paragraph": 329,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nó hoàn toàn có thể đưa ra những quyết định tồi tệ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0330",
+      "part": "word/document.xml",
+      "xml_paragraph": 330,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Hạ vũ khí,” [english] O5 8 ra lệnh cho vệ sĩ của mình.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0331",
+      "part": "word/document.xml",
+      "xml_paragraph": 331,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cỗ máy ngừng di chuyển, nhưng tia laser duy nhất của nó thì không. Nó nhấp nháy liên tục nhanh đến mức mắt gần như không theo kịp, quét qua bốn mục tiêu đang bất động: Wheeler, Hughes, Graves và Li.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0332",
+      "part": "word/document.xml",
+      "xml_paragraph": 332,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nó đang chờ có chuyển động.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0333",
+      "part": "word/document.xml",
+      "xml_paragraph": 333,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Li, chưa hoàn toàn chết, khẽ co giật.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0334",
+      "part": "word/document.xml",
+      "xml_paragraph": 334,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tia laser bắn một phát đáp trả. Đầu của Li cùng con mầm trên đầu ông ta lập tức bị nguyên tử hóa.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0335",
+      "part": "word/document.xml",
+      "xml_paragraph": 335,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sau đó, tia laser ổn định lại, chuyển sang chu kỳ quét ngắn hơn, lặp đi lặp lại giữa ba mục tiêu còn lại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0336",
+      "part": "word/document.xml",
+      "xml_paragraph": 336,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Wheeler không nhúc nhích dù chỉ một milimét.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0337",
+      "part": "word/document.xml",
+      "xml_paragraph": 337,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Tôi đã nói: Hạ vũ khí!”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0338",
+      "part": "word/document.xml",
+      "xml_paragraph": 338,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Lần này cỗ máy dường như nghe thấy. Tia laser tắt đi, trở về trạng thái trung lập.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0339",
+      "part": "word/document.xml",
+      "xml_paragraph": 339,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Wheeler thở phào nhẹ nhõm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0340",
+      "part": "word/document.xml",
+      "xml_paragraph": 340,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Li đã bị xâm nhập,” cô nói lại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0341",
+      "part": "word/document.xml",
+      "xml_paragraph": 341,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cô vội chạy ra phía sau phòng, nơi một bộ dụng cụ y tế được gắn trên tường.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0342",
+      "part": "word/document.xml",
+      "xml_paragraph": 342,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Chúng ta phải đưa ông ra khỏi đây. Sau đó chúng ta cần thanh lọc toàn bộ điểm.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0343",
+      "part": "word/document.xml",
+      "xml_paragraph": 343,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Bị xâm nhập từ khi nào?” [english] O5 8 hỏi. “Và bởi ai? Tôi được biết rằng [read as english] SCP-3125 khiến nạn nhân hoàn toàn phục tùng nó về mặt cơ thể — về mặt sinh học không thể làm gì khác ngoài việc truyền bá các khái niệm cốt lõi của nó. Nhưng Li vẫn hoạt động rất bình thường.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0344",
+      "part": "word/document.xml",
+      "xml_paragraph": 344,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Chúng ta đã tính sai điều gì đó,” Wheeler nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0345",
+      "part": "word/document.xml",
+      "xml_paragraph": 345,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cô hất phần lớn dụng cụ trong hộp sang một bên, chỉ giữ lại một viên nang có hình dạng kỳ lạ, với một đầu vòi mỏng và chất lỏng màu hồng bên trong.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0346",
+      "part": "word/document.xml",
+      "xml_paragraph": 346,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Còn khẩu súng thì sao? Tất cả chúng ta đều bị khám xét khi vào đây.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0347",
+      "part": "word/document.xml",
+      "xml_paragraph": 347,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Tôi không biết.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0348",
+      "part": "word/document.xml",
+      "xml_paragraph": 348,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Wheeler có thể nghĩ ra vài cách để đưa khẩu súng vào phòng mà không bị phát hiện. Nó có thể đã được Li giấu sẵn trong nhà vệ sinh từ lần đến trước. Bochner cũng có thể là đồng phạm. Có thể còn nhiều người khác nữa.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0349",
+      "part": "word/document.xml",
+      "xml_paragraph": 349,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cô linh cảm rất mạnh rằng ba thành viên trong nhóm của Hughes cũng đã bị giết.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0350",
+      "part": "word/document.xml",
+      "xml_paragraph": 350,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Giờ thì mọi thứ chỉ còn là lý thuyết suông.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0351",
+      "part": "word/document.xml",
+      "xml_paragraph": 351,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Wheeler áp viên nang vào cổ tay phải và bơm nửa liều đầu tiên. Đó là thuốc gây mất trí nhớ hóa học tác dụng nhanh. Cô hy vọng việc chia một liều cho cả hai người sẽ đủ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0352",
+      "part": "word/document.xml",
+      "xml_paragraph": 352,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Chẳng phải đây là lúc [read as english] SCP-3125 xuất hiện sao?” [english] O5 8 nói. “Tôi chắc chắn đang cảm thấy… một thứ gì đó. Trong đầu tôi. Ý tôi là… con mầm của tôi.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0353",
+      "part": "word/document.xml",
+      "xml_paragraph": 353,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Tôi cũng vậy. Xắn tay áo lên đi. Và ông cũng cần tắt lá chắn trong một giây.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0354",
+      "part": "word/document.xml",
+      "xml_paragraph": 354,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông làm theo, và Wheeler tiêm nốt phần thuốc còn lại cho ông.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0355",
+      "part": "word/document.xml",
+      "xml_paragraph": 355,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Wheeler thật sự ước gì những chiếc khiên bảo vệ đó là trang bị tiêu chuẩn, nhưng chúng cực kỳ hiếm, và có nhiều tranh cãi cùng tác dụng phụ nghiêm trọng liên quan đến chúng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0356",
+      "part": "word/document.xml",
+      "xml_paragraph": 356,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bên ngoài, Bochner đang phát ra những âm thanh khò khè và bắt đầu nói những thứ vô nghĩa như nói tiếng lạ. Giờ đây cô lại hét lên lần nữa.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0357",
+      "part": "word/document.xml",
+      "xml_paragraph": 357,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Khi Wheeler nhìn ra, một thứ gì đó dài, tối màu, sắc nhọn như cây lao và tách ra thành nhiều sợi hạ xuống từ đâu đó trên trần nhà kho.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0358",
+      "part": "word/document.xml",
+      "xml_paragraph": 358,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nó quấn quanh chiếc ghế mà Bochner đang bị dán chặt vào, rồi nhấc cô lên không trung.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0359",
+      "part": "word/document.xml",
+      "xml_paragraph": 359,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một xúc tu mảnh thứ hai xuất hiện. Nó thăm dò phần thân giữa của Bochner bị phủ đầy keo, một cách tò mò, rồi đâm xuyên qua cơ thể cô như chiếc kim xuyên qua tờ giấy.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0360",
+      "part": "word/document.xml",
+      "xml_paragraph": 360,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bochner gào thét, từng lít máu phun ra, bắn tung tóe xuống sàn bên dưới.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0361",
+      "part": "word/document.xml",
+      "xml_paragraph": 361,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Xúc tu rút ra, rồi đâm thêm một lỗ khác bên cạnh, và tiếp tục làm vậy lặp đi lặp lại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0362",
+      "part": "word/document.xml",
+      "xml_paragraph": 362,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhiều chân nhện khác xuyên thủng cỗ máy vệ sĩ cơ giới của [english] O5-8, kéo nó ra khỏi cửa khóa khí, rồi nhanh chóng xé nó thành những mảnh kim loại tóe lửa.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0363",
+      "part": "word/document.xml",
+      "xml_paragraph": 363,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tia laser chớp loạn xạ khi cỗ máy chết dần.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0364",
+      "part": "word/document.xml",
+      "xml_paragraph": 364,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Vô ích.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0365",
+      "part": "word/document.xml",
+      "xml_paragraph": 365,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ở phía xa, chuông báo động phong tỏa toàn khu bắt đầu vang lên.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0366",
+      "part": "word/document.xml",
+      "xml_paragraph": 366,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Đây là một mối đe dọa mang đặc tính lan truyền nhận thức,” [english] O5 8 nói, gần như đang nói với chính mình. “Nhưng mấy thứ hình nhện kia liên quan gì đến chuyện này?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0367",
+      "part": "word/document.xml",
+      "xml_paragraph": 367,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Ông có phương tiện thoát thân nào khác không?” Wheeler hỏi.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0368",
+      "part": "word/document.xml",
+      "xml_paragraph": 368,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“S167-B02-101, có một khoang thoát hiểm,” [english] O5 8 đáp.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0369",
+      "part": "word/document.xml",
+      "xml_paragraph": 369,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ngay khi ông nói vậy, Wheeler dùng cây bút máy dính máu của mình viết những thông tin đó lên lòng bàn tay.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0370",
+      "part": "word/document.xml",
+      "xml_paragraph": 370,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Ở dưới lòng đất à? Ông chắc chứ? Có mã mở cửa không?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0371",
+      "part": "word/document.xml",
+      "xml_paragraph": 371,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "[english] O5 8 đọc ra năm chữ số.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0372",
+      "part": "word/document.xml",
+      "xml_paragraph": 372,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông ôm lấy đầu mình. Con mầm của ông đang co giật khó chịu, màu sắc và kết cấu liên tục thay đổi, như thể một loại nhiễm trùng đang lan ra khắp lớp da xanh nhạt của nó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0373",
+      "part": "word/document.xml",
+      "xml_paragraph": 373,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Tôi cảm nhận được nó…” ông nói. “Giống như… những chiếc hàm thép đang kẹp chặt. Thật là… cực kỳ khó chịu.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0374",
+      "part": "word/document.xml",
+      "xml_paragraph": 374,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Chúng ta phải tới khoang thoát hiểm,” Wheeler nói. “Không còn gì quan trọng hơn nữa. Chúng ta không cần nhớ lý do. Hiểu chưa?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0375",
+      "part": "word/document.xml",
+      "xml_paragraph": 375,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Những chân nhện thò vào cửa khóa khí, bắt đầu xé toạc căn phòng thành từng mảnh.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0376",
+      "part": "word/document.xml",
+      "xml_paragraph": 376,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chúng di chuyển cực nhanh, chộp giật điên cuồng và đầy giận dữ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0377",
+      "part": "word/document.xml",
+      "xml_paragraph": 377,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chúng biết rằng có thứ gì đó quan trọng ở bên trong, nhưng không thể chạm tới nó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0378",
+      "part": "word/document.xml",
+      "xml_paragraph": 378,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hộp sọ quá cứng để bị phá vỡ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0379",
+      "part": "word/document.xml",
+      "xml_paragraph": 379,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "[english] O5 8 không có nhiều kinh nghiệm thực địa. Thuốc xoá trí nhớ đang làm lu mờ suy nghĩ của ông.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0380",
+      "part": "word/document.xml",
+      "xml_paragraph": 380,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Tôi giao quyền quyết định cho cô,” ông nói, giọng lơ mơ. “Khoang thoát hiểm. Cô dẫn đường đi.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0381",
+      "part": "word/document.xml",
+      "xml_paragraph": 381,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Wheeler nắm lấy tay ông.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0382",
+      "part": "word/document.xml",
+      "xml_paragraph": 382,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tay còn lại cô cầm khẩu súng của Li — vẫn còn khá nhiều đạn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0383",
+      "part": "word/document.xml",
+      "xml_paragraph": 383,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Theo tôi,” cô nói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0384",
+      "part": "word/document.xml",
+      "xml_paragraph": 384,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cô đã từng làm việc này trước đây.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0385",
+      "part": "word/document.xml",
+      "xml_paragraph": 385,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chỉ là cô không nhớ mà thôi.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0386",
+      "part": "word/document.xml",
+      "xml_paragraph": 386,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Phía trên họ, trần nhà kho bắt đầu sụp xuống.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0387",
+      "part": "word/document.xml",
+      "xml_paragraph": 387,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "===============*==================",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0388",
+      "part": "word/document.xml",
+      "xml_paragraph": 389,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhưng rốt cuộc nó là gì?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0389",
+      "part": "word/document.xml",
+      "xml_paragraph": 390,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nó ở đâu?\n[read as english] SCP-3125 trông như thế nào?\nĐộng cơ của nó, nguồn gốc của nó, phương thức hoạt động của nó — có bao nhiêu trong số đó có thể được biết đến?\nLiệu có cần phải biết những điều đó để giải quyết vấn đề không?\nMột khi nó đã bị nhốt trong chiếc hộp, đã bị chiếu bí, thì mức độ thông minh của nó còn quan trọng đến mức nào nữa?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0390",
+      "part": "word/document.xml",
+      "xml_paragraph": 391,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Và nhận thức khắc chế kia sẽ mang hình dạng thiêu đốt và bẻ cong tâm trí đến mức nào?\nLàm sao bàn tay con người có thể lắp ráp nên một thứ có sức tàn phá khủng khiếp đến vậy mà vẫn giữ nó ổn định?\nTâm trí con người nào có thể điều khiển nó mà không nổ tung từ bên trong ra ngoài?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0391",
+      "part": "word/document.xml",
+      "xml_paragraph": 392,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Việc triển khai khái niệm đó trong cơn giận dữ sẽ làm gì với không gian ý niệm của loài người?\nKhoa học nhận thức hiện đại còn cách lời giải bao xa — một năm, hay một thế kỷ?\nĐiều bất khả thi điên rồ nào mà Hughes vừa tự buộc mình phải thực hiện?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0392",
+      "part": "word/document.xml",
+      "xml_paragraph": 393,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông không biết gì cả.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0393",
+      "part": "word/document.xml",
+      "xml_paragraph": 394,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông chỉ biết rằng điểm 167 đang sụp đổ, và một thứ gì đó bạo lực và điên loạn đang tràn ngập các hành lang và con người nơi đây —\nmột bầy đàn giận dữ lang thang, biến mỗi con người thành phiên bản tệ hại nhất của chính họ,\nmột thứ đứng sai cách,\ntrông sai cách,\nkhông màu sắc và đầy phẫn nộ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0394",
+      "part": "word/document.xml",
+      "xml_paragraph": 395,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông lao qua các hành lang, rồi chui xuống những trục thông gió dẫn ông xuống sâu hơn nữa.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0395",
+      "part": "word/document.xml",
+      "xml_paragraph": 396,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông nhỏ bé, và di chuyển nhanh, trơn tuột.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0396",
+      "part": "word/document.xml",
+      "xml_paragraph": 397,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông có thể làm được.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0397",
+      "part": "word/document.xml",
+      "xml_paragraph": 398,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông có thể tự khóa mình lại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0398",
+      "part": "word/document.xml",
+      "xml_paragraph": 399,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông không biết một con mầm cần gì để sống.\nTất cả những gì ông từng thấy chỉ là những cái lồng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0399",
+      "part": "word/document.xml",
+      "xml_paragraph": 400,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông không biết quy trình chăm sóc chúng của Bochner.\nNó sống trong nước, hay trong huyết tương của [read as english] SCP-2256?\nNó được cho ăn bằng một loại công thức dinh dưỡng nào đó?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0400",
+      "part": "word/document.xml",
+      "xml_paragraph": 401,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông cần phải tái lập lại hệ thống sinh học của chính mình trước khi chết đói.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0401",
+      "part": "word/document.xml",
+      "xml_paragraph": 402,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ông không biết mô hình của tâm trí mình.\nChỉ việc suy nghĩ thôi cũng đau đớn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0402",
+      "part": "word/document.xml",
+      "xml_paragraph": 403,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhưng ông vẫn có thể suy nghĩ.",
+      "tracked_changes": false
+    }
+  ]
+}

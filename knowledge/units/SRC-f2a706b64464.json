@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "SRC-f2a706b64464",
+    "path": "Your Last First Day/introduction.txt",
+    "sha256": "615f7c7dea129f1d3d4a0fa55c47d1bcfa264f43ce8a5ef279bb7a290f7d5e85",
+    "bytes": 770,
+    "text_sha256": "19f8ad3070b590245195c3b4382c90b54fb0cff2b903b9bf36123aaab0a5ab27",
+    "unit_count": 2,
+    "parts": [],
+    "extracted_not_read": true
+  },
+  "units": [
+    {
+      "id": "L0001",
+      "text": "INTRODUCTION"
+    },
+    {
+      "id": "L0002",
+      "text": "Trước khi bắt đầu, xin lưu ý rằng câu truyện này là phần tiếp nối của “case colourless green” và là phần kết của “There is no antimemetics division”. Nên nếu đây là ngày làm việc đầu tiên của bạn tại phân khu phản truyền nhận thức. Hãy đảm bảo rằng bạn đã sử dụng đầy đủ thuốc ghi nhớ, còn nếu bạn chưa được cấp phát thuốc, hãy dùng cách đơn giản hơn, đó là xem lại video “case colourless green” để có được trải nghiệm đầy đủ nhất về video. Giờ thì hãy cùng nhau tận hưởng ngày làm việc đầu tiên và cuối cùng tại phân khu phản truyền nhận thức của  tổ chức ét-xi-pi."
+    }
+  ]
+}

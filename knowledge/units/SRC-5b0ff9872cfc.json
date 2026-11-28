@@ -1,0 +1,153 @@
+{
+  "source": {
+    "id": "SRC-5b0ff9872cfc",
+    "path": "SCP-6747/SCRIP INTRO.docx",
+    "sha256": "afad38b896011bea3c5ac30f88a60f96c17c44f908ba618af23eafba521b5a77",
+    "bytes": 15630,
+    "text_sha256": "ad81ea8930f5f3e19803a9d835476b17043b2399ef83e706d721252cfa965da8",
+    "unit_count": 12,
+    "parts": [
+      {
+        "name": "word/document.xml",
+        "paragraphs": 16,
+        "tables": 0,
+        "drawings": 0
+      }
+    ],
+    "extracted_not_read": true
+  },
+  "units": [
+    {
+      "id": "P0001",
+      "part": "word/document.xml",
+      "xml_paragraph": 1,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCRIP INTRO",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0002",
+      "part": "word/document.xml",
+      "xml_paragraph": 3,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tôi muốn làm 1 intro với các yêu tố sau:\n\nĐịnh hướng: Đây là 1 đoạn video intro dành cho SCP-6747 Thuyết hỗn mang mang màu sắc đen tối vs các hình ảnh là các vòng xoáy fractal xoắn ốc, con số 7, màu xanh lá ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0003",
+      "part": "word/document.xml",
+      "xml_paragraph": 4,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tiến trình video",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0004",
+      "part": "word/document.xml",
+      "xml_paragraph": 5,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mở đầu là màu đen ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0005",
+      "part": "word/document.xml",
+      "xml_paragraph": 6,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hiện thông báo: ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0006",
+      "part": "word/document.xml",
+      "xml_paragraph": 7,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "‘“CẢNH BÁO”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0007",
+      "part": "word/document.xml",
+      "xml_paragraph": 8,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“BỨC TƯỜNG THỨ TƯ SỤP ĐỔ”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0008",
+      "part": "word/document.xml",
+      "xml_paragraph": 9,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đếm ngược từ 7 về 0 giây ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0009",
+      "part": "word/document.xml",
+      "xml_paragraph": 10,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Khi về 0 Hiệu ứng nứt vỡ màn hình",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0010",
+      "part": "word/document.xml",
+      "xml_paragraph": 11,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "1 đoạn video kính vỡ, mỗi 1 mảnh kính là hình ảnh trrong đó (dài 16s), mỗi mãnh kính kèm 1 câu thơ tội sẽ tự điền khi làm video",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0011",
+      "part": "word/document.xml",
+      "xml_paragraph": 12,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sau đó tua nguược toàn bộ đoạn vừa làm với tốc độ x4",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0012",
+      "part": "word/document.xml",
+      "xml_paragraph": 13,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Màn hình đen",
+      "tracked_changes": false
+    }
+  ]
+}

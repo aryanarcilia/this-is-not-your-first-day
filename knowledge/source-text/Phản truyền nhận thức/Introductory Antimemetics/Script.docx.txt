@@ -1,0 +1,181 @@
+SOURCE: Phản truyền nhận thức/Introductory Antimemetics/Script.docx
+SHA256: f6872f2ab8cfae94d25aa6f8231632c96a0f1cc3e37927eeb8730ff77cb7570e
+EXTRACTION: document.xml body paragraphs; tables/textboxes/notes may be incomplete
+
+Dẫn truyện: Orbit
+
+Kim: Orbit
+
+Grey: Ridge
+
+Marion: Shimer
+
+Tổ chức SCP là nơi giam giữ, quản thúc và nghiên cứu các hiện tượng dị thường trên khắp thế giới, nhằm bảo vệ nhân loại khỏi những mối nguy hiểm luôn rình rập từng giây từng phút. Mỗi ngày tại Tổ chức SCP là một trận chiến khác biệt, và mỗi nhân sự ở đây đều đang chiến đấu với những thử thách riêng của mình.
+
+Chào mừng bạn đến với Phân khu Phản Truyền Nhận Thức. Hãy sẵn sàng làm quen với mọi thứ, vì hôm nay chính là ngày làm việc đầu tiên của bạn tại đây.
+
+Nghiên cứu viên tập sự Kim mới làm việc ở Tổ chức được bốn tiếng mà đã thấy kiệt sức. Cảm giác cứ như bị một cái đe rơi trúng đầu ngay trong buổi giới thiệu đầu tiên vậy. Đến giờ ăn trưa, anh chọn một góc khuất nhất ở căn-tin, nơi chẳng ai để ý đến mình, để vừa nhai thức ăn bình thường, vừa uống một cốc cà phê mạnh đến đáng sợ, vừa tiêu hóa mớ kiến thức "nặng đô" từ sáng giờ.
+
+Kim lướt qua mấy tập tin SCP mà anh được cấp quyền xem trên chiếc điện thoại của Tổ chức. Đọc qua, anh chỉ có thể nghĩ: "Chắc đây là trò đùa." Mấy tập tin đó trông như những câu chuyện cười – nhưng kiểu cười đen tối, rợn người và không dễ chịu chút nào.
+
+Anh là một trong số mười một Nghiên cứu viên tập sự mới, nhưng mười người kia đã tụm lại thành một nhóm ở bàn khác, nói chuyện rôm rả. Vài giảng viên thì ngồi rải rác, gặm bánh sandwich. Ngoài họ ra, cả căn-tin – rộng đủ chỗ cho hơn hai trăm người – lại vắng tanh. Kim thấy lạ lắm. Điểm-41 là một cơ sở lớn, với ba tòa nhà và mấy tầng hầm rộng nằm ẩn trong rừng ở trung tâm Colorado. Vậy mà sao chẳng thấy ai đâu cả?
+
+Một người đàn ông trong bộ vest xám bước vào căn-tin, ánh mắt lướt qua đám đông rồi dừng lại ở Kim. Ông ta sải bước một cách đầy tự tin về phía anh. Bộ vest sắc nét đến mức có thể cắt được giấy, đi kèm với một chiếc ghim cài cà vạt và đồng hồ đeo tay bằng bạch kim to như viên gạch. Nhìn ông ta hoàn toàn không hợp với bối cảnh nơi này. Điểm-41 là cơ sở làm việc thực tế, nơi diễn ra các hoạt động đào tạo, nghiên cứu, phát triển, phân tích và thậm chí cả quản thúc một vài SCP an toàn. Những người thuộc cấp quản lý cao hiếm khi xuất hiện ở đây. Vậy ông ta là ai? Một giám đốc bị lạc đang tìm đường ra bãi đáp trực thăng? Hay chỉ là một nhà nghiên cứu hoặc giảng viên, ăn mặc vì công việc mà ông ấy mong muốn, chứ không phải vì công việc ông ấy đang làm?
+
+"Ngày đầu không tệ nhỉ," người đàn ông lên tiếng, đưa tay ra chào. "Alastair Grey. Với chữ E."
+
+"Kim," Kim đáp, bắt tay. "Paul Kim."
+
+"Rất vui được gặp cậu. Tôi tò mò chút thôi, giọng cậu là ở đâu nhỉ?"
+
+Kim chớp mắt, hơi ngạc nhiên. "New York," anh trả lời. "Tôi đến từ New York. Ông là giám đốc cơ sở à?"
+
+"Trông cậu có vẻ hơi căng thẳng đấy."
+
+"Phải, chuyện đó cũng dễ hiểu mà, đúng không?" Kim hỏi. "Chắc ông cũng biết buổi giới thiệu đó ra sao. Nó như một quả bom nguyên tử ném thẳng vào cái tôi của mình vậy. Tôi vừa bị lật ngược gần như mọi thứ mình từng biết. Hóa ra, tôi đã sống cả đời trưởng thành của mình bị ‘bảo vệ’ khỏi những tri thức ‘nguy hiểm,’ như thể thế giới bên ngoài chỉ là một… cái hồ banh cho mấy đứa trẻ dưới bảy tuổi. Bước ra khỏi đó… đúng là một trải nghiệm bẽ bàng. Ban đầu thì thế. Và..." Anh chớp mắt lần nữa. "Này, rốt cuộc ông làm gì ở đây vậy? Ông chưa trả lời câu hỏi của tôi."
+
+"Cậu cũng chưa trả lời câu hỏi của tôi," Grey đáp.
+
+"Đương nhiên là tôi có," Kim nói. "Tôi từ—"
+
+Và rồi anh khựng lại, như thể dòng suy nghĩ vừa trượt khỏi đường ray, lao thẳng vào khoảng không. Câu trả lời cho câu hỏi của Grey nằm ngay trên đầu lưỡi anh, nhưng anh không thể thốt ra thành lời. "Lạ thật," anh nói, lắc đầu.
+
+Lúc này, anh cũng nhận ra Grey không đeo thẻ tên. Đây có thể chỉ là một sơ suất, mặc dù là một lỗi cực kỳ nghiêm trọng. Nhưng rõ ràng, làm sao mà một người ở cấp quản lý lại đạt được vị trí đó mà không tuân thủ nghiêm ngặt mọi quy tắc chứ?
+
+"Ông là ai?" Kim hỏi lại, giọng căng thẳng.
+
+"Câu chuyện đời cậu thật hấp dẫn," Grey đáp.
+
+"Gì cơ?"
+
+"Cậu từng nói được bốn thứ tiếng," Grey nói. "Giờ chỉ còn một, và sắp chẳng còn gì. Câu có một trí tuệ siêu lớn để nghiên cứu chuyên sâu, nên cậu kết hợp hóa sinh với văn học so sánh trong quá trình học của mình. Cậu cảm thấy như thể sẽ chết nếu không tìm thêm những ý tưởng xa lạ để nhét vào đầu. Cậu đã đi khắp thế giới, đói khát tri thức, và mỗi quốc gia cậu đến đều giống như đặt chân lên một hành tinh khác. Cậu từng chơi đùa với nhân học, nhưng thế giới này quá lớn để một giống loài duy nhất có thể hiểu hết, chứ đừng nói đến một con người. Loài người có quá nhiều chủng tộc. Chúng ta nên giảm bớt đi."
+
+Kim gật đầu. "Xin phép ông một chút được không?" Anh đứng dậy và vội vã đi về phía bàn của nữ giảng viên mà anh đã gặp sáng nay. Khi tới gần bà ấy, anh cảm nhận được một cảm giác như điện tích nhẹ đang tích tụ quanh mình. Anh cố chạm vào vai bà, và dù có thể đẩy nó nhúc nhích chút ít, nhưng cảm giác như anh đang thọc tay qua một lớp nhựa đường đặc quánh. "Này! Có vấn đề rồi. Có kẻ xâm nhập. Tôi nghĩ đó có thể là một SCP. Tiến sĩ, nhìn tôi này! Xin chào?"
+
+Nhưng bà không phản ứng gì. Anh chạy đến chỗ nhóm bạn mới của mình, nhưng họ vẫn mải mê trò chuyện và suy đoán, hoàn toàn không để ý đến việc anh đang hét và vỗ tay ngay bên tai họ. "Này! Mọi người! Nghe tôi nói chứ! Không, không, không, không."
+
+Anh quay lại nhìn. Grey đã đứng dậy và bắt đầu tiến về phía anh, vẫn giữ nụ cười tự tin đó. Và rõ ràng có gì đó không ổn với ông ta, vì giờ ông ta xuất hiện xuyên qua những chiếc bàn, như một hình ảnh thực tế tăng cường bị mắc kẹt trong mắt Kim.
+
+Kim chợt nhận ra với một cảm giác sợ hãi rằng anh vẫn có thể nhìn thấy Grey ngay cả khi nhắm mắt. Mi mắt anh khép lại, nhưng Grey vẫn ở đó, như một hình ảnh đeo bám cả cuộc đời của Kim từ trước tới giờ, không cách nào xoá bỏ, nó như là một vết khắc sâu vào tâm trí, một chấn thương tâm lý mà Kim không thể nào tách rời ra được. Cách duy nhất để tránh nhìn thấy Grey là quay đi, nhưng ngay cả khi làm thế, anh vẫn cảm nhận được một cảm giác như có hàng trăm cây kim châm chích ở phía sau nhãn cầu.
+
+Kim cố gọi điện cho một trong những người mới. Chiếc điện thoại trong túi của người đó đổ chuông, và ngoài điều đó ra, chẳng có gì xảy ra. Không ai phản ứng.
+
+"Chuyện này không hợp lý," Kim nói.
+
+"Cậu còn nhớ cha mình không?" Grey hỏi.
+
+"Tôi chưa bao giờ biết cha mình," Kim nói, vừa lùi lại. "Mẹ nuôi tôi."
+
+Nụ cười trắng xóa của Grey vẫn không thay đổi. "Những người này rất thích góc nhìn của cậu. Họ định đưa cậu vào làm việc với các dị thường mang đặc tính phản truyền nhận thức. Nhưng giờ họ không nhớ rằng cậu từng tồn tại. Cậu không tồn tại."
+
+Kim lẩm bẩm, gần như tự nói với chính mình, "Ở đây không có SCP nguy hiểm nào. Đây là một địa điểm Safe. Vậy hoặc ông không nguy hiểm, hoặc không ai biết ông tồn tại. Và nếu không ai biết ông tồn tại, điều đó có nghĩa là ông hoặc hoàn toàn mới, hoặc... ông... Phản truyền nhận thức là gì?"
+
+"Ngày đầu tiên căng thật đấy," Grey nói.
+
+"Ông có tri giác không?" Kim hỏi.
+
+"Trông cậu có vẻ bất an," Grey đáp.
+
+Kim lập tức bỏ chạy. Anh rời khỏi căng tin, rẽ qua một góc và chạy khoảng mười hoặc mười một bước dọc hành lang đến chỗ có thang máy. Anh nhấn nút "xuống" và chờ. Cánh cửa thang máy sáng bóng như gương. Kim nhìn thấy hình ảnh phản chiếu một khuôn mặt trên bề mặt gương và suýt ngã ngửa vì sốc, bởi đó là một khuôn mặt mà anh chưa từng thấy bao giờ, nhưng nó lại rõ ràng là khuôn mặt của chính anh. "Chúa ơi! Không, không, không," anh lắp bắp. "Chuyện quái gì thế này, chuyện quái gì—"
+
+Grey xuất hiện ở góc hành lang, vẫn chỉ bước chậm rãi, đúng lúc cửa thang máy mở ra. Kim lao vào bên trong và nhấn nút tới tầng thấp nhất, tầng hầm số tám. Hành động đó mang tính bản năng, mặc dù sau này anh có thể tự hợp lý hóa quyết định này. (Anh không thể chỉ lên xe và lái đi. Tốt hơn là giữ Grey lại trong khu vực này hơn là để ông ta lẩn vào "thực tại" ngoài kia. Và để làm được điều đó, tốt nhất là Kim rút xuống nơi thấp nhất, đen tối nhất của cơ sở mà anh có quyền truy cập. Sau đó chờ Grey đến, khóa tất cả các cánh cửa sau lưng họ. Rồi chờ chết...)
+
+Thang máy bắt đầu hạ xuống, và hình ảnh Grey - có thể nhìn xuyên qua cửa và sàn - biến mất dần lên trên, nhỏ lại với khoảng cách và góc nhìn, nhưng vẫn nở một nụ cười rộng nhìn xuống Kim.
+
+Kim bước đi trong thang máy. Tôi không nhớ mặt mình trông như thế nào. Nó nói rằng đã nuốt chửng tất cả các ngôn ngữ thứ hai của tôi, nhưng tôi chẳng nhớ mình đã học gì ngoài tiếng Anh. Vậy— Nó đang ăn những ký ức của tôi. Nó tiêu thụ thông tin. Và tôi không thể liên lạc trực tiếp với ai, có nghĩa là tôi chỉ còn một mình.
+
+Tôi không được đào tạo cho việc này.
+
+Anh đập đầu một lần vào vách thang máy, rồi nhìn chằm chằm vào đôi giày của mình. Nhưng tôi không biết điều đó. Nếu tôi đã được đào tạo, nhưng tôi không nhớ về nó nữa? Nếu tôi đã làm việc ở đây nhiều năm và tôi chỉ nghĩ rằng đây là ngày đầu tiên của mình? Nếu tôi đã gặp thứ này trước đây? Nếu mọi người trong cơ sở đều đã gặp nó nhiều lần… và… không ai nhớ? Đây có phải là một phản nhận thức không?
+
+Kim nhớ đến căng tin gần như trống rỗng. Và hàng dặm hành lang hoàn toàn không có người, các văn phòng và phòng thí nghiệm bỏ trống. Có lẽ nó không chỉ đang ăn ký ức của tôi. Có lẽ nó ăn toàn bộ con người ở đây, xóa sạch họ khỏi lịch sử. Có lẽ nó đã ám ảnh nơi này nhiều năm, và đó là lý do tại sao cơ sở lại vắng vẻ đến vậy, vì nó gần như đã hoàn thành việc tiêu diệt tất cả chúng ta?
+
+Tôi cần được giúp đỡ. Tôi cần cảnh báo ai đó. Nhưng làm thế nào? Tôi không thể nói chuyện với mọi người, tôi không thể gọi điện cho họ. Tôi nên— Tôi nên viết một SCP.
+
+Nhưng chắc chắn ai đó đã nghĩ đến điều đó rồi.
+
+Anh rút điện thoại ra. Anh mở danh sách ra. Gần mười nghìn mục SCP. Một trăm trong số đó được gắn thẻ "phản truyền nhận thức" riêng lẻ.
+
+Kim xua tan tâm trí mình. Grey có một E. GREY. 4-7-3-9.
+
+SCP - 4739
+
+Phân loại: Keter
+
+Quy trình quản thúc đặc biệt: Tôi sẽ bỏ qua định dạng thông thường vì thời gian là yếu tố quyết định. Nếu bạn đang đọc điều này, điều đó có nghĩa là bạn đã bị cô lập khỏi Tổ chức trên phạm vi lớn. Các nỗ lực tín hiệu cầu cứu là vô ích. Bạn hiện đang ở trong cổ họng của SCP-4739, sau khi bị nuốt chửng nhưng trước khi bị tiêu hóa hoàn toàn. Bạn cần nhanh chóng đến phòng thí nghiệm số 53, tầng B8, khu 41 và tiếp tục nghiên cứu cho đến khi tìm ra cách ngăn chặn hoặc tiêu diệt Grey trước khi nó tiêu diệt bạn. Đừng đọc tiếp cho đến khi bạn ở trong thang máy.
+
+Vào khoảnh khắc đó, cửa thang máy mở ra ở tầng hầm số 8. Alastair Grey đang chờ, vẫn nở nụ cười đầy khiếm nhã. Hắn tiến lên.
+
+Hốt hoảng, Kim ném điện thoại của mình về phía trán con quái vật. Đó là một khối kim loại rắn, và nó trúng đích. Grey lùi lại, đầu hắn va mạnh vào bức tường. Khi hắn hồi phục, Kim đã mất dạng, lao nhanh xuống hành lang bên trái, chỉ còn vang vọng những bước chân nhỏ dần trên nền bê tông.
+
+Hai khúc rẽ 45 độ, và phòng thí nghiệm số 53 hiện ra trước mắt, cửa ở cuối hành lang. Nó trông giống như một cửa ngăn  trên tàu ngầm. Kim phát hiện bàn phím từ xa. Bốn chữ số. Anh ta nhanh chóng thử 4739, và nó mở ngay lần đầu tiên. Cơ chế cửa vách cần vài giây để mở hoàn toàn.
+
+"Nhanh lên, nhanh lên, nhanh lên!"
+
+"Anh có nhớ mẹ mình không?" tiếng của Grey vang vọng xuống hành lang.
+
+"Tôi không bao giờ biết cha mẹ mình, tôi là trẻ mồ côi," Kim thì thầm dưới hơi thở. Trong giây lát, hắn tự hỏi Grey thật sự muốn ám chỉ điều gì, nhưng không có thời gian để suy nghĩ về nó.Cánh cửa mở ra. Kim lách vào và kéo nó đóng lại sau lưng, khoá cửa lại như thể điều đó sẽ giúp  anh ta có thêm một chút thời gian dù chỉ vài giây. Phòng thí nghiệm bên trong khá rộng, tất nhiên không có cửa sổ, và chất đầy lên trần là một đống thiết bị mà Kim hầu như không nhận ra. Dưới chân có những mảnh kính vỡ dày đặc. Ở góc phòng có một thiết bị máy tính, bị khóa. Kim mở khóa nó, và có cùng một tài liệu đang mở sẵn chờ cậu ta:
+
+Mô tả: SCP-4739 là một thực thể phản truyền nhận thức mạnh mẽ, có tác dụng chậm, mô phỏng hình dáng của một nam giám đốc điều hành người da trắng tên là "Alastair Grey". SCP-4739 bị thu hút bởi những cụm thông tin được lưu trữ dày đặc về mặt sinh học - tức là những người cực kỳ hiểu biết, phức tạp và thú vị. SCP-4739 cô lập nạn nhân khỏi thế giới bên ngoài bằng cách bao quanh họ trong một trường chống truyền nhận thức khiến cho nạn nhân, hoặc bất kỳ hành động nào của nạn nhân, không thể bị nhận biết hoặc ghi nhớ. Sau đó, SCP-4739 tiêu thụ ký ức và kiến thức của nạn nhân cho đến khi họ trở thành người thực vật và chết. Quá trình này mất từ 15 phút đến 2 giờ và được mô tả như "như bệnh Alzheimer được tua nhanh".
+
+Không ai tin rằng SCP-4739 có ý thức, mặc dù nó bắt chước hành vi của một sinh vật có ý thức đến mức có thể khiến nó trông giống như một sinh vật có ý thức với những người không chú ý. Nạn nhân của SCP-4739 có thể di chuyển và hành động tự do, bởi vì không thể trốn thoát một khi đã bị bắt, hoặc phát tín hiệu cầu cứu. Các hình thức giao tiếp như ghi chú viết tay,viết lên tường và thư điện tử đều được gửi đi và tồn tại trong thực tế, nhưng hiệu ứng của SCP-4739 lan truyền với từng thông điệp, khiến không có người quan sát bên ngoài nào có thể nhận biết được thông điệp cho đến khi SCP-4739 cũng bắt được họ.
+
+Mục SCP mà bạn đang đọc hiện nay được tạo và duy trì bởi các nạn nhân của SCP-4739, vì nó chỉ hiển thị đối với nạn nhân của SCP-4739. Nếu bạn đang đọc mục SCP này, điều đó có nghĩa là SCP-4739 đã bắt được bạn. Bạn hiện đang bị cô lập khỏi Tổ chức trên phạm vi lớn và trở thành một Tổ chức SCP đơn lẻ và độc lập. Bạn có từ 15 phút đến 2 giờ để đến Cơ sở 41, tầng hầm số 8, phòng thí nghiệm 053, làm quen với nghiên cứu hiện có, và tiếp tục nghiên cứu cho đến khi tìm ra cách để kiểm soát hoặc vô hiệu hóa SCP-4739, hoặc, có lẽ, chết. Nếu chuyên ngành của bạn không liên quan đến việc quản thúc phản truyền nhận thức, chúng tôi thành thật xin lỗi và khuyên bạn nên bắt đầu học ngay. Nhanh.
+
+SCP-4739 đã hấp thụ 79 các nhà nghiên cứu của Tổ chức kể từ khi chúng tôi bắt đầu phát hiện vào ngày 3 tháng 8 năm 2013. (Nếu bạn đang đọc mục này lần đầu tiên, vui lòng đánh thêm một dấu.) Chúng tôi ước tính ít nhất 50% nạn nhân không bao giờ đến được như mục dữ liệu này, vì vậy số lượng nạn nhân thực sự lớn hơn gấp đôi con số này.
+
+Giết nó kiểu gì chứ? Kim hét lên. Anh lướt đi lướt lại qua các nghiên cứu, nằm hỗn loạn và được xếp đặt bừa bãi, vì không ai có thể dành ra những giây phút rảnh rỗi để sắp xếp chúng. Có hàng chục dòng nghiên cứu riêng biệt, được đóng góp theo kiểu vá víu bởi một loạt các nạn nhân, tất cả đều kết thúc bằng những biến thể của cùng một dòng kết: "Tôi sẽ thử X. Nếu bạn đang đọc điều này, X không hiệu quả và tôi đã chết, điều đó có nghĩa là phương pháp tiếp cận X là một ngõ cụt, và bạn phải nghĩ đến một cái gì đó khác."
+
+Anh đọc. Không ai từng thành công trong việc đối đầu với Grey về mặt thể chất. Không ai có thể làm trì hoãn nó, né tránh nó, làm chậm nó, thuyết phục nó, hay điều hướng nó sang một mục tiêu khác. Người ta đã thử đầu độc ký ức của mình bằng những ý tưởng không thể tiêu hóa, rót từ từ ký ức của họ cho Grey để làm chậm nó lại, thay thế ký ức của mình nhanh hơn tốc độ Grey có thể ăn chúng, và ép buộc Grey hấp thụ quá nhiều ký ức cùng một lúc để làm nó quá tải và nổ tung. Họ đã thử tự sát bằng cách dùng thuốc an thần loại A quá liều. Không cái nào trong số đó hiệu quả. Hơn một trăm người, hầu hết trong số họ dường như đều sở hữu bằng tiến sĩ, đã bị nuốt chửng bới thứ này, chiến đấu thoáng qua và, với lòng tự trọng dù cao hay thấp, đều đã chết.
+
+Không còn những phương pháp chưa thử nghiệm.
+
+"Mình chết chắc rồi!" Kim kết luận. Anh liếc nhìn lên. Grey chưa vào phòng, nhưng Kim có thể thấy nó thong dong bước xuống đoạn hành lang cuối cùng. Nó là một sinh vật hoàn toàn không thể chạm vào, những chướng ngại vật lý không thể cản bước nó. Nó không thể bị thương.
+
+Kim ôm chặt túi áo khoác, nơi anh thường giữ điện thoại.
+
+Chờ một chút.
+
+Anh lướt qua lại. Anh tìm thấy ba hoặc bốn kẻ đáng thương, tuyệt vọng đã chết khi đối mặt với Grey bằng phương pháp vật lý. Dao găm và khẩu Glock. Gậy bóng chày (Kim nhìn lên và kiểm tra phòng; quả nhiên, cây gậy vẫn còn đó, bị cuộn dưới một cái bàn). Một người đàn ông, một nhà thực vật học già nua hoàn toàn không đủ khả năng, nói rằng anh ta chỉ định thử bất cứ thứ gì anh ta tìm thấy nặng nhất. Điều đó giải thích chiếc tivi bị vỡ, và lớp kính dày phủ trên sàn gần cửa ra vào. Thậm chí còn có đoạn video CCTV ghi lại nỗ lực của nhà thực vật học. Anh ta chẳng đạt được điều gì cả. Grey là một bóng ma ba chiều, và chiếc tivi rơi xuyên qua anh ta, vỡ nát khi chạm xuống sàn ngay trước chân Grey. Nhà thực vật học dành phần lớn thời gian còn lại trong video để co rúm trong góc, dần dần mất trí trong khi Grey nhìn một cách bình thản.
+
+Điều khác biệt mà Kim nhận ra khi đôi mắt mở to, một chiếc điện thoại là một khối chắc chắn đầy thông tin. Và trước anh ta, không ai thử dùng thông tin như một quả tên lửa.
+
+Kim tìm kiếm các thí nghiệm - một số ít, rải rác - nơi nạn nhân cố gắng đánh lừa Grey đến một nguồn dữ liệu khác. Ý tưởng chung dường như là làm quá tải Grey bằng cách hướng sự chú ý của anh ta vào một thứ chứa quá nhiều thông tin: internet, hoặc một luồng dữ liệu hàng terabit từ một thí nghiệm gia tốc hạt trực tiếp, hoặc một chồng ổ cứng chứa hàng triệu triệu chữ số nhị phân của số pi. Nhưng không ai có thể tìm ra cách để làm phân tán sự chú ý của Grey; màn hình hiển thị đầy dữ liệu bị bỏ qua; dữ liệu truyền đến anh ta bằng sóng điện từ (radio, laser) không có tác dụng. Và không ai có thể tìm ra cách để đưa thông tin vào thông qua tâm trí nạn nhân như những ký ức bổ sung. Giải pháp này được xem là bất khả thi và bị loại bỏ.
+
+Những ổ cứng, Kim nhận thấy, ở ngay trên bàn làm việc cạnh máy tính. Đó một khối kim loại hình khối vuông lớn và nặng như quả bóng bowling. Một trong những vũ khí cận chiến kém hiệu quả nhất có thể tưởng tượng.
+
+Kim nhanh chóng lấy ba đoạn cáp mạng dài nhất mà anh có thể tìm thấy, và bắt đầu tết chúng thành một chuỗi.
+
+Sau đó anh nhớ ra mình là ai, và mình ở đâu, và trách nhiệm của mình là gì. Anh bước đến máy tính, vào mục SCP, thêm mình vào danh sách nạn nhân và viết chính xác những gì anh định thử. Bởi vì anh có thể không phải là người cuối cùng, và thế giới cần biết rằng điều này không hiệu quả để tăng cơ hội sống sót cho những người phía sau.Grey bước qua cửa phòng thí nghiệm và ngay lập tức nhận thấy hầu hết thiết bị trong phòng đã đổ sụp xuống sàn, tạo không gian cho cụm ổ cứng màu đen và bạc mà Paul Kim đang quay quanh đầu mình, trên một sợi xích dài hai mét làm từ cáp mạng bện lại. Nó phát ra một âm thanh rền rỉ thấp khi quay. Grey không đủ thông minh để dừng bước, và bị cụm ổ cứng đập trực diện vào bên hông, như một vũ khí Morningstar – một thứ vũ khí thời trung cổ với cán ngắn hoặc vừa gắn vào một sợi dây xích với khối kim loại đầy gai ở đầu kia của sợi xích.
+
+Grey hấp thụ vài nghìn tỉ con số từ cú va chạm, nhưng không đủ. Một tia sáng xanh lóe lên và âm thanh như tàu điện ngầm bị đoản mạch, và Grey đổ ụp xuống góc phòng, đầu vỡ lõm vào và cụm ổ cứng bị phá hủy một phần văng ra nằm rải rác xung quanh.Kim quyết định rằng mình sẽ viết lại lịch sử cho điều này bằng bất kì câu châm biếm nào mà anh ta thích.
+
+=--=-=-==-
+
+"Nó đang từ từ ăn dần cả phân khu phản truyền nhận thức," Wheeler nói với anh sau đó. "Chỉ là vấn đề thời gian cho đến khi nó cắn đến ai đó thật sự nguy hiểm. Chúc mừng vì đã thể hiện năng lực cơ bản xuất sắc khi cần thiết. Hàng chục người khác đã không làm được điều đó."
+
+Kim vẫn cảm thấy bối rối. Nhưng cú sốc đang dần tan biến, nhanh hơn anh dự đoán.
+
+Marion Wheeler, hóa ra, là sếp của phân khu phản truyền nhận thức. Cô ấy là sếp mới của Kim.
+
+"Tôi muốn nói đó chỉ là một lần ăn may ngớ ngẩn," Kim nói. "Tôi muốn nói rằng, tôi chỉ ném chiếc điện thoại của mình đi, đó là bản năng, là phản xạ. Đó là ngày đầu tiên của tôi, và tôi đã cực kỳ may mắn. …Tôi muốn nói những điều đó, nhưng tôi đang ngồi đây, và xem đi xem lại những câu nói đó, và chẳng cái nào trong số đó là sự thật, đúng không?"
+
+Marion chờ đợi với vẻ mong đợi và không nói gì.
+
+"Cô không phải là sếp mới của tôi," Kim nói. "Cô chỉ đơn giản là sếp của tôi và đây hoàn toàn không phải là ngày đầu tiên của tôi. Tôi đã làm việc ở đây từ… ừm, phải hơn cả chục năm rồi, đúng không? Tôi nghĩ rằng tôi đã là nhà nghiên cứu phản truyền nhận thức chuyên nghiệp từ ít nhất giữa những năm 2000. Chỉ là thứ đầu tiên mà Grey ăn là ký ức về tất cả mọi thứ sau ngày đầu tiên của tôi. Và ngay cả sau đó…"
+
+"Tôi không thấy nhiều sự may mắn trong những gì xảy ra ngày hôm nay," Wheeler nói. "Bản năng và phản xạ chỉ là kết quả của những sự rèn luyện lâu dài. Như tôi đã nói, một mức độ năng lực cơ bản. Khả năng liên kết toàn bộ kiến thức trong quá khứ của cậu vào cuộc sống, nhanh hơn hầu hết mọi người. Đây là điều chúng tôi cố gắng đào tạo cho cậu - Và đôi khi, thật may mắn, nó hiệu quả."
+
+"Đây không phải là lần đầu tiên chúng ta có cuộc trò chuyện này đâu," Kim tiếp tục. "Đã từng có những sự cố khác. Với những SCP khác có khả năng xóa trí nhớ. Cô đã ngồi đó và nhìn tôi tự lắp ghép lại bản thân trước đó rồi."
+
+"Và nó vẫn bao giờ là cũ," Marion thừa nhận, với một nụ cười như có như không trên mặt.
+
+"Thường thì tôi mất khoảng bao lâu để hồi phục?"
+
+"Khoảng vài tháng, nhưng nói thật, những người ở phân khu này đều giỏi như vậy ngay từ ngày đầu tiên họ đến đây. Cậu đến với công việc này với toàn bộ năng lượng hoặc không gì cả. Phần còn lại chỉ việc điều chỉnh lại cho phù hợp thôi."
+
+"Vậy điều cô đang thực sự muốn nói là cô không quan tâm đến tình trạng tinh thần của tôi và cô cần tôi quay lại làm việc ngay sao." Kim nói.
+
+Marion gật đầu. "Tôi cần một bản cập nhật SCP để bắt đầu lại. Tôi cần cậu vạch ra mô hình săn mồi của Grey và chính xác cách cậu đã đánh bại nó. Tôi muốn cậu làm rõ nó đã làm gì với những thi thể - đốt cháy, phân hủy hay chỉ để lại chúng nằm la liệt quanh hiện trường với những đống thịt rữa mục được che giấu bằng phản nhận thức. Và tôi cần những biện pháp đối phó khi nó quay lại."
+
+"Nó không chết à? Đợi đã," Kim nói. "Tôi nghĩ tôi biết cái này rồi. Nó sẽ quay lại với tôi. 'Ý tưởng không bao giờ chết.'"

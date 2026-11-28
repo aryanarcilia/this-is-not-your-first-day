@@ -1,0 +1,176 @@
+# Visual, VFX and sound preparation
+
+Confirmed workflow addition: 2026-11-28. Applies to the INTRO and main episode.
+This is a preparation/handoff stage, not a claim that media has been acquired,
+audio mixed or a CapCut project rendered.
+
+## Position in the episode workflow
+
+1. Research and source verification.
+2. Review detailed narrative coverage, outline and INTRO direction.
+3. Write/review the complete English script and clean per-role voice inputs.
+4. Produce/check dry narration and dialogue in Aryice Voice.
+5. Prepare visual assets, footage, VFX, ambience and SFX for the whole episode.
+6. Assemble INTRO and main body in CapCut; revise timing against actual audio.
+7. Full audiovisual QA, credits and release checks.
+
+Stage 5 follows voice production, as requested. Plan sound-only beats during
+stage 3 so stage 4 does not record narration that will be removed. Acquisition,
+sequence design and detailed timing happen in stage 5. Audio timing stays
+provisional until the sound-only beats and transitions are assembled.
+
+## Resource strategy: a small coherent scene kit, not endless footage
+
+Default: illustrated detailed narrative retelling. Follow
+`production/EDITORIAL_CONTRACT.md`; economical assets must not mean reduced
+story coverage. Choose the cheapest medium
+that clearly communicates the scene, not a moving clip for every sentence.
+
+- Build episode-specific hero environments/objects for important reveals.
+  Derive meaningful wide/detail/POV shots from a consistent design when
+  source resolution allows; check crops at delivery resolution.
+- Use restrained layered stills, occlusion, light/shadow changes and parallax
+  when they add spatial information. Avoid applying one zoom to every image.
+- Use original simple diagrams for conceptual explanation and maps of change.
+  Their job is understanding, not hiding a shortage of footage.
+- Reserve actual moving footage or expensive generation for moments where
+  motion matters. Abstract light, industrial details or environments can
+  support a scene but must not be passed off as documentary proof.
+- Reuse technical primitives across episodes: masks, editable layouts,
+  neutral textures and basic sound components. Rebuild the episode's motifs,
+  hero imagery, palette, rhythm and sound signatures.
+
+For SCP-6820, a possible kit is one coherent machine environment with several
+useful views, a control space, selected document fragments and a clear
+conceptual-boundary diagram. This is a proposal, not available media or an
+approved shot count. Do not assume any armed encounter occurs in its source.
+
+### Avoiding repetition
+
+Do not promise absolute uniqueness. Track actual recurrence and judge it.
+Maintain `production/ASSET_LIBRARY.csv` when assets are first acquired:
+asset ID, local path, source URL, creator, license/evidence path, keywords,
+episode/scene uses, last use, permitted edits and credit text.
+
+For each episode, map scenes to assets before bulk downloading/generating.
+Record shot purpose, view/variation, narrative state and previous use.
+Revisiting the same machine can be intentional if it now reveals a changed
+state; recoloring or mirroring the same clip is not a new narrative idea.
+Review a contact sheet and sequence preview for adjacent repetition and
+distinctive shots reused across episodes.
+
+Do not set a universal number of images or seconds between cuts. Estimate
+unique source needs from the real scene map; prioritize comprehension and
+intentional holds over arbitrary visual churn. Offer an economical plan and
+an enhanced plan with explicit added work, not guaranteed production hours.
+
+## Asset research and acquisition
+
+Search from a scene brief: subject, action, composition, palette, duration,
+motion, intended use and acceptable substitute. Prefer suitable wiki imagery
+with per-file checks; then rights-documented external media, self-created
+diagrams/recordings, and targeted image generation if needed.
+
+Candidate repositories include Wikimedia Commons for visual material and
+Freesound for sound components. Check each file, not merely the repository:
+
+- https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia
+- https://freesound.org/help/faq/
+
+For commercial plans, avoid NC-only assets unless separate permission covers
+the intended use. Check edit restrictions, attribution and compatibility
+with the project's distribution, including adaptation obligations.
+Do not assume wiki article credit clears all embedded media.
+
+Distinguish `candidate`, `downloaded`, `inspected`, `cleared`, `missing` and
+`rejected`. Save actual files and license evidence when acquired. A link,
+prompt or acquisition brief is not an acquired asset. If blocked, provide
+the user a concrete brief, destination filename and a practical substitute.
+No purchases, new subscriptions or uploads are implied.
+
+## Effects are a separate design task
+
+Create a scene-linked VFX cue sheet: purpose, input assets, operation,
+entry/exit, duration, editable layers, fallback and render-test status.
+Examples: machine-light activation, localized distortion, diagram animation,
+depth layers or an intentional image rupture. Do not add generic glitch
+effects throughout the episode.
+
+Give an exact verified CapCut name when available, or explicitly label a
+search candidate with a manual fallback. Include the intended visual result,
+clip/layer, timing and starting treatment, not just an abstract intention.
+Read `production/CAPCUT_EFFECTS_GUIDE.md`. Do not invent effect names, controls
+or Free/Pro availability; check the installed catalog before promising them.
+
+Local image utilities: `tools/image-generation/generate_image.py` and
+`tools/image-generation/still_to_motion.py`; read their README before use.
+They generate images and make simple motion derivatives; neither searches
+external image libraries. Image search still needs web/approved source
+research and per-file rights checks. Do not claim a search CLI was imported.
+
+## Sound storytelling
+
+Terms: Foley (performed physical detail), ambience (environment), sound
+design (constructed sound), and audio-led scene / sound-only beat (action
+communicated through sound rather than narrated explanation).
+
+Use short sound-led passages where they clarify a source-supported action
+or a clearly labeled dramatization. Sound must communicate an event and its
+consequence, not merely provide an effects montage. Do not remove essential
+plot information if the sounds alone remain ambiguous.
+
+For every sound-led beat specify:
+
+- Scene/beat ID, source span or DRAMATIZATION label, narrative purpose.
+- Narration out/in: the last spoken line, deliberate VO gap, next spoken line.
+- Listener position, environment, distance, direction and causal order.
+- Separate layers: ambience, Foley, action/impacts, optional vocalizations,
+  designed effects, music/intentional silence and reverb.
+- Approximate relative cues first; lock global timecodes after assembly.
+- A low-effort version and a fallback line if the event is unclear by ear.
+
+### Illustrative sequence, not an SCP-6820 canon event
+
+An approximately 12-second beat: someone approaches from behind, a short
+struggle occurs, and movement stops. No tactical choreography is needed.
+
+| Relative time | Audible story | Picture/edit intention |
+|---|---|---|
+| 0-3 s | Room tone, one distant walking rhythm; a second softer rhythm approaches | Hold a doorway or partial silhouette; no explicit combat animation required |
+| 3-5 s | Steps stop, fabric movement and a sharp breath | Tight framing/occlusion; narrator stays silent |
+| 5-8 s | Brief scuffle, uneven foot movement, restrained impacts | Cut to a displaced object or shifting shadow |
+| 8-10 s | Weight hits the floor, a loose object rolls | Show aftermath, not a generic explosion |
+| 10-12 s | One breath, room tone returns; VO resumes after the event | Establish who remains through a clear image or following line |
+
+These sounds alone do not prove identities, death or intent. Preserve those
+facts through source-grounded image/context or brief narration. Gunfire is
+an optional source-driven event, not a default action punctuation.
+
+Keep speech clean, avoid startling level spikes, and check spatial cues in
+mono/on small speakers. Use reverb/distance consistently with the room.
+Retain raw sources, edited components and a separate SFX/ambience mix so
+sound can be revised without regenerating narration.
+
+## Stage 5 handoff
+
+Create these under `production/SCP-XXXX/` when producing an episode:
+
+| Deliverable | Required contents |
+|---|---|
+| `SCENE_ASSET_MAP.md` | INTRO/body scene IDs, voice segment, visual purpose, asset IDs, expected duration, economical/enhanced treatment, coverage gaps |
+| `ASSET_MANIFEST.csv` | Filenames, source/creator, license and evidence, acquisition/clearance status, scene uses and alternatives |
+| `VFX_CUE_SHEET.md` | Effects per scene, operations/layers, purpose, timing, fallback and test status |
+| `SOUND_CUE_SHEET.md` | Ambience/Foley/SFX IDs, narration gaps, relative timing, perspective, music interaction and source status |
+| `CAPCUT_HANDOFF.md` | Assembly order, editable layers, transitions, audio resume points and unresolved checks |
+| `assets/visuals/`, `assets/sfx/`, `assets/ambience/`, `assets/license-evidence/` | Actual acquired files only; preserve originals separately from derivatives |
+
+Keep production instructions out of clean TTS text. In the master script,
+use a marker such as `[AUDIO_SCENE ACT-01: provisional 12 s; no narration]`,
+linked to the cue sheet. Generated audio, purchased media, subtitle timecodes,
+project files and final renders are separate outputs, not automatically
+delivered by this planning stage.
+
+Gate to editing: every scene has usable media or a declared substitute;
+major rights gaps are visible; sound-led beats have intelligible cause/effect;
+the whole episode, not just the INTRO, has planned coverage. A preview or
+audio assembly must be actually played before being called reviewed.

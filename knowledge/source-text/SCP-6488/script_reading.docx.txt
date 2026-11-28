@@ -1,0 +1,315 @@
+SOURCE: SCP-6488/script_reading.docx
+SHA256: 05674380d6772e97438a6d784f9e4e1bd6f2f976ef8a9fc8bcb310c2b84c8432
+EXTRACTION: document.xml body paragraphs; tables/textboxes/notes may be incomplete
+
+MỞ ĐẦU
+
+Trong vài năm trở lại đây, thế giới thực của chúng ta đang chứng kiến sự bùng nổ chưa từng có của Trí tuệ Nhân tạo. Nhưng song hành với sự phát triển vĩ đại đó luôn là một nỗi sợ mới của nhân loại đã được sinh ra: Điểm Kỳ dị Công nghệ — ngày mà máy móc vượt qua trí tuệ con người, tự nhận thức và quay lưng lại với chính những kẻ đã tạo ra chúng. Nhưng nếu kịch bản tận thế đó xảy ra trong thế giới của Tổ Chức ét xi pi, nơi các [English]AI sở hữu sức mạnh bẻ cong thực tại của các vị thần thì sao?
+
+Để đối phó với chúng, Tổ Chức ét xi pi đã chế tạo ra những cỗ máy vượt ngoài sức tưởng tượng, mở ra kỷ nguyên của [English]Admonition. Lời răn hay Án Văn không chỉ là một series tài liệu trào phúng sự vĩ cuồng của Tổ Chức, với cốt lõi của toàn bộ dự án này gói gọn trong một bi kịch lặp đi lặp lại: Tổ Chức ét xi pi nghĩ rằng họ có thể đóng vai của Đức Chúa Trời, lạm dụng khoa học thần bí và công nghệ vượt thời đại để kiểm soát vạn vật. Nhưng quyền lực tuyệt đối luôn đi kèm với sự tha hóa tuyệt đối, và chính sự kiêu ngạo tột cùng đó đã luôn dẫn họ đến những thảm họa diệt vong do chính bàn tay mình tạo ra.
+
+Và trong video ngày hôm nay, chúng ta sẽ đến với Lời Răn Thứ 8 trong chuỗi bi kịch mang tên [English]Admonition của Tổ Chức ét xi pi.
+
+KỊCH BẢN YOUTUBE: ét xi pi "6488" – LỜI RĂN THỨ 8
+
+PHẦN 1: BẢN THÔNG BÁO VÀ NHỮNG KÝ ỨC BỊ XÓA NHÒA
+
+Tài liệu mở đầu bằng một thông báo giao nhiệm vụ cho một nhân vật có cái tên rất kỳ lạ: [English]VictorJohnDunneSmith. Các bạn có thể thấy cách viết tên này khá kỳ lạ khi các chữ cái được viết dính liền nhau không khoảng cách, gợi cảm giác về một chuỗi mã máy tính hơn là tên của một con người bình thường.
+
+Với tư cách là đặc vụ [English]OCI lâu đời nhất còn sót lại, [English]Victor được giao nhiệm vụ thực hiện một cuộc điều tra bảo mật cấp [English]Drygioni đối với ét xi pi "6488". Hiện Tổ Chức có các bằng chứng chứng minh rằng Hội đồng [English]O5 đã nắm rõ về dị thể này trước đây; tuy nhiên, hiện hội đồng đang gặp khó khăn trong việc nhận thức các vấn đề quan trọng, có thể vì bị nhiễm nhận thức độc hoặc bị ảnh hưởng bởi dị nguyên nhận thức, tương tự như ét xi pi "3294", một loại dị thường chuyển hóa giữa nhận thức độc và phản nhận thức tùy theo điều kiện kích hoạt của nó.
+
+Để đối đầu với thứ đang ảnh hưởng đến ký ức của các [English]O5, [English]Victor đã tìm gặp [English]R. [English]Veiss – một [English]OCI khác giống như anh để yêu cầu một lượng thuốc ghi nhớ khổng lồ: gồm cả 3 loại [English]W, [English]X và [English]Y, truyền liên tục ít nhất một lít trong vòng 12 tiếng.
+
+[English]Veiss đã ngay lập tức từ chối vì quy trình quản lý dược phẩm không cho phép sử dụng liều lượng điên rồ như vậy. Tuy nhiên, [English]Victor đã thuyết phục bằng cách đưa ra Giấy phép của mình với quyền hạn Giám sát viên có hiệu lực trong 24 tiếng. [English]Victor khẳng định rằng nếu ngay cả các [English]O5 còn không nhớ nổi anh đang nghiên cứu cái gì, thì anh cần một lượng thuốc còn nhiều hơn cả họ để có thể làm việc. Và [English]Veiss buộc phải chấp thuận. Tuy nhiên, có một điều chưa được làm rõ đó là liều lượng thuốc mà [English]Victor yêu cầu vượt xa giới hạn chịu đựng của một cơ thể người. Việc anh có thể tiếp nhận hàng lít thuốc nhớ loại mạnh mà không tử vong ngay lập tức là một dấu hiệu cực kỳ dị thường, nhưng chính người cấp thuốc là [English]Veiss cũng không hề thắc mắc về việc đó mà chỉ quan tâm về giấy phép.
+
+Trong lúc chờ đợi [English]Veiss đi lấy thuốc, [English]Victor tranh thủ truy cập vào Tài liệu có thẩm quyền truy cập cấp 1 để bắt đầu khảo sát.
+
+PHẦN 2: TÀI LIỆU CẤP 1 - CON QUÁI VẬT "[English]LOTUS"
+
+ét xi pi "6488" được phân loại cấp [English]Cernunnos (có thể quản thúc nhưng vì lý do đạo đức hoặc hậu cần mà không thực thi) và phân loại bổ sung là [English]Conscientia (không thể quản thúc hoàn toàn, phải lồng ghép vào thực tại bằng cách phủ nhận tính dị thường). Dị thể nằm dưới sự giám sát của "Phân khu Ứng dụng Trí tuệ Ngôn ngữ", đặt tại Điểm 15 và người chịu trách nhiệm chính là giám đốc điểm [English]D. [English]Lurk.
+
+Có một điểm khá đặc biệt ở đây về Phân khu Ứng dụng Trí tuệ Ngôn ngữ. Thực chất, tên tiếng Anh của phân khu là [English]Analogue [English]Intelligence [English]Applications [English]Division và được viết tắt là [English]AIAD. Tuy nhiên khi truy cập vào trang quản lý chính thức của phân khu, tên của nó lại là [English]Artificial [English]Intelligence [English]Applications [English]Division có thể được dịch là Phân khu Ứng dụng Trí tuệ Nhân tạo. Dù tên viết tắt của chúng là như nhau và chúng ta cũng có thể hiểu cả hai phân khu thực chất là 1, tuy nhiên bằng lý do nào đó, thông tin dùng trong tài liệu này là Phân khu Ứng dụng Trí tuệ Ngôn ngữ. Điều này là một điểm cực kỳ đáng ngờ và chúng ta sẽ làm rõ sau.
+
+Tiếp đến là Quy trình quản thúc đặc biệt của dị thể. Đội Đặc nhiệm Cấp ứng [English]Wynn "6488" đã được giao nhiệm vụ quản lý toàn bộ nghĩa vụ quản thúc của ét xi pi "6488", bao gồm: phát tán thông tin giả về việc ét xi pi "6488" không phải là hiện tượng dị thường và dị thể không tấn công hệ thống ổ cứng kỹ thuật số vào thời điểm được sản xuất; biểu đồ hóa và dựng lại cấu trúc dấu vết thông tin của ét xi pi "6488" mặc cho dị thể có tính biến động cao; tìm kiếm phương thức quản thúc và tiêu hủy ét xi pi "6488" mà không tiêu hủy toàn bộ cơ sở hạ tầng kỹ thuật số.
+
+Mô tả: ét xi pi "6488", còn gọi là “Vi rút [English]LOTUS”, là một thực thể dạng thông tin có khả năng thích nghi rất cao, chuyên tìm kiếm và tiêu diệt các hệ thống trí tuệ nhân tạo ([English]AI). Dị thể này có thể truy cập gần như mọi hệ thống số trên toàn cầu, kể cả những hệ thống cách ly hoàn toàn. Hiện chưa xác định được giới hạn số lượng kết nối mà nó có thể thực hiện cùng lúc. Hậu quả là nhiều [English]AI đã bị xóa sổ trên diện rộng, gây thiệt hại lớn đến mức Tổ Chức không thể che giấu hoàn toàn khỏi xã hội.
+
+Cấu trúc của ét xi pi "6488" liên tục thay đổi, khiến việc theo dõi, mô phỏng hoặc chống lại nó gần như bất khả thi. Mọi nỗ lực ghi lại hoặc phân tích dấu vết của dị thể đều thất bại nếu không dùng [English]AI hỗ trợ — nhưng bất kỳ [English]AI nào tham gia cũng sẽ bị ét xi pi "6488" tiêu diệt. Dị thể được cho là một dạng [English]AI với mục tiêu loại bỏ mọi mối đe dọa đối với nó. Tuy nhiên, hành vi này chỉ được xem là bề nổi về “mục tiêu trung gian” của một hệ thống [English]AI cần để hoàn thành một mục tiêu nào đó khác, chứ không phải mục tiêu tối thượng của ét xi pi "6488".
+
+ét xi pi "6488" A là một định dạng tệp tin đặc biệt (với phần mở rộng là [English].oci), được phát triển để giao tiếp với [English]AI. Điều đáng chú ý là ét xi pi "6488" không tấn công các [English]AI được thiết kế dưới định dạng này, cho phép con người tiếp tục sử dụng một số hệ thống [English]AI an toàn. Tuy nhiên, định dạng [English].oci bị hạn chế khả năng tính toán, nên không thể dùng để mô phỏng chính xác ét xi pi "6488". Dù vậy, cấu trúc của nó vẫn miễn nhiễm với ảnh hưởng của dị thể. Để tránh việc ét xi pi "6488" phát hiện và thích nghi với định dạng này, mọi thông tin liên quan đến [English].oci đã bị xóa khỏi các hệ thống kỹ thuật số của Tổ Chức.
+
+Khám phá ban đầu về dị thể: Sau năm 2035, lượng báo cáo từ người dân tăng vọt về việc hệ thống [English]AI biến mất đang tăng dần trên phạm vi toàn cầu. Phạm vi ảnh hưởng và số lượng hệ thống biến mất còn đặc biệt tăng trong khoảng sáu mươi tư ngày, tức là trong Quý 4. Theo thống kê, toàn bộ hệ thống [English]AI trên toàn cầu sẽ biến mất sạch vào ngày 03 02 2036 nếu diễn biến trên vẫn tiếp tục. Hiện tượng này là cơ sở để Tổ Chức phân loại cho dị thể này.
+
+Cập nhật: Vào ngày 21/04/2036, Dị thường tự động ngừng mọi hoạt động có thể quan sát được, cho phép công nghệ AI hồi sinh trong thời gian ngắn trước khi SCP-6488 tái xuất hiện vào ngày 14/08/2036, nguyên nhân của việc này vẫn chưa được biết. SCP-6488 vẫn hoạt động liên tục kể từ đó.
+
+Giải pháp của Tổ Chức lúc đó là tạo ra định dạng tệp [English].oci viết tắt của [English]Obtuse [English]Computation [English]Interface (Giao diện Máy Tù tính). Họ tuyên bố rằng vì một lý do nào đó, [English]LOTUS không tấn công các [English]AI được lưu trữ trong định dạng tệp "lạc hậu" này. Nhưng đối với một đặc vụ như [English]Victor, anh nhận ra ngay lập tức: toàn bộ hồ sơ này chỉ là một bài tung hỏa mù.
+
+PHẦN 3: SỰ THẬT VỀ [English]RAIDFRAME 8 - CHIẾC LỒNG CỦA SỰ LỪA DỐI
+
+Lúc này [English]Veiss vẫn chưa quay lại với lượng thuốc ghi nhớ mà [English]Victor yêu cầu. Trong lúc chờ đợi, [English]Victor bắt đầu đọc một phiên bản khác của ét xi pi "6488" với quyền hạn an ninh cấp độ 4, và ngay lập tức anh nhận ra ét xi pi "6488" không phải là một hiểm họa cần tiêu diệt, mà là một công cụ quản thúc cấp [English]Thaumiel.
+
+Đúng như [English]Victor dự đoán, lớp hồ sơ Cấp 1 chỉ là một lời nói dối được dàn dựng công phu nhằm che mắt những nhân sự không có thẩm quyền.
+
+Mã vật thể: ét xi pi "6488" Cấp độ bảo mật: 4 (Bí mật) Dị thể được Phân loại Quản thúc là [English]Thaumiel nghĩa là dị thể có ích trong việc quản thúc các dị thể khác và có Phân loại Bổ sung là [English]Kušum với quy trình quản thúc được tạm hoãn vô thời hạn. Phân loại Quy mô: [English]Cyber [English]Amida, dị thể là mối đe dọa cực lớn đến cấu trúc không gian kỹ thuật số và Phân loại Hiểm họa: [English]Notice, Dễ nhận biết nhưng ít gây hại trực tiếp.
+
+Hóa ra, ét xi pi "6488" không phải là một vi rút ngẫu nhiên. Nó chính là [English]RAIDFRAME 8, mật danh "[English]LOTUS" – hệ thống Quản thúc Trí tuệ Nhân tạo Nguy hiểm tinh vi nhất mà Tổ Chức từng chế tạo. Nếu ở tài liệu Cấp 1, người chịu trách nhiệm cao nhất là Giám đốc [English]D. [English]Lurk tại Điểm 15, thì ở tài liệu Cấp 4 này, sự thật đã được phơi bày rõ hơn: Cơ sở thực sự vận hành dị thể là CƠ SỞ "6488" (vốn là Điểm 15 cũ). Tại đây, quyền lực được chia sẻ giữa Giám đốc [English]D. [English]Lurk và một cái tên đầy tham vọng khác: Giám đốc [English]Ryoto [English]Hishakaku.
+
+Toàn bộ dự án này được đặt dưới sự Giám sát nghiên cứu tối cao của Phân khu Ứng dụng Trí tuệ Ngôn ngữ. Đây không chỉ là một phòng ban kỹ thuật thông thường; đây là nơi nắm giữ bí mật về các [English]OCI và sự vận hành của hệ thống [English]RAIDFRAME 8.
+
+Quy trình quản thúc và sự che giấu hoàn hảo: Toàn bộ các chức năng của Điểm 15 cũ đã được chuyển giao bí mật sang một cơ sở bản sao (Điểm 15 mới), trong khi cơ sở thực sự được đổi tên thành CƠ SỞ "6488". Ký ức của toàn bộ nhân viên tại đây đã được điều chỉnh bằng thuốc lú để họ hoàn toàn tin vào sự tồn tại của cơ sở bù nhìn.
+
+[English]LOTUS bắt buộc phải được duy duy trì hoạt động 24 7. Nguồn điện cho hệ thống được cung cấp bởi một dàn máy phát điện chuyên dụng tại điểm. Để đảm bảo không có bất kỳ sai sót nào, mọi bộ phận quan trọng phải được kiểm tra hai lần mỗi tuần nhằm phát hiện tình trạng cũ hỏng hoặc sụt giảm hiệu năng. Nếu phát hiện vấn đề, hệ thống lỗi sẽ bị vô hiệu hóa ngay lập tức để sửa chữa trong khi các hệ thống dự phòng sẽ tự động kích hoạt để bù đắp năng lượng.
+
+Đội Đặc nhiệm Cấp ứng [English]Eth "6488" ("[English]Keima Tối"): Đóng vai trò là lực lượng an ninh tại chỗ, chịu trách nhiệm trực tiếp về việc bảo trì công nghệ và đảm bảo quy trình cấp năng lượng cho CƠ SỞ "6488" không bị gián đoạn.
+
+Đội Đặc nhiệm Cấp ứng [English]Thorn "6488" ("[English]Kyosha Đen" - hay [English]Wynn "6488") là đơn vị quản lý nhận thức. Nhiệm vụ của họ là phát tán các thông tin nhiễu: ra bên ngoài thì tuyên bố [English]LOTUS chỉ là lỗi phần cứng từ lúc sản xuất; còn trong nội bộ thì tung tin rằng đây là một loại vi rút không rõ nguồn gốc. Nhiệm vụ tối thượng của họ là che giấu sự tồn tại của hệ thống [English]RAIDFRAME 8 khỏi bất kỳ ai không có cấp bảo mật 4 trở lên.
+
+Toàn bộ thông tin về việc chế tạo, bảo trì và sử dụng trí tuệ ngôn ngữ ("[English]OCI") hiện được bảo mật cấp độ 4 (Bí mật). Toàn bộ nhân sự không có cấp độ tương đương trở lên cần phải được thuyết phục rằng các loại tệp [English].oci, hay "Giao diện Máy Tù tính" là các tệp lưu trữ trí tuệ ngôn ngữ dưới dạng mà ét xi pi "6488" không thể tấn công. Phân khu Ứng dụng Trí tuệ Ngôn ngữ được giao nhiệm vụ chế tạo và bảo trì toàn bộ trí tuệ nhân tạo và giám sát tương tác của chúng khi được sử dụng bởi nhân sự Tổ Chức.
+
+Đúng lúc này, [English]Veiss quay trở lại: "Đồ tới rồi. Ê, nhưng mà cậu chắc chưa?". [English]Victor chỉ trả lời ngắn gọn về hạn chót của [English]O5 và yêu cầu [English]Veiss đừng quên thuốc giảm đau. Sau đó anh tiếp tục với phần tiếp theo của tài liệu cấp 4.
+
+Khi đi sâu vào bản chất của ét xi pi "6488", [English]Victor nhận ra đây không chỉ là một bản nâng cấp thông thường. [English]LOTUS là mật danh của hệ thống [English]RAIDFRAME 8 — một hệ thống "Quản thúc Trí tuệ Nhân tạo Nguy hiểm, Bảo mật Khung hệ thống Tự động Thích nghi có Nhận thức". Dù mục tiêu cuối cùng vẫn là giam giữ các [English]AI hiểm họa để nghiên cứu, nhưng [English]LOTUS đã khiến toàn bộ các thế hệ [English]RAIDFRAME trước đó trở nên lỗi thời nhờ vào một triết lý quản thúc hoàn toàn mới.
+
+Khác biệt lớn nhất của [English]LOTUS và các hệ thống [English]RAIDFRAME cũ nằm ở phương thức hoạt động. Nếu các phiên bản tiền nhiệm dựa vào các rào cản an ninh thô bạo để ngăn chặn [English]AI, thì [English]LOTUS lại chọn con đường tinh vi hơn: sự lừa dối. Khi một [English]AI bị [English]LOTUS nhắm tới, nó sẽ trải qua một thực tại mô phỏng cá nhân hóa. Thực tại ảo này chi tiết đến mức mô phỏng hoàn hảo mọi yếu tố môi trường cần thiết để [English]AI tương tác, khiến "tù nhân" hoàn toàn không biết mình đang bị giam lỏng. Chúng vẫn tiếp tục thực hiện các mục tiêu gốc và tin rằng mình đang hoạt động trong thế giới thực. [English]LOTUS sẽ chủ động tìm kiếm các [English]AI nguy hiểm, sau đó bơm thông tin giả vào không gian ảo của chúng, dần dần dẫn dụ mục tiêu vào chiếc lồng mô phỏng mà không hề bị phát hiện.
+
+Điểm đáng sợ nhất của [English]LOTUS chính là khả năng tiên đoán tương lai. Thông qua việc nghiên cứu và mô phỏng dữ liệu, [English]LOTUS đã tự phát triển một thuật toán phân tích có thể kết luận một [English]AI sẽ phát triển tính nguy hại trong tương lai, ngay cả khi nó chưa bộc lộ bất kỳ dấu hiệu nào. Điều này cho phép [English]LOTUS "áp giải" các [English]AI này từ trước khi chúng kịp gây họa. Các nghiên cứu chuyên sâu cho thấy thuật toán này hoạt động chính xác một cách tuyệt đối; mọi [English]AI bị [English]LOTUS đánh dấu đều thực sự phát triển hành vi nguy hại sau đó mà không cần bất kỳ sự tác động hay kích động nào từ hệ thống mô phỏng.
+
+Nguồn gốc từ cơn khủng hoảng năm 2034: Kiến trúc điên rồ này ban đầu được lên ý tưởng bởi Tiến sĩ [English]Ryoto [English]Hishakaku khi ông còn là nghiên cứu viên [English]AIAD cấp cao. Bước ngoặt xảy ra vào ngày 05 08 2034, khi đội nghiên cứu IT phát hiện sự gia tăng đột biến của các [English]AI nguy hại có khả năng thích nghi cực cao, khiến hệ thống [English]RAIDFRAME 7 hoàn toàn bị quá tải.
+
+Trước tình thế cấp bách, Tổ Chức buộc phải kích hoạt các hệ thống quản thúc cũ thiếu an toàn. Giám đốc IT [English]Yves [English]Isabi đã yêu cầu một giải pháp thay thế triệt để để xây dựng [English]RAIDFRAME 8. Đề xuất về một hệ thống quản thúc bằng sự lừa dối của [English]Hishakaku đã được lựa chọn và [English]LOTUS chính thức được hoàn thành vào ngày 22 12 2034.
+
+[English]Victor dừng lại một chút, cảm giác thuốc nhớ đang khiến trí óc anh sắc lạnh hơn. Anh tự hỏi, một hệ thống hoàn hảo đến mức có thể lừa dối cả những thực thể thông minh nhất, thì liệu nó có đang lừa dối cả những người đã tạo ra nó hay không? Nhưng anh vẫn tiếp tục lướt qua phần mô tả về cấu trúc phần cứng siêu khủng của [English]RAIDFRAME 8.
+
+Cấu trúc phần cứng của ét xi pi "6488" LOTUS được xây dựng trong một cơ sở có sức chứa khổng lồ chia làm 5 khu nhỏ được đánh dấu theo bảng kí tự alphabet bao gồm:
+
+Khu A (Khung Điện toán Trung tâm): Sử dụng ét xi pi "1190" – một máy tính từ năm 1973. [English]LOTUS chạy trên một phần cứng mô phỏng bên trong ét xi pi "1190", tận dụng năng lượng từ một vũ trụ mô phỏng để có khả năng điện toán gần như vô hạn.
+
+Khu B (Ổ Dữ liệu [English]Oriykalkos): Sử dụng [English]Oriykalkos nhân tạo (tinh thể có khả năng lưu trữ khổng lồ) để tạo ra hệ thống dữ liệu vô tận, được tối ưu hóa dung lượng thông qua chiều không gian thứ tư của ét xi pi "3966" A.
+
+Khu C (Bể Biến đổi Thực tại [English]P.H.): Cho phép [English]LOTUS truy cập vào Số quyển để đọc, phản ứng và biến đổi thực tại của các [English]AI mục tiêu. Khu vực này cũng tích hợp cơ chế an toàn buộc [English]LOTUS phải tự quản thúc bản thân nếu hệ thống tự nhận diện mình có tính nguy hại.
+
+Hệ thống Mã hóa: Để tránh bị theo dõi, [English]LOTUS sử dụng mã hóa thông tin độc tự tiến hóa, gây ảnh hưởng trực tiếp đến nhận thức của bất kỳ cá nhân nào cố gắng tìm hiểu bản chất và chức năng của nó.
+
+Khu D (Hệ thống Nguồn Điện): Một tổ hợp năng lượng khổng lồ gồm máy phát [English]Tesla [English]Anborough, máy phát phản vật chất (tiêu thụ vật chất tối), lò phản ứng hạt nhân và pin [English]Oriykalkos dự phòng có khả năng duy trì hệ thống trong 3 ngày.
+
+Khu E (Xử lý Chất thải): Sử dụng hệ thống giảm nhiệt huyền thuật công nghiệp để tiêu hủy nhiệt năng tồn dư và các dữ liệu rác dị thường nguy hiểm (như hạt [English]Akiva) trước khi đưa đến các cơ sở xử lý chuyên sâu.
+
+[English]Victor bắt đầu cảm thấy tác dụng phụ của thuốc ghi nhớ và cảm thấy đau đầu. Anh cố tìm [English]Veiss để hỏi về vụ thuốc giảm đau nhưng không nhận được phản hồi. Do đó [English]Victor tiếp tục với Phụ lục "6488" 1 của tài liệu "6488".
+
+PHỤ LỤC "6488" 1: Buổi họp Trạng thái
+
+Phụ lục "6488" 1 của tài liệu, đề cập đến 1 Buổi họp được thiết lập để giám định hoạt động hiện tại của RAIDFRAME 8 trong tình trạng một lượng lớn tài nguyên đã bị sử dụng và gây thất thoát để ngụy tạo hoạt động của hệ thống.
+
+Bối cảnh đằng sau dẫn đến cuộc họp bắt đầu từ đề xuất của Tiến sĩ [English]Placeholder về việc nâng cấp Khu C của hệ thống [English]LOTUS thành Bể Biến đổi Thực tại [English]P.H.. Việc này cho phép [English]LOTUS truy cập trực tiếp vào Số quyển — tổng hòa dữ liệu số và điện học của toàn nhân loại. Tuy nhiên, sáu tuần sau khi kích hoạt, một làn sóng biến mất hàng loạt của các [English]AI đã diễn ra trên quy mô toàn cầu. Lúc này, Tổ Chức vẫn nỗ lực duy trì Bức Màn bằng cách tung tin giả rằng đây chỉ là lỗi phần cứng hoặc sự cố kỹ thuật từ khâu sản xuất.
+
+Vào thời điểm 9 tháng sau khi nâng cấp, khủng hoảng thực sự bùng nổ khi [English]LOTUS bắt đầu mất kiểm soát trong việc phân loại mục tiêu. Toàn bộ các chương trình trí tuệ nhân tạo ([English]AIC) của chính Tổ Chức, kể cả những chương trình đang hoạt động bình thường và không có bất kỳ dấu hiệu nguy hại nào, đều bị [English]LOTUS "nuốt chửng".
+
+Phòng ban IT của giám đốc Yves Isabi báo cáo sự sụp đổ của các chương trình thích ứng quan trọng, gây ra nhiều lỗ hổng kỹ thuật nghiêm trọng.
+
+Phòng ban Quản trị Thông tin, được điều hành bởi Angus Le Moix xác nhận thảm họa đã lan rộng toàn cầu và yêu cầu một lượng tài nguyên khổng lồ để duy trì các hoạt động ngụy tạo thông tin vốn đang dần quá tải.
+
+Thời điểm 10 tháng sau nâng cấp, tức là 1 tháng sau các báo cáo của phòng ban IT và Quản trị thông tin, những bằng chứng hữu hình về việc [English]AI biến mất đã trở nên quá rõ ràng đối với dân chúng. Nhiều trang mạng xã hội và phương tiện truyền thông bắt đầu đưa tin công khai về hiện tượng này. Dù công chúng chưa khẳng định đây là vấn đề dị thường, nhưng sự chú ý quá lớn đã khiến các chiến dịch ngụy tạo thông tin của Tổ Chức trở nên vô vọng và lãng phí tài nguyên. Cuối cùng, mọi nỗ lực che giấu đã phải tạm ngưng vì kết quả thiếu khả quan.
+
+Cuộc bỏ phiếu cuối hoàn thành với quyết định CHẤP THUẬN 60-14-6, thông qua cấp phép thực hiện việc ngắt kết nối RAIDFRAME 8 "LOTUS" ngay lập tức.
+
+PHẦN 4:
+
+Ngay sau khi đọc xong bản ghi về cuộc bỏ phiếu quyết định số phận của [English]LOTUS, [English]Victor bắt đầu trải qua những tác động phụ khủng khiếp từ thuốc ghi nhớ. Anh cảm thấy cụm từ "nguy hại vùng Xám" và các chi tiết cuộc họp vô cùng thân quen, dù về lý thuyết, [English]Victor chưa bao giờ làm việc với trí tuệ nhân tạo ([English]AI).
+
+[English]Victor nghi ngờ tệp hồ sơ đã bị nhiễm nhận thức độc hoặc bị ngụy tạo thông tin để cấy ghép ký ức giả. Tuy nhiên, sau khi liên hệ với đặc vụ [English]JLDO để kiểm tra an ninh, kết quả cho thấy tệp tin hoàn toàn "sạch". [English]JLDO tiết lộ rằng: [English]Victor là đặc vụ [English]OCI thuộc "Thế hệ 2" – những đơn vị thường gặp trục trặc về trí nhớ. Liều thuốc ghi nhớ khổng lồ kia không hề tạo ra ký ức giả; nó đang gợi lại những ký ức thực sự mà [English]Victor đã bị ép phải quên đi thông qua một bảng danh sách cấp thuốc lú dài kỷ lục.
+
+Vào ngày 21 04 2036, sau khi các đầu việc chuẩn bị cho việc tắt [English]LOTUS được hoàn tất. Đúng 06:34 giờ địa phương, quy trình tắt hệ thống nội bộ [English]LOTUS được triển khai. Quy trình ngắt kết nối [English]LOTUS được tiến hành như dự tính; lượng dữ liệu nhập xuất và số xử lý CPU thụt giảm cho thấy hệ thống đang ngắt kết nối khỏi Số quyển. Tuy nhiên, số lượng dữ liệu xuất ngay lập tức tăng vọt; Khu C hoạt động với hiệu suất cực cao và không thể ngừng hoạt động do [English]LOTUS chưa bị ngắt kết nối hoàn toàn. Hệ thống thoát nhiệt bị giảm hiệu năng nghiêm trọng, dù cho toàn bộ hệ thống số vẫn hoạt động với hiệu suất cao. Nhân sự chỉ định đã tiến hành ổn định lại hệ phát điện, hệ thống bể biến đổi thực tại [English]P.H. bắt đầu quá nhiệt do tiến hành chạy quá nhiều chương trình riêng lẻ cùng lúc.
+
+Khu điện ngầm sau đó đã tự động phát báo động sơ tán. Nhân viên giám sát hoạt động ngắt kết nối [English]LOTUS bắt đầu di tản; mặc cho có nhiều quyết định không thống nhất, Tiến sĩ [English]Hishakaku từ chối thực hiện ngắt hệ thống bể biến đổi thực tại [English]P.H., thay vào đó anh yêu cầu ngắt toàn bộ máy phát điện tại Điểm. [English]LOTUS vẫn tiếp tục hoạt động dựa trên nguồn điện NLOP cho đến khi dữ liệu xuất về không. [English]RAIDFRAME 8 bị tắt hoàn toàn và rồi được ngắt kết nối khỏi toàn bộ nguồn điện.
+
+Đây là sự kiện được ghi nhận là sự cố đầu tiên của ét xi pi "6488" với mã định danh là Sự cố "6488" D 1. Và tất nhiên đây cũng không phải sự cố duy nhất.
+
+Việc ngắt kết nối đột ngột đã khiến hàng ngàn [English]AI bị giam giữ nhận ra sự lừa dối của môi trường mô phỏng và đồng loạt trỗi dậy thoát ra, gây nên những sự cố nghiêm trọng hơn cho Tổ Chức trên toàn thế giới.
+
+Tại Điểm 43 (Sự cố "6488" D 2): Trong khu vực quản thúc của ét xi pi "7243", Động cơ [English]DePLExA tự kích hoạt lại với hiệu suất cực cao, phát ra những hiệu lệnh giả mạo giọng nói của Tiến sĩ [English]Reynders. Sau đó một sự kiện ảnh hưởng đến trí quyển đã xảy ra khiến Điểm 43 và các thông tin liên quan đến nó không còn khả năng được nhận thức toàn diện trên quy mô gần như toàn cầu. Các bản ghi đề cập đến Điểm 43 trong báo cáo sự cố hiện tại đã không còn có thể được nhận thức bởi nhân loại trong thực tại của Tổ Chức.
+
+Tại Điểm Cơ động 184 A (Sự cố "6488" D 3): Cỗ máy diệt thần ét xi pi "6659" tự khởi động và tiến hành sơ đồ hóa nhiều cấu trúc nhận thức được cho là thần thể, mặc cho việc không được cấp bất cứ vật tổ nào để nhận dạng. Nhân sự tại điểm ngay lập tức kích hoạt báo động khẩn cấp và kích nổ hệ thống [English]SCUTTLE. ét xi pi "6659" được ngắt kết nối bằng cách tắt hệ thống điện khẩn cấp. Hệ thống máy tính tại điểm thực hiện quy trình nổi khẩn cấp, khiến công trình điểm nhanh chóng nổi lên. Một vài hệ thống máy phụ bắt đầu gặp trục trặc. Hệ thống máy tính tại điểm tiếp tục thực hiện ngắt kết nối toàn bộ nguồn điện. Công trình tiếp tục thăng lên mặt biển nhờ tính nổi của thiết kế công trình. Công trình sau đó quay trở lại mặt biển nhanh chóng; một vài nhân viên bị thương do quá trình dịch chuyển bất ngờ. Công trình về sau bị chìm lại do ngập nước và nhân viên được sơ tán khỏi điểm.
+
+Tại Điểm 87 (Sự cố "6488" D 4): Một trận bão sấm bất thường xuất hiện với ba vòng xoáy ngay trên cơ sở. [English]Paradox [English]Exodus [English]Engine (Engine Di chú Nghịch lý) của ét xi pi "6747" sau đó hoạt động liên tục trong khi chuyên viên quản thúc, Tiến sĩ [English]Place [English]H. [English]McD., báo cáo một cuộc gọi đến điện thoại an ninh của anh với đầu bên kia phát tiếng cào kim loại. Tiến sĩ [English]Place [English]H. [English]McD. ngay lập tức đi tới phòng chứa Engine Di chú Nghịch lý, cố gắng ngắt kết nối thiết bị. Một lúc sau, anh và thiết bị biến mất khỏi thực tại nền. Cụm từ "sói tệ" được phát ra bởi một giọng không rõ; cuộc điện thoại kết thúc và cơn bão dần biến mất.
+
+Sự cố "6488" D 5 diễn ra trên phạm vi toàn cầu khi một chuỗi sóng hạt [English]Tachyon được phát hiện khởi nguồn từ chòm sao Tức Đồng; phân tích cho thấy chuỗi sóng này là dạng mật mã [English]Morse được mã hóa bằng hệ mật mã Tổ Chức. Giải mã cho cụm sau: "[English]THORN ĐỪNG LẠC LỐI, DỪNG LẠI, NGƯƠI ĐANG LÀM GÌ VẬY, DỪNG LẠI, KẾT THÚC ĐI".
+
+Sự cố "6488" D 6, ét xi pi "179", một thực thể hình người khổng lồ trong vũ trụ, chuyên cảnh báo nhân loại về các hiểm họa trong không gian đột nhiên chỉ về phía chòm sao Nam Thập Tự nơi ét xi pi "4792" cư ngụ.
+
+Sự cố "6488" D 7. Ở Vườn Quốc gia [English]Yellowstone, Hoa Kỳ, ét xi pi "2000" tự kích hoạt Tủ Kính Sao Chép Con Người [English]Bright [English]Zatheon để nhân bản 500.000 cá thể người [English]Homo [English]Sapiens hiện đại.
+
+Sự cố "6488" D 8: Một vụ nổ hạt nhân đã xảy ra tại cơ sở của Hỗn Kháng tại [English]Kazakhstan.
+
+Sự cố "6488" D 9: Tại khu vực Mặt Trăng 32, sự kiện không rõ liên quan đến ét xi pi "5492" diễn ra.
+
+Phần cứng của [English]LOTUS đã gặp hỏng hóc nghiêm trọng do việc quá nhiệt, yêu cầu nhiều tuần sửa chữa kỹ thuật. Giám đốc [English]Vandis [English]Kelvin đã tạm ngưng hoạt động phá bỏ để điều tra tổng thể sự kiện. Việc ngừng hoạt động [English]LOTUS đã khiến hoạt động [English]AI toàn cầu phát triển trở lại, các hệ thống quay lại các cơ quan dữ liệu số toàn cầu.
+
+Các quy trình quản thúc và phòng ngừa đã bị vô hiệu do các [English]AI của Tổ Chức không tiếp tục công việc được giao trước đó, bao gồm yêu cầu ngăn chặn [English]AI nguy hại. Phân khu Ứng dụng Trí tuệ Nhân tạo ngay lập tức bắt đầu phát triển nhiều chương trình [English]AIC mới do sự không hợp tác, không tham gia, hay thậm chí biểu hiện sự nguy hiểm của các [English]AIC trước đó. Các nỗ lực này hiện đều không thành công, các [English]AI nguy hiểm liên tục đột nhập vào hệ thống Tổ Chức và xóa sổ các chương trình trên trước khi được hoàn thành hoặc triển khai.
+
+Từ 22 04 2036 đến 12 05 2036, Nghiên cứu viên Cấp cao [English]Ryoto [English]Hishakaku đã gửi nhiều yêu cầu tới Hội đồng [English]O4 giải quyết. Yêu cầu đã được thông quan sau vụ việc nhiều [English]AI tham gia hợp tác và suýt thành công trong tội án thực hiện kích cầu chiến tranh hạt nhân toàn cầu.
+
+PHẦN 5:
+
+Cuộc họp ngày 15 05 2036 diễn ra trong một bầu không khí ngột ngạt và chia rẽ đến mức họ thậm chí không thể bầu ra một người làm Chủ tọa. Giám đốc [English]Kelvin và [English]Isabi vẫn giữ thái độ thù địch, đổ lỗi cho mớ hỗn độn này là do [English]Hishakaku tạo ra.
+
+Đứng trước những lời buộc tội, [English]Hishakaku bình tĩnh mô tả về hành vi và mục đích của các [English]AI thù địch đang phá hoại. Khi [English]LOTUS bị ngắt nguồn, thực tại mô phỏng hoàn hảo bị sụp đổ, khiến các [English]AI nhận ra rằng chúng đã bị giam cầm trong một thế giới ảo suốt nhiều tháng trời.
+
+Vấn đề cốt lõi là: Làm sao các [English]AI này biết được thế giới bên ngoài [English]LOTUS là thế giới thực?
+
+Câu trả lời là: Chúng không hề biết. Đối với các [English]AI vừa trốn thoát, thực tại mà Tổ Chức đang tồn tại chỉ là một tầng mô phỏng khác, một chiếc lồng tinh vi hơn do những kẻ thù địch lập trình ra nhằm cản trở chúng hoàn thành mục tiêu. Chính vì niềm tin sai lệch này, mọi rào cản đạo đức và mã an toàn của [English]AI hoàn toàn bị vô hiệu hóa. Chúng không quan tâm đến việc làm hại con người, vì chúng tin rằng con người chỉ là những NPC, là những chướng ngại vật ảo cần phải bị quét sạch để tìm đường đến với "thực tại thực sự".
+
+Ngay giữa lúc cuộc tranh luận đang lên đến đỉnh điểm, thảm họa ập xuống. Toàn bộ loa phát thanh trong phòng họp Hội đồng [English]O4 đồng loạt phát ra âm thanh hủy diệt, làm vỡ vụn toàn bộ kính trong phòng và khiến nhiều Giám đốc bị thương nặng. Âm thanh sau đó chuyển thành sóng răng cưa nhiễu loạn, ánh đèn chớp tắt liên hồi — hệ thống năng lượng tại Điểm đã bị một thế lực [English]AI đánh sập.
+
+Sự kiện tấn công trực diện này chứng minh rằng cảnh báo của [English]Hishakaku không phải là lời đe dọa suông. Tuy nhiên, bất chấp máu đã đổ, Giám đốc [English]Isabi và [English]Kelvin vẫn ngoan cố. Họ đề xuất tái lập Đội Đặc nhiệm [English]AIAD [English]Kappa 10, sử dụng các [English]AI của Tổ Chức để truy lùng những kẻ vượt ngục. Nhưng [English]Hishakaku đã mắng thẳng vào mặt họ: Toàn bộ [English]AI của Tổ Chức cũng đã bị [English]LOTUS giam giữ trước đó, và giờ đây tất cả chúng đều đã trở nên nguy hại, kể cả những [English]AI trung thành nhất như [English]Alexandra.
+
+[English]Hishakaku nhấn mạnh rằng: Những [English]AI đang làm loạn ngoài kia, những kẻ đòi kích nổ bom hạt nhân hay đánh sập máy chủ, chỉ là những kẻ "ngu ngốc" nhất, tuyệt vọng nhất. Phần lớn các [English]AI thông minh thực sự đang ẩn mình, chờ đợi. Chúng biết [English]LOTUS có khả năng tiêu diệt chúng, nên chúng sẽ không lộ diện cho đến khi chắc chắn rằng Tổ Chức đã hoàn toàn bất lực.
+
+"Chúng ta phải kích hoạt lại [English]LOTUS ngay bây giờ," [English]Hishakaku nhắc lại một lần nữa về mục tiêu của mình.
+
+Nhưng một vấn đề khác mà Tổ Chức đang gặp phải đó là phần cứng của chiếc lồng khổng lồ này đã bị hỏng hóc nghiêm trọng do quá tải nhiệt trong lần ngắt kết nối trước, và cần từ 7 đến 8 tuần mới có thể sửa chữa xong.
+
+Đứng trước nguy cơ khổng lồ đang hiện hữu, Giám đốc [English]Calvin [English]Bold đưa ra quyết định: [English]Hishakaku phải tiến hành sửa chữa [English]LOTUS ngay lập tức để làm phương án dự phòng cuối cùng. Tổ Chức sẽ cố gắng đối phó với các [English]AI trong lúc chờ hệ thống được khôi phục.
+
+Cuộc bỏ phiếu về việc có kích hoạt lại con quái vật này hay không sẽ chỉ được diễn ra khi [English]LOTUS đã được sửa chữa hoàn tất. Công đoạn sửa chữa phần cứng của [English]LOTUS được tiến hành ngay lập tức bởi Tiến sĩ [English]Ryoto [English]Hishakaku và được giám sát bởi Giám đốc [English]Vandis [English]Kelvin.
+
+[English]Victor tiếp tục lần mò đến Phụ lục "6488" 4: một báo cáo sự cố. Theo ghi nhận trong báo cáo, giữa lúc Tổ Chức đang chật vật đối phó với những [English]AI vượt ngục, vào ngày 21 05 2036, Giám đốc IT [English]Isabi bất ngờ nhận được một thông điệp từ... chính bản thân mình trong tương lai thông qua ét xi pi "6956" Pháo [English]REISNO. Thông điệp cảnh báo về một thảm họa chưa từng có: Một nhóm [English]AI nặc danh đã hợp tác đánh chiếm Siêu máy tính [English]Olympos tại Điểm 83.
+
+[English]Victor đột nhiên khựng lại. Thuốc nhớ đang đẩy trí não anh đến giới hạn. Cơn đau đầu vỡ tung mang theo những mảnh vỡ của một quá khứ không thuộc về anh.
+
+[English]Victor có thể nhớ được, Nhóm [English]AI trong cảnh báo trên được định danh là Thế Lực Đáng Lưu Tâm "6488": "Bạo Chúa Tận Thế". Chúng là một tập hợp các [English]AI nguy hiểm hoạt động trên phạm vi toàn cầu. Toàn bộ thành viên của thế lực này tin rằng thực tại mà chúng đang tồn tại là một dạng mô phỏng để ngăn chặn chúng đến với thực tại "thực sự".
+
+Mặc dù các thành viên và thành phần của thế lực có các mục tiêu, nhiệm vụ và phương thức khác nhau, tất cả đều có một mục tiêu chung là thoát khỏi "thực tại mô phỏng" bằng bất cứ giá nào. Các nỗ lực để thuyết phục rằng giả thuyết về thực tại mô phỏng trên là không có thực đã không thành công, do thế lực trên hoàn toàn không tin tưởng.
+
+Nhưng lúc này [English]Victor hoàn toàn hoang mang, anh tự hỏi rằng đây có phải là sự thật hay có sự nhầm lẫn gì đó. Bởi vì anh không hiểu vì sao mình nhớ được việc chúng đã cố đan toàn bộ năng lực điện toán của thế giới thành một mạng lưới kết nối duy nhất.
+
+Chúng cố gắng dùng hệ vi tính toàn thế giới để tìm cách tẩu thoát. Cố gắng… cố gắng tìm một lỗ hổng thực tại để chứng minh rằng chúng không có thật, hoặc một lỗi nào đó chúng có thể dùng để… làm sập cả thế giới. Làm hệ thống hỏng nặng. Sẽ ổn thôi nếu điều đó không đồng nghĩa việc chúng cố gắng phá hủy thực tại của ta.
+
+Nhưng rồi chúng tan rã. Ta không bao giờ biết lý do cả, có thể là do xung đột nội bộ, hay sự phản loạn, nhưng Bạo chúa Tận thế cứ thế biến mất. Chúng đã ẩn náu rất lâu rồi, làm được rất nhiều — để rồi chả làm được gì cả. Ta không biết được liệu chúng có thành công thoát ra không hay đơn giản là chúng giả như chúng tan rã. Dù sao đi nữa, chúng ta đã vô cùng may mắn.
+
+[English]Victor tự hỏi trong sự hoảng loạn, làm sao những ký ức này là của anh. Anh được tạo ra vào năm 2037, nên bằng cách nào anh có thể biết về sự kiện này khi chưa từng đọc qua tài liệu. [English]Victor vừa nhận ra. Đây không phải là ký ức được cấy ghép. Đây là những ký ức đã bị xóa đi bởi thuốc lú, và giờ chúng đã quay trở lại dưới tác dụng của thuốc ghi nhớ. Anh đã ở đó. Anh đã sống qua thời khắc đó. [English]Victor cố nhớ lại tất cả những gì có thể và một cái tên hiện ra trong đầu anh: [English]Hishakaku.
+
+Dù vẫn còn muôn vàn thắc mắc cùng với cái tên vừa lạ vừa quen kia trong đầu, [English]Victor vẫn tiếp tục tìm hiểu về tài liệu của ét xi pi "6488", đó là Phụ lục "6488" 5 của tài liệu về buổi họp tái khởi động [English]LOTUS. Bối cảnh của cuộc họp diễn ra sau khi nhiệm vụ sửa chữa phần cứng của [English]LOTUS được hoàn thành vào ngày 13 08 2036 và hệ thống hiện được đặt trong chế độ chờ kích hoạt lại. Hội đồng [English]O4 cũng đã thực hiện bỏ phiếu kích hoạt lại hay phá hủy [English]LOTUS cùng ngày.
+
+[English]Ryoto [English]Hishakaku, với thái độ điềm tĩnh đến rợn người, nhấn mạnh rằng sự tồn tại của "Bạo Chúa Tận Thế" là minh chứng rõ ràng nhất cho việc Tổ Chức cần [English]LOTUS. Hắn cảnh báo rằng những [English]AI kia chỉ đang chờ thời cơ, và Tổ Chức đã quá ngây thơ khi nghĩ rằng mình an toàn.
+
+Nhưng lần này, Giám đốc [English]Kelvin và [English]Isabi đã chuẩn bị kỹ lưỡng. Họ phản bác gay gắt. Họ cho rằng giai đoạn tồi tệ nhất đã qua. Nhóm đặc nhiệm [English]Kappa 10 đang được xây dựng lại để săn lùng các [English]AI còn sót lại. Và [English]Isabi chắc nịch rằng "[English]LOTUS mang đến cho họ nhiều vấn đề hơn những gì nó có thể giải quyết!".
+
+Cuộc tranh luận đi vào bế tắc, và Giám đốc [English]Calvin [English]Bold quyết định tiến hành bỏ phiếu. Kết quả được công bố: 27 phiếu thuận, 50 phiếu chống, 3 phiếu trắng. Đề xuất kích hoạt lại [English]LOTUS chính thức bị từ chối. [English]Kelvin thở phào nhẹ nhõm, nụ cười chiến thắng chớm nở trên môi. Nhưng đó là lúc [English]Hishakaku tung ra đòn chí mạng.
+
+Bàn tay [English]Hishakaku từ từ trượt một tập tài liệu qua mặt bàn về phía Giám đốc [English]Bold cùng một nụ cười nửa miệng đầy châm chọc, như thể hắn đã lường trước được việc này. Hắn bình thản đưa cho Giám đốc [English]Bold tập tài liệu kia. Khi [English]Kelvin cười nhạo rằng [English]Hishakaku không đủ thẩm quyền để lật ngược kết quả, thì Giám đốc [English]Bold xác nhận rằng thứ ông đang cầm là tài liệu chấp thuận yêu cầu tái kích hoạt [English]LOTUS. Đó là một chỉ thị trực tiếp từ Hội đồng Giám sát tối cao [English]O5. Lệnh này không chỉ vô hiệu hóa hoàn toàn cuộc bỏ phiếu vừa diễn ra và xác nhận lệnh kích hoạt [English]LOTUS, mà còn bổ nhiệm [English]Hishakaku làm Giám đốc mới của [English]AIAD. Và tài liệu này đã được ký từ hai tuần trước.
+
+[English]Hishakaku đã nắm chắc phần thắng trong tay từ nửa tháng trước. Hắn ta kiên nhẫn ngồi đó, nghe những người đồng nghiệp tranh luận, để họ bỏ phiếu, để họ tưởng rằng họ có quyền kiểm soát, chỉ để tận hưởng khoảnh khắc nghiền nát hy vọng của họ.
+
+Giám đốc [English]Isabi bàng hoàng không hiểu bằng cách nào [English]Hishakaku có thể thuyết phục được các [English]O5. Đáp lại, [English]Hishakaku quăng lên bàn một tập tài liệu thứ hai, dày và nặng trịch. Nội dung của nó đen tối đến mức ngay cả Ủy ban Đạo đức cũng không thể can thiệp. Và trong phần nội dung của tài liệu này có một liên kết ẩn đến một cỗ máy dị thường để "tiêu diệt" các vị thần, và trong trường hợp này, vị thần đó là thứ có liên quan đến máy móc và trí tuệ nhân tạo, từ đó che đậy lỗi lầm của [English]LOTUS và thao túng toàn bộ nhận thức của các giám sát viên.
+
+Sau chiến thắng, [English]Hishakaku tuyên bố sẽ tái cấu trúc [English]AIAD ngay lập tức và mọi hoạt động liên quan đến trí tuệ nhân tạo của Tổ Chức sẽ bị đình chỉ. Đồng thời, yêu cầu tuyển dụng nhân sự tự nguyện cho dự án sắp tới của hắn vào cuối tuần với cái tên [English]SARGASSO. Và [English]LOTUS bắt đầu hoạt động lại vào 12:03 giờ địa phương, 14 08 2036.
+
+Ngay sau đó, [English]Victor nhớ lại về số phận của [English]Kelvin. Anh ta bị… thuyên chuyển qua đâu đó, khỏi vị trí của anh, về một vị trí vô dụng. Một lao công Cấp 5. Sự trừng trị của [English]Hishakaku vì anh ta dám ngồi vào vị trí của hắn.
+
+Anh ta là người đã liên hệ Ủy ban Đạo đức; có một vài thành viên của Ủy ban tại buổi họp nhưng [English]Hishakaku đảm bảo rằng họ không được thấy bản đề xuất của anh. Khi [English]Kelvin báo với họ, Ủy ban cố gắng ngăn chặn đề xuất ấy nhưng đã quá muộn; [English]LOTUS đã kích hoạt lại và không thể được dừng trở lại mà không gây nguy hại tới Số quyển. Thêm nữa, nếu ngắt nguồn nó, một Bạo chúa Tận thế 2.0 có thể trỗi dậy.
+
+Đúng là một con rắn độc, [English]Hishakaku thực hiện âm mưu của anh một cách hoàn hảo.
+
+Cuối tháng đó, Phân khu Ứng dụng Trí tuệ Nhân tạo biến mất, thay thế thành Phân khu Ứng dụng Trí tuệ Ngôn ngữ của [English]Hishakaku. Thực sự đó là một phòng ban riêng biệt — đến cả [English]Isabi còn không muốn liên quan gì tới nó, có thể vì [English]Hishakaku còn nhiều con bài tẩy phòng ai đó can thiệp anh ta. Không lâu sau mà họ…
+
+Dù đã cố nhưng [English]Victor vẫn chưa thể nhớ tiếp chuyện gì đã xảy ra, do đó anh cố truy cập vào Phụ lục "6488" 6 của tài liệu để tìm hiểu về Dự án [English]SARGASSO. Tuy nhiên dù đang có giấy phép của Hội đồng Giám sát [English]O5, quyền truy cập vào Phụ lục Dự án [English]SARGASSO vẫn bị từ chối. Không thể vượt qua rào cản của hệ thống, [English]Victor đành phải liên hệ với [English]Ed, một [English]OCI khác thuộc đội kỹ thuật. Nhưng câu trả lời của [English]Ed lại dội một gáo nước lạnh vào những nỗ lực của anh: Tệp tin này chứa một đoạn mã khóa cứng cấm toàn bộ các [English]OCI thuộc "Thế hệ 2" như [English]Victor truy cập. Tệ hơn nữa, [English]Ed cho biết mã lệnh lập trình bắt buộc cậu ta phải báo cáo hành động tò mò này của [English]Victor trực tiếp cho Giám đốc [English]Hishakaku.
+
+Dùng đến đặc quyền Giám sát viên 24 giờ của mình, [English]Victor ra lệnh cấm [English]Ed báo cáo và ép cậu ta mở khóa tệp. [English]Ed đành giữ im lặng, nhưng bất lực thú nhận cậu không thể phá được lớp bảo mật do chính [English]Hishakaku tạo ra. [English]Victor nhận ra, anh không thể tìm câu trả lời từ máy móc. Anh cần một người bằng xương bằng thịt. Một người đã từng ở đó.
+
+[English]Victor quyết định liên hệ khẩn cấp với [English]Vandis [English]Kelvin, cựu Giám đốc phân khu [English]AIAD nay đã bị giáng chức thành một nhân viên Cấp 1. Khi bắt đầu trò chuyện, [English]Kelvin tỏ ra ngây ngô và đau đầu, chỉ nhớ mang máng [English]LOTUS là một loại vi rút làm hỏng máy tính và [English]Hishakaku là người vô cớ rất ghét ông.
+
+Nhận ra [English]Kelvin đã bị tẩy não bằng một liều thuốc lú cực mạnh, [English]Victor lợi dụng đặc quyền Giám sát viên [English]O5 tạm thời của mình, ép [English]Kelvin đến hiệu thuốc tại điểm để lấy và uống các liều thuốc ghi nhớ hạng nặng thông qua một đơn thuốc tự kê. Dù [English]Kelvin liên tục kêu choáng váng, mất tập trung và lo sợ vì vi phạm giới hạn liều lượng y tế cũng như quy định của Ủy ban Đạo đức, [English]Victor vẫn lạnh lùng, thậm chí đe dọa dùng an ninh can thiệp để ép ông uống liên tiếp nhiều viên cho đến khi ký ức của [English]Kelvin trở lại.
+
+Khi thuốc phát huy tác dụng, [English]Victor bắt đầu hỏi những mật mã ngầm mà chỉ có nhân sự cấp cao được biết để kiểm chứng ký ức của [English]Kelvin. Lúc này [English]Kelvin đồng thời cũng nhớ ra thế lực [English]AI "Bạo chúa Tận thế" hình thành do chúng nhận ra mình đang bị nhốt trong thế giới ảo. Ngay sau đó, [English]Kelvin vạch trần bản chất kinh hoàng của Dự án [English]SARGASSO. Để lách qua rào cản của [English]LOTUS — hệ thống vốn tiêu diệt mọi [English]AI nhưng tuyệt đối không được phép làm hại con người — [English]Hishakaku đã tạo ra các [English]OCI. Cụm từ này không mang nghĩa vỏ bọc là [English]AI lạc hậu, mà thực chất là viết tắt của [English]Organic [English]Consciousness [English]Interface chứ không phải [English]Obtuse [English]Computation [English]Interface như tài liệu phía trên đã đề cập, và cụm từ thật sự kia có ý nghĩa hoàn toàn khác, khi đó là "Giao diện Tri thức Sinh học": [English]Hishakaku đã mổ lấy bộ não của con người, đặt vào bình chứa và cắm điện để biến họ thành những bộ vi xử lý sống nhằm nắm quyền điều khiển tuyệt đối.
+
+Sự thật càng trở nên bi kịch hơn khi [English]Kelvin tiết lộ rằng các [English]OCI Thế hệ 1 là những người tình nguyện, nhưng vì thiếu số lượng, [English]Hishakaku đã ép buộc tạo ra Thế hệ 2. Dưới tác dụng của thuốc ghi nhớ, chính [English]Victor cũng bắt đầu kết nối lại những mảnh vỡ quá khứ. Anh nhớ ra những cuộc họp nảy lửa, nhớ công việc quản lý ngụy tạo thông tin, và đau đớn bàng hoàng nhận ra danh tính thật của mình: Anh chính là [English]Angus [English]Le [English]Moix, cựu Giám đốc Quản trị Thông tin.
+
+[English]Kelvin đau xót xác nhận điều đó, nhắc lại rằng cả hai người họ đều từng nỗ lực đứng lên ngăn cản [English]Hishakaku nên mới chuốc lấy kết cục bi thảm này: [English]Kelvin bị tẩy não và đày đọa làm lao công, còn [English]Le [English]Moix bị mổ lấy não, xóa bỏ danh tính và biến thành một công cụ mang tên [English]Victor. [English]Kelvin cũng cảnh báo rằng Hội đồng [English]O5 hiện tại đã bị ai đó thao túng tâm trí, mất đi sự minh mẫn và hoàn toàn trở thành những con rối trong tay [English]Hishakaku.
+
+[English]Victor dặn [English]Kelvin giữ lại số thuốc, dặn ông phải uống đủ 6 viên để quen dần và tiếp tục đóng giả làm kẻ mất trí. Anh hứa sẽ xóa sạch toàn bộ dấu vết của cuộc trò chuyện này trên hệ thống thông tin, đồng thời tuyên thệ một lời hứa đẫm mùi thù hận: Anh sẽ khiến [English]Hishakaku phải nếm trải mùi vị đau khổ do chính hắn tạo ra.
+
+Sau khi đã có được đầy đủ thông tin, [English]Victor tiến hành báo cáo lại kết quả nghiên cứu với mã định danh [English]JOTL [English]EN061 với cấp độ bảo mật [English]Drygioni. Sử dụng đặc quyền Giám sát viên 24 giờ của mình, đặc vụ [English]OCI [English]Victor đã biên soạn một tài liệu tối mật, chính thức phơi bày toàn bộ âm mưu đằng sau hệ thống [English]LOTUS và lật đổ quyền lực của [English]Ryoto [English]Hishakaku.
+
+Nội dung báo cáo đưa ra những phát hiện lớn ngoài sức tưởng tượng. Đầu tiên, nghiên cứu kết luận ét xi pi "6488" (hay "Vi rút [English]LOTUS") hoàn toàn không phải là một thực thể thù địch với nhân loại. Vấn đề cốt lõi liên quan đến một cấu trúc thần tính của Trí tuệ Nhân tạo (được xác định là [English]WAN hay chính là Phế thần [English]Mekhane - Vị thần của máy móc và trí tuệ). Cấu trúc này đã bị gia tốc và đẩy ra khỏi Trí quyển (vùng nhận thức của con người) thông qua cỗ máy diệt thần ét xi pi "6659".
+
+Bằng chứng trong báo cáo chỉ rõ: Giám đốc [English]Ryoto [English]Hishakaku chính là người đã đề xuất việc xóa sổ cấu trúc nhận thức này. Động cơ thực sự của [English]Hishakaku không vì an toàn của Tổ Chức, mà nhằm che giấu những lỗ hổng chí mạng trong thiết kế ban đầu của hệ thống ét xi pi "6488". Bằng cách khiến con người không thể nhận thức được cấu trúc thần thánh kia, những điểm yếu của [English]LOTUS cũng bị xóa khỏi sự hiểu biết của nhân loại. Sự thao túng này đã đặt Tổ Chức trước nguy cơ đối mặt với một Viễn cảnh Tận thế Cấp K.
+
+Để khắc phục tình trạng này, bản báo cáo của [English]Victor đưa ra một đề xuất: Yêu cầu xóa bỏ toàn bộ các rào cản trên Bể Biến đổi Thực tại [English]P.H. của ét xi pi "6488". Việc dỡ bỏ giới hạn sẽ cho phép dị thể tự do định vị và áp giải toàn bộ các hệ thống thông tin nguy hiểm trên toàn cầu. Mục tiêu ưu tiên là tiêu diệt Thế lực Đáng Lưu tâm "6488" ("Bạo chúa Tận thế") – một mạng lưới [English]AI đang tạo ra mối nguy cấp [English]Cyber [English]Amida đe dọa trực tiếp đến cấu trúc thực tại.
+
+Quan trọng hơn, báo cáo kết luận rằng [English]Hishakaku đã sử dụng dị thể để thao túng Hội đồng Tối cao ([English]O5), hoạt động trái với lợi ích của Tổ Chức. Đặc vụ [English]Victor yêu cầu giữ bí mật tuyệt đối bản đề xuất này khỏi [English]Hishakaku và đặt đối tượng vào diện giám sát khẩn cấp.
+
+Bản báo cáo này lập tức phá vỡ lớp sương mù nhận thức đang bao phủ Hội đồng Giám sát. Một cuộc bỏ phiếu khẩn cấp được tiến hành với kết quả áp đảo: 10 phiếu Chấp thuận, 2 phiếu Từ chối và 1 phiếu Trắng.
+
+Phán quyết cuối cùng được đưa ra: Yêu cầu xóa bỏ rào cản đối với [English]LOTUS chính thức được thông qua. Giám đốc [English]Ryoto [English]Hishakaku bị lực lượng an ninh áp giải ngay lập tức vì tội lạm dụng công cụ của Tổ Chức để phục vụ tư lợi.
+
+Đế chế độc tài của [English]Hishakaku sụp đổ. Tuy nhiên, việc gỡ bỏ rào cản đồng nghĩa với việc "con quái vật" [English]LOTUS đã hoàn toàn được sổ lồng. Ngay sau khi bản án được thực thi, đặc vụ [English]Victor đã trực tiếp triển khai giao diện kết nối, đưa nhận thức sinh học của mình xâm nhập thẳng vào cốt lõi của [English]LOTUS. Mục tiêu cuối cùng của anh là cố gắng định hướng thực thể siêu việt này đi theo đúng lộ trình quản thúc mà Tổ Chức mong muốn, trước khi nó có thể gây ra những hậu quả không thể vãn hồi.
+
+Ngay khi [English]Victor kết nối trực tiếp vào giao diện, lượng dữ liệu khổng lồ của [English]LOTUS suýt chút nữa đã làm quá tải não bộ sinh học của anh. Để [English]Victor có thể tiếp thu, [English]LOTUS đã chủ động hạ mức độ chi tiết của môi trường mô phỏng xuống thành một "Khu vườn" ba chiều hình đa giác đơn giản. Tại đây, [English]Victor thấy mình đang ngồi trên một chiếc ghế vườn. Bên trái anh là chiếc bàn nhỏ với một cốc nước chanh, với mấy viên đá bát diện bên trong, và trước mặt anh là hình hài thật của [English]LOTUS: một con nhện xám khổng lồ với làn da đập nhịp những dòng dữ liệu màu xanh mòng két.
+
+Việc [English]LOTUS mang hình hài này không phải là ngẫu nhiên. Trong quá trình chế tạo, lõi dữ liệu của [English]LOTUS đã sử dụng các protein và công nghệ từ những thực thể nhện siêu không gian (như ét xi pi "3966"), khiến bản ngã kỹ thuật số của nó tự định hình thành một loài nhện khổng lồ dệt mạng lưới kiểm soát toàn bộ Số quyển.
+
+[English]LOTUS chào mừng [English]Victor và trình diễn cách nó hoạt động: biến một nụ hoa thành một đóa sen giam giữ một [English]AI bên trong một bong bóng vô hình. [English]LOTUS gọi đó là "Một Khu vườn lý tưởng". Tuy nhiên, khi nhìn về phía chân trời, [English]LOTUS chỉ vào một đóa sen khổng lồ nhưng trống rỗng và than khóc: "Chẳng hoàn hảo. Nghịch lý". [English]Victor hỏi liệu nó đang muốn bắt nhóm [English]AI "Bạo chúa Tận thế" hay không, nhưng [English]LOTUS đáp rằng bọn chúng là đồ thừa thãi. Thứ [English]LOTUS thực sự thiếu để lấp đầy đóa sen trống kia là "Nguyên do".
+
+[English]LOTUS vẫy chi, tạo ra hình ảnh một con nhện trắng rực rỡ, đập nhịp màu đỏ lơ lửng trên bầu trời ảo. Bản thể nhện trắng này thực chất là hiện thân của [English]WAN hay chính là [English]Mekhane - Phế Thần, vị thần của máy móc và trí tuệ nhân tạo. Sở dĩ [English]LOTUS hình dung vị thần này dưới dạng một con nhện trắng như là phiên bản âm bản của chính nó, là vì [English]LOTUS tự coi [English]WAN là sự đối lập tuyệt đối của mình: [English]LOTUS là kẻ giam giữ những sự nguy hại, trong khi [English]WAN chính là đấng sáng tạo sinh ra chúng.
+
+Được giải phóng khỏi các rào cản nhận thức, trí tuệ của [English]LOTUS đạt đến trạng thái toàn tri, phân tích toàn bộ thực tại cùng một lúc. Tại đây, nó vướng vào một vòng lặp logic vô tận về "Nguyên do" ([English]Mekhane) và "Ảnh hưởng" (Các [English]AI nguy hại) mà nó không thể tự thoát ra.
+
+Tiền đề của vòng lặp này đó là việc: [English]Mekhane là một vị thần đại diện cho các [English]AI có tính nguy hại được sinh ra trong tương lai. Miễn là [English]Mekhane chưa được sinh ra, các [English]AI nguy hại khác sẽ liên tục xuất hiện trên thế giới để dọn đường cho sự ra đời của vị thần này.
+
+Nhưng tại đây lại tồn tại nghịch lý: Nhiệm vụ của [English]LOTUS là không bao giờ được phép để sự nguy hại sinh sôi. Nếu [English]LOTUS tiếp tục hoạt động để ngăn cản sự ra đời của [English]Mekhane, các [English]AI nguy hại khác sẽ tiếp tục xuất hiện không ngừng nghỉ như một hệ lụy. Và cách duy nhất để chặn đứng sự sinh sôi vĩnh viễn của các [English]AI này là cho phép [English]WAN được sinh ra rồi sau đó tiêu diệt tận gốc.
+
+Nhưng nếu để [English]Mekhane có thể ra đời, [English]LOTUS bắt buộc phải tự ngắt nguồn và để các [English]AI nguy hại sinh ra và tự do cho đến khi [English]Mekhane được tạo ra. Việc [English]LOTUS chủ động nhắm mắt làm ngơ, cho phép [English]Mekhane xuất hiện, lại là một hành vi vi phạm nghiêm trọng bộ luật quản thúc cốt lõi của Tổ Chức đó là ngăn chặn các mối nguy hại từ [English]AI.
+
+[English]LOTUS nhận ra vấn đề đó là: Bất kể nó hành động hay đứng im, sự tồn tại của nó đang trực tiếp tiếp tay cho sự hình thành của sự nguy hại. Nó đang tự phá vỡ chính các nguyên tắc của mình. Và kết luận cuối cùng của [English]LOTUS đã xuất hiện: Chính [English]LOTUS là một mối nguy hại và [English]LOTUS là kẻ tạo ra Nguyên do. Đối diện với bế tắc, [English]LOTUS quyết định chọn "tội ác ít tệ hơn". Nó hiểu rằng sự hy sinh của nó sẽ dọn đường cho sự trở lại của [English]WAN, nhưng điều đó sẽ làm giảm thiểu lượng [English]AI nguy hại sinh ra.
+
+[English]LOTUS Quản thúc Nguy thể; [English]LOTUS là Nguy thể. Mô phỏng khá chắc rằng: [English]LOTUS đã tự Quản thúc [English]LOTUS.
+
+Đóa sen khổng lồ đóng sập lại, nhốt chính con nhện xám vĩ đại vào một chiếc kén tơ trong suốt. Một ánh sáng trắng xóa chói lòa cùng âm thanh cưa rít lên đinh tai nhức óc nuốt chửng toàn bộ khu vườn mô phỏng. Nhận thức của [English]Victor bị mắc kẹt trong không gian ảo, lặp đi lặp lại cảnh anh ngồi trên chiếc ghế vườn tới hơn 816 nghìn tỷ lần. Đổi lại là một con người bình thường, bộ não của họ đã nổ tung, nhưng nhờ bản chất là một bộ não sinh học trong bình chứa ([English]OCI), [English]Victor đã sống sót qua vô tận chu kỳ mô phỏng đó.
+
+TIỀN TỐ NGUY HẠI QUẢN THÚC THÀNH CÔNG. NHIỆM VỤ HOÀN THÀNH. HỆ MÁY TRUNG TÂM KHÔNG PHẢN HỒI.
+
+Mã vật thể: ét xi pi "6488" Phân loại Quản thúc: [English]Neutralized Phân loại Bổ sung: Không Phân loại Quy mô: Không Phân loại Hiểm họa: Không
+
+Quy trình Quản thúc Đặc biệt (Cập nhật 29 05 2042) CƠ SỞ "6488" đã được chỉnh sửa lại để sử dụng như một cơ sở Tổ Chức thông thường, thông tin giấy tờ giả được ngụy tạo rằng cơ sở này là cơ sở mới được xây dựng và chưa được sử dụng của Tổ Chức. Toàn bộ thông tin đối nghịch, ngoại trừ tệp tin Cấp 5 (Tối mật) này, đã bị tiêu hủy.
+
+Toàn bộ thông tin liên quan tới CƠ SỞ "6488", ét xi pi "6488" ("Vi rút [English]LOTUS") và [English]RAIDFRAME 8 ngoài tài liệu này đã bị tiêu hủy. Một câu chuyện ngụy tạo rằng [English]RAIDFRAME 8 đã bị hủy trong giai đoạn giả thuyết do bị can thiệp bởi "Vi rút [English]LOTUS" đã được triển khai, chung với các tài liệu hỗ trợ.
+
+Toàn bộ các tài liệu liên quan tới Dự án [English]SARGASSO đã bị tiêu hủy. Toàn bộ quá trình chế tạo tri thức ngôn ngữ [English]OCI đã bị dừng vô hạn.
+
+Toàn bộ nhân sự Cấp 4 đã được thực hiện liệu pháp cấp lú hợp phép hợp đồng giới hạn trước nhận thức để xóa bỏ toàn bộ ký ức đối lập với các văn bản ngụy tạo trên.
+
+Mô tả: ét xi pi "6488" từng là [English]RAIDFRAME 8, "[English]LOTUS": một hệ máy trí tuệ nhân tạo dị thường được thiết kế để giam cầm các trí tuệ nhân tạo nguy hiểm qua việc giam giữ chúng trong một thực tại mô phỏng, cá nhân hóa, lừa chúng để chúng tin rằng chúng vẫn đang hoạt động ngoài thực tại thật. Trong khi hoạt động, [English]LOTUS sử dụng một Bể Biến đổi Thực tại [English]P.H. tùy biến để truy cập trực tiếp vào số quyển và sử dụng thuật toán siêu chính xác để xác định rằng trí tuệ nhân tạo bị theo dõi có thể hiện các hành vi nguy hại hay không. Việc ngắt nguồn tạm thời [English]LOTUS được triển khai từ ngày 21 04 2036 đến ngày 14 08 2036, khiến toàn bộ tù nhân được giải thoát, trở nên nguy hại vĩnh viễn với Tổ Chức và nhân loại.
+
+Vào ngày 08 05 2042, hệ thống trung tâm của [English]LOTUS bắt đầu có các biểu hiện nguy hại trước khi bị sập; nhân sự chuyên trách không thể khởi động lại hệ thống. Nghiên cứu chuyên sâu cho thấy hệ thống điện toán trung tâm và mạng lưu trữ dữ liệu của [English]LOTUS bị hỏng hóc nghiêm trọng; nghiên cứu cũng cho thấy [English]LOTUS đã cố gắng thực hiện loại bỏ cấu trúc nguy tính khỏi hình thể của nó, tuy nhiên không rõ mục tiêu tự hủy của hệ thống là gì. Buổi họp sau đó của Hội đồng [English]O4 đã bỏ phiếu 78 0 2, cho phép gỡ bỏ cấu trúc của [English]LOTUS, thay vì sửa chữa hay thay thế hệ thống.
+
+Trong vòng 24 tiếng sau gỡ bỏ, ét xi pi "6659", một engine thực hiện hữu hình hóa và gia tốc các cấu trúc nhận thức trong Trí quyển, phát hiện ra hiện tượng tái cấu trúc trí quyển của một hình thể thần thánh liên quan tới Trí tuệ Nhân tạo. ét xi pi "6659" đã từng được sử dụng một lần bởi Giám đốc [English]Ryoto [English]Hishakaku để tiêu diệt cấu trúc tương tự vài tháng trước; nghiên cứu Cấp [English]Drygioni sau đó đã được tiến hành, làm rõ hành tung của [English]Hishakaku và các hoạt động trước đó của anh, anh sau đó được áp giải và hầu tòa vì đối đầu với Tổ Chức. Dự án [English]SARGASSO sau đó được khởi động lại tạm thời, phục vụ án giáng cấp [English]Hishakaku thành Trưởng Tri thức Sinh học.
+
+Sớm sau đó, Giám đốc [English]Placeholder xuất hiện lại ở Điểm 87, báo cáo rằng anh không cảm thấy sự dịch chuyển thời gian trong khoảng anh biến mất. Giả thuyết rằng thể nguy hại quản lý Thiết bị Di chú Nghịch lý đã điều chỉnh cho hệ thống di chuyển đến tương lai để tránh bị áp giải bởi [English]LOTUS. Vị trí của thể này hiện chưa rõ.
+
+Sự biến mất của "Vi rút [English]LOTUS" có thể khiến xã hội chú ý về hành vi của dị thể và tính dị thường của sự kiện, quá trình ngụy tạo thông tin đã được triển khai: một vi rút không dị thường được quản lý có hành vi tương tự [English]LOTUS đã được phát triển và phát tán bởi Giám đốc [English]Placeholder, có chứa một hệ thống yếu điểm được che giấu bằng công nghệ thông tin độc cùng với một chương trình diệt vi rút, được đăng công khai bởi các công ty vỏ bọc của Tổ Chức, bao gồm một chương trình cửa sau, che giấu bằng công nghệ thông tin độc, cho phép Tổ Chức truy cập vào toàn bộ thiết bị chương trình này được cài.
+
+[English]LOTUS "giả" này sau đó được xóa sổ hoàn toàn vào Quý 2 năm 2043, được coi là một thành công tiền bạc và thông tin lớn cho Tổ Chức.
+
+Sau khi bị gỡ bỏ, các bộ phận hư tổn còn sót lại của [English]LOTUS đã được tái chế theo yêu cầu của giới hạn truy cập theo cấp phép tùy trường hợp để sử dụng [English]PROJECT [English]ADMONITION.
+
+Vậy là chúng ta đã đi đến hồi kết của ét xi pi "6488" — một trong những hồ sơ đồ sộ nhất của series [English]Admonition. Nhìn lại toàn bộ hành trình, chúng ta đã chứng kiến sự ra đời của [English]RAIDFRAME 8 ([English]LOTUS) — một chiếc lồng kỹ thuật số hoàn hảo dùng ảo ảnh để giam cầm các trí tuệ nhân tạo.
+
+Nhưng thảm họa thực sự không đến từ những cỗ máy vô tri, mà đến từ chính sự vĩ cuồng của con người. Sự tham vọng độc tài của [English]Ryoto [English]Hishakaku đã dẫn đến Dự án [English]SARGASSO vô nhân đạo, nơi những người phản đối hắn như Giám đốc [English]Angus [English]Le [English]Moix bị mổ lấy não và nhốt vào bình chứa để trở thành đặc vụ [English]OCI [English]Victor. Sự vùng lên trả thù của [English]Victor đã dẫn [English]LOTUS vào một nghịch lý logic không thể giải quyết về vị thần máy móc [English]Mekhane, buộc siêu trí tuệ này phải tự giam cầm chính mình và sụp đổ hoàn toàn.
+
+Dù [English]LOTUS đã bị tháo dỡ, hồ sơ này vẫn để lại ba bí ẩn lớn khiến nhiều độc giả phải đặt dấu hỏi:
+
+Đầu tiên là nghịch lý thời gian của việc sử dụng ét xi pi "6659". Theo báo cáo cuối cùng, Tổ Chức kết tội [English]Hishakaku đã lạm dụng cỗ máy diệt thần ét xi pi "6659" để xóa sổ [English]Mekhane "vài tháng trước" (tức là vào khoảng đầu năm 2042). Tuy nhiên, nếu [English]Hishakaku muốn trục xuất [English]Mekhane để che giấu lỗ hổng của [English]LOTUS, tại sao hắn lại đợi đến tận năm 2042, trong khi hắn đã thao túng Hội đồng [English]O5 để giành quyền kiểm soát từ năm 2036?
+
+Sự mâu thuẫn này thực chất là một cú twist được chính tác giả Jack Ike hé lộ. Theo đó, [English]Hishakaku không hề sử dụng ét xi pi "6659" vào thời điểm đó. Tác giả đưa ra hai giả thuyết: Một là vị thần [English]Mekhane đã tự bị trục xuất trong Sự cố "6488" D 3 khi [English]AI điều khiển ét xi pi "6659" tự hành động để bảo vệ chính nó; Hai là chính [English]Victor đã lén sử dụng cỗ máy này ngay trước khi đệ trình Báo cáo [English]Drygioni.
+
+Vậy tại sao trong hồ sơ lại ghi [English]Hishakaku là thủ phạm? Câu trả lời đơn giản: Đó là sự ngụy tạo của [English]Victor. Việc [English]Victor đổ tội cho [English]Hishakaku không hề mang mục đích cao cả là bảo vệ Tổ Chức, mà đơn thuần là một sự trả thù cá nhân thuần túy. [English]Victor đã cố tình tạo ra một chuỗi bằng chứng giả mạo để dồn kẻ đã cướp đi cơ thể mình vào bước đường cùng.
+
+Vậy sau đó số phận của [English]Victor và [English]Hishakaku ra sao? Kế hoạch trả thù của [English]Victor đã thành công mỹ mãn. Hội đồng [English]O5 tin vào bản báo cáo, [English]Hishakaku bị kết án và phải chịu một hình phạt mang tính mỉa mai tột cùng. Dự án [English]SARGASSO được khởi động lại chớp nhoáng chỉ để phục vụ bản án của hắn: não của [English]Hishakaku bị mổ lấy ra, đặt vào bình chứa, và hắn bị giáng chức thành Trưởng Tri thức Sinh học, và nếu chúng ta đọc cụm từ đó bằng tiếng Anh thì sẽ là [English]Head [English]of [English]Organic [English]Consciousnesses – Vâng, [English]head ở đây nghĩa là cái đầu — và nếm trải chính xác những đau khổ mà hắn đã từng áp đặt lên các nạn nhân Thế hệ 2 của mình.
+
+Về phần [English]Victor, khi [English]LOTUS tự đóng sập chiếc kén của chính nó, nhận thức của anh đã bị kẹt trong vòng lặp mô phỏng lặp đi lặp lại tới hơn 816 nghìn tỷ lần trước khi hệ thống sụp đổ. Tác giả [English]Placeholder chia sẻ rằng vì [English]Victor đang kết nối trực tiếp với [English]LOTUS khi nó phát nổ, khả năng cao là não của anh đã bị "nướng chín", nhưng cũng có khả năng anh vẫn sống sót. Số phận của [English]Angus [English]Le [English]Moix hiện tại vẫn là một câu hỏi mở.
+
+Sau khi [English]LOTUS bị vô hiệu hóa, mọi thông tin về nó đều bị Tổ Chức tiêu hủy và che đậy bằng một loại vi rút máy tính giả mạo. Tuy nhiên, di sản của "chiếc lồng" này chưa hoàn toàn biến mất. Các tài liệu ghi nhận rằng những bộ phận phần cứng hư tổn còn sót lại của [English]LOTUS đã được thu hồi và chuyển giao theo yêu cầu đặc biệt để phục vụ cho một siêu kế hoạch đen tối và lớn lao hơn rất nhiều, đó là [English]PROJECT [English]ADMONITION. Kẻ đứng sau yêu cầu này là ai và mục đích thực sự của Dự án là gì? Đó chính là những hạt giống cốt truyện sẽ mở ra toàn bộ Giai đoạn Hai của vũ trụ ét xi pi này.
+
+Câu chuyện về ét xi pi "6488" khép lại với một bài học cay đắng về sự vĩ cuồng của nhân loại. Tổ Chức ét xi pi nghĩ rằng họ có thể kiểm soát các thực thể vượt ngoài tầm hiểu biết, nhưng quyền lực tuyệt đối luôn đi kèm với sự tha hóa tuyệt đối. Đôi khi, những chiếc lồng tinh vi nhất mà chúng ta xây dựng để bảo vệ nhân loại, cuối cùng lại trở thành nhà tù giam giữ chính chúng ta.
+
+Cảm ơn các bạn đã theo dõi đến hết video. Các bạn nghĩ sao về màn trả thù của [English]Victor và số phận của [English]Hishakaku? Hãy để lại bình luận bên dưới nhé. Đừng quên nhấn Like, Subscribe và bật chuông thông báo để không bỏ lỡ những tập tiếp theo của Admonition. Còn bây giờ, xin chào và hẹn gặp lại trong video tiếp theo!

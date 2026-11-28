@@ -1,0 +1,495 @@
+SOURCE: SCP-6183/explain-part-1.docx
+SHA256: 7ca3cc369a60acbd9110897a1427d9529a5b907aeb3b25e3eb7bc42b375e6873
+EXTRACTION: document.xml body paragraphs; tables/textboxes/notes may be incomplete
+
+Chào mọi người, lại là ToErrDivine đây. Hôm nay tôi sẽ nói về phần xen giữa của series ADMONITION (bạn cũng có thể gọi là phần 4.5 nếu muốn), SCP-6183, “B L A C K B O X”, của Billith, MontagueETC và Liryn. Tôi muốn cảm ơn Billith, một đồng nghiệp vô giá nhưng xin được giấu tên, và các mod vì tất cả sự giúp đỡ—tôi không thể làm được nếu thiếu mọi người. Như thường lệ, đây không phải là tác phẩm của tôi, tôi không viết nó và tôi cũng không có tất cả câu trả lời, v.v.
+
+Trước khi bắt đầu, vài thông tin nền: giống như một bài tôi từng “giải mật”, SCP-6109, bài này được viết cho GoblinCon, nơi mọi người nhận một chủ đề và phải viết một bài phù hợp với chủ đề đó. Và, giống như 6109, bài này đã thắng suất cho chủ đề của nó (thực tế, nó còn là quán quân của cuộc thi, đạt điểm cao nhất trong tất cả các bài dự thi). Chủ đề đó là “Xoá”. Chúng ta sẽ quay lại chuyện này sau.
+
+Đây không phải là SCP đầu tiên có sự xuất hiện của Phòng Xoá Bỏ (Department of Deletions) — cái đầu tiên là SCP-7079, “C H I A S M A” — nhưng SCP-6183 lại là bài được viết trước. (Nếu bạn thắc mắc thì đúng vậy, tất cả các bài về DOD đều có tên nghe như tên thuốc trong một game cyberpunk, đó là một lựa chọn phong cách. Và thật lòng mà nói, tôi cũng sẽ không giả vờ rằng mình sẽ không thử “hút” chút C H I A S M A nếu ai đó đưa cho tôi.)
+
+(Ngoài ra, tôi được biết khoảng trắng giữa mỗi chữ cái được gọi là “whitespacing”, nên với mỗi ký tự đại diện cho một mảnh của tổng thể (trong trường hợp này là cả từ), chúng ta về mặt chữ nghĩa có “khoảng trắng” nằm giữa BLACKBOX.)
+
+Trước khi đi vào nội dung, có một điều quan trọng: theo lời Billith, “Các phần xen giữa (Intermissions) của Admonition khác với các tập chính vì nhiều lý do, đóng vai trò xây dựng thế giới và tạo hương vị cho tương lai/quá khứ của series.” Thêm nữa, phần này diễn ra trước phần còn lại của series, nên hãy ghi nhớ điều đó khi chúng ta tiếp tục.
+
+(Thêm chút hương vị: có một bản nhạc nền ambient phát khi mở SCP này. Nó không hoạt động trên mọi trình duyệt, nên nếu bạn không nghe được, đây là đường link.)Phần Một: Sẵn sàng hay không, bạn đã bắt đầu một trò chơi
+
+Giờ thì có hai câu hỏi hiển nhiên: một, “black box” là gì? Có vài nghĩa khả dĩ, và điều đó là chủ ý — trích từ trang trung tâm của DOD: “Mỗi tác phẩm Deletions đến nay đều có tên mang nhiều lớp nghĩa, với C H I A S M A có khoảng năm hoặc sáu nghĩa ngầm nếu tính các từ tương tự (ví dụ: chiasmus, chiasm).”
+
+Đây là vài nghĩa có thể:
+
+1: Còn gọi là hộp ghi chuyến bay — một thiết bị ghi đặt trên máy bay để ghi lại thông tin về chuyến bay nhằm giúp điều tra nguyên nhân nếu máy bay gặp nạn. (Thực ra tên gọi hơi sai — ngày nay hộp ghi được sơn màu cam sáng để dễ nhận diện.)
+
+2: Thuật ngữ trong tin học và kỹ thuật chỉ một thiết bị hoặc hệ thống mà bạn thấy được đầu vào và đầu ra, nhưng không thấy (và cũng không cần thấy) cách nó hoạt động bên trong. (Ví dụ, bạn xoay tay nắm cửa để mở cửa, nhưng bạn không nhìn — và cũng không cần nhìn — cơ chế bên trong của tay nắm.)
+
+3: Thanh kiểm duyệt. Bạn biết đấy, mấy “anh chàng” này. ██ ██ ██ ██ ██ ██
+
+4: Từ chính trang trung tâm DOD: “Dữ liệu phế phẩm sống sót từ các tường thuật trước đó đã bị xóa.”
+
+Giờ, tôi không phải tác giả, nhưng nếu bắt tôi đoán nghĩa nào liên quan ở đây, tôi sẽ nói… tất cả. :) Lát nữa sẽ rõ vì sao.
+
+Và câu hỏi thứ hai: Department of Deletions (Phòng Xóa Bỏ) là gì?
+
+… nghe này, tôi thật sự không cố tỏ ra khôn lỏi đâu, nhưng tôi khó nghĩ ra câu trả lời nào tốt hơn “Họ là một phòng ban chuyên xóa bỏ mọi thứ.” Chúng ta sẽ có câu trả lời rõ ràng hơn ngay thôi, được chứ?
+
+Vậy là, sau một khoảng trống lớn, ta thấy logo tam giác đệ quy của DOD, rồi một thông báo:
+
+TÀI LIỆU NÀY ĐÃ ĐƯỢC ĐÁNH DẤU CHO DELETIONS
+
+Trang Hub bảo tôi rằng điều này nghĩa là tài liệu này được dự định gửi đến phòng ban — một lối chơi chữ, như thể nói nó “được định xóa bỏ”, nhưng thực ra không phải thế. Rồi ta gặp tiêu đề ACS: đây là Level hình hộp. Không đùa đâu, chỗ lẽ ra có con số thì chỉ là một ô trông như bảng câu đố, và dòng chữ bên dưới bị biến dạng thành các ô trắng.
+
+Thứ này được phân loại Keter, không hay ho gì. Phân loại thứ cấp của nó là Radix; hướng dẫn giải thích rằng điều đó nghĩa là “Mục thể đã được tích hợp vào cấu trúc chỉ huy của Tổ Chức.” Nó giống với phân loại “Yesod”, trừ việc “Yesod” dùng cho các dị thường liên hệ đến Do Thái giáo.
+
+Lớp gây xáo trộn của nó là “Infrared” (hồng ngoại), nghĩa là “Mức độ xáo trộn mà mục thể có thể gây ra/đang gây ra không thể xác định.” Điềm lành ghê! Và cuối cùng, lớp rủi ro là “Cryptic” (bí ẩn), nghĩa là “Mức độ nguy hiểm mà mục thể có thể gây ra/đang gây ra không thể xác định.” Tuyệt vời! Tóm lại, cơ bản là chúng ta chẳng biết mẹ gì về thứ này.
+
+… hoặc là, họ muốn chúng ta chẳng biết mẹ gì về thứ này. Cảm giác như đó là một khả năng thật sự ở đây.
+
+(Tôi phải nói là nhìn các biểu tượng trên banner khiến tôi có cảm giác như đang ở tập Lost nơi Locke thấy bản đồ cửa chặn dưới tia cực tím. Trời ơi, phim đó hay thật… ít nhất là vài mùa đầu. Đừng @ tôi.)
+
+Giờ chúng ta có một bức ảnh; đó là một đường hầm tròn gần như tối om, trông như giao thoa giữa các đường hầm Voltaic trong Myst 3: Exile và vài lối đi trong Mass Effect 2. Chú thích bảo đây là “Lối dẫn tới Trạm Nghiên cứu Mnemosyne.”
+
+Mnemosyne (phát âm “Neh-MOH-see-nee”, đủ để chứng minh là tôi đã phát âm sai trong đầu cả đời) là nữ thần ký ức, nhưng về mặt kỹ thuật bà là một Titan, không phải thần. Bà là mẹ của chín Nàng Thơ (có thể bạn đã nghe về họ), còn cha là cháu trai của bà, Zeus. (Có phiên bản Hy Lạp cổ của câu “roll tide” không nhỉ?)
+
+Vì Trạm Nghiên cứu Mnemosyne lần đầu xuất hiện trong bài này, tôi không có nhiều điều để nói thêm, nên tiếp tục đọc nhé.
+
+Các phòng ban được chỉ định ở đây là Giải biên chế (Decommissioning) và Essophysics, và một chú thích chân trang cho biết cái sau là theo yêu cầu của “[DELETED]”. Bằng cách nào đó tôi có linh cảm là chúng ta sẽ rất quen thuộc với [DELETED].
+
+Trưởng dự án ở đây là Calvin Bold, các cơ sở được phân công là 01, 17, 19 và [DELETED], và trưởng bộ phận nghiên cứu là một mảng ô trắng nữa.
+
+Đây là Thủ tục Quản thúc Đặc biệt:
+
+SPECIAL CONTAINMENT PROCEDURES: Vì SCP-6183 không tồn tại hoàn toàn trong phần không gian pha có thể tiếp cận của lần lặp vũ trụ này, hiện tại không thể xác định hiệu quả của các nỗ lực quản thúc đang diễn ra.
+
+Một phương tiện giám sát và quản thúc hiệu quả là cần thiết và phải được triển khai sớm nhất có thể, bất chấp mọi lợi ích được cho là do sự tồn tại của SCP-6183 mang lại.
+
+OK, vậy là họ đang cố quản thúc thứ này, nhưng thật sự không thể biết họ làm tốt tới đâu. Và họ muốn đảm bảo đang quản thúc nó, ngay cả khi sự tồn tại của nó đang mang lại lợi ích (hoặc ngay cả khi người ta nghĩ là có lợi).
+
+Có vài chú thích chân trang ở đây. Chú thích 2 nằm sau “phase space iteration” và nói: “Tập hợp tất cả trạng thái của toàn bộ năng lượng và vật chất trong vũ trụ có thể được tiếp cận về mặt lý thuyết với các điều kiện ban đầu của dòng thời gian đó; ví dụ: bất kỳ thứ gì, ở bất kỳ đâu, tại bất kỳ thời điểm nào.” Số 3 giải thích “Infrared” và “Cryptic” nghĩa là gì. Số 4 ở cuối câu cuối và giải thích “Radix”.
+
+Ai sẵn sàng cho phần mô tả?
+
+object reference not set to instance of object ; description_2.rtf does not exist
+
+object reference not set to instance of object ; description_3.rtf does not exist
+
+object reference not set to instance of object ; description_4.rtf does not exist
+
+object reference not set to instance of object ; description_5.rtf does not exist
+
+object reference not set to instance of object ; description_6.rtf does not exist
+
+Ừ thì, vậy là giải thích hết sạch mọi thứ rồi đấy! Không hiểu sao tôi vẫn còn ở đây.
+
+Cũng có một ảnh gif, chú thích “[DELETED]”. Gif là một cầu thang phần lớn không có đèn đi xuống một cánh cửa mở. Căn phòng bên kia cửa cũng tối om, nên chẳng có gì để thấy cả. Không có gì di chuyển trong gif, chỉ là hình bị giật nhẹ. Thật sự cho tôi cảm giác SCP-087. (Tôi đoán có thể có thứ gì khác trong gif, nhưng tôi sẽ không ngồi nhìn chằm chằm nó cả tiếng đâu, xin lỗi.)
+
+Đến lúc cho phụ lục đầu tiên: “Khám phá”. Đây là đoạn mở đầu.
+
+SCP-6183 được phát hiện sau cuộc điều tra về một sự cố cơ sở dữ liệu ngày càng trầm trọng, trong đó toàn bộ các phân khu của không gian ký ức đã bị xóa không thể được ghi đè đúng cách. Nghiên cứu của Cơ quan Lưu trữ và An ninh Thông tin (RAISA) về những phân khu hỏng này đã phát hiện một bản sao lưu vĩnh viễn của dữ liệu lưu trữ đã xóa được giữ trên một máy chủ bí mật của Tổ Chức (SCP-6183-A), được cho là thuộc sở hữu của “Phòng Xóa Bỏ” (Department of Deletions), đặt tại tầng hầm thứ 48 của Điểm-19, vốn… không tồn tại.
+
+Ồ, ồ, ồ. Vậy là một lượng dữ liệu lưu trữ đã xóa đang được sao lưu vĩnh viễn bởi Phòng Xóa Bỏ… không tồn tại. Bằng cách nào đó, tôi không nghĩ đây là tai nạn hay trùng hợp.
+
+Giờ câu hỏi là: đây chỉ là dữ liệu ngẫu nhiên, hay là dữ liệu cụ thể?
+
+SCP-6183-A nhận khoảng 1% hồ sơ SCP bị gỡ khỏi kho lưu trữ chính (SCP-6183-A-1), bất kể thiết bị có truy cập internet hay có điện hay không, thậm chí khi đặt trong Trường Loại Trừ Faraday.
+
+Vậy hoặc là họ “vớt” nhiều đến mức lên thành 1%, hoặc 1% mặc định được gửi vào máy chủ này và không gì có thể ngăn lại.
+
+Gần như tất cả các mẫu SCP-6183-A-1 quan sát được đều bị hỏng nặng, thường đến mức không thể truy cập. Tuy nhiên, soi kỹ từng mẫu cho thấy có vẻ như có các thông điệp được che giấu bên trong:
+
+object reference not set to instance of object ; messagelog_1.rtf does not exist
+
+object reference not set to instance of object ; messagelog_2.rtf does not exist
+
+object reference not set to instance of object ; messagelog_3.rtf does not exist
+
+Ờ thì, hữu ích ghê.
+
+Còn hay hơn nữa! Phụ lục thứ hai và thứ ba cũng… không tồn tại. Cái có tồn tại là phụ lục bốn, “Cuộc họp Giải biên chế (Decommissioning)”. Tôi sẽ tóm lại cho bạn.
+
+Bản ngắn gọn: tốc độ phát hiện dị thường mới đã tăng gần 50% trong thập kỷ qua, và có vẻ họ đang ở bờ vực một kịch bản “bùng nổ trẻ sơ sinh dị thường” — thứ sẽ phá hủy hoàn toàn Bức Màn. Không may, không có giải pháp dễ dàng: họ không đủ nguồn lực để quản thúc tất cả, và lựa chọn duy nhất có tiềm năng bền vững dài hạn là giải biên chế — nhưng điều đó không đơn giản. Nó không rẻ, họ phải có biện pháp phòng ngừa để mọi thứ không vượt tầm kiểm soát, và xử lý huyền âm (acroamatic abatement) — tức là tiêu hủy chất thải dị thường — cũng cực kỳ rủi ro và tốn kém. Và giải biên chế không phải kiểu “bắn phát chết luôn” — mỗi dị thường là một cách tiếp cận riêng. Tệ hơn, tỉ lệ thành công của các ca giải biên chế đã giảm 25% trong ba năm qua.
+
+Vì sao? Đơn giản: Tổ Chức tồn tại càng lâu, các Nhóm Quan Tâm (GoI) càng có khả năng phát triển biện pháp đối phó, và các dị thường “hoang dã” cũng thích nghi theo. Đúng lúc họ bắt đầu bàn xem có thể làm gì, thì chuyện này xảy ra:
+
+<[DELETED] đưa cho O5-8 một tờ giấy.>
+
+O5-8: Cảm ơ—
+
+<Im lặng trong bản ghi.>
+
+[...]
+
+Giám đốc Bold: Để ghi vào biên bản thì, ờ, tôi tin là tôi vừa thấy một cánh tay… không thân… đưa cho Giám Sát một tài liệu rồi biến mất.
+
+Khá lịch sự đấy, cánh tay ạ.
+
+(Trước khi tiếp: đoạn nói xử lý huyền âm cực rủi ro và tốn kém ấy? Sẽ rất quan trọng cho phần thứ năm, SCP-7243.)
+
+Phụ lục năm có tồn tại, nhưng nó tên “addenda_5.rtf”, kèm theo “▀ ▝ ▙▚▞▁ █▕ ▅”. Đây là các ký hiệu Unicode; về lý thuyết có thể dịch, nhưng Billith nói trong bài tác giả rằng mấy ký hiệu trong bài này đều vô nghĩa, vì nếu có nghĩa thì sẽ dễ quá (ông ấy cũng nói: “Lý do các ký hiệu unicode không thể dịch chỉ đơn giản vì chủ đề xóa bỏ và mất dữ liệu. Hầu hết thời gian, gần như bất khả để gom các mảnh vỡ của một tệp bị phân mảnh và ghép lại.”). Không thể dễ dàng thế được — dù như các trợ lý xuất sắc của tôi chỉ ra, một ô đen/ký hiệu Unicode dường như tương ứng một chữ cái, nên về lý thuyết có thể suy ra một số đoạn về sau.
+
+Dù sao, đoạn này không dài: “\[DELETED\]” như trước (tôi sẽ gọi là “Deleted” cho dễ) xuất hiện trong một phòng nghỉ, khiến Nghiên cứu viên Tập sự Constance Morgan sợ chết khiếp. Sau một cuộc đối thoại ngắn, Deleted xác nhận họ đã đến đúng thời điểm, nhưng phòng nghỉ ở tầng trên so với nơi họ định đến, thế là họ… rời đi không chút khách sáo.
+
+Nghiên cứu viên Morgan: <tự trấn tĩnh> Ừ, được rồi.
+
+Đến phụ lục sáu, một cuộc hội thoại giữa…
+
+CÁC BÊN THAM DỰ:
+
+- Dir. H. Genevieve (Phòng Essophysics)
+
+- [DELETED]
+
+Tôi biết là theo trình tự thời gian thì chuyện này còn chưa xảy ra, nhưng thưa bà, lần trước chúng ta nghe lời bà thì phiên bản bản-ngã-timeline-khác của bà đã biến 682 thành thần và phá hỏng mọi thứ với tất cả mọi người. Tôi sẽ không nghe bà thêm lần nào nữa đâu.
+
+May là trọng tâm không phải chúng ta phải nghe bà ấy, mà là bà ấy phải nghe Deleted.
+
+[DELETED]: Dù sao thì, tôi rất mừng được nói chuyện với bà thế này. Lần gần nhất tôi có một cuộc trò chuyện mặt-đối-mặt với người khác là…
+
+Thật ra, tôi không thể nói được. Thường thì chúng tôi chỉ đưa được một chi thể qua, chắc bà có nghe rồi. Đây là một khoa học… không chính xác. Càng đừng nghĩ về nó thì càng hoạt động tốt hơn.
+
+Hơi kỳ quặc, nhưng thôi tiếp tục. Genevieve hỏi vì sao Deleted ở đây; Deleted hỏi bà có nhận được tờ ghi chú không, Genevieve nói có, nhưng không biết nó liên quan gì đến bà. Deleted nói…
+
+[DELETED]: Về cơ sở dữ liệu. Và sự nghiệp của bà. Nhưng chủ yếu là cơ sở dữ liệu. Tất cả đều đã ở trong ghi chú.
+
+Hừm.
+
+Genevieve đọc lại ghi chú và hỏi “[QUERY:DENIED]” được nhắc ở cuối là gì. Deleted nói họ không thể trả lời, và họ nghĩ bà biết là họ chưa thể trả lời, chưa phải lúc. Genevieve đáp đại ý “OK, nói thẳng nhé: không phải việc của tôi.” Deleted bảo bà ngưng càm ràm và rằng họ đã đến gặp bà, “Hoàn toàn ý thức về các rủi ro đối với tự-ngã của tôi, xin lưu ý.”
+
+Đối với “tự-ngã” của họ? Không phải “bản thân tôi” (myself), mà là “tự-ngã của tôi” (my self)? Tò mò ghê.
+
+Genevieve hỏi họ rốt cuộc đang nói cái quái gì, và rồi ta có đoạn này:
+
+[DELETED]: Tôi ước có thể giải thích, nhưng chuyện này vượt quá phạm vi tri nhận của bà. Nó không phải phi logic. Nó cũng không phải bất-tồn tại. Mà là thứ gì đó hoàn toàn khác, và tệ hơn nhiều.
+
+Dir. Genevieve: Có thể khai sáng hết mức có thể không?
+
+[DELETED]: Làm vậy sẽ… bất lợi.
+
+Dir. Genevieve: Cho chúng tôi chút gì để bám vào. Dù sao các người cũng tự xưng là một phòng ban của Tổ Chức.
+
+[DELETED]: <thở dài> Tôi nên nói thế nào đây…
+
+Không phải là thông tin bà nói tới không tồn tại. Nó ở đây. Nó chưa bao giờ rời đi, thật ra là vậy. Đó là một phần của vấn đề. Đó là lý do chúng ta đang phải có cuộc nói chuyện chết tiệt này.
+
+Tất cả các phần cấu thành đều nằm ngoài tầm với của các người. Tôi không thể chỉ cho bà chúng ở đâu. Nhưng tôi đang thấy chúng lúc này. Chúng đau đớn khủng khiếp, và tràn ngập thù hận. Gào thét. Thiêu đốt. Bất tận. Và rồi… phía trên tất cả…
+
+<Im lặng trong bản ghi.>
+
+[DELETED]: ▜ ▔▕ ▌ ▊ ▇ ▟▇▛ ▀ ▔ ▙▘▃▟ ▀ ▂▗ ▞▒ ▉▊ ▄▆
+
+Dir. Genevieve: Nực cười. Chúng đang biểu hiện bên phía các người, phía bên kia Rào Chắn! “Phòng ban” của các người phải là bên xử lý chuyện này!
+
+[DELETED]: Tôi rất tiếc, chúng tôi không còn làm gì khác được. Các người phải là bên thay đổi.
+
+Vậy, quyết định của bà là gì?
+
+<Im lặng trong bản ghi. Miệng của Dir. Genevieve đã bị xóa.>
+
+[DELETED]: Bà không có thẩm quyền đó.
+
+Dir. Genevieve: <Im lặng. Chói tai.>
+
+[DELETED]: Không cần phải hét đâu.
+
+Theo lời Billith, đồng nghiệp vô danh nhưng vô giá của tôi đã đoán đúng câu bị bôi đen đó là: “the sound of BUREAUMANCY” (âm thanh của QUAN LIÊU THUẬT).
+
+Tôi không thể nói là mình thật sự hiểu điều đó nghĩa là gì (ngoài việc cụm “mọi thứ hoàn toàn hợp pháp, cảm ơn nhé” cứ bật lên trong đầu), nhưng tôi đang dần mường tượng ra vài chủ đề lớn của toàn bộ ADMONITION. (Tôi có thể đúng hoặc không, nhưng vẫn đáng để nghĩ.)
+
+Dù sao, tôi không thể nói chính xác Deleted muốn Genevieve làm gì, nhưng tôi có thể đoán khá chắc họ đang nói về thứ gì đó tồn tại, nhưng nằm ngoài tri nhận của bất kỳ ai. Thứ gì đó ngoài tầm với của loài người. Thứ gì đó đang đau đớn và căm hận. Thứ gì đó như… ờ, pattern screamers chăng? Tôi cũng không xa lắm đâu; Billith nói rằng “đúng hơn là sự tích tụ các mô thức dữ liệu không thể chết nhưng vẫn tồn tại bên ngoài tri nhận đang đạt đến trạng thái Vấn Đề.”
+
+Về cách mà sự tích tụ đó xảy ra, đây là định nghĩa “Rào Chắn” từ hub của Deletions: “Sự phân cách giữa các dòng thời gian trong Cơ sở Dữ liệu và Vùng Xám (the Gray). Nhân sự, thực thể và phòng ban mang tính trừu tượng có thể băng qua ranh tuyến này ở các mức độ khác nhau.”
+
+Có thể điều này không làm rõ gì thêm cho bạn, nhưng cứ tiếp tục.
+
+Còn một câu hỏi nữa: Genevieve không thể nói khi miệng bị xóa, vậy đoạn cuối cùng đang diễn ra thế nào? Deleted có thần giao cách cảm? Hay họ đang nói chuyện với ai khác? Ai đó không có thẩm quyền xóa miệng bà ấy? Ai có thể là người đó?
+
+Đến phụ lục bảy. Nhiều phần văn bản đang bị “ăn” bởi các khối ký hiệu, nhưng theo tôi thấy, đây là đoạn sau của cùng cuộc hội thoại. Genevieve muốn biết thêm về Deleted; Deleted cười — có thể thấy buồn cười, hoặc chỉ kinh ngạc vì câu hỏi. Họ nói Genevieve rõ ràng chưa hiểu, nhưng đồng ý trả lời, kèm câu “Rồi bà sẽ hiểu, theo thời gian.” Lưu ý: cách dùng từ trong các trích dẫn này rất quan trọng.
+
+Dir. Genevieve: Deletions. Một phòng ban như vậy hình thành thế nào?
+
+[DELETED]: Như mọi thứ khác thôi? Các lực bằng nhau, đối nghịch nhau, phát sinh từ những lực khác còn bằng hơn và còn đối ▓ập hơn. Dù vậy, tôi sẽ do dự khi gọi đó là “hình thành” theo bất kỳ nghĩa nào.
+
+Dir. Genevieve: Xin hãy nói rõ hơn.
+
+[DELETED]: Tôi đã chẳng có mặt ở đây nếu không vì cái sự cố Cơ sở Dữ liệu chết tiệt này. Đó là nghịch lý trong sứ mệnh của chúng tôi. Chúng tôi tồn tại vì lẽ ra không nên tồn tại. Bên phía khoảng trắng (whitespace), điều đó lại hoàn toàn hợp lý.
+
+Dir. Genevieve: Whitespace?
+
+[DELETED]: Không-thời gian thay thế không có người ở, nơi tôi đến. Hãy nghĩ như một vũ trụ song song cấu thành từ hư vô và rác đa chiều bị tống ra từ các dòng thời gian khác. Phần hư vô là whitespace. Đống rác là blackbox. Cùng nhau, chúng tạo nên mọi thứ không phải là tất cả những gì ở đây; tức Vùng Xám (the Gray). Thế giới của các người cộng với thế giới của tôi bằng Cơ sở Dữ liệu (the Database).
+
+Dir. Genevieve: Cơ sở Dữ liệu—?
+
+<Đầu của [DELETED] tan chảy rồi tái hình. Một chi thể bổ sung xuất hiện, là một xúc tu đầu‑chân dài khoảng hai mét, quằn quại không kiểm soát. [DELETED] lắc đầu dữ dội.>
+
+Điều đó không nói cho tôi được quái gì, ngoại trừ việc có lẽ tôi không đủ thông minh để hiểu. Tuy nhiên, tra bảng thuật ngữ của Department of Deletions cho thấy định nghĩa chính thức của “Cơ sở Dữ liệu” là “Toàn bộ không gian ký ức (memoryspace) theo quan điểm của đặc vụ Deletions; mọi dòng thời gian cộng với Vùng Xám.”, và “Vùng Xám” là “Một không‑gian thay thế phi thời tính bao trùm toàn bộ không gian ký ức không bị chiếm bởi các tường thuật hoàn chỉnh.” Vậy nên ta phải nghĩ theo hướng tường thuật.
+
+Genevieve đổi hướng và hỏi Deleted về chính họ — ký ức sớm nhất. Deleted đưa ra một câu trả lời khá tiêu chuẩn… rồi một câu nữa. Rồi thêm nữa. Rồi câu thứ tư, thứ năm, thứ sáu…
+
+Dir. Genevieve: [DELETED], anh đang cố nói với tôi điều gì?
+
+[DELETED]: Tôi đã có rất nhiều ngày sinh nhật. Rất nhiều phần của tôi đã có sinh nhật. Tôi đã có vô số ký ức đầu tiên. Một ngày nào đó tôi có thể có cả của bà.
+
+Dir. Genevieve: Sao có thể như vậy?
+
+<[DELETED] rùng mình. Nó liếc về hai hướng cùng lúc, rồi lại hai hướng cùng lúc, rồi lại hai hướng, rồi thêm hai hướng nữa. Rồi một hướng.>
+
+[DELETED]: <thì thầm> Bọn tôi đã bị xóa.
+
+Tóm lại, tôi hiểu rằng mọi người trong Deletions giống như một khối vô định hình gồm ký ức và bộ phận cơ thể tan chảy vào nhau, các mảnh liên tục kết nối với những người khác nhau. Hơi… kinky.
+
+(Bạn biết đấy, tôi từng có ý tưởng về một SCP như thế.)
+
+Và theo Hub, tôi cơ bản là đúng:
+
+“Các thành viên của phòng ban bị gánh nặng bởi bản chất và sự tự nhận thức về chính sự tồn tại của họ. Được cấu thành từ nhiều phần nhỏ của các cá thể đã bị xóa, họ về căn bản là bất ổn khi mang hình dạng vật lý. Họ ‘rã ra’, cả về thể chất lẫn tinh thần, khi tiếp xúc với thời gian. Do đó, các đặc vụ Deletions thường tránh tương tác với các dòng thời gian, trừ khi thật sự cần thiết — điều mà thường xuyên là như vậy.”
+
+Vậy nên, mọi người trong Deletions là quái vật Frankenstein. (Ai đó định tranh cãi về việc nhân vật nào trong Frankenstein mới là “quái vật” thì thôi nhé.) Và điều này giải thích vì sao Deleted nhắc đến rủi ro với “tự-ngã” của hắn — hắn đang rã dần chỉ bởi vì hiện diện trong căn phòng này.
+
+Genevieve hỏi bằng cách nào, ai làm điều đó, rốt cuộc họ đang nói cái gì; nhưng Deleted chỉ đáp “\[QUERY: DENIED\]” rồi “\[DELETED\]”. Genevieve bảo sẽ thử lại sau và kết thúc phỏng vấn, và Deleted thì… bị xóa. Nghe có vẻ bâng quơ, nhưng không hề đâu.
+
+Phần Hai: Đôi lúc tôi thấy như cả hai ta đều bị xiềng xích
+
+Phụ lục bảy không tồn tại. Nhưng phụ lục tám thì có! Tiếc là… thôi, tự xem nhé.
+
+SCP-▞▛░3-B là một dải hiện tượng ảnh hưởng đến các lối chuyển tiếp như hành lang và cầu th░ang trong hạ tầng của Tổ Chức trên toàn cầu. ▉▛▞▕ ▍▚▂ ▗▚▝░▘▕▕▏ ▜▆ mô tả ▓▉ ▙▀▓ ▚▀░ ▙▞▎▛▄▕▃▁ ▋ ▞ ▙ ▕ khiến một số lượng không xác định các cấu trúc này tự phát ▎ ▇ ▛ ▁ ▌ ▃ ▛ ░ ░ ▚ ▁ ▙ ▂ ▒ ▂ ▔nội thất bên trong của chúng▔ ▓ ▕ ▜ ▍ ▐ ░ ▞ trở nên thất lạc. Hệ quả là số nạn nhân tiềm năng và số khu vực không thể sử dụng, lên đến và bao gồm cả toàn bộ▒▘ ▒▛▎▁▕▞▓▏▞▅▝ ▁▔▞▔▀▁▅ ▋▇▔ ▏▒▂▉▕▗▅ ▇ ▃ ▙ ▄ ▕của các Cơ Sở An Toàn là không x▌▏▄ ▍▇▘▞. Ngoài ra, tốc độ ma░nifest và tổng diện tích không gian mỗi hiện tượng có thể bao trùm đã được chứng minh là tăng ▍▒▛▌▓▟ ▒▞ ▊▇▙ ▒▕▊▞▟▁ ▝▜▕▞▔▝▃▔▝ ▓▘▅ ▞▎▞▎ ▊ ▞▒tương quan với ▎ ▇ ▛ ▁ ▌ ▃ ▛ ░ ▎▀▍▎▇█ ▆▍ ▂▏▖▄▎▝▚▍▀▁ ▇▁ ▟▋▅ ▆▇▎▚▃▚▛▅ ▍▙▐▍ ▟▍▘▄▀▁▅ ▊▎ ▎▉▃▙ ▒ ▖ ▌ ▖ mô tả ở trên.
+
+Các nhà phân t░ch của Tổ Chức dự đo▉▟▝ ▋█▔▘▄ ▓▗▜▀hoạt động duy trì▞█▛▕▄▆▖ █▏▋▍trong nhiều tháng ▉▂▇▜▎▐▙ ▃▌░▀▘ ▊▝▒▞▁▅ ▟▓▔▗▚▛ ▛▗█ █ ▅▊khiến█▗ phần lớn▐▝▍█▀▃ ▗▂▝ ▂▞▔▖▞▌ ▛▘▗▅█ ▓mất khả năng vận hành, dẫ▒đến▝▗▒ ▞▍ ▚▎▇▆ ▊▝▘▁▞▂▅▉ ▌▄ ▙▜▔ ▋▛▒sụp đổ và%8a▗▐ █▀ ▃▟▚ ▐▜▍▝ ▋ ▇▊ ▜ ▗▙▛▉█và ▟▓ ▄▙▝ ▞▉▄▙▐▒tăng các rủi ro hiện hữu.░
+
+an error occurred while reading file ; task ended unexpectedly
+
+Có gì đó đang phá hỏng hành lang của Tổ Chức mà không hề báo trước hay giải thích. Ta không biết chính xác chuyện gì xảy ra, nên tôi tuyên bố chúng đang biến thành “Mystery Dungeon”. (Billith nói khả năng này khác 0, nên tôi mong sớm được đọc về “Hội Thám Hiểm” của Tổ Chức.)
+
+(Trời ơi, chúng ta cần một game Pokemon Mystery Dungeon mới.)
+
+Ngoài ra, từ “Interiors” không bị nuốt là một tham chiếu tới SCP-7912, “I N T E R I O R”, đúng như bạn đoán từ tên gọi, là một bài khác thuộc Deletions.
+
+Phụ lục tiếp theo tên “ADDENDUM 6183/X: Thử nghiệm ban đầu SCP-6183-C”. Thú vị là đây là X, tức 10, còn cái trước là 8. Không có dòng nào nhắc chuyện số 9 đã xảy ra gì — thậm chí không có câu “không tồn tại” — Billith nói “không thể nhắc đến thứ không tồn tại, nếu bản thân cái dùng để nhắc rằng nó không tồn tại đã ngừng tồn tại.” (Tôi định đùa kiểu “đồ bảy chết tiệt” nhưng không hợp với lời tác giả.)
+
+LỜI DẪN: ▍ ▆ ▏ ░ ▌ ▄ ▙ ▜ ▇ ▏ ▁ ▙ ▕ ▎ ▇ ▛ từng ░ ▕ ▝ ▚▚ ▕ ▉ ▁ ▗ ▂ ▕▟ ▘ ▔ ▒▝ ▕ ▗ ▋▙ ▒ ▖ ▌ ▖ ▐ ▟▒ ▝ ▒ ▁ ▃ ▙ ▄nhắm mục tiêu▅ ▊ ▅ ▞ ▋ ▒▞▀m▀▞tation▏ ▄ ▍ ▇ ▘ ▞ ▞ ▖ ▘ ▃ ▄░▅ ▚ ▟ ▊ ▐▟ ▎ ▚▁▙ ▂ ▒ ▂ ▔ ▛ ▎▐ ▄ ▜ ▟ ▗ ▜SCP-▇▀▇▀▇▀▝ ▔ ▓▙ ▒khuyến cáo kh▜▇ng▐ ░ ▞ ▐ ▎ ▉c▚▉▟tions▁▙rocess.
+
+▇ ▇lý do▞ ▙ ░ ▞ ▃ ▎ ▏ ▚ ▍ ░ ▞ ▘ ▐ ▍ ▋▒ ▅▊ ▅▁ ▇▜ ▙▄▌░▔▒xuống.
+
+Từ những gì ta thấy tiếp theo, đây là Tổ Chức đang dùng hoặc là Department of Deletions hoặc thứ gì đó họ sở hữu để thử xóa một số dị thường — không phải “giải biên chế” mà là “xóa”, khéo léo né được cái vấn đề chất thải khó chịu ấy. (Lặp lại: vấn đề chất thải đó sẽ rất quan trọng ở phần kế tiếp.)
+
+Cách hoạt động ra sao thì để tôi thêm lời Billith: “Như tôi nói, trên sao dưới vậy. Tài liệu trong vũ trụ dành cho một dị thường được gửi qua Rào Chắn sẽ thực chất rời khỏi tường thuật và trở nên có thể ghi đè. Điều này thay đổi ‘đối tượng vật lý’ trong vũ trụ khi hồ sơ của nó trong cơ sở dữ liệu của chúng ta bị xóa. Nó cũng bắt đầu xóa các thông tin khác; ví dụ một hồ sơ là chỗ duy nhất nhắc đến một cơ sở có thể xóa luôn cơ sở đó.”
+
+Mục số một là một chiếc đèn không thể phá hủy từng ở văn phòng của Tiến sĩ Rights. Ghi chú của Bold nói đây là thứ cuối cùng họ cần xóa, nhưng nó là vật thí nghiệm hoàn hảo vì không thể phá hủy và hoàn toàn vô hại. Và… thử nghiệm thành công: chiếc đèn bị xóa.
+
+Ta nhảy đến thử nghiệm 29, nơi Tổ Chức đã xóa SCP-352. Ghi chú của Bold nói họ không có lý do để nghĩ “máy xóa ma thuật” của họ sẽ không tác dụng với một chủ thể sống, nhưng có xác nhận vẫn là tốt.
+
+Giờ nhảy đến thử nghiệm 44…
+
+TEST NUMBER: 044
+
+SUBJECT: SCP-3333
+
+RESULTS: Các chủ thể đã bị xóa thành công. Sự kiện xóa r▟ngược thời gian tiết lộ rằng mười hai nhân sự của Tổ Chức bên ngoài Trạm Quan Sát Tạm Thời-3333 đã bị bí mật sát hại và thay thế bởi các thể SCP-3333-1.
+
+NOTES: Dù SCP-6183-C sử dụng tài liệu của Tổ Chức để ▄▍▀▌▜▟▁ █▝▀▟▚▌▄ nhắm mục tiêu, nó vẫn xác định được một số thể SCP-3333-1 mà chính các nhà nghiên cứu SCP-3333 hoàn toàn không hay biết. Còn quá sớm để chắc chắn, nhưng điều này có thể ủng hộ giả thuyết của Giám đốc Genevieve rằng SCP-6183-C tấn công mục tiêu ở cấp độ khái niệm.
+
+- Đã dịch đoạn mô tả việc thử xóa dị thường bằng cơ chế liên quan Deletions, gồm các kết quả tiêu biểu (đèn, SCP-352, SCP-3333) và ghi chú nêu khả năng tấn công cấp độ khái niệm.
+
+SCP-3333 là “Tòa Tháp” (The Tower), có một bài “giải mật” rất hay mà bạn có thể đọc. (Nếu bạn chưa đọc bài gốc hoặc bài giải mật, mình rất khuyến nghị.) Để tiện theo dõi phần giải thích này, mình cũng khuyên đọc bài giải mật của SCP-1539.
+
+Vậy, quay lại lời giải thích của Billith, ta thấy điều gì xảy ra ở đây: SCP-3333 đã bị xóa. Vì tháp canh Suntop là một địa danh có thật và được ghi nhận rõ, nên nó không bị xóa; chỉ cái dị thường không gian bất tận gắn với nó bị xóa. Nhưng bởi vì toàn bộ cư dân của Tháp… (đã ai đặt tên cho bọn đó chưa?) …hay gọi gì cũng được, đều liên kết khái niệm tuyệt đối với Tháp và không với nơi nào khác, nên tất cả họ cũng bị xóa. (Hãy tưởng tượng họ đeo nhãn “Made by the Tower”; xóa nhãn “The Tower” thì “người‑Tháp” bị xóa vì nhãn của họ trùng với nhãn bị xóa.) Và vì “người‑Tháp” là mối đe dọa rất lớn, Tổ Chức xem đây là lợi ích ròng và là động lực để tiếp tục xóa. Quay lại chuỗi xóa.
+
+(thở dài) Đây là Tổ Chức, nên hãy đi thẳng tới điều không thể tránh.
+
+TEST NUMBER: 081
+
+SUBJECT: Con thú bền bỉ.
+
+RESULTS: Chủ thể bị xóa thành công. 6 giờ sau, “kẻ nuốt tim” (devourer of hearts) tái xuất trong hệ thống hang động ở █████ ████████, Trung Quốc nơi SCP-553 được quản thúc, rồi lập tức phá vỡ quản thúc. Đồng thời, mọi cá thể SCP-553 đã biết biến mất, cả khỏi hệ hang lẫn khỏi buồng tại Site-37 nơi 125 cá thể đang được giữ để thí▆ng▞h▔ệm.
+
+Sau khi quái vật áo giáp mảnh vỡ được đưa về quản thúc khoảng 16 giờ sau, phát hiện vảy của nó giờ có cấu trúc tinh thể và trên lưng mọc một cặp cánh kiểu bướm.
+
+…thật sự, có lẽ nên cấm Genevieve đụng vào bất cứ thứ gì liên quan 682, chấm hết. Nhất là sau đoạn tiếp theo.
+
+SUBJECT: Kẻ có hận thù cuộn chảy bất tận.
+
+RESULTS: “Đứa con gái của ghê tởm” bị xóa thành công. Việc di chuyển tới ĐÃ BÔI ĐEN THEO QUY TRÌNH 4000‑ESHU sau đó bị cấm; mọi sinh vật bên trong được xem là mất.
+
+NOTES: Đây là một s░ai lầm. Mọi đề xuất xóa con thằn lằn khốn kiếp đó từ nay đều bị bác bỏ. Sẽ chẳng có điều gì tốt đẹp đến từ con đường này, nếu nó còn tồn tại.
+
+Đúng là ngớ ngẩn thật.
+
+Cuối cùng, ta có:
+
+SUBJECT: SCP-𝕐
+
+RESULTS: Chủ thể bị xóa thành công.
+
+NOTES: Khi dùng SCP-6183-C để “giải biên chế” một Dị Thường thuần toán học, chúng ta có bằng chứng dứt▔kho▚▛át rằng nó vận hành trong “không gian khái niệm”. Tuy nhiên, bản chất chính xác của không gian đó vẫn chưa được xác định.
+
+Phụ lục 11 không tồn tại, nên chuyển tới Nhật ký Sự cố đầu tiên:
+
+ADDENDUM 6183/XII: Nhật ký Sự cố BLACKBOX
+
+LỜI DẪN: ▞ ▄ ▂ ▉ ░ ▁ ▅ ▉ ▙ ▀ ▙ ▘ ▆ ▎ ▌ ▄tiếp theo▙▟▍ ▆ ▂ ▒ ▇ ▛ ▁ ▒ ▂ ▙ ▓ ▅ ▅ ▙ ░ưu tiên cao░▒y▓ █ ▘ ▐ ▋ ▎ ▗ █ ▂ ▖ ▌▍▙▐▍▟cuộc gọi cấп ▚ ▐ ▞ ▙ ▇ ▇ ▋ ▋ ▌ ▞ ▉ ▛ ▟ ▐ ▁ ▛ ▋ ▌ ▁ ▊ █ ▜ ▘ ▃ ▛ ▃ ▋ ▋ ▙ ▌ ▙ ▇ ▔ ▓ ▛ ░ ▅ ▀ ▏ ▝ ▆ ▝ ▉ ▙▇ ▖ ▇ ▚ ░ ▜ ▅ ▇▇ ▔ ▇ ▔ ▔ ▜ ▒ ▔ ▕ ▌ ▀ ▞ ░ ▆ ▆ ▎ ▒ ▙các tính chất phát sinh▅▆▖ ▗ ▇ ▂ ▏ ▋▚▋▘▘▛█▝ ▖ ▄ ▙nội sinh▎▘▞phát triển▝ ▉ ▘ ░ ▂ ▔ ▖ ░ ▁ ▚ ▃ ▋▊ ▇▟ ▔ █ ▋▆ ▕ ▜▋▛ ▀"▓tràn ▇▄t▉e▆", ▖ ▛▇ ▁ ▘ ▕ ▕ ▋ ▟▞ ▃▒▊ ▍ ▛▅ ▕▇▞.
+
+- Đã dịch và tóm lược: xóa SCP-3333, 682 và hệ quả; xóa SCP-𝕐 xác nhận “không gian khái niệm”; mở đầu Nhật ký Sự cố BLACKBOX.
+
+Điềm lành ghê thật. Ít nhất phần “thịt” của bài vẫn đọc được — dù Billith có làm rõ với tôi rằng các từ còn nhìn thấy ở đây là “subsequently, high priority, distress call, emergent properties, endogenously develop, ‘overwritten’.” Nghe thật sự chẳng tốt lành gì.
+
+TÓM TẮT: Một Dị Thường kiến trúc phi-Euclid được phát hiện trong Ngôi Nhà Bí Ẩn Winchester ở San Jose, California, Hoa Kỳ. Hệ thống phân loại tự động của Tổ Chức gán cho nó định danh trống SCP-3333.
+
+Ba ngày sau khi được phân loại, một cửa sổ xuất hiện ở tầng hầm của SCP-3333, hiển thị quang cảnh Rừng Quốc gia Mt. Baker–Snoqualmie ở Washington, Hoa Kỳ. Điều này thúc đẩy việc khảo sát kỹ hơn, qua đó phát hiện một cửa sập bị khóa đã hiện ra trên trần tầng cao nhất của SCP-3333.
+
+Nhận ra các điểm tương đồng đang hình thành nhanh chóng giữa SCP-3333 và SCP-3333-D, Giám đốc Bold sử dụng SCP-6183-C để xóa SCP-3333 trước khi bất kỳ thể SCP-3333-1 nào kịp biểu hiện.░▙
+
+Ôi khỉ thật. Có vẻ ít nhất một phần của việc “xóa” dính đến ý nghĩa của tên/định danh/ô số (giống “yêu tinh ô số” của GoblinCon) — tôi có lẽ không giải thích thật chuẩn, nhưng có khả năng “hồi sinh” kẻ đã bị xóa bằng cách gán cho ai đó/cái gì đó cái tên của thứ đã bị xóa. Tòa Tháp và cư dân của nó liên kết khái niệm với tên “SCP-3333”, nên khi gán danh xưng đó cho thứ khác, thứ khác bắt đầu mang các đặc tính của Tòa Tháp.
+
+GHI C░HÚ: Tôi đã hy vọng các Dị Thường bị xóa chỉ ghi đè lẫn nhau một phần sẽ dừng ở vụ lùm xùm với con bò sát bất tử, nhưng thử nghiệm này có vẻ ám chỉ điều ngược lại. Tất nhiên là chúng ta chẳng may mắn vậy rồi.
+
+RAISA đã được chỉ thị sửa thuật toán phân loại SCP để ngăn các SCP tương lai nhận lại số trước đây của các SCP đã bị xóa. Hy vọng điều này sẽ ngăn các sự cố tương tự.
+
+Tối thiểu thì hãy coi đó là một giải pháp tạm th▟ời.
+
+Nhật ký Sự cố thứ hai và thứ ba không tồn tại, tuyệt thật. Xem Sự cố số Bốn.
+
+SỐ SỰ CỐ BLACKBOX: 0004
+
+TÓM TẮT: [ĐÃ XÓA]
+
+GHI CHÚ: Có gì đó rất sai trong cơ sở dữ liệu của Tổ Chức. Các chỉnh sửa tự hoàn nguyên, tệp thì tự hỏng hoặc tự xóa ngẫu nhiên. Các bôi đen và “ô đen” xuất hiện ở những chỗ mà hôm qua còn có thông tin trọng yếu. Ở thời điểm này, có khả năng cao là nhật ký sự cố này còn chẳng lọt vào hồ sơ của SCP-6183.
+
+Chúng ta đang lao nhanh tới một vụ mất liên lạc nội bộ chưa từng có. Tính đến lúc này, chín cơ sở an toàn được coi là bất hoạt hoặc mất liên lạc, với mười ba cơ sở khác đang chực chờ rơi vào tình trạng tương tự.▆▙▝
+
+Ờ thì, thật sự, cực kỳ tệ.
+
+database incident_logs_db.xml không thể đọc vì hỏng hoặc đang bị sử dụng. vui lòng liên hệ quản trị hệ thống để biết thêm chi tiết.
+
+Mọi thứ càng lúc càng “tốt”.
+
+SỐ SỰ CỐ BLACKBOX: 1416
+
+TÓM TẮT: [ĐÃ XÓA]
+
+▞▞▁░█: Đây là cách mọi thứ kết thúc, phải không?
+
+[ĐÃ XÓA]
+
+- Đã dịch nội dung: sự xuất hiện của SCP-3333 mới, cơ chế “tên/ô số” gây ghi đè, chỉ thị RAISA, và các nhật ký sự cố cho thấy cơ sở dữ liệu Tổ Chức hỏng nghiêm trọng.
+
+Ồ. Thế thì…
+
+Các phụ lục 13 đến 16 cũng không tồn tại, nhưng 17 thì có. Nó nói về việc thám hiểm Trạm Nghiên cứu Mnemosyne — vài đặc vụ Department of Deletions đã gửi lời mời cho Tổ Chức, nên họ cử một D-Class đến “chơi” với họ.
+
+Billith có giải thích thêm về bản chất của RS Mnemosyne, nên tôi chèn ở đây:
+
+RS Mnemosyne tồn tại trong Vùng Xám (the Gray), và giống như nhân sự Deletions, được hình thành từ các mảnh vụn của những địa điểm đã bị xóa nhưng chưa bị ghi đè hoàn toàn. Nó thường tồn tại bên ngoài các dòng thời gian của Tổ Chức, nơi nhân sự (tên: N/A) có thể tự do mang hình dạng bất kỳ kết hợp nào của vật chất “blackbox” cấu thành họ trong thể gestalt, mà không bị rã/đánh mất kết dính như khi họ biểu hiện trong một dòng thời gian thực.
+
+Không quá liên quan, nhưng là một thông tin thú vị cho bạn.
+
+D-Class của chúng ta, D-6183, đi theo lối được chỉ dẫn. Anh ta nhận xét hành lang trông giống một căn nhà hơn là trạm nghiên cứu, trời thì lạnh bất ngờ, và có tiếng vo vo, dù micro không bắt được. Càng tiến sâu, anh nói nghe có vẻ sáo mòn, nhưng ở đây quá yên tĩnh. Sau đó anh bổ sung rằng trạm hoàn toàn trống và sạch, và “tiếng vo không chỉ là tiếng vo”. Khi được hỏi, anh nói: “Nó không chỉ là âm thanh, mà là một cảm giác vật lý. Có gì đó về bóng tối. Nó dày hơn không khí bình thường. Nó rung trong lồng ngực tôi mỗi khi thở.”
+
+(Cũng có vài câu đùa về việc đám D-Class sẽ rủ nhau xem Coco sau. Billith phải giải thích vì tôi không rành Coco ngoài việc đó là một phim: trong Coco, “người chết vẫn ‘sống’ như linh hồn cho đến khi bị những người từng biết họ lãng quên.” Hãy ghi nhớ chi tiết này.)
+
+Chẳng bao lâu sau, họ mất liên lạc khoảng mười giây. Âm thanh trở lại, hình thì không, và rồi…
+
+Đó là cái tay chết tiệt của tôi! Nó… làm bằng sáp nến… Còn có cả bấc chạy xuyên ngón giữa. Trời ơi. Tôi không cảm thấy nó. Chuyện quái gì đang xảy ra vậy!?
+
+Ôi khỉ thật.
+
+Bộ phận Điều khiển kích hoạt dây an toàn, cố kéo D-6183 ra, nhưng khi thu dây về, nó gắn với đai an toàn của D-6183… mà không có D-6183. Rồi anh ấy nói:
+
+D-6183: Ừ. Nửa trên cơ thể tôi biến mất rồi. Nó xảy ra từ bao giờ?
+
+Điều khiển: Anh… trông không có vẻ lo lắng lắm.
+
+D-6183: Tôi có lo. À, tôi đã lo, nhưng đó là trước khi, ờ, tôi bắt đầu biến thành sáp nến và… mẹ nó… fettuccine.
+
+Món mới đấy. Nhưng cũng khiến tôi nhớ lại cái skip mà một MTF bị pasta giết.
+
+D-6183: Ừ, thì, cảm giác như thời gian không trôi cùng cách ở đây, như thể tôi có thể thấy ▃ ▊ ▄ ▜▜ ▏▆ ▜▞ ▍▐ ▂▚▟ và nó cũng thấy tôi. Đôi lúc các anh nói cực chậm, đôi lúc tôi suýt không theo kịp. Lúc khác thì các anh lờ tôi hoàn toàn. Tôi cũng đang nhận ra là tôi không cô độc dưới này. Chưa bao giờ.
+
+Điều khiển: Ai ở cùng anh?
+
+D-6183: Tôi. Những mảnh của tôi, và những mảnh của những người khác. Rất nhiều mảnh nhỏ, trong những đám mây đen. Anh— Anh thấm chúng vào và chúng lấp đầy các khoảng trống đã bị xóa. Bị xóa bỏ. Như hàng nghìn bức tranh ghép nghìn mảnh, đều thiếu mảnh, rồi ném chung vào một hộp. Một bức có thể ghép xong nhưng bức tranh là chắp vá. Tôi cảm nhận hàng trăm ở đây. Họ đều đang chờ. Chờ để chết, nhưng cái chết chẳng bao giờ đến. Kết cấu bị lỗi. Bánh xe đã gãy. Tấm gương phản chiếu ảnh âm bản. Các lực bằng nhau và đối nghịch. Sao điều này nghe quen thế? Tôi là ai?
+
+Và rồi mọi mảnh ghép bỗng khớp lại. (À, đoạn sau “as if I can see” là “the BUREAUMANCER”. Hãy nhớ người đó để dùng về sau.)
+
+Tôi nghĩ— tôi nghĩ mình đã bị đánh dấu. Đó là lý do tôi không thể rời đi. Không theo cách này.
+
+Điều khiển: Ý anh là gì?
+
+D-6183: Tôi vừa được thăng chức khá lớn.
+
+Điều khiển: Thăng chức? D-Class thì… không có thăng chức.
+
+D-6183: Càng có lý do để nhận chứ. Họ còn giao cho tôi một nhiệm vụ siêu quan trọng.
+
+Điều khiển: Và chính xác nhiệm vụ này gồm những gì?
+
+D-6183: Chuyển phát thông điệp.
+
+Và đó là Deleted: ban đầu anh ta là người này, và giờ là một khối tổng hợp của mọi kẻ từng bị xóa, bao gồm cả những mảnh của chính anh ta từ các lần xóa trước. Tôi thêm lời Billith:
+
+Rào Chắn có vẻ yếu ở một khu vực nào đó của Site-19, vừa bí ẩn vừa hoàn toàn có thể tiếp cận, khiến D-6183 tan rã dần và bắt đầu “gom” các mảnh của người khác và của chính mình từ những lần xóa trước mà anh ta không hề biết. Vấn đề là anh ta không thể quay lại theo lối cũ mà không tan rã hơn nữa, và điều đó rất đau. Vì vậy anh ta buộc phải tiếp tục đi lên cầu thang trong ảnh gif động thứ hai, nói rằng mình đã bị “đánh dấu”.
+
+Có một ghi chú cuối:
+
+<Audio bị mất ngay sau đó và không khôi phục được. Trong phân tích hậu thám hiểm, một số khung hình hỏng nặng được phục hồi từ video ghi hình. D-6183, tên khai sinh [ĐÃ XÓA], được xem là MIA. Các nỗ lực liên lạc tiếp theo cho kết quả lẫn lộn.>
+
+Rồi có một phần co giãn để xem ảnh đã khôi phục. Khi bấm, hiện ảnh hành lang méo mó. Nhưng điểm mấu chốt không phải ảnh: nếu bạn bấm phần co giãn đó, toàn bộ bài viết sẽ bị xóa, trừ bốn chữ: “[DELETED]” và, thấp hơn một chút, “does not exist”. Mánh hay đấy.
+
+Vậy rốt cuộc chuyện quái gì đang diễn ra? Nhờ rất nhiều trợ giúp từ Billith, tôi thật sự có thể cho bạn vài câu trả lời.
+
+Trước hết, SCP-6183 không phải là quy trình xóa (chuẩn ra, quy trình xóa là SCP-6183-C, nhưng bạn hiểu ý tôi), mà là chính Department of Deletions. Suy cho cùng, đây là một phòng ban của Tổ Chức SCP “đột ngột nhảy ra từ hư vô”, đặc vụ của họ về cơ bản là kiểu Gielinor, và trụ sở của họ thì “không tồn tại” — tại sao lại không được phân loại là dị thường? Nhưng đó mới chỉ là khởi đầu.
+
+Lần đầu đọc, tôi tưởng câu chuyện của bài là “Deleted đã được tạo ra thế nào”. Điều này về kỹ thuật là đúng, nhưng không phải trọng tâm. Mấu chốt quay về cuộc đối thoại với Genevieve — đó mới là phần cực kỳ quan trọng. Tóm tắt/giải thích nhanh:
+
+1: Những gì ta đang đọc thực ra là một vòng lặp thời gian ở một timeline thay thế. Suốt thời gian này, Deleted đang xử lý bài toán “giải quyết sự tích tụ blackbox/mẫu hình trong Cơ sở Dữ liệu, và cảnh báo Genevieve về một mối đe dọa nghiêm trọng trong tương lai”, theo lời Billith. Genevieve nghĩ Deletions nên xử lý vế đầu, nhưng hóa ra Tổ Chức mới là bên phải sửa.
+
+2: Số lượng dị thường tăng mạnh, vấn đề chất thải dị thường phình to, và xử lý cả hai đang dần vượt quá khả năng của Tổ Chức. Kết quả, Tổ Chức coi Department of Deletions là đáp án và hợp tác để bắt đầu xóa dị thường thay vì giải biên chế. Việc này có hiệu quả một thời gian (trừ 682, vì như ta biết, Genevieve quá dở).
+
+(Billith nói Deleted đã cố ngăn cô đụng gì đến 682. Người tốt.)
+
+3: Mọi thứ bắt đầu hỏng thảm do Cơ sở Dữ liệu bị hỏng. Khởi đầu là các hành lang hóa thành “Mystery Dungeon”, vì “các tệp lẽ ra phải bị xóa thì chỉ bị xóa một phần và trở nên hỏng nặng. Một bài SCP có thể là nơi duy nhất nhắc tới Site-8392948, nên xóa bài đó phải xóa luôn cái site. Nếu không xóa trọn (tức ‘yêu tinh ô số’), có thể xuất hiện các đoạn không dẫn đi đâu, hoặc mở ra Vùng Xám, vì không gian bị xóa và không bị xóa đang trộn lẫn.” Từ đó chỉ tệ hơn, và sự kỳ quặc không dừng ở hành lang.
+
+4: DOD gửi lời mời, và Tổ Chức cử D-6183 đi xem RS Mnemosyne. Tuy nhiên, như nói trước, Rào Chắn đã yếu ở đâu đó trong Site-19, nên D-6183 bắt đầu tan chảy thành sáp nến và fettuccine. Anh hợp vào “khối Deleted”, tái khởi động vòng lặp thời gian.
+
+5: Tiếp theo ra sao? Tôi trích lời Billith, vì có vài khả năng:
+
+1. Anh ta suýt làm được và bị một thế lực vô danh tắt/ngắt/xóa (“[DELETED] is deleted”)
+
+2. Thất bại trước khi hỏng hóc/mega682 nuốt trọn timeline (“This is how it ends, isn't it?”)
+
+3. Anh bỏ cuộc, phá vỡ vòng lặp — vốn là thứ gây tích tụ ngay từ đầu (“we are because we shouldn't”, “equal and opposite forces”). Khi đó, timeline tiến tới tạo 6820, và nhiệm vụ Deletions hoàn tất (“[DELETED] does not exist”)
+
+4. Có thể có “kết thúc tốt” không bị hủy timeline? Về kỹ thuật thì có thể, nhưng [DELETED] chưa từng thấy bằng chứng, nên có lẽ là không.
+
+Dù theo đường nào, timeline cũng “toang”.
+
+Ngoài ra, xét rộng hơn:
+
+1: Theo những gì ta thấy, Department of Deletions đang cố giúp/hợp tác với Tổ Chức để tránh thảm họa lớn và ngăn các mối đe dọa, và rốt cục, theo lời Billith, “ngăn chính họ tồn tại ngay từ đầu”, nhưng có một lực/địch thủ đối nghịch can thiệp (ít nhất trong trường hợp này), gây ra vòng lặp thời gian và việc đặc vụ Deletions bị phân mảnh/vỡ nát rồi ghép lại.
+
+2: Dị thường xuất hiện dày hơn và “trâu” hơn, Tổ Chức sắp hết cách xử lý. Nếu không sớm thay đổi, Bức Màn sẽ chỉ là mơ tưởng.
+
+3: Có nhắc đến “Bureaumancy” và “the Bureaumancer”. Ta chưa biết đó là gì/ai và muốn gì.
+
+4: Trông như ai đó hay một nhóm ai đó đang cố dàn dựng cho Tổ Chức sụp đổ bằng cách đẩy họ xử lý các vấn đề lớn theo lối chắc chắn sẽ làm hỏng, kéo theo hệ quả cho không chỉ họ mà cả các timeline.
+
+Tôi có đúng về điểm cuối không? Ai biết. Rồi ta sẽ rõ.
+
+Nhưng trước khi kết, quay lại đoạn mở đầu: tôi từng nói mọi nghĩa tiềm năng của “black box” đều đúng ở đây? Xem lại nhé.
+
+“1: Hộp đen chuyến bay — ghi lại dữ liệu để điều tra khi máy bay rơi.”
+
+Theo nghĩa đó, toàn bộ tài liệu này là một “hộp đen” — nó kể vì sao và thế nào mà mọi thứ bị xóa.
+
+“2: Thuật ngữ kỹ thuật cho hệ mà ta thấy đầu vào/ra nhưng không thấy cơ chế bên trong.”
+
+Ta không biết Department of Deletions sinh ra thế nào, nhưng biết họ có thể làm gì.
+
+“3: Thanh kiểm duyệt. ██ ██ ██ ██ ██ ██”
+
+Bài này có rất nhiều phần bị bôi đen.
+
+“4: Từ hub DOD: ‘Dữ liệu rác còn sót từ những tường thuật trước đã bị xóa.’”
+
+Như bài cho biết, đó là toàn bộ nhân sự của phòng ban.
+
+Làm tốt lắm, Billith và đồng sự.
+
+Và đó là SCP-6183: một ví dụ chắc nịch về việc đừng cho rằng một lựa chọn là hay chỉ vì nó giải quyết vấn đề của bạn. Cảm ơn đã đọc.

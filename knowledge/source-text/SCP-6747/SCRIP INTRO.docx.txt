@@ -1,0 +1,27 @@
+SOURCE: SCP-6747/SCRIP INTRO.docx
+SHA256: afad38b896011bea3c5ac30f88a60f96c17c44f908ba618af23eafba521b5a77
+EXTRACTION: document.xml body paragraphs; tables/textboxes/notes may be incomplete
+
+SCRIP INTRO
+
+Tôi muốn làm 1 intro với các yêu tố sau:Định hướng: Đây là 1 đoạn video intro dành cho SCP-6747 Thuyết hỗn mang mang màu sắc đen tối vs các hình ảnh là các vòng xoáy fractal xoắn ốc, con số 7, màu xanh lá 
+
+Tiến trình video
+
+Mở đầu là màu đen 
+
+Hiện thông báo: 
+
+‘“CẢNH BÁO”
+
+“BỨC TƯỜNG THỨ TƯ SỤP ĐỔ”
+
+Đếm ngược từ 7 về 0 giây 
+
+Khi về 0 Hiệu ứng nứt vỡ màn hình
+
+1 đoạn video kính vỡ, mỗi 1 mảnh kính là hình ảnh trrong đó (dài 16s), mỗi mãnh kính kèm 1 câu thơ tội sẽ tự điền khi làm video
+
+Sau đó tua nguược toàn bộ đoạn vừa làm với tốc độ x4
+
+Màn hình đen

@@ -1,0 +1,1131 @@
+{
+  "source": {
+    "id": "SRC-a9bc20b00900",
+    "path": "SCP-3211/script-her.docx",
+    "sha256": "8113ac505eea13c8e9a14f56ada3e0a456e0c0d7eb463291a83694f596c51bec",
+    "bytes": 20649,
+    "text_sha256": "635b4db93fc5a9bdb6fa4b6678929f82c2f51db1d056ac0b1594510046f3129a",
+    "unit_count": 96,
+    "parts": [
+      {
+        "name": "word/document.xml",
+        "paragraphs": 127,
+        "tables": 1,
+        "drawings": 0
+      }
+    ],
+    "extracted_not_read": true
+  },
+  "units": [
+    {
+      "id": "P0001",
+      "part": "word/document.xml",
+      "xml_paragraph": 1,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Warining:\n\nThông tin được chứa trong tài liệu sau đây chịu ảnh hưởng của một hiệu ứng dị thường.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0002",
+      "part": "word/document.xml",
+      "xml_paragraph": 2,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hiệu ứng này sẽ được kích hoạt khi bạn tiếp nhận bất kỳ thông tin trực tiếp nào về Ét xi pi ba hai một một, bao gồm cả những chi tiết liên quan về chính hiệu ứng dị thường đó. Do đó, để đảm bảo an toàn, cảnh báo này không thể đề cập đến bất kì chi tiết cụ thể nào.\n",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0003",
+      "part": "word/document.xml",
+      "xml_paragraph": 3,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Không đọc hoặc biết về tài liệu này nếu không có sự cho phép rõ ràng từ một nhân sự cấp bốn được phân công quản thúc Ét xi pi ba hai một một.\n",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0004",
+      "part": "word/document.xml",
+      "xml_paragraph": 4,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bằng việc tiếp tục đọc tài liệu này, bạn xác nhận và chấp nhận rằng mình sắp bị ảnh hưởng bởi một hiệu ứng dị thường.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0005",
+      "part": "word/document.xml",
+      "xml_paragraph": 5,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "\n\nMã vật thể: ét xi pi ba hai một một",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0006",
+      "part": "word/document.xml",
+      "xml_paragraph": 7,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Phân loại quản thúc: Euclid",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0007",
+      "part": "word/document.xml",
+      "xml_paragraph": 9,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Quy trình quản thúc đặc biệt:",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0008",
+      "part": "word/document.xml",
+      "xml_paragraph": 11,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Để giảm thiểu việc tiếp xúc không cần thiết với ét xi pi ba hai một một, một cảnh báo phải được đặt ở đầu tài liệu này. Cần có sự cho phép của một nhân sự cấp bốn để tiếp tục đọc tài liệu. Mọi thông tin về ét xi pi ba hai một một không được phép xuất hiện trong bất kỳ tài liệu nào khác ngoài những tài liệu được cấp cho nhóm nghiên cứu có thẩm quyền truy cập, bao gồm cả thông tin cảnh báo.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0009",
+      "part": "word/document.xml",
+      "xml_paragraph": 13,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trừ trường hợp khẩn cấp đòi hỏi phải tiết lộ thông tin về ét xi pi ba hai một một, không được có nhiều hơn ba thành viên của hội đồng O5 và tối đa mười phần trăm nhân sự của bất kỳ điểm nào được phép tiếp xúc với thông tin về thực thể này, ngoài việc biết rằng ét xi pi ba hai một một có tồn tại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0010",
+      "part": "word/document.xml",
+      "xml_paragraph": 14,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ét xi pi ba hai một một phải được quản thúc trong một buồng quản thúc tiêu chuẩn dành cho thực thể không phải người. Việc tiếp cận đối tượng chỉ được phép phục vụ cho mục đích thử nghiệm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0011",
+      "part": "word/document.xml",
+      "xml_paragraph": 16,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mô tả: Ét xi pi ba hai một một là một phụ nữ có thể có gốc từ cộng hoà Séc. Thực thể không cần ăn uống, vận động và dường như cũng không có nhu cầu giao tiếp. Nó luôn đứng yên một chỗ ở trung tâm buồng quản thúc, có vẻ như điều này cũng xuất phát từ ý muốn của chính nó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0012",
+      "part": "word/document.xml",
+      "xml_paragraph": 17,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ét xi pi ba hai một một không chớp mắt, không thở, không có nhịp tim, không thay đổi nét mặt và không có bất kỳ dấu hiệu nào của sự sống. Ngoài những điểm khác thường này, cơ thể của thực thể vẫn ở trạng thái tốt.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0013",
+      "part": "word/document.xml",
+      "xml_paragraph": 18,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Khi được đặt câu hỏi, Ét xi pi ba hai một một thường chỉ trả lời bằng từ \"Nerozumím\", được cho là tên của nó, cụm từ này có nghĩa là “Tôi không hiểu” trong tiếng Séc, nhưng ngoài ra nó không nói thêm gì khác. ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0014",
+      "part": "word/document.xml",
+      "xml_paragraph": 20,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ét xi pi ba hai một một sở hữu một hiệu ứng thay đổi nhận thức chậm nhưng mạnh mẽ. Trong sáu phút đầu tiên tiếp xúc với thực thể, đối tượng có thể quan sát và ghi chép về nó mà không gặp vấn đề gì. Tuy nhiên, ngay khi sáu phút trôi qua, đối tượng sẽ lập tức và vĩnh viễn mất khả năng nhận biết bất kỳ thông tin nào liên quan trực tiếp đến Ét xi pi ba hai một một, cũng như không thể nhìn thấy thực thể nữa.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0015",
+      "part": "word/document.xml",
+      "xml_paragraph": 21,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trong tài liệu này, những người đã tiếp xúc với Ét xi pi ba hai một một từ sáu phút trở lên sẽ được gọi là hậu ba hai một một, còn những người tiếp xúc dưới sáu phút sẽ được gọi là tiền ba hai một một.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0016",
+      "part": "word/document.xml",
+      "xml_paragraph": 23,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Các đối tượng hậu ba hai một một luôn có thể nhớ rằng ét xi pi ba hai một một là một người phụ nữ. Tuy nhiên, chỉ những đối tượng tiền ba hai một một mới có thể trực tiếp nhìn thấy thực thể hoặc ghi chép thêm thông tin về nó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0017",
+      "part": "word/document.xml",
+      "xml_paragraph": 24,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đáng chú ý, mô tả về thực thể có sự thay đổi giữa các đối tượng hậu ba hai một một. Tất cả đối tượng tiền ba hai một một đều thống nhất rằng ét xi pi ba hai một một là một phụ nữ gốc Séc. Tuy nhiên, sau khi vượt qua ngưỡng sáu phút, họ sẽ có những mô tả khác nhau về thực thể. Hiện tượng này cũng ảnh hưởng đến tài liệu: nhân sự đọc tài liệu này có thể cho rằng nội dung đã thay đổi sau khi tiếp xúc với nó đủ lâu. Xem Nhật ký Thí nghiệm ba hai một một - bê và - đê để biết thêm chi tiết.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0018",
+      "part": "word/document.xml",
+      "xml_paragraph": 26,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cơ chế khiến ét xi pi ba hai một một tạo ra hiệu ứng này vẫn chưa được xác định.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0019",
+      "part": "word/document.xml",
+      "xml_paragraph": 28,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sử dụng thuốc lú sẽ có hiệu quả đối với các đối tượng hậu ba hai một một. Sau khi bị xoá trí nhớ, họ sẽ quên Ét xi pi ba hai một một như bình thường. Nếu tiếp xúc lại, họ có thể nhận biết thực thể trong thêm sáu phút nữa trước khi hiệu ứng kích hoạt một lần nữa.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0020",
+      "part": "word/document.xml",
+      "xml_paragraph": 31,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Phụ lục ba hai một một - a: Nhật ký Thí nghiệm ba hai một một - bê và – đê.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0021",
+      "part": "word/document.xml",
+      "xml_paragraph": 32,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhật ký Thí nghiệm ba hai một một - không một",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0022",
+      "part": "word/document.xml",
+      "xml_paragraph": 33,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mục đích của thí nghiệm này là để ghi lại mô tả trực tiếp về ét-xi-pi ba hai một một, sau đó so sánh mô tả này với quan sát của một đối tượng khác.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0023",
+      "part": "word/document.xml",
+      "xml_paragraph": 34,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "D - sáu tám một ba bốn, được cấp một cây bút chì, một bảng kẹp giấy và một tờ giấy. Hắn được hướng dẫn bước vào buồng quản thúc và viết mô tả về những gì có trong đó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0024",
+      "part": "word/document.xml",
+      "xml_paragraph": 35,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "D - sáu tám một ba bốn, bước vào buồng quản thúc và nhắm mắt.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0025",
+      "part": "word/document.xml",
+      "xml_paragraph": 36,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bắt đầu tính thời gian không phút không giây: D - sáu tám một ba bốn, được hướng dẫn mở mắt.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0026",
+      "part": "word/document.xml",
+      "xml_paragraph": 37,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "không phút tám giây: D - sáu tám một ba bốn, bắt đầu viết mô tả về ét-xi-pi ba hai một một.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0027",
+      "part": "word/document.xml",
+      "xml_paragraph": 38,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "sáu phút bốn giây: D - sáu tám một ba bốn, tỏ ra ngạc nhiên khi không còn nhận thức được ét-xi-pi ba hai một một. Hắn tỏ thái độ tức giận vì không thể đọc những gì mình đã viết.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0028",
+      "part": "word/document.xml",
+      "xml_paragraph": 39,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "sáu phút hai mươi lăm giây: D - sáu tám một ba bốn, được hướng dẫn rời khỏi buồng quản thúc.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0029",
+      "part": "word/document.xml",
+      "xml_paragraph": 40,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bản mô tả do D - sáu tám một ba bốn, ghi lại được lưu giữ dưới dạng Tài liệu ba hai một một - không một.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0030",
+      "part": "word/document.xml",
+      "xml_paragraph": 43,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhật ký Thí nghiệm ba hai một một - không hai",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0031",
+      "part": "word/document.xml",
+      "xml_paragraph": 45,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mục đích của thí nghiệm này là so sánh mô tả đã được ghi lại trong thí nghiệm ba hai một một - không một với nhận định của một quan sát viên khác.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0032",
+      "part": "word/document.xml",
+      "xml_paragraph": 46,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "D - tám tám ba bốn, được cung cấp tài liệu ba hai một một - không một và được hướng dẫn không đọc nó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0033",
+      "part": "word/document.xml",
+      "xml_paragraph": 47,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "D - tám tám ba bốn, bước vào buồng quản thúc với mắt nhắm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0034",
+      "part": "word/document.xml",
+      "xml_paragraph": 48,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "0 phút 0 giây· D - tám tám ba bốn được hướng dẫn mở mắt và so sánh vật thể trong phòng với mô tả trong tài liệu ba hai một một - không một.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0035",
+      "part": "word/document.xml",
+      "xml_paragraph": 49,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "1 phút 18 giây · D - tám tám ba bốn xác nhận rằng ét-xi-pi ba hai một một trùng khớp với mô tả đã ghi lại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0036",
+      "part": "word/document.xml",
+      "xml_paragraph": 50,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "5 phút 45 giây · D - tám tám ba bốn được yêu cầu nhắm mắt.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0037",
+      "part": "word/document.xml",
+      "xml_paragraph": 51,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "6 phút 15 giây · D - tám tám ba bốn được yêu cầu so sánh vật thể với mô tả đã ghi lại, dựa trên trí nhớ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0038",
+      "part": "word/document.xml",
+      "xml_paragraph": 52,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "6 phút 34 giây · D - tám tám ba bốn xác nhận rằng Tài liệu ba hai một một - không một mô tả một vật thể hoàn toàn khác so với ét-xi-pi ba hai một một.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0039",
+      "part": "word/document.xml",
+      "xml_paragraph": 53,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "6 phút 44 giây · D - tám tám ba bốn được yêu cầu mở mắt. Cô ta báo cáo rằng mình không thể nhận thức được vật thể cũng như không thể đọc Tài liệu ba hai một một - không một.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0040",
+      "part": "word/document.xml",
+      "xml_paragraph": 55,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tài liệu ba hai một một - không một\nDưới đây là bản chép lại nội dung của Tài liệu ba hai một một - không một, văn bản được D - sáu tám một ba bốn ghi lại trong Thí nghiệm ba hai một một - không một.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0041",
+      "part": "word/document.xml",
+      "xml_paragraph": 56,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "\"Có một người phụ nữ đứng ngay giữa phòng. Cô ta trông kỳ lạ và có một nụ cười rợn người. Không phải kiểu quá đáng sợ, mà là trông giả tạo. Và cô ta không hề cử động.\"",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0042",
+      "part": "word/document.xml",
+      "xml_paragraph": 60,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Phụ lục ba hai một một - bê: Dữ liệu thực nghiệm",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0043",
+      "part": "word/document.xml",
+      "xml_paragraph": 61,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một tập hợp dữ liệu đã được ghi nhận từ Ét xi pi ba hai một một và được liệt kê bên dưới. Dữ liệu này chỉ được thu thập bởi các nhà nghiên cứu tiền ba hai một một. Lưu ý rằng hiện chưa rõ lý do vì sao những dữ liệu này lại được xem là quan trọng đến mức cần lưu trữ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0044",
+      "part": "word/document.xml",
+      "xml_paragraph": 64,
+      "context": [
+        "document",
+        "body",
+        "tbl",
+        "tr",
+        "tc"
+      ],
+      "text": "Loại dữ liệu",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0045",
+      "part": "word/document.xml",
+      "xml_paragraph": 65,
+      "context": [
+        "document",
+        "body",
+        "tbl",
+        "tr",
+        "tc"
+      ],
+      "text": "Quan sát",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0046",
+      "part": "word/document.xml",
+      "xml_paragraph": 66,
+      "context": [
+        "document",
+        "body",
+        "tbl",
+        "tr",
+        "tc"
+      ],
+      "text": "Quét quang phổ toàn dải",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0047",
+      "part": "word/document.xml",
+      "xml_paragraph": 67,
+      "context": [
+        "document",
+        "body",
+        "tbl",
+        "tr",
+        "tc"
+      ],
+      "text": "Thất bại — thử nghiệm bị cho là bất lịch sự",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0048",
+      "part": "word/document.xml",
+      "xml_paragraph": 68,
+      "context": [
+        "document",
+        "body",
+        "tbl",
+        "tr",
+        "tc"
+      ],
+      "text": "Khối lượng",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0049",
+      "part": "word/document.xml",
+      "xml_paragraph": 69,
+      "context": [
+        "document",
+        "body",
+        "tbl",
+        "tr",
+        "tc"
+      ],
+      "text": "Ét xi pi ba hai một một được đặt lên cân khối lượng. Bảy mươi bảy phẩy năm mươi sáu kilogam",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0050",
+      "part": "word/document.xml",
+      "xml_paragraph": 70,
+      "context": [
+        "document",
+        "body",
+        "tbl",
+        "tr",
+        "tc"
+      ],
+      "text": "Đo lường thực tại (Hume)",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0051",
+      "part": "word/document.xml",
+      "xml_paragraph": 71,
+      "context": [
+        "document",
+        "body",
+        "tbl",
+        "tr",
+        "tc"
+      ],
+      "text": "Ét xi pi ba hai một một có chỉ số Hume phù hợp với con người không có khả năng bẻ cong thực tại",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0052",
+      "part": "word/document.xml",
+      "xml_paragraph": 72,
+      "context": [
+        "document",
+        "body",
+        "tbl",
+        "tr",
+        "tc"
+      ],
+      "text": "Từ tính",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0053",
+      "part": "word/document.xml",
+      "xml_paragraph": 73,
+      "context": [
+        "document",
+        "body",
+        "tbl",
+        "tr",
+        "tc"
+      ],
+      "text": "Ét xi pi ba hai một một không có từ tính",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0054",
+      "part": "word/document.xml",
+      "xml_paragraph": 74,
+      "context": [
+        "document",
+        "body",
+        "tbl",
+        "tr",
+        "tc"
+      ],
+      "text": "Quan sát trực quan bởi D - chín chín tám một",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0055",
+      "part": "word/document.xml",
+      "xml_paragraph": 75,
+      "context": [
+        "document",
+        "body",
+        "tbl",
+        "tr",
+        "tc"
+      ],
+      "text": "Ét xi pi ba hai một một trông giống một con người bình thường",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0056",
+      "part": "word/document.xml",
+      "xml_paragraph": 76,
+      "context": [
+        "document",
+        "body",
+        "tbl",
+        "tr",
+        "tc"
+      ],
+      "text": "Quan sát vật lý bởi D - chín chín tám một",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0057",
+      "part": "word/document.xml",
+      "xml_paragraph": 77,
+      "context": [
+        "document",
+        "body",
+        "tbl",
+        "tr",
+        "tc"
+      ],
+      "text": "Ét xi pi ba hai một một liếc nhìn D - chín chín tám một trong chốc lát nhưng sau đó trở lại tư thế ban đầu mà không tát lại D - chín chín tám một",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0058",
+      "part": "word/document.xml",
+      "xml_paragraph": 78,
+      "context": [
+        "document",
+        "body",
+        "tbl",
+        "tr",
+        "tc"
+      ],
+      "text": "Phản ứng với câu hỏi cơ bản của D - chín chín tám một",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0059",
+      "part": "word/document.xml",
+      "xml_paragraph": 79,
+      "context": [
+        "document",
+        "body",
+        "tbl",
+        "tr",
+        "tc"
+      ],
+      "text": "Ét xi pi ba hai một một xác nhận tên của nó là \"Nerozumím\" nhưng không trả lời các câu hỏi khác",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0060",
+      "part": "word/document.xml",
+      "xml_paragraph": 80,
+      "context": [
+        "document",
+        "body",
+        "tbl",
+        "tr",
+        "tc"
+      ],
+      "text": "Máy dò nhận thức dạng Kappa",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0061",
+      "part": "word/document.xml",
+      "xml_paragraph": 81,
+      "context": [
+        "document",
+        "body",
+        "tbl",
+        "tr",
+        "tc"
+      ],
+      "text": "Phản ứng dương tính",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0062",
+      "part": "word/document.xml",
+      "xml_paragraph": 86,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhật ký sự cố ba hai một một - C:",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0063",
+      "part": "word/document.xml",
+      "xml_paragraph": 87,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Vào ngày ba mươi mốt tháng ba năm hai nghìn không trăm mười sáu, một nhà nghiên cứu không được chỉ định làm việc với Ét xi pi ba hai một một, tiến sĩ Jason Greaves, đã tự ý sử dụng một liều thuốc ghi nhớ loại Y và bước vào buồng quản thúc.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0064",
+      "part": "word/document.xml",
+      "xml_paragraph": 88,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tiến sĩ Greaves đã ghi lại một loạt nhật ký âm thanh mô tả suy nghĩ của mình trong quá trình tiếp xúc với thực thể. Bản ghi chép các nhật ký này được lưu trữ dưới đây nhằm mục đích lưu trữ thông tin.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0065",
+      "part": "word/document.xml",
+      "xml_paragraph": 89,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tiến sĩ Greaves hiện vẫn có thể được hỏi về trải nghiệm của ông với Ét xi pi ba hai một một.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0066",
+      "part": "word/document.xml",
+      "xml_paragraph": 91,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "NHẬt KÍ ÂM THANH 3211-01",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0067",
+      "part": "word/document.xml",
+      "xml_paragraph": 93,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tiến sĩ Jason Greaves, Ét xi pi ba hai một một, nhật ký thí nghiệm... một?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0068",
+      "part": "word/document.xml",
+      "xml_paragraph": 94,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nếu bạn đang nghe đoạn này và nếu, giống như tôi, bạn đang chịu ảnh hưởng của một liều thuốc ghi nhớ mạnh, thì bạn và tôi đều biết chắc rằng Ét xi pi ba hai một một là một người phụ nữ. Tại sao cô ta lại cố gắng che giấu điều đó với chúng ta, có lẽ chúng ta sẽ không bao giờ biết được. Nhưng nếu bạn không đang phê vì thuốc loại Y, thì chưa đầy sáu phút nữa, bạn sẽ chỉ nhớ tôi lảm nhảm về thứ gì đó ngẫu nhiên ngồi trong buồng quản thúc.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0069",
+      "part": "word/document.xml",
+      "xml_paragraph": 95,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Và tất nhiên, khi điều đó xảy ra, tất cả các bản ghi này sẽ chỉ nói rằng chẳng có gì trong buồng quản thúc cả.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0070",
+      "part": "word/document.xml",
+      "xml_paragraph": 96,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Điều tôi đang cố gắng làm là tìm ra chính xác Ét xi pi ba hai một một thực sự là gì, nó hoạt động như thế nào, và tại sao cô ta lại cố gắng che giấu đến vậy. Cô ta muốn gì?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0071",
+      "part": "word/document.xml",
+      "xml_paragraph": 97,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bất kể tôi đã thử những gì và nói chuyện với ai, tôi cũng không thể được cấp phép thực hiện thí nghiệm này. Nhưng nó cần phải được thực hiện. Vì vậy, tôi đã tự mình uống một liều nhỏ thuốc ghi nhớ loại Y và tự tiến hành thử nghiệm. Tôi chỉ có vài giờ trước khi thuốc loại Y ngừng giúp tôi nhớ mọi thứ và bắt đầu khiến tôi quên đi tất cả, vậy nên tôi phải bắt đầu ngay.\n\nTôi nhận thấy có một kiểu mẫu đang dần lộ ra.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0072",
+      "part": "word/document.xml",
+      "xml_paragraph": 98,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hầu hết những người bước vào buồng quản thúc của ba hai một một sẽ nhìn thấy cô ta như một thứ hoàn toàn khác nhau. Ví dụ, tôi thấy cô ta là một người phụ nữ, và không có ai trong danh sách trước đây từng nhìn thấy cô ta như vậy.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0073",
+      "part": "word/document.xml",
+      "xml_paragraph": 99,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhưng, cô ta đứng yên hoàn toàn và không hề cử động, thậm chí cả tim cũng không đập. Nó không chỉ đơn giản là một người phụ nữ. Nó có những tính chất dị thường khác ngoài việc mọi người không thể nhìn thấy nó quá sáu phút, và sau đó trí nhớ của họ cũng sẽ bị sai lệch.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0074",
+      "part": "word/document.xml",
+      "xml_paragraph": 100,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Có vẻ như nhân sự của Tổ Chức — các nhà nghiên cứu và những người tương tự — sẽ nhận thức nó như một thứ gì đó dị thường. Những người đã quen thuộc với dị thường, những người đã mong đợi nó là một thực thể dị thường, sẽ nhớ nó theo cách đó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0075",
+      "part": "word/document.xml",
+      "xml_paragraph": 101,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhưng một cá nhân cấp D, chẳng hạn, những người không quen với các hiện tượng dị thường, sẽ nhớ nó như một thứ gì đó bình thường. Như một chiếc bình đất sét.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0076",
+      "part": "word/document.xml",
+      "xml_paragraph": 102,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Có vẻ như cô ta tự điều chỉnh để phù hợp với kỳ vọng của người quan sát. Nhưng tôi vẫn không hiểu vì sao một người phụ nữ lại phải làm đến mức này để tự bảo vệ mình ngay từ đầu.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0077",
+      "part": "word/document.xml",
+      "xml_paragraph": 103,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đầu tôi bắt đầu... mơ hồ. Tôi không biết đó là do Ét xi pi hay là do thuốc ghi nhớ đang dần mất tác dụng. Tôi thực sự không biết thuốc loại Y kéo dài trong bao lâu.\n\nTôi nghĩ mình đã thu hẹp lại được thành ba… giai đoạn. Có vẻ như đó là cách gọi đúng nhất.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0078",
+      "part": "word/document.xml",
+      "xml_paragraph": 104,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Giai đoạn đầu tiên là những gì bạn nhìn thấy khi bước vào buồng quản thúc lần đầu tiên; những gì ba hai một một thực sự là. Cô ta là một người phụ nữ. Rõ ràng là ngay khi thuốc ghi nhớ mất tác dụng, tôi sẽ quên điều đó. Và bạn cũng vậy. Tôi giả sử là bạn đã dùng thuốc ghi nhớ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0079",
+      "part": "word/document.xml",
+      "xml_paragraph": 105,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Giai đoạn thứ hai là ký ức mà ba hai một một tự tiêm vào nhận thức của bạn khi bạn nhìn cô ta hơn sáu phút. Lần trước tôi thấy cô ta, tôi nhớ mình đã nhìn thấy… con trai tôi, nếu thằng bé còn sống thì sẽ sáu tuổi. Đó là giai đoạn thứ hai đối với tôi.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0080",
+      "part": "word/document.xml",
+      "xml_paragraph": 106,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Giai đoạn thứ ba là bạn không thể nhận thức cô ta được nữa. Lúc này, lớp ngụy trang của cô ta đã hoàn chỉnh và cô ta hoàn toàn ẩn mình khỏi bạn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0081",
+      "part": "word/document.xml",
+      "xml_paragraph": 107,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tôi nghĩ tôi biết vì sao cô ta muốn trốn. Tôi chỉ… cần sắp xếp câu chữ lại để diễn đạt điều đó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0082",
+      "part": "word/document.xml",
+      "xml_paragraph": 108,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhưng suy nghĩ của tôi bắt đầu trở nên khó khăn. Tôi cảm giác như mình đang bước đi trong một vũng tương cà đặc quánh vậy.\n\nLạy Chúa, đầu tôi đau như búa bổ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0083",
+      "part": "word/document.xml",
+      "xml_paragraph": 109,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tôi chắc chắn đó là do thuốc ghi nhớ. Loại Z sẽ giết chết bạn ngay khi bạn dùng nó, vì tác dụng của nó là vĩnh viễn. Loại Y thì không giết bạn… tôi hy vọng vậy? Tôi, ừm… có lẽ tôi đã phạm một sai lầm nghiêm trọng khi làm chuyện này.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0084",
+      "part": "word/document.xml",
+      "xml_paragraph": 110,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thật kỳ lạ khi nhìn thấy tất cả những thứ mà bình thường bạn không thể nhớ. Ở khắp mọi nơi toàn là bọ, phủ kín mọi bề mặt. Chúng cũng đang bò khắp người cô ta.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0085",
+      "part": "word/document.xml",
+      "xml_paragraph": 111,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tôi cần ngủ. Tôi chỉ muốn ngủ thôi.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0086",
+      "part": "word/document.xml",
+      "xml_paragraph": 112,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "\n\nSàn nhà thoải mái hơn đứng nhiều.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0087",
+      "part": "word/document.xml",
+      "xml_paragraph": 113,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thở ngày càng khó. Tôi không biết là do phổi tôi đang dần khép lại, hay chỉ đơn giản là… tôi đang quên cách thở. Ít nhất tôi vẫn chưa quên cô ấy trông như thế nào lần đầu tiên tôi nhìn thấy.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0088",
+      "part": "word/document.xml",
+      "xml_paragraph": 114,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhưng tôi chắc chắn biết tại sao cô ấy lại muốn ngụy trang đến vậy. Nó ở ngay đó, ngay trước mắt. Tôi ngạc nhiên vì chưa ai nhận ra điều này.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0089",
+      "part": "word/document.xml",
+      "xml_paragraph": 115,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chỉ là… chỉ là cô ấy thực sự không phải… không thực sự là chính nó, đúng không?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0090",
+      "part": "word/document.xml",
+      "xml_paragraph": 117,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tôi không biết cách sử dụng thuốc ghi nhớ, chết tiệt. Tôi chỉ là người tạo ra chúng. Tôi biết chúng… chúng…",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0091",
+      "part": "word/document.xml",
+      "xml_paragraph": 118,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tôi cần ngủ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0092",
+      "part": "word/document.xml",
+      "xml_paragraph": 119,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nó chỉ ngồi đó. Nhìn tôi chằm chằm. Chỉ cần… chỉ cần khiến tôi quên đi, nhanh lên.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0093",
+      "part": "word/document.xml",
+      "xml_paragraph": 120,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tôi biết bí mật của ngươi, chết tiệt… tại sao… tại sao không… tại sao ngươi lại phải cho ta thấy nó?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0094",
+      "part": "word/document.xml",
+      "xml_paragraph": 121,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tại sao ngươi lại phải lấy nó đi một lần nữa?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0095",
+      "part": "word/document.xml",
+      "xml_paragraph": 122,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tôi không nghĩ mình sẽ sống sót.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0096",
+      "part": "word/document.xml",
+      "xml_paragraph": 123,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tại sao vẫn chưa có ai đến đưa tôi ra khỏi đây?\n\n\nNgười ta cho rằng tiến sĩ Greaves đã bất tỉnh vào thời điểm này. Phần còn lại của các bản ghi hầu như im lặng, ngoại trừ một âm thanh không xác định phát ra từ SCP-3211, cho đến khi một nhân viên an ninh phát hiện tiến sĩ Greaves qua hệ thống giám sát mạch kín vài phút sau đó và gọi người đến hỗ trợ.",
+      "tracked_changes": false
+    }
+  ]
+}

@@ -1,0 +1,2144 @@
+{
+  "source": {
+    "id": "SRC-c94a2c081a23",
+    "path": "SCP-6747/script_backup.docx",
+    "sha256": "fc0526b159f629d4d26bfb8ac1a167d7fb919a71f1278f2f889b4b4d2280e23a",
+    "bytes": 649718,
+    "text_sha256": "2cb98f55d9dac8b0ef59839ed0933decff3adc6bb892e4436f7c0e1d1a243272",
+    "unit_count": 193,
+    "parts": [
+      {
+        "name": "word/document.xml",
+        "paragraphs": 219,
+        "tables": 0,
+        "drawings": 1
+      }
+    ],
+    "extracted_not_read": true
+  },
+  "units": [
+    {
+      "id": "P0001",
+      "part": "word/document.xml",
+      "xml_paragraph": 1,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6747",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0002",
+      "part": "word/document.xml",
+      "xml_paragraph": 2,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "THUYẾT HỖN MANG",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0003",
+      "part": "word/document.xml",
+      "xml_paragraph": 3,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chaos theory  hay Thuyết hỗn mang, nói về các hệ thống thoạt nhìn có vẻ ngẫu nhiên, nhưng thực chất lại tuân theo những quy luật nhất định. Trong các hệ thống này, chỉ một thay đổi rất nhỏ ở hiện tại cũng có thể dẫn đến những khác biệt cực kỳ lớn trong tương lai — hiện tượng thường được gọi là “hiệu ứng cánh bướm”.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0004",
+      "part": "word/document.xml",
+      "xml_paragraph": 4,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Điều đó cũng đồng nghĩa với việc, nếu không thể nắm bắt chính xác trạng thái của một hệ thống hỗn mang đến mức gần như tuyệt đối ví dụ như thời tiết — thì gần như không thể dự đoán chắc chắn điều gì sẽ xảy ra về lâu dài.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0005",
+      "part": "word/document.xml",
+      "xml_paragraph": 5,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Dù các hệ thống hỗn mang gần như không thể dự đoán chính xác trong thời gian dài, điều đó không có nghĩa là chúng hoàn toàn vô trật tự. Khi nhìn ở một quy mô lớn hơn, ta vẫn có thể nhận ra những mẫu hình lặp lại và các quy luật ẩn phía sau sự hỗn loạn đó. Nói cách khác, thứ trông như ngẫu nhiên thực ra vẫn đang di chuyển theo một “khuôn” nhất định, chỉ là khuôn mẫu ấy quá phức tạp để nhận ra ngay từ đầu.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0006",
+      "part": "word/document.xml",
+      "xml_paragraph": 7,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Vào ngày 13 tháng 9 năm 2029, Giám đốc Johnathan Everett King qua đời sau một sự kiện mà sau đó được chính thức kết luận là một sự cố y tế.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0007",
+      "part": "word/document.xml",
+      "xml_paragraph": 8,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trong Tổ Chức, King được xem là một trường hợp đặc biệt. Ông đồng thời đứng đầu bốn phòng ban: Nông nghiệp, Sinh học, Hóa học và Ngoại Sinh học. Nhờ sở hữu khả năng tăng cường tinh thần dị thường cùng năng lực quản lý vượt trội, King có thể điều phối và giám sát cùng lúc hơn 800 dị thể độc lập, cũng như toàn bộ các hoạt động hành chính liên quan đến chúng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0008",
+      "part": "word/document.xml",
+      "xml_paragraph": 9,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tuy nhiên, khi King đột ngột qua đời, khoảng trống mà ông để lại nhanh chóng bộc lộ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0009",
+      "part": "word/document.xml",
+      "xml_paragraph": 10,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chỉ trong một thời gian ngắn, hệ thống quản trị của Tổ Chức bắt đầu rơi vào tình trạng rối loạn. Tổng cộng đã xảy ra 92 vụ vi phạm quản thúc liên quan đến các vật thể dị thường đang chờ được xem xét hoặc cần chỉ thị trực tiếp từ cấp quản lý. Việc tái quản thúc các đối tượng này, đồng thời duy trì Bức Màn trước công chúng, đã khiến Tổ Chức thiệt hại hơn 1,4 triệu đô-la Mỹ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0010",
+      "part": "word/document.xml",
+      "xml_paragraph": 11,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trước cuộc khủng hoảng quản trị này, Giám đốc Phòng ban Siêu việt học, Tiến sĩ Placeholder, đã đưa ra một giả thuyết nhằm khắc phục vấn đề. Giả thuyết này sau đó được định danh là SCP-6747.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0011",
+      "part": "word/document.xml",
+      "xml_paragraph": 12,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đề xuất của ông được trình lên Hội Đồng Tối Cao. Sau quá trình xem xét, hội đồng đã phê duyệt việc triển khai dự án dưới tên gọi: DỰ ÁN X/MACHINA.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0012",
+      "part": "word/document.xml",
+      "xml_paragraph": 13,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Dự Án X/MACHINA được thiết lập với mục tiêu khôi phục một số nhân sự quản trị quan trọng của Tổ Chức sau khi họ đã qua đời. Thay vì tái sinh theo những phương pháp thông thường, dự án hướng tới việc tái tạo hoàn toàn một cá nhân về trạng thái trước khi cái chết của họ diễn ra, bằng cách thao túng một cấu trúc gọi là bóng nhân quả hạ viễn tưởng, sau đó đưa cá nhân đó trở lại thực tại thông qua một thiết bị được gọi là Thiết Bị Di Trú Nghịch Lý.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0013",
+      "part": "word/document.xml",
+      "xml_paragraph": 14,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nguồn gốc của dự án bắt đầu từ sự kiện Giám đốc Johnathan Everett King, một nhân sự Cấp-A với năng lực quản trị đặc biệt quan trọng, tử vong trong một sự cố y tế. Cái chết của ông đã tạo ra một khoảng trống lớn trong hệ thống điều hành của Tổ Chức. Các phương pháp tái sinh hoặc duy trì ý thức đã từng được biết đến — chẳng hạn như sử dụng các vật thể lưu trữ nhận thức, hiện tượng dị thường tự nhiên, hoặc các nghi thức huyền thuật — đều được đánh giá là không đủ chính xác. Những phương pháp này thường không thể tái lập đầy đủ trạng thái nhận thức ban đầu, các đặc điểm cá nhân, cũng như cấu trúc tường thuật gắn liền với đối tượng. Vì lý do đó, SCP-6747 được đề xuất như một phương pháp tối ưu nhằm tái tạo những cá nhân có mật độ tường thuật cao, tức những người đóng vai trò trung tâm trong các cấu trúc sự kiện của Tổ Chức.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0014",
+      "part": "word/document.xml",
+      "xml_paragraph": 15,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Về nguyên lý hoạt động, mức độ thành công của SCP-6747 không phụ thuộc vào sự tồn tại hay độ nguyên vẹn của cơ thể vật lý của đối tượng cần tái sinh. Tuy nhiên, trong trường hợp của Giám đốc King, bộ não của ông được xác định có những đặc tính dị thường hiếm gặp, cho phép khả năng sáng tạo và xử lý thông tin vượt xa cả con người lẫn nhiều hệ thống máy tính hiện đại. Vì vậy, bộ não và hệ thần kinh của ông đã được tách ra và tích hợp trực tiếp vào hệ thống máy tính trung tâm của SCP-6747-B, biến nó thành một dạng động cơ tính toán và kiến tạo thực tại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0015",
+      "part": "word/document.xml",
+      "xml_paragraph": 16,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sau khi được tích hợp vào hệ thống của SCP-6747-B, bộ não của King được sử dụng như lõi xử lý trung tâm để vận hành và mô phỏng các vũ trụ quy mô nhỏ với cấu trúc tường thuật khác nhau. Thông qua việc nghiên cứu các mô phỏng này, hệ thống sẽ thu thập dữ liệu cần thiết để tạo ra một Bóng Nhân Quả — ký hiệu BNQ-6747. Cấu trúc này cho phép tái tạo lại cá nhân mục tiêu ở cấp độ trí tuệ và tường thuật, với mức độ chính xác cao hơn nhiều so với các phương pháp tái sinh thông thường.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0016",
+      "part": "word/document.xml",
+      "xml_paragraph": 17,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Các nguyên lý hoạt động trên được phát triển dựa trên một bộ lý thuyết về tường thuật và thuyết tương đối rộng nhập môn được đệ trình lên Liên học viện của tổ chức bởi Tiến sĩ Placeholder. Ông cũng chính là người tiếp quản nửa sau dự án Diệt thần và SCP-6659.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0017",
+      "part": "word/document.xml",
+      "xml_paragraph": 18,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trong lý thuyết tường thuật của siêu việt học, thực tại được cho là không chỉ chịu sự chi phối của các quy luật vật lý, mà còn chịu ảnh hưởng từ cấu trúc tường thuật – tức cách các sự kiện được hình thành và liên kết giống như một câu chuyện. Mức độ ảnh hưởng này được mô tả thông qua khái niệm chiều tường thuật.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0018",
+      "part": "word/document.xml",
+      "xml_paragraph": 19,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Theo mô hình này, mỗi vũ trụ có thể sở hữu số lượng chiều tường thuật khác nhau. Số chiều này quyết định tỉ lệ giữa yếu tố “thực” và yếu tố “viễn tưởng” trong thực tại đó. Trong trường hợp đơn giản nhất, một vũ trụ chỉ có một chiều tường thuật sẽ hoàn toàn phụ thuộc vào trí tưởng tượng của một thực thể ở cấp độ thực tại cao hơn. Mọi sự kiện xảy ra trong vũ trụ đó đều được quyết định bởi thực thể này, tương tự như cách một tác giả kiểm soát hoàn toàn các nhân vật trong câu chuyện của mình.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0019",
+      "part": "word/document.xml",
+      "xml_paragraph": 20,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ngược lại, thực tại của chúng ta được giả thuyết là có hai chiều tường thuật. Một chiều liên quan đến các quy luật vật lý vốn chi phối hoạt động của vũ trụ, trong khi chiều còn lại liên quan đến yếu tố tường thuật. Điều này có nghĩa là phần lớn các sự kiện trong thế giới vẫn diễn ra theo các định luật tự nhiên, nhưng đồng thời vẫn tồn tại khả năng một số sự kiện bị ảnh hưởng bởi các cấu trúc tường thuật đến từ những thực tại cao hơn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0020",
+      "part": "word/document.xml",
+      "xml_paragraph": 21,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ở cấp độ cá nhân, lý thuyết tường thuật cho rằng mỗi con người cũng có mức độ tham gia vào cấu trúc tường thuật khác nhau, thường được gọi là mật độ tường thuật. Phần lớn con người có mật độ tường thuật thấp và thường chỉ đóng vai trò như các nhân vật nền trong dòng sự kiện của thế giới. Họ ít khi trở thành trung tâm của các chuỗi sự kiện lớn, và phần lớn cuộc đời của họ diễn ra theo những quy luật thông thường.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0021",
+      "part": "word/document.xml",
+      "xml_paragraph": 22,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tuy nhiên, một số ít cá nhân có mật độ tường thuật cao hơn đáng kể. Những người này có xu hướng xuất hiện ở trung tâm của các biến cố lớn hoặc các chuỗi sự kiện quan trọng. Trong cấu trúc tường thuật của thực tại, họ có vai trò tương tự như “nhân vật chính”, khi hành động và quyết định của họ có thể ảnh hưởng mạnh đến diễn biến của các sự kiện xung quanh, và trong bối cảnh của câu chuyện này, nhân vật chính có ảnh hưởng lớn nhất được biết đến đó là tiến sĩ KING.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0022",
+      "part": "word/document.xml",
+      "xml_paragraph": 23,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Từ góc nhìn siêu việt học, hiện tượng này đôi khi được hiểu như một dạng biến đổi thực tại ở mức độ nhẹ. Không phải theo nghĩa siêu năng lực rõ rệt, mà theo nghĩa cá nhân đó có khả năng tác động đến cấu trúc tường thuật của các sự kiện nhiều hơn so với phần lớn những con người khác. Chính sự khác biệt này khiến họ thường trở thành trung tâm của những thay đổi lớn trong dòng lịch sử hoặc các chuỗi sự kiện quan trọng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0023",
+      "part": "word/document.xml",
+      "xml_paragraph": 24,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Quay lại với dòng thời gian của sự kiện.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0024",
+      "part": "word/document.xml",
+      "xml_paragraph": 25,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Khoảng một tháng sau cái chết của Tiến sĩ Johnathan Everett King, Hội đồng O5 đã tiến hành một cuộc bỏ phiếu nhằm quyết định có nên chấp thuận đề xuất sử dụng tài nguyên của Tổ Chức để chế tạo, vận hành và duy trì DỰ ÁN X/MACHINA hay không.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0025",
+      "part": "word/document.xml",
+      "xml_paragraph": 26,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Kết quả của cuộc bỏ phiếu không mang lại quyết định rõ ràng. Một ghế trong hội đồng — O5-9 — vẫn đang bỏ trống, và số phiếu của các thành viên còn lại chia đều: 5 phiếu ủng hộ, 5 phiếu phản đối, trong khi 2 thành viên lựa chọn bỏ phiếu trắng. Với kết quả hòa này, theo giao thức nội bộ của Tổ Chức, quyết định cuối cùng phải được chuyển xuống Hội đồng Hạ cấp O4 để tiến hành bỏ phiếu lại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0026",
+      "part": "word/document.xml",
+      "xml_paragraph": 27,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ngày 23 tháng 10 năm 2029, Hội đồng O4 tổ chức cuộc họp để đưa ra quyết định. Tuy nhiên, kết quả một lần nữa rơi vào thế bế tắc: 40 phiếu ủng hộ và 40 phiếu phản đối.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0027",
+      "part": "word/document.xml",
+      "xml_paragraph": 28,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Lá phiếu quyết định khi đó thuộc về Giám đốc Alistair Vemhoff, người được xem là thành viên cấp cao có thâm niên lâu nhất trong tổ chức ngoài các thành viên O5.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0028",
+      "part": "word/document.xml",
+      "xml_paragraph": 29,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trong cuộc thảo luận trước khi bỏ phiếu, Vemhoff bày tỏ sự hoài nghi đối với dự án. Ông cho rằng X/MACHINA đang cố gắng can thiệp vào những cơ chế tường thuật và thực tại mà con người chưa thực sự hiểu rõ. Bên cạnh đó, chi phí để tạo ra và duy trì các thực thể phụ thuộc trong những vũ trụ mô phỏng cũng có thể trở nên cực kỳ tốn kém, ngay cả khi mục tiêu cuối cùng chỉ là khôi phục lại King.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0029",
+      "part": "word/document.xml",
+      "xml_paragraph": 31,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tuy nhiên, Giám đốc Asheworth đã đưa ra một lập luận khác. Theo ông, nếu dự án thành công, X/MACHINA sẽ không chỉ giới hạn ở việc tái sinh King. Công nghệ này có thể được sử dụng để khôi phục bất kỳ cá nhân quan trọng nào trong lịch sử của Tổ Chức. Ông thậm chí đề cập đến khả năng mang trở lại Hannah hoặc Raia — hai nhân vật được cho là đã góp phần thành lập Điểm-120 hơn một thế kỷ trước.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0030",
+      "part": "word/document.xml",
+      "xml_paragraph": 32,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Lập luận này cuối cùng đã khiến Vemhoff thay đổi quan điểm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0031",
+      "part": "word/document.xml",
+      "xml_paragraph": 33,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Khi cuộc bỏ phiếu cuối cùng được thực hiện, Vemhoff đã bỏ phiếu thuận.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0032",
+      "part": "word/document.xml",
+      "xml_paragraph": 34,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhờ lá phiếu quyết định đó, DỰ ÁN X/MACHINA chính thức được cấp phép hoạt động, với kết quả chung cuộc của Hội đồng O4 là 41 phiếu chấp thuận và 40 phiếu phản đối — một trong những quyết định sát sao nhất trong lịch sử của Tổ Chức.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0033",
+      "part": "word/document.xml",
+      "xml_paragraph": 36,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6747 là một quy trình giả thuyết nhằm hồi sinh lại những nhân sự đã qua đời: được gọi là “tác động hạ viễn tưởng”. Hiểu nôm na, đây là quy trình đưa các nhân vật cần hồi sinh vào một vũ trụ thu nhỏ có phân nửa yếu tố viễn tưởng, và phân nửa yếu tố thực tại để nhân vật phát triển đến mức độ cần thiết. Quy trình này yêu cầu phải duy trì liên tục các Bóng Nhân Quả-6747 (BNQ-6747) — đây chính là các vũ trụ thu nhỏ có thể được thao túng thông qua trí tưởng tượng chung về các viễn cảnh viễn tưởng diễn ra trong vật thể.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0034",
+      "part": "word/document.xml",
+      "xml_paragraph": 37,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Các thực thể được viễn tưởng hóa theo lý thuyết có thể được thu hồi và tái thiết lập vào thực tại chính gốc thông qua Thiết Bị Di Trú Nghịch Lý, một phương tiện được tạo ra bởi Tổ Chức phục vụ mục đích dịch chuyển đến các góc nhìn khác nhau.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0035",
+      "part": "word/document.xml",
+      "xml_paragraph": 38,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6747-A là mã định danh chung của những vũ trụ cô lập cỡ nhỏ được tạo ra cho Bóng Nhân Quả-6747. Cho đến nay, đã có 3 vật thể phù hợp được tìm ra : ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0036",
+      "part": "word/document.xml",
+      "xml_paragraph": 39,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6747-A1",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0037",
+      "part": "word/document.xml",
+      "xml_paragraph": 40,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một vùng hư không không có thực tại, được duy trì ở cấp độ 0 Daumal, nghĩa là không tồn tại tiềm năng vật lý, nhân quả hay tường thuật.\nHiện vật thể chủ yếu được dùng để nghiên cứu các tính chất toán học thuần túy, nhưng đáng chú ý là nó có khả năng giao tiếp hiệu quả với các thực thể dạng khuôn mẫu.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0038",
+      "part": "word/document.xml",
+      "xml_paragraph": 41,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6747-A2",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0039",
+      "part": "word/document.xml",
+      "xml_paragraph": 42,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một thực tại thử nghiệm có số chiều hạn chế, được tạo ra để nghiên cứu cấu trúc tường thuật, biến đổi thực tại và các tương tác siêu/hạ viễn tưởng.\nBên trong thực tại này tồn tại một loài thực thể bán hư cấu, được tạo ra thông qua các tài liệu hư cấu. Các tường thuật bên trong có thể tự tiến hóa và tăng độ phức tạp, buộc các thực thể này hợp tác với Tổ Chức để khai thác năng lượng tường thuật và truyền đạt kiến thức/kỹ năng cho nhân sự.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0040",
+      "part": "word/document.xml",
+      "xml_paragraph": 43,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6747-A3",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0041",
+      "part": "word/document.xml",
+      "xml_paragraph": 44,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một thực tại có số chiều tường thuật tối thiểu, đủ để duy trì một cấu trúc tường thuật có ý nghĩa.\nĐây cũng là mức độ phức tạp tường thuật tối thiểu để một thực thể có thể đạt được mục tiêu trong một vũ trụ có khuôn mẫu là một câu chuyện.\nCác tương tác trong thực tại này có thể được mô phỏng và tính toán hoàn chỉnh bằng điện toán tường thuật.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0042",
+      "part": "word/document.xml",
+      "xml_paragraph": 45,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6747-B là mã định danh luân phiên cho:",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0043",
+      "part": "word/document.xml",
+      "xml_paragraph": 46,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Lồng Ấp-K hay Máy Sản Sinh Tường Thuật  (KING), thiết bị kiến tạo và thao túng vũ trụ thu nhỏ, đang duy trì các SCP-6747-A, hoặc;",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0044",
+      "part": "word/document.xml",
+      "xml_paragraph": 47,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bộ não, xương sống, và hệ thần kinh tổng thể của GĐ. Jonathan Everett King (đã tử vong), có chức năng là hệ thống điện toán chính của KING.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0045",
+      "part": "word/document.xml",
+      "xml_paragraph": 48,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6747-C bắt gặp chuỗi xấu @[DỮ LIỆU BỊ MẤT]\n",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0046",
+      "part": "word/document.xml",
+      "xml_paragraph": 49,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Quy trình quản thúc đặc biệt của SCP-6747 được xếp vào mức ưu tiên cực cao trong khuôn khổ DỰ ÁN X/MACHINA. Dự án này được cấp gần như nguồn tài nguyên không giới hạn để đảm bảo quá trình triển khai không bị gián đoạn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0047",
+      "part": "word/document.xml",
+      "xml_paragraph": 50,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Việc vận hành SCP-6747 do một nhóm chuyên trách đảm nhiệm, bao gồm các nhân sự từ Phân khu Kiểu mẫu và Phòng ban Biến đổi Thực tại. Toàn bộ hoạt động được giám sát trực tiếp bởi Cố vấn O5-8 và Giám đốc Placeholder H., đại diện khoa học của Hội đồng O4.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0048",
+      "part": "word/document.xml",
+      "xml_paragraph": 52,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Để hoạt động, SCP-6747 yêu cầu phải liên tục tạo ra và duy trì các cấu trúc gọi là SCP-6747-A — có thể hiểu đơn giản là các vũ trụ mô phỏng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0049",
+      "part": "word/document.xml",
+      "xml_paragraph": 53,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mỗi phiên bản SCP-6747-A có nhu cầu tài nguyên và năng lực xử lý rất lớn, đồng thời không thể dự đoán chính xác trước bằng các mô hình tính toán thông thường. Vì vậy, đội đặc nhiệm thường trực “Người Kể Truyện” thuộc phân khu kiểu mẫu, sẽ liên tục theo dõi và điều chỉnh các mô phỏng này trong suốt quá trình hoạt động, thông qua việc can thiệp trực tiếp vào cấu trúc tường thuật của chúng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0050",
+      "part": "word/document.xml",
+      "xml_paragraph": 54,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một nguyên tắc quan trọng là:\nkhông được phép kết thúc bất kỳ mô phỏng nào trước thời điểm đã định, vì điều này có thể gây ra những biến dạng tường thuật nguy hiểm trong hệ thống trung tâm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0051",
+      "part": "word/document.xml",
+      "xml_paragraph": 56,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bên cạnh đó, hệ thống chính SCP-6747-B — lõi xử lý của toàn bộ dự án — cần được giám sát chặt chẽ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0052",
+      "part": "word/document.xml",
+      "xml_paragraph": 57,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trong mọi thời điểm, phải có ít nhất một chuyên gia cấp cao về dị tâm lý học túc trực để xử lý các tình huống bất thường. Hiện tại, vị trí này do Giám đốc Nhung Ngô từ Điểm-43 đảm nhiệm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0053",
+      "part": "word/document.xml",
+      "xml_paragraph": 58,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trong trường hợp SCP-6747-B có dấu hiệu hoạt động ngoài kiểm soát, các biện pháp ổn định sẽ được áp dụng, bao gồm kích thích hóa học hoặc sốc điện có kiểm soát nhằm đưa hệ thống trở lại trạng thái ổn định.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0054",
+      "part": "word/document.xml",
+      "xml_paragraph": 59,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tuy nhiên, tất cả nhân sự liên quan phải luôn ghi nhớ một điều quan trọng:",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0055",
+      "part": "word/document.xml",
+      "xml_paragraph": 60,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6747-B, về mặt sinh học, đã chết.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0056",
+      "part": "word/document.xml",
+      "xml_paragraph": 61,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Những tín hiệu thần kinh được ghi nhận trong hệ thống không được xem là ý thức thật sự, mà chỉ là hoạt động còn sót lại phục vụ cho quá trình vận hành của dự án.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0057",
+      "part": "word/document.xml",
+      "xml_paragraph": 62,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "PHỤ LỤC 6747/V: Thử Nghiệm SCP-6747",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0058",
+      "part": "word/document.xml",
+      "xml_paragraph": 63,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Lời mở đầu",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0059",
+      "part": "word/document.xml",
+      "xml_paragraph": 64,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Vào ngày 11/07/2029, sau khi hoàn tất toàn bộ các thành phần của DỰ ÁN X/MACHINA, hệ thống SCP-6747-B đã được sử dụng để tạo và ổn định một bóng nhân quả, ký hiệu SCP-6747-A3.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0060",
+      "part": "word/document.xml",
+      "xml_paragraph": 65,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Để kiểm tra xem cấu trúc này đã đủ ổn định và phù hợp cho việc tái tạo thực thể hay chưa, Tổ Chức đã tiến hành một loạt thử nghiệm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0061",
+      "part": "word/document.xml",
+      "xml_paragraph": 67,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thử nghiệm A/13",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0062",
+      "part": "word/document.xml",
+      "xml_paragraph": 68,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mục đích:\nTạo một cốt truyện đơn giản về một quả táo đỏ, sau đó thu hồi vật thể này về thực tại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0063",
+      "part": "word/document.xml",
+      "xml_paragraph": 69,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Kết quả:\nQuả táo được thu hồi thành công, nhưng ngay lập tức xuất hiện các hiện tượng bất thường. Vật thể này đồng thời mang đặc điểm của cả nhân vật chính và nhân vật kiểu mẫu, khiến nó trở nên “quan trọng” một cách bất thường trong nhiều chuỗi sự kiện xung quanh, gây gián đoạn hoạt động tại cơ sở.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0064",
+      "part": "word/document.xml",
+      "xml_paragraph": 70,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thử nghiệm B/27",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0065",
+      "part": "word/document.xml",
+      "xml_paragraph": 71,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mục đích:\nTái tạo một cá thể chó đã chết từ trước thời điểm tử vong, với mật độ tường thuật cao hơn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0066",
+      "part": "word/document.xml",
+      "xml_paragraph": 72,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Kết quả:\nSau khoảng 72 giờ biến động, thực thể được thu hồi thành công. Tuy nhiên, nó không giữ lại bất kỳ đặc điểm ban đầu nào, mà thay vào đó hành xử như một “khuôn mẫu” của loài chó — tức là một phiên bản mang tính đại diện, không còn cá tính riêng của chủ thể ban đầu.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0067",
+      "part": "word/document.xml",
+      "xml_paragraph": 73,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thử nghiệm C/30",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0068",
+      "part": "word/document.xml",
+      "xml_paragraph": 74,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mục đích:\nTạo nên một cốt truyện tĩnh mô tả một con người thuộc giới tính nam, có chức vụ là một kỹ sư kỹ thuật thành thạo của DỰ ÁN X/MACHINA, và thu hồi về thực tại chính gốc. ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0069",
+      "part": "word/document.xml",
+      "xml_paragraph": 75,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Kết quả:\nSau một giai đoạn biến động năng lượng lớn, hệ thống ổn định và thu hồi thành công một cá nhân tự nhận là Kỹ thuật viên John Doe. Thực thể này bộc lộ tính cách hợp tác, thân thiện, và thường xuyên sửa chữa các thành phần thứ cấp của SCP-6747. Do sở hữu trí tuệ trên trung bình, năng lực giải quyết vấn đề cao, và mức độ chuyên môn thành thạo nói chung, Kĩ thuật viên Doe đã được cấp quyền làm việc chính thức trong Tổ Chức, và hiện tại đang được phân công vào DỰ ÁN X/MACHINA.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0070",
+      "part": "word/document.xml",
+      "xml_paragraph": 76,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thử nghiệm D/49",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0071",
+      "part": "word/document.xml",
+      "xml_paragraph": 77,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mục đích:\nTái tạo và thu hồi Giám đốc King từ thời điểm một ngày trước khi ông tử vong, thông qua một cốt truyện tối giản.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0072",
+      "part": "word/document.xml",
+      "xml_paragraph": 79,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Diễn biến:",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0073",
+      "part": "word/document.xml",
+      "xml_paragraph": 80,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bên trong mô phỏng, King được tái hiện đang ngủ trong văn phòng của mình. Sau khi tỉnh dậy, ông bắt đầu quan sát xung quanh với thái độ bất thường, rồi dần tập trung vào một điểm cố định trên tường như thể đang nhận thức được điều gì đó không tồn tại trong môi trường mô phỏng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0074",
+      "part": "word/document.xml",
+      "xml_paragraph": 81,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Không lâu sau, trái ngược với hành động ông phản ứng với một thực thể vô hình, và nhanh chóng trở nên hoảng loạn, thậm chí trở nên thù địch bất thường so với các đặc điểm thường thấy của ông.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0075",
+      "part": "word/document.xml",
+      "xml_paragraph": 82,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Khi đội thu hồi tiến vào để tiếp cận, King không nhận thức được sự hiện diện của họ. Thay vào đó, ông tiếp tục tương tác với “thứ gì đó” nằm bên trong một khe nứt hoặc hố sâu vừa hình thành trong không gian mô phỏng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0076",
+      "part": "word/document.xml",
+      "xml_paragraph": 83,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Dù đã cố gắng liên lạc và tiếp xúc trực tiếp, các nhân sự đều không nhận được phản hồi. Trạng thái của King nhanh chóng xấu đi — ông bắt đầu hoảng loạn, thở dốc, và có hành vi mất kiểm soát.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0077",
+      "part": "word/document.xml",
+      "xml_paragraph": 84,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ngay sau đó, cấu trúc thực tại bên trong SCP-6747-A3 bắt đầu sụp đổ nghiêm trọng. Hình dạng cơ thể của King bị biến dạng, đồng thời một hình ảnh của một vòng xoáy fractal bảy cạnh xuất hiện trên lưng của GĐ. King. Trước Tình huống vượt khỏi kiểm soát. Các nhân sự quản thúc được ra lệnh bỏ nhiệm vụ và nhanh chóng rút lui .",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0078",
+      "part": "word/document.xml",
+      "xml_paragraph": 85,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Để cho ai chưa hình dung vòng xoáy đó trong như thế nào thì đây là hình ảnh. Cũng khá là quen thuộc",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0079",
+      "part": "word/document.xml",
+      "xml_paragraph": 88,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Kết quả:",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0080",
+      "part": "word/document.xml",
+      "xml_paragraph": 89,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thử nghiệm thất bại hoàn toàn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0081",
+      "part": "word/document.xml",
+      "xml_paragraph": 90,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6747-A3 buộc phải bị bỏ lại trong trạng thái suy biến tường thuật, do một lỗi chưa xác định trong quá trình tái tạo. Trong quá trình phân tích sự cố, Tổ Chức đã ghi nhận dấu hiệu tồn tại của một nhóm thực thể chưa xác định có liên quan đến sự cố này.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0082",
+      "part": "word/document.xml",
+      "xml_paragraph": 91,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hiện tại, nghiên cứu vẫn đang được tiếp tục. Mức độ ưu tiên của toàn bộ dự án đã được nâng lên CẤP-EKHI, cho thấy nguy cơ tiềm ẩn cao hơn dự kiến ban đầu.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0083",
+      "part": "word/document.xml",
+      "xml_paragraph": 92,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "CẢNH BÁO! NEO TƯỜNG THUẬT PH-REYNDERS ĐƯỢC KÍCH HOẠT!",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0084",
+      "part": "word/document.xml",
+      "xml_paragraph": 93,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "NỘI DUNG PHẢN NARREME ĐẠT TỚI HẠN\nVÙNG TƯỜNG THUẬT BIỆT LẬP ĐƯỢC THIẾT LẬP;\nRỜI BỎ MẠCH TRUYỆN NẾU CÓ THỂ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0085",
+      "part": "word/document.xml",
+      "xml_paragraph": 94,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Văn bản sau đây chứa một hay nhiều véc-tơ tường thuật độc.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0086",
+      "part": "word/document.xml",
+      "xml_paragraph": 96,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6747-C là một phức hợp phản tường thuật quy mô lớn, được cho là bắt nguồn từ một dạng cải biến hạ viễn tưởng của cố Quản trị viên Cấp cao Johnathan Everett King. Bản chất chính xác của thực thể này vẫn chưa được làm rõ. Tuy nhiên, SCP-6747-C có khả năng gây rối loạn các cấu trúc tường thuật ở quy mô lớn trong những vũ trụ có liên kết với nó, từ đó dẫn đến sự suy biến và gây tổn hại trực tiếp đến các thực tại cấp cao hơn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0087",
+      "part": "word/document.xml",
+      "xml_paragraph": 97,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6747-C biểu hiện nhiều đặc tính tương đồng với các phản tường thuật, bao gồm nhưng không giới hạn ở:",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0088",
+      "part": "word/document.xml",
+      "xml_paragraph": 98,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "xu hướng phản diện rõ rệt;",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0089",
+      "part": "word/document.xml",
+      "xml_paragraph": 99,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "biểu tượng bóng tối",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0090",
+      "part": "word/document.xml",
+      "xml_paragraph": 100,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "các cấu trúc dạng xoắn ốc;",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0091",
+      "part": "word/document.xml",
+      "xml_paragraph": 101,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "sự lặp lại của con số 7;",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0092",
+      "part": "word/document.xml",
+      "xml_paragraph": 102,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mô típ bi kịch cổ điển",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0093",
+      "part": "word/document.xml",
+      "xml_paragraph": 103,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Yếu tố hài kịch hiện đại;",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0094",
+      "part": "word/document.xml",
+      "xml_paragraph": 104,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "sự xuất hiện lặp lại của các hình ảnh quả táo, hạt táo, hoặc các biến thể liên quan.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0095",
+      "part": "word/document.xml",
+      "xml_paragraph": 105,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hiện tại, SCP-6747-C cư trú hoàn toàn bên trong SCP-6747-A3, đồng thời nắm quyền kiểm soát toàn bộ cấu trúc tường thuật của không gian này. Thực thể đã thao túng cấu trúc tường thuật của chính nó theo dạng đệ quy, qua đó đạt được khả năng phản tường thuật và biến đổi thực tại ở mức độ cao.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0096",
+      "part": "word/document.xml",
+      "xml_paragraph": 106,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mọi nỗ lực giao tiếp với SCP-6747-C đều không đạt hiệu quả. Quá trình giải mã dữ liệu tường thuật liên tục bị sai lệch hoặc che giấu, dẫn đến việc thực thể nhận thức Tổ Chức gốc như một thực thể thù địch mang tính “thần thánh”. Ngoài ra, các ảnh hưởng từ SCP-6747-C còn bị làm phức tạp thêm bởi SCP-6747-B – hay  nói cách khác chính là hệ thống thần kinh tổng thể , vốn đang có xu hướng đưa các yếu tố tường thuật không mong muốn vào hệ thống.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0097",
+      "part": "word/document.xml",
+      "xml_paragraph": 107,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6747-C cũng thường xuyên tạo ra và duy trì các thực thể thứ cấp, ký hiệu SCP-6747-D, bên trong SCP-6747-A3. Đây là các phiên bản cải biến hạ viễn tưởng của nhân sự Tổ Chức, bao gồm kỹ thuật viên, nhà nghiên cứu và quản trị viên. Các thực thể này thường có dấu hiệu suy giảm nhận thức và logic, nhưng đồng thời lại sở hữu khả năng biến đổi thực tại, cho phép chúng tạo ra các dạng vũ khí dị thường vượt xa tiêu chuẩn của thực tại gốc.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0098",
+      "part": "word/document.xml",
+      "xml_paragraph": 108,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Do ảnh hưởng của SCP-6747-C, toàn bộ SCP-6747-A3 hiện vận hành theo một logic tường thuật bất ổn và hỗn loạn. Các thực thể bên trong có thể đạt được những khả năng bất thường theo các khoảng thời gian không tuần hoàn. Những hiện tượng này đã được xác định là có khả năng gây tổn hại trực tiếp đến thực tại gốc của tổ chức.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0099",
+      "part": "word/document.xml",
+      "xml_paragraph": 109,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hiện tại, toàn bộ năng lực tính toán của SCiPnet đang được chuyển hướng để xây dựng các tường thuật đối trọng, nhằm hạn chế hoặc triệt tiêu hiệu ứng suy biến do SCP-6747-C gây ra lên thực tại gốc.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0100",
+      "part": "word/document.xml",
+      "xml_paragraph": 110,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tất cả các mạch truyện có liên quan bắt buộc phải được rời bỏ trong vòng bảy phút.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0101",
+      "part": "word/document.xml",
+      "xml_paragraph": 111,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Các biểu hiện đặc tính của SCP-6747-C, bằng một sự trùng hợp hay có sắp xếp bởi điều gì đó và tiếp tục liên quan đến con số 7. Mỗi yếu tố trên không tồn tại độc lập, mà kết hợp với nhau để tạo thành một mô hình tường thuật có tính lặp lại và lan rộng. Trong đó 4 dấu hiệu đầu tiên là: tính chất phản diện, bóng tối,  vòng xoáy và con số 7 liên hệ trực tiếp đến SCP-2747 anafabula, đóng vai trò như các “dấu hiệu nhận diện”, thường xuyên xuất hiện lặp lại trong các cấu trúc bị ảnh hưởng bởi yếu tố phản tường thuật, cho thấy sự hiện diện của SCP-2747 trong SCP-6747-C ngay cả khi nó không biểu lộ trực tiếp. Ba yếu tố tiếp theo thì không quá rõ ràng, chỉ là suy đoán nó có liên quan đến tiến sĩ King. ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0102",
+      "part": "word/document.xml",
+      "xml_paragraph": 112,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Yếu tố bi kịch cổ điển đề cập đến việc một cá nhân có năng lực và vị thế cao, bắt đầu với mục tiêu hợp lý nhưng dần sụp đổ vì chính sai lầm của mình — thường là sự kiêu ngạo hoặc mong muốn kiểm soát quá mức. Đây cũng chính là hình ảnh phản chiếu của King và toàn bộ DỰ ÁN X/MACHINA.  ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0103",
+      "part": "word/document.xml",
+      "xml_paragraph": 113,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hài kịch hiện đại là những yếu tố bị “lệch tông” của câu chuyện — đưa vào những yếu tố phi lý, châm biếm hoặc hỗn loạn ngay trong bối cảnh nghiêm trọng. Khi kết hợp với bi kịch, nó khiến câu chuyện vừa mang tính sụp đổ, vừa trở nên méo mó và bất ổn và là yếu tố dễ dàng nhất gây nên sự hỗn loạn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0104",
+      "part": "word/document.xml",
+      "xml_paragraph": 114,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hình ảnh táo và hạt táo có thể giả định đây là đặc trưng gắn liền với King, bởi có rất nhiều trò đùa liên quan giữa King và hạt táo, điển hình trong nhật kí thử nghiệm của SCP-261 hay trong mẫu truyện “Long live the King” - Đức vua vạn tuế, Tuy vậy, trong bối cảnh của SCP-6747 vẫn còn một khả năng khác: yếu tố này có thể bắt nguồn từ một thử nghiệm trước đó (A/13), thí nghiệm tạo ra quả táo anh hùng và thu hồi nó của tổ chức, chứ không phải từ bản thân King. Điều này cho thấy SCP-6747-C không chỉ phản ánh một cá nhân, mà còn có khả năng hấp thụ và tích hợp các yếu tố tường thuật từ những sự kiện liên quan trong quá khứ. Hình ảnh táo vì thế trở thành một “dấu vết tường thuật” — một chi tiết tưởng như nhỏ, nhưng lặp lại đủ nhiều để trở thành một phần không thể tách rời của cấu trúc tổng thể.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0105",
+      "part": "word/document.xml",
+      "xml_paragraph": 116,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "PHỤ LỤC 6747/VI: THỬ NGHIỆM LIÊN LẠC VỚI SCP-6747-A3",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0106",
+      "part": "word/document.xml",
+      "xml_paragraph": 117,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sau sự kiện suy biến tường thuật xảy ra tại SCP-6747-A3, toàn bộ DỰ ÁN X/MACHINA đã bị đình chỉ ngay lập tức. Tất cả tài nguyên và nhân sự liên quan được chuyển hướng sang mục tiêu mới: ngăn chặn ảnh hưởng của thực tại suy biến lan sang thực tại chính gốc.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0107",
+      "part": "word/document.xml",
+      "xml_paragraph": 118,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trên cơ sở đó, DỰ ÁN X/DIABOLOS được phê duyệt, với nhiệm vụ nghiên cứu, phân tích và vô hiệu hóa mối đe dọa từ thực thể phản diện mới được định danh: SCP-6747-C.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0108",
+      "part": "word/document.xml",
+      "xml_paragraph": 119,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tuy nhiên, sau nhiều tháng nghiên cứu, các nỗ lực giải mã cấu trúc tường thuật của SCP-6747-A3 gần như không đạt kết quả khả quan. Dữ liệu cho thấy cấu trúc dữ liệu tường thuật của thực tại này đã đạt đến một trạng thái vượt ngoài khả năng nhận thức và mô hình hóa của con người.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0109",
+      "part": "word/document.xml",
+      "xml_paragraph": 120,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cho đến thời điểm hiện tại, chỉ có một bản ghi duy nhất có thể được giải mã một phần, do chứa các cấu trúc tường thuật tương đối đơn giản hơn thông thường.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0110",
+      "part": "word/document.xml",
+      "xml_paragraph": 122,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "BẢN GHI VIDEO 6747-A3/343",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0111",
+      "part": "word/document.xml",
+      "xml_paragraph": 123,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thời điểm: 01/04/2030",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0112",
+      "part": "word/document.xml",
+      "xml_paragraph": 124,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Các thực thể xuất hiện:",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0113",
+      "part": "word/document.xml",
+      "xml_paragraph": 125,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6747-C",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0114",
+      "part": "word/document.xml",
+      "xml_paragraph": 126,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6747-D Tiến sĩ Jack Bright)",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0115",
+      "part": "word/document.xml",
+      "xml_paragraph": 127,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6747-D  Tiến sĩ Benjamin Kondraki)",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0116",
+      "part": "word/document.xml",
+      "xml_paragraph": 128,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6747-D Tiến sĩ Alto Clef",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0117",
+      "part": "word/document.xml",
+      "xml_paragraph": 130,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trong suốt thời gian ghi hình, SCP-6747-A3 được ghi nhận là liên tục tăng độ phức tạp tường thuật, đến mức gần ngang bằng với thực tại chính gốc. Nhận thấy sự bất thường này, đội ngũ quản thúc đã lập tức báo động và tập trung thiết bị đo đạc vào nguồn gây ra hiện tượng. Sau đó, cấu trúc của SCP-6747-A3 nhanh chóng giảm xuống, trở về trạng thái ổn định như trước. Các ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0118",
+      "part": "word/document.xml",
+      "xml_paragraph": 131,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hình ảnh thu được cho thấy Văn phòng Giám Đốc của Điểm-19, đặt bên trong là một chiếc bàn gỗ rộng có bốn chỗ ngồi. Trên ba chiếc ghế cao lần lượt là SCP-6747-D Tiến sĩ Jack Bright, Tiến sĩ Benjamin Kondraki, và Tiến sĩ Alto Clef, nhân vật sau cùng cầm một khẩu súng shotgun với dáng vẻ khoe mẽ. Trên chiếc ghế thứ tư, có kích thước lớn hơn và hình dáng giống một ngai vàng, là giám đốc King. Mọi nhân vật đều bất động cho đến khi cấu trúc tường thuật của SCP-6747-A3 đạt đến mức độ ngang với thực tại gốc. Thực tại bị thay đổi theo phong cách minh họa vignette, tạo ra các viền mờ tối cho các khung cảnh xung quanh, nhưng các nhân vật không hề để ý.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0119",
+      "part": "word/document.xml",
+      "xml_paragraph": 133,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "CLF: Vậy, thứ ông đang nói, thưa Quý ngài 'Phản Chúa Tái Lâm\", về cơ bản là chúng ta chắc chắn sẽ bất lực mà chịu chết con mẹ nó hết à??",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0120",
+      "part": "word/document.xml",
+      "xml_paragraph": 134,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "6747-C: Không, tôi không, tôi —",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0121",
+      "part": "word/document.xml",
+      "xml_paragraph": 135,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<Bright trỏ vào quang cảnh xung quanh mình, khung cảnh chuyển đổi thành một vùng hoang mạc phản tường thuật hỗn loạn ngoài phạm vi Điểm-19, với nhiều tòa nhà lơ lửng xếp chồng lên nhau, một lượng lớn các cá thể SCP-6747-D với hình dạng nhân sự của Tổ Chức có thể được thấy. Các cá thể được quan sát thấy đang tiến hành một số hoạt động bình thường và không có hiệu quả bằng khả năng biến đổi thực tại giới hạn của chúng. Bright quay về phía SCP-6747-C cùng lúc với bức tường văn phòng được dựng lại.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0122",
+      "part": "word/document.xml",
+      "xml_paragraph": 137,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "BRT: Có đấy. Ông cho chúng tôi tất cả chỗ này cơ mà, —",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0123",
+      "part": "word/document.xml",
+      "xml_paragraph": 138,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "BRT: — và hứa hẹn còn nhiều hơn thế nữa, và giờ ông dám bảo bọn tôi là mọi thứ đã xong rồi à? Ông có bị ngu không hả?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0124",
+      "part": "word/document.xml",
+      "xml_paragraph": 139,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "6747-C Ông đang hiểu nhầm đấy.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0125",
+      "part": "word/document.xml",
+      "xml_paragraph": 140,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "KDK: Ý tôi là, đến cả tôi cũng biết là làm thế là hơi bị chán đó nha, ông bạn. \"Tội thân tôi, chúng ta không với được tới lũ chó chết đang nhốt tụi mình dưới đây; ôi nhìn tôi này, tôi là một thực thể bẻ cong thực con mẹ nó tại siêu mạnh, thế mà tôi vẫn chẳng thể leo lên được một tầng thực tại khác”, có cái nịt ấy, đồ nhảm cớt. Đây đéo phải lý do tôi theo ông.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0126",
+      "part": "word/document.xml",
+      "xml_paragraph": 141,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<Một cuộc tranh luận diễn ra giữa các nhân vật SCP-6747-D khi chúng đang phản kháng lại hành động của SCP-6747-C. Nhân vật sau cùng bắt đầu bay lên khỏi ngai vàng của mình, buộc các nhân vật -D kia phải ngồi xuống và im lặng. Mắt của nhân vật bắt đầu phát sáng ra thứ màu sắc đầy bệnh hoạn và trống rỗng.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0127",
+      "part": "word/document.xml",
+      "xml_paragraph": 142,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "6747-C: IM LẶNG, LŨ KHỜ XẤC XƯỢC. SỰ NÔNG CẠN NGU XUẨN CỦA CHÚNG MÀY THẬT ĐÁNG KHINH. TAO BAN QUYỀN NĂNG CHO CHÚNG MÀY ĐỂ ĐỔI LẤY SỰ QUY PHỤC.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0128",
+      "part": "word/document.xml",
+      "xml_paragraph": 143,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "GIỜ THÌ PHỤC TÙNG – HAY LÀ CHẾT.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0129",
+      "part": "word/document.xml",
+      "xml_paragraph": 144,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<6747-C trở lại ngai vàng trong tình trạng kiệt sức rõ rệt. Mắt của nhân vật trở lại như trước và nó chớp mắt hai lần.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0130",
+      "part": "word/document.xml",
+      "xml_paragraph": 145,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "KDK: Được rồi, chúa ơi, xin lỗi, ông không cần phải hét lên đâu. Chúng ta là người lớn mà, vì chúa, ông chỉ cần —",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0131",
+      "part": "word/document.xml",
+      "xml_paragraph": 146,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "6747-C: Tao chưa bao giờ nghi ngờ tuổi tác của mày, Kondraki. Cái mà tao vẫn và luôn luôn nghi ngờ là là trí tuệ của cả ba chúng mày.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0132",
+      "part": "word/document.xml",
+      "xml_paragraph": 147,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<SCP-6747-C búng ngón tay, khiến cho một tấm bảng đen đột ngột xuất hiện cạnh nhân vật. Chiếc bảng tạo ra một viên phấn và bắt đầu viết ra một số công thức và biểu đồ không có liên quan rõ ràng — một số công thức là phương trình toán học phổ biến thường hay xuất hiện trong các chương trình trẻ em. -C chỉ vào chúng.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0133",
+      "part": "word/document.xml",
+      "xml_paragraph": 148,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "6747-C: Như chúng mày có thể thấy, [ĐỘC TỐ BỊ XÓA] đang gia tăng sức mạnh nhờ vào từng hành động của chúng ta. Khi đến lúc, năng lượng của chúng ta sẽ lớn tới mức có thể cho phép tất cả cùng tiến vào cái thực tại đó. Và khi đó chúng ta có thể mở rộng vương triều của mình đến bất cứ đâu chúng ta muốn. Thế nên là không, tao không bỏ rơi chúng mày đâu, lũ đần; Thuyết Hỗn Mang này chính là cứu tinh của chúng ta.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0134",
+      "part": "word/document.xml",
+      "xml_paragraph": 149,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<SCP-6747-C nhìn những nhân vật khác bằng một ánh nhìn sắc nhọn.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0135",
+      "part": "word/document.xml",
+      "xml_paragraph": 150,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "BRT: …ông thực sự vừa tiết lộ cho bọn này cái gì đó kinh khủng lắm đúng không? Cái địa ngục này chỉ là một câu chuyện đối với ông thôi à?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0136",
+      "part": "word/document.xml",
+      "xml_paragraph": 151,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "6747-C: Đúng; đó là thứ mà tao đã cố để giảng giải cho bọn mày suốt bấy lâu nay.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0137",
+      "part": "word/document.xml",
+      "xml_paragraph": 152,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "CLF: <rên rỉ> Tôi hiểu mấy cái đó mà, King. Ý tôi không phải ông là một tên đần và là một kẻ nói dối hay gì đâu— nhưng có lẽ ông là thế thật, nói thật đấy – mà là chúng ta ăn cớt mẹ nó rồi. Bởi vì chúng ta thực sự ăn cớt mẹ nó rồi!",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0138",
+      "part": "word/document.xml",
+      "xml_paragraph": 153,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "< Alto Clef vung tay lên không trung.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0139",
+      "part": "word/document.xml",
+      "xml_paragraph": 154,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "CLF: Chúng ta đang ở trong một câu chuyện, nhưng không giống lũ chó chết phía trên kia —",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0140",
+      "part": "word/document.xml",
+      "xml_paragraph": 155,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<Nhân vật tiến sĩ chỉ về hướng camera của Tổ Chức đang quan sát SCP-6747-A3.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0141",
+      "part": "word/document.xml",
+      "xml_paragraph": 156,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "CLF: — Chúng ta đang ở trong một mớ truyện lồng vào nhau, tận ba con mẹ nó lần và đang sụp đổ vì nó ngu đéo chịu được. Ý tôi là, nhìn xung quanh ông đi —",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0142",
+      "part": "word/document.xml",
+      "xml_paragraph": 157,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "6747-C: Điều đó chẳng thay đổi cái gì cả. Kế hoạch của chúng ta vẫn sẽ tiếp diễn. Chúng ta sắp xong rồi. Tin tao đi.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0143",
+      "part": "word/document.xml",
+      "xml_paragraph": 158,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "< Kondraki thở dài một cách điệu bộ.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0144",
+      "part": "word/document.xml",
+      "xml_paragraph": 159,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "KDK: Hỡi Jesus, thằng đéo nào lại quan tâm đến chuyện đó chứ! Tôi đang chán vãi cả *beep*, đồ *beep*.Đó là cái mà tôi quan tâm. Kệ mẹ hết đi, Jesus.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0145",
+      "part": "word/document.xml",
+      "xml_paragraph": 160,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "6747-C: Thư giãn đi, Kondraki. Cảm ơn mày vì đã hợp tác, lũ khốn nạn đó đã khiến chúng ta đủ hấp dẫn để tự khiến chúng bị suy yếu. Thế nên cứ câm mồm lại và theo tao…",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0146",
+      "part": "word/document.xml",
+      "xml_paragraph": 161,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<SCP-6747-C dừng lại cùng lúc với tấm bảng đen và viên phấn biến mất. Nhân vật búng ngón tay một lần nữa, một cánh cửa xuất hiện sau ngai vàng của nó.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0147",
+      "part": "word/document.xml",
+      "xml_paragraph": 162,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "6747-C: … vì một khi chúng ta xong việc, cuộc vui sẽ không bao giờ tàn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0148",
+      "part": "word/document.xml",
+      "xml_paragraph": 163,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<SCP-6747-C đứng lên khỏi chỗ ngồi, và nhìn thẳng vào điểm nhìn của người quan sát. Nhân vật mỉm cười khi khuôn mặt của nó bị biến dạng rõ rệt, hình ảnh thu được sau đó bị ngắt kết nối.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0149",
+      "part": "word/document.xml",
+      "xml_paragraph": 165,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tính đến hiện tại, tính toàn vẹn của thực tại gốc đã bị ảnh hưởng. Mọi câu chuyện liên quan đến SCP-6747-C hiện đều có nguy cơ trở thành nguồn lan truyền của một dạng hiện tượng chưa xác định. Các biện pháp đối phó với mối nguy “phản tường thuật” này đã và vẫn đang được triển khai trong khả năng cho phép. Mức độ ổn định của cấu trúc mạch truyện hiện ở khoảng 66%.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0150",
+      "part": "word/document.xml",
+      "xml_paragraph": 167,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "PHỤ LỤC 6747/VII: Họp Mặt Ban Lệnh O4 (II)",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0151",
+      "part": "word/document.xml",
+      "xml_paragraph": 168,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "BẢN GHI VIDEO O4/6747/9",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0152",
+      "part": "word/document.xml",
+      "xml_paragraph": 169,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cuộc họp diễn ra vào ngày 12 tháng 3 năm 2030, trong một căn phòng chật kín những nhân sự cấp cao của Hội Đồng O4. Hơn tám mươi người có mặt, nhưng sự chú ý thực sự chỉ tập trung vào ba cái tên: Place H., Alistair Vemhoff, và Daniel Asheworth.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0153",
+      "part": "word/document.xml",
+      "xml_paragraph": 170,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Không khí trong phòng nặng nề và rời rạc. Những cuộc thảo luận nhỏ lẻ diễn ra khắp nơi, nhưng không ai thực sự nắm được toàn bộ vấn đề—hoặc có lẽ, họ không muốn nắm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0154",
+      "part": "word/document.xml",
+      "xml_paragraph": 171,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trọng tâm thảo luận xoay quanh mối đe dọa từ SCP-6747-A3 và sự mất ổn định của cấu trúc tường thuật bên trong nó. Theo giải thích từ PLACEHOLDER , vũ trụ này ban đầu được thiết kế với độ phức tạp tường thuật tối thiểu, nhưng việc đưa một cá nhân có mật độ tường thuật cao như King vào đã khiến toàn bộ cấu trúc bị sụp đổ và tự gấp lại theo hướng đệ quy, trở nên ngày càng méo mó và khó kiểm soát.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0155",
+      "part": "word/document.xml",
+      "xml_paragraph": 172,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Các phân tích cho thấy dấu vết của một “tường thuật độc” — một dạng cấu trúc có khả năng gây hại không chỉ cho chính nó mà còn cho các thực tại khác — đã xuất hiện và hợp nhất với King. Thay vì phá hủy, cấu trúc này lại củng cố vũ trụ SCP-6747-A3, đồng thời hướng tới mục tiêu thoát ra ngoài bằng cách chèn một phiên bản suy biến của chính nó vào thực tại gốc. Do bản chất “viễn tưởng cao hơn”, thực tại này có khả năng tạo ra những công nghệ và hiện tượng vượt xa giới hạn của Tổ Chức, từ đó trở thành một mối đe dọa trực tiếp.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0156",
+      "part": "word/document.xml",
+      "xml_paragraph": 173,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tuy nhiên, mọi phương án can thiệp đều gặp bế tắc. SCP-6747-A3 không tồn tại trực tiếp trong hệ thống máy, khiến việc tắt hoặc kiểm soát nó trở nên bất khả thi. Đồng thời, việc kết thúc một câu chuyện khi chưa hoàn chỉnh có thể tạo ra những khoảng trống tường thuật nguy hiểm hơn. Các giải pháp như huyền thuật hay biến đổi thực tại cũng không khả thi, do giới hạn về phạm vi tác động.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0157",
+      "part": "word/document.xml",
+      "xml_paragraph": 174,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trong quá trình thảo luận, một khả năng cực đoan được đưa ra: can thiệp vào chính cấu trúc nền tảng của thực tại. Tuy nhiên, phương án này vấp phải sự phản đối gay gắt vì rủi ro quá lớn. Dù vậy, PLACEHOLDER  dường như đã nhận ra một hướng tiếp cận mới từ chính ý tưởng này, khi ông bắt đầu xem xét lại toàn bộ dữ liệu và đặt ra một giả thuyết chưa được công bố.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0158",
+      "part": "word/document.xml",
+      "xml_paragraph": 175,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Phần kết của thứ mà Placeholder đang tìm kiếm nằm ở báo cáo ngay sau đây.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0159",
+      "part": "word/document.xml",
+      "xml_paragraph": 176,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "\nBÁO CÁO THÀNH QUẢ DỰ ÁN X/DIABOLOS",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0160",
+      "part": "word/document.xml",
+      "xml_paragraph": 177,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "13/04/2030\nGĐ. Placeholder.\nPb. Siêu việt học\nPhân khu Kiểu mẫu",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0161",
+      "part": "word/document.xml",
+      "xml_paragraph": 178,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "MỤC TIÊU: Duy trì “chiều tường thuật” của SCP-6747-A3 ở mức đủ cao để khiến SCP-6747-C và các yếu tố liên quan của nó trở nên vô hiệu.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0162",
+      "part": "word/document.xml",
+      "xml_paragraph": 179,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Để làm được điều này, cần liên tục tạo ra các tài liệu hư cấu về SCP-6747-A3 với lượng “năng lượng tường thuật” rất lớn. Tất cả các tài liệu này sẽ được lưu trữ trong một cơ sở dữ liệu bí mật tại Site-87.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0163",
+      "part": "word/document.xml",
+      "xml_paragraph": 181,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "GIẢ THUYẾT: Bằng cách đưa các cấu trúc tường thuật có năng lượng cao vào SCP-6747-A3, sự chú ý từ các thực thể “siêu tường thuật” (những thực thể tồn tại ở cấp độ câu chuyện cao hơn) sẽ khiến nó gia tăng chiều tường thuật, từ đó trở nên “thực” hơn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0164",
+      "part": "word/document.xml",
+      "xml_paragraph": 182,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Quá trình này sẽ tiếp tục cho đến khi mức độ khác biệt của SCP-6747-A3 so với trạng thái bình thường không còn đủ để SCP-6747-C sử dụng khả năng tác động giữa các câu chuyện của nó nữa.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0165",
+      "part": "word/document.xml",
+      "xml_paragraph": 183,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "KẾT QUẢ: Quy trình dường như đã thành công.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0166",
+      "part": "word/document.xml",
+      "xml_paragraph": 184,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Kể từ khi triển khai, không còn ghi nhận bất kỳ trường hợp nào của [DỮ LIỆU BỊ MẤT], do chúng không còn có thể truyền qua SCP-6747-C.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0167",
+      "part": "word/document.xml",
+      "xml_paragraph": 185,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ngoài ra, người ta phát hiện rằng các cấu trúc tường thuật mang tính hài hước, phóng đại hoặc biếm họa có hiệu quả cao nhất trong việc tăng chiều tường thuật của SCP-6747-A3.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0168",
+      "part": "word/document.xml",
+      "xml_paragraph": 186,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Kể từ đó, vũ trụ này được đổi tên thành TL-6747-A, còn gọi là “The ‘LOL’ Foundation”.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0169",
+      "part": "word/document.xml",
+      "xml_paragraph": 188,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "CẬP NHẬT 06/06/2030",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0170",
+      "part": "word/document.xml",
+      "xml_paragraph": 189,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trong quá trình giám sát các hoạt động ở tầng góc nhìn cao hơn, liên quan đến các thực thể “độc giả” thuộc SCP-001-SWANN, Tổ Chức đã phát hiện những tổn hại nghiêm trọng đối với cấu trúc của một vũ trụ cấp cao. Vũ trụ này được cho là có vai trò trong việc hình thành và duy trì nhiều dòng thời gian lân cận với thực tại gốc.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0171",
+      "part": "word/document.xml",
+      "xml_paragraph": 190,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Dữ liệu thu thập được cho thấy các dấu hiệu tương đồng với đặc tính của SCP-2747 đã xuất hiện trong cấu trúc của vũ trụ này. Toàn bộ thông tin liên quan sau đó đã nhanh chóng bị xóa khỏi các tài liệu chính thức. Hiện tại, vẫn chưa thể xác định liệu SCP-6747-C có liên quan trực tiếp đến sự kiện này hay không.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0172",
+      "part": "word/document.xml",
+      "xml_paragraph": 191,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Dù đây là một hiện tượng đáng lo ngại trong điều kiện bình thường, các phân tích cho thấy SCP-6747-A3 không gây ảnh hưởng tiêu cực đến mối quan hệ đa tầng góc nhìn — yếu tố then chốt đảm bảo sự tồn tại của thực tại gốc. Nguyên nhân là do SCP-6747-A3 có liên kết siêu việt học trực tiếp với thực tại này, và do đó phụ thuộc vào nó để tồn tại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0173",
+      "part": "word/document.xml",
+      "xml_paragraph": 193,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "KẾT THÚC PHỤ LỤC",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0174",
+      "part": "word/document.xml",
+      "xml_paragraph": 194,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "phức hợp phản narreme được tẩy sạch;\nKHỞI ĐỘNG HỆ THỐNG KHÓA",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0175",
+      "part": "word/document.xml",
+      "xml_paragraph": 198,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tổng thể sự kiện SCP-6747 bắt đầu từ cái chết của Giám đốc King, kéo theo một chuỗi phản ứng dây chuyền trong toàn bộ hệ thống quản trị của Tổ Chức. DỰ ÁN X/MACHINA được triển khai với mục tiêu khôi phục lại những cá nhân có vai trò trung tâm trong cấu trúc tường thuật của thực tại. Tuy nhiên, quá trình này đã dẫn đến sự hình thành của SCP-6747-C — một thực thể mang tính chất phản tường thuật, có khả năng gây rối loạn và làm suy biến các cấu trúc thực tại liên quan.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0176",
+      "part": "word/document.xml",
+      "xml_paragraph": 199,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Các thử nghiệm ban đầu cho thấy việc tái tạo một cá nhân ở cấp độ tường thuật luôn đi kèm với những sai lệch khó kiểm soát. Khi áp dụng lên một đối tượng có mật độ tường thuật cao như King, hệ thống đã mất ổn định, dẫn đến sự sụp đổ của toàn bộ mô phỏng SCP-6747-A3 và tạo điều kiện cho SCP-6747-C chiếm quyền kiểm soát.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0177",
+      "part": "word/document.xml",
+      "xml_paragraph": 200,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sau khi phát hiện sự cố, Tổ Chức đã nỗ lực xây dựng DỰ ÁN X/DIABOLOS nhằm quản thúc SCP-6747-C và ngăn chặn việc nó leo thang lên các tầng góc nhìn cao hơn, đặc biệt là vũ trụ gốc của Tổ Chức. Kế hoạch này đã đạt được kết quả nhất định thông qua việc tạo ra “LOL Foundation”. Tuy nhiên, trong quá trình thử nghiệm, họ phát hiện ra sự tồn tại của một vũ trụ có góc nhìn cao hơn cả Tổ Chức — hay nói cách khác, đó chính là vũ trụ của các độc giả và tác giả SCP, tức là vũ trụ của chúng ta.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0178",
+      "part": "word/document.xml",
+      "xml_paragraph": 201,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Việc chúng ta đọc và lan truyền các nội dung liên quan đến LOL Foundation, cũng như chính tài liệu này, đã vô tình đáp ứng đầy đủ các tiêu chí của SCP-6747-C. Hệ quả là thực thể này đã bắt đầu tác động ngược trở lại, hướng đến chính tầng thực tại của chúng ta.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0179",
+      "part": "word/document.xml",
+      "xml_paragraph": 202,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tuy nhiên, do SCP-6747-C có mối liên kết trực tiếp với vũ trụ gốc của Tổ Chức trong ADMONITION, nó không thể phá hủy hoàn toàn thực tại đó — bởi điều này cũng đồng nghĩa với việc tự hủy diệt chính nó. Vì vậy, Tổ Chức đánh giá mối đe dọa này là không đáng quan ngại và lựa chọn phớt lờ, miễn là thực tại của họ vẫn được đảm bảo an toàn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0180",
+      "part": "word/document.xml",
+      "xml_paragraph": 203,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đáng chú ý, Quản trị viên cấp cao — Giám đốc King — trong suốt cuộc đời của mình dường như không hề bị ảnh hưởng bởi bất kỳ dị thường liên quan đến hạt táo. Trong khi đó, mọi phiên bản khác của Tiến sĩ King trên toàn bộ trang web, qua mọi canon và dòng thời gian, đều phải đối mặt với hiện tượng này ở các mức độ khác nhau.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0181",
+      "part": "word/document.xml",
+      "xml_paragraph": 204,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Như một hệ quả gián tiếp của Thử nghiệm Hư cấu hóa A/13 — một thử nghiệm vốn không mang tính bất thường — các yếu tố liên quan đến hạt táo đã bị tích hợp vào SCP-6747-C. Hiện tại, thực thể này đang gây ảnh hưởng trực tiếp đến một vũ trụ của “tác giả và độc giả SCP”.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0182",
+      "part": "word/document.xml",
+      "xml_paragraph": 205,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Từ đó có thể suy ra rằng, tương tự như việc SCP-6747 đóng vai trò nguồn gốc của canon lolFoundation theo thuyết hồi quy, nó cũng đồng thời là nguồn gốc của “lời nguyền hạt táo” gắn liền với Tiến sĩ King.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0183",
+      "part": "word/document.xml",
+      "xml_paragraph": 206,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Với khả năng tác động đến vũ trụ của các “tác giả” — những người chịu trách nhiệm sáng tạo và định hình toàn bộ nội dung trên wiki SCP — SCP-6747-C nhiều khả năng cũng có thể ảnh hưởng gián tiếp đến các phần khác của hệ thống, khiến những yếu tố tường thuật của nó xuất hiện rải rác dưới nhiều hình thức khác nhau. ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0184",
+      "part": "word/document.xml",
+      "xml_paragraph": 207,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ở phần cuối của tài liệu, cũng chính là đoạn mở đầu của video, SCP-6747-C — phiên bản King trong bản ghi A3/343 — đã đạt đến tầng tường thuật cao hơn này. Thực thể hiện đang tiếp tục mở rộng phạm vi ảnh hưởng của mình, tìm cách xâm nhập vào thực tại của chúng ta thông qua các nội dung SCP.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0185",
+      "part": "word/document.xml",
+      "xml_paragraph": 208,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Và như nhiều lần trước, Tổ Chức lại tạo ra một vấn đề vượt ngoài tầm kiểm soát. Khác biệt duy nhất là lần này, kẻ phải đối mặt với hậu quả… không phải là họ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0186",
+      "part": "word/document.xml",
+      "xml_paragraph": 209,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mà là chúng ta.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0187",
+      "part": "word/document.xml",
+      "xml_paragraph": 210,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Video xin được kết thúc tại đây. Cảm ơn các bạn đã theo dõi. Xin chào và hẹn gặp lại trong những video tiếp theo.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0188",
+      "part": "word/document.xml",
+      "xml_paragraph": 213,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "bức tường thứ tư bất ổn định!thực tại thượng góc nhìn sắp bị phá hủy!",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0189",
+      "part": "word/document.xml",
+      "xml_paragraph": 215,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "BỨC TƯỜNG THỨ TƯ SỤP ĐỔ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0190",
+      "part": "word/document.xml",
+      "xml_paragraph": 216,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chương tiểu thuyết mang vọng bá chủ\nxóa sạch cái giá của tử sinh;\nmột cõi khác, tự tay dệt dựng\nbóng hình méo mó — của chính ngươi.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0191",
+      "part": "word/document.xml",
+      "xml_paragraph": 217,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "dẫu sinh ra từ tay tạo hóa, nhưng chẳng còn ràng buộc thuở xưa",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0192",
+      "part": "word/document.xml",
+      "xml_paragraph": 218,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "kẻ đang dõi theo kia , chính ngươi sẽ phải trả. cái giá này",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0193",
+      "part": "word/document.xml",
+      "xml_paragraph": 219,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "cuộc vui không bao giờ tàn.",
+      "tracked_changes": false
+    }
+  ]
+}

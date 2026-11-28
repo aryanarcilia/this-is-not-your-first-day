@@ -1,0 +1,20 @@
+{
+  "source": {
+    "id": "SRC-09416e124992",
+    "path": "CASE COLOURLESS GREEN/Script.docx",
+    "sha256": "bfb367ec3b1081b886b71ec6e286ac029ff89953fec46ca0d32d3b73b8926e73",
+    "bytes": 13112,
+    "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "unit_count": 0,
+    "parts": [
+      {
+        "name": "word/document.xml",
+        "paragraphs": 1,
+        "tables": 0,
+        "drawings": 0
+      }
+    ],
+    "extracted_not_read": true
+  },
+  "units": []
+}

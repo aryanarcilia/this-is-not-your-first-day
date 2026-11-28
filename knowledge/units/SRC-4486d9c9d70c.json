@@ -1,0 +1,1781 @@
+{
+  "source": {
+    "id": "SRC-4486d9c9d70c",
+    "path": "SCP-6659/SCP-6659.docx",
+    "sha256": "c65aa65fb67b3def006f3d0b3087fdf596c35f9c5ea50ef45bc31b87f4df884b",
+    "bytes": 9911490,
+    "text_sha256": "32c4c8de9c0b9e91916165014035cbfde4ac1f8c19cda8108b02619636d86cd6",
+    "unit_count": 160,
+    "parts": [
+      {
+        "name": "word/document.xml",
+        "paragraphs": 188,
+        "tables": 0,
+        "drawings": 1
+      }
+    ],
+    "extracted_not_read": true
+  },
+  "units": [
+    {
+      "id": "P0001",
+      "part": "word/document.xml",
+      "xml_paragraph": 1,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "SCP-6659 ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0002",
+      "part": "word/document.xml",
+      "xml_paragraph": 2,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "BAN TUỆ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0003",
+      "part": "word/document.xml",
+      "xml_paragraph": 4,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Thần thánh… không tự sinh ra.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0004",
+      "part": "word/document.xml",
+      "xml_paragraph": 5,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "(ngắt nhịp)",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0005",
+      "part": "word/document.xml",
+      "xml_paragraph": 6,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Họ tồn tại… bởi vì chúng ta tin vào họ.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0006",
+      "part": "word/document.xml",
+      "xml_paragraph": 7,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "(ngắt nhịp, nhạc bắt đầu dồn nhẹ)",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0007",
+      "part": "word/document.xml",
+      "xml_paragraph": 8,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Chúng ta…đã trao cho họ quyền năng và sức mạnh.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0008",
+      "part": "word/document.xml",
+      "xml_paragraph": 9,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "(ngắt)",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0009",
+      "part": "word/document.xml",
+      "xml_paragraph": 10,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Chính chúng ta…đã tạo ra các vị thần.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0010",
+      "part": "word/document.xml",
+      "xml_paragraph": 11,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "(nhạc trầm xuống)",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0011",
+      "part": "word/document.xml",
+      "xml_paragraph": 12,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Nâng họ lên cao hơn chính mình…”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0012",
+      "part": "word/document.xml",
+      "xml_paragraph": 13,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "(ngắt dài)",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0013",
+      "part": "word/document.xml",
+      "xml_paragraph": 14,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“…rồi cúi đầu và tuân theo ý chí của họ.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0014",
+      "part": "word/document.xml",
+      "xml_paragraph": 15,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "(im lặng nửa giây)",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0015",
+      "part": "word/document.xml",
+      "xml_paragraph": 16,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Nhưng nếu con người có thể tạo ra thần thánh…”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0016",
+      "part": "word/document.xml",
+      "xml_paragraph": 17,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "(nhạc bắt đầu căng thẳng)",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0017",
+      "part": "word/document.xml",
+      "xml_paragraph": 18,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“…thì tại sao lại không thể làm điều ngược lại?”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0018",
+      "part": "word/document.xml",
+      "xml_paragraph": 19,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "(ngắt mạnh)",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0019",
+      "part": "word/document.xml",
+      "xml_paragraph": 20,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“Liệu chúng ta - những phàm nhân nhỏ bé…”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0020",
+      "part": "word/document.xml",
+      "xml_paragraph": 21,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "(nhạc dồn dập)",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0021",
+      "part": "word/document.xml",
+      "xml_paragraph": 22,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“…có đủ can đảm để thách thức”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0022",
+      "part": "word/document.xml",
+      "xml_paragraph": 23,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "(im lặng hoàn toàn, rồi giọng thì thầm)",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0023",
+      "part": "word/document.xml",
+      "xml_paragraph": 24,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "“…và giết chết… các vị thần.”",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0024",
+      "part": "word/document.xml",
+      "xml_paragraph": 26,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Deicidium, hay dự án diệt thần, là một dự án tối mật của tổ chức ét-xi-pi, với đề xuất ban đầu là tập trung vào việc chế tạo ra “một dị thể cho tổ chức sử dụng với mục đích khai trừ các dị thể khác”. Đúng như tên gọi của dự án, Tổ chức cần một thứ có thể chống lại các vị thần. Và ét-xi-pi 6 6 5 9 là một siêu vũ khí, được thiết kế đặc biệt để đối đầu với các thực thể thần thánh, hay được gọi tắt là thần thể.\n\nTrước khi đi vào chi tiết của dị thể, chúng ta cần biết đôi nét về bối cảnh thần học của dòng thời gian này thông qua đoạn trích từ PHỤ LỤC 6 6 5 9/I:__  Bối cảnh Thần học của dự án, và tổ chức đã gặp phải vấn đề gì để thôi thúc họ tạo ra một thứ nguy hiểm như ét-xi-pi-6-6-5-9. ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0025",
+      "part": "word/document.xml",
+      "xml_paragraph": 27,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thần thánh tồn tại vì con người tin vào họ, và chính họ cũng cần con người tin vào mình để tồn tại. Mối quan hệ giữa con người và thần thánh mang tính đối nghịch: con người tạo ra các thực thể mang tính thần linh, trao cho họ quyền năng, tôn vinh họ cao hơn bản thân và tuân theo ý chí của họ; đổi lại, các thực thể này chỉ có thể xác định ảnh hưởng và quyền lực của mình thông qua sự công nhận và thờ cúng của con người.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0026",
+      "part": "word/document.xml",
+      "xml_paragraph": 28,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cốt lõi của vấn đề nằm ở hành động thờ cúng — sự công nhận có chủ ý dành cho một vị thần trong trí quyển, tức không gian nhận thức tập thể của nhân loại. Dù thần thánh không tồn tại như các sinh vật vật lý thông thường, họ vẫn hiện hữu trong tư duy con người và chỉ biểu lộ ra thế giới vật lý thông qua biểu tượng, điềm báo hoặc các hiện tượng mang tính ma pháp. Mức độ và bản chất của những tác động này phụ thuộc trực tiếp vào cách con người nhận thức, tưởng tượng và thờ phụng họ. Nói cách khác, con người không chỉ tạo ra thần thánh, mà còn trao cho họ sức mạnh để định hình chính hình ảnh và ảnh hưởng của mình.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0027",
+      "part": "word/document.xml",
+      "xml_paragraph": 29,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Từ mô hình này, Tổ Chức đã đặt câu hỏi rằng: làm thế nào để đối phó với các mối nguy thần học? Cho đến nay, các biện pháp chủ yếu mang tính phòng ngừa, như làm suy yếu hoạt động thờ cúng, tái cấu trúc tín ngưỡng theo hướng giảm vai trò can thiệp của thần thánh, hoặc ổn định thực tại liên quan. Những phương pháp này đã phần nào hạn chế được ảnh hưởng của các thần thể thù địch, nhưng vẫn chưa đủ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0028",
+      "part": "word/document.xml",
+      "xml_paragraph": 30,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Việc trực tiếp tấn công các thần thể trong trí quyển là không hiệu quả, nên Tổ Chức buộc phải nhắm vào các hệ thống thờ cúng trong thế giới vật lý — tức các giáo phái và cộng đồng tín ngưỡng duy trì sự tồn tại của họ. Tuy nhiên, chiến lược này thường phản tác dụng: tổn thất nhân lực lớn, nguy cơ làm lộ Bức Màn, và quan trọng hơn, thần thể không bị ràng buộc bởi không gian vật lý. Thông qua trí quyển, chúng có thể lan truyền ảnh hưởng trên phạm vi toàn cầu, chia tách hoặc biến đổi thành nhiều giáo phái khác nhau, khiến việc kiểm soát ngày càng trở nên khó khăn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0029",
+      "part": "word/document.xml",
+      "xml_paragraph": 32,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Được rồi ngắn gọn, đó là việc các thực thể thần thánh tồn tại liên quan mật thiết đến việc thờ cúng của con người, việc kiểm soát các nhóm tín ngưỡng đó khá là tốn tài nguyên của họ, và tổ chức cũng không thể giết sạch những người đang thờ cúng các vị thần đó. Do đó giải pháp của họ là tấn công trực tiếp các thần thể tại nơi chúng tồn tại, đó là trí quyển của nhân loại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0030",
+      "part": "word/document.xml",
+      "xml_paragraph": 33,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Và giải pháp được đưa ra cho vấn đề đó là ét-xi-pi-6-6-5-9. Dị thể này được gán phân loại là Thaumel và có phân loại phụ cũng chính là tên của dự án Deicidium. Chĩ huy chính của dự án là Tiến sĩ Sandrah Milton thuộc phòng ban Ứng dụng siêu hình; Tiến sĩ. John Blake thuộc phòng ban Chiến lược Thần học. Đây là hai nhân sự mang đến ảnh hưởng cực lớn cho dự án, cả tích cực lẫn tiêu cực. Ban đầu dự án được đánh giá cấp độ an ninh là cấp độ 5- Tuyệt mật, nhưng hiện tại nó đã được giảm về cấp 4 - bí mật. \n\nét-xi-pi-6-6-5-9 là một vũ khí đặc tính công nghệ cao tối mật được Tổ Chức thiết kế và phát triển cho việc vô hiệu hóa các thực thể thần tính thù địch. Thiết bị này bao gồm ba hệ thống liên kết với nhau, thực hiện tiêu hủy mục tiêu bằng cách phá bỏ sự cân bằng của các dị thể thần tính đang hiện hữu trong trí quyển, phòng chống chúng khái niệm hóa và gây nên hành động thờ cúng của nhân loại. Hệ thống này bao gồm: ét-xi-pi-6-6-5-9-A, B và C\n\nét-xi-pi-6-6-5-9-A, Trismegistus-Engine Totemic Signifier (TETS), là hệ thống nhận diện thần thể trong trí quyển thông qua vật tổ, phát triển từ lõi của Ét-xi-pi-6 6 9 9 – cỗ máy mô hình hóa khái niệm trí quyển thành cấu trúc ba chiều. Thiết bị hoạt động như radar, dùng vật tổ làm vật dẫn để dò tìm, sơ đồ hóa và làm nổi bật cấu trúc thần thể giữa các cấu trúc nhận thức khác.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0031",
+      "part": "word/document.xml",
+      "xml_paragraph": 34,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "\nTiếp theo ét-xi-pi-6-6-5-9-B, Gidouille-Jerry Conceptual Applicator, tạm dịch là Hệ Thống Trích Tạo Khái Niệm Gidouille-Jerry. ét-xi-pi-6-6-5-9-B, Gidouille-Jerry Conceptual Applicator, sử dụng dữ liệu từ A để khoanh vùng thần thể trong trí quyển, sau đó áp đặt khung khái niệm về gia tốc phổ quát lên toàn bộ cấu trúc nhận thức. Hệ thống cô lập và chia nhỏ thần thể thành các đơn vị khái niệm riêng lẻ, cắt đứt liên kết giữa chúng, khiến cấu trúc thần thể suy yếu và tan rã như một cỗ máy mất sự ăn khớp.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0032",
+      "part": "word/document.xml",
+      "xml_paragraph": 35,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thành phần cuối cùng, ét-xi-pi-6-6-5-9-C, là Hầm Chứa Dữ Liệu Cơ khí bán sinh học Thế Hệ thứ bảy, gồm hai mươi lăm thùng vi xử lý bán sinh học ngâm trong dung dịch tủy não nhân tạo. Hệ thống này lưu trữ, phân tích dữ liệu nhận thức của các khái niệm đã bị cách ly và các thần thể mất khả năng tương tác, mà không tạo phản hồi làm gia tăng sức mạnh của chúng. Đồng thời, ét-xi-pi-6-6-5-9-C đóng vai trò trung tâm điều phối, giám sát A và B, cung cấp giao diện kỹ thuật trí quyển để nhân sự quan sát, phân tích và can thiệp khi cần thiết.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0033",
+      "part": "word/document.xml",
+      "xml_paragraph": 37,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "QUY TRÌNH QUẢN THÚC ĐẶC BIỆT: Các thành phần đặc biệt của Ét-xi-pi 6 6 5 9 hiện đang được lưu trữ tại Điểm Cơ Động-184/A. Được ghi rõ trong Hồ Sơ Điểm:",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0034",
+      "part": "word/document.xml",
+      "xml_paragraph": 38,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đây là một công trình có khả năng hạ chìm an ninh cao, Điểm Cơ Động-184/A được hình thành dựa trên tàn dư của Ét-xi-pi-███-D nhằm tận dụng các thể năng công nghệ tiên tiến và tính chất bán dị thường tiềm ẩn của dị thể. Công trình chủ yếu hoạt động để tạo điều kiện cho các hoạt động nghiên cứu bí mật, lẩn tránh khỏi sự đe doạ đến từ một hoặc nhiều các Thế Lực Đáng Lưu Tâm thù địch, cố gắng ngăn chặn hoặc trục lợi các nghiên cứu nói trên. Vị trí neo đậu mặc định hiện tại của Điểm Cơ Động -184/A hiện cách ██km █████-████ của Đảo Sable, Nova Scotia.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0035",
+      "part": "word/document.xml",
+      "xml_paragraph": 39,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bất cứ phương tiện nào tiến vào phạm vi 10km của Điểm Cơ Động -184/A cần phải được chuyển hướng theo phương thức Ngụy Trang S55. Trong trường hợp các thế lực thù địch thực hiện  hành vi tiến vào Điểm Cơ Động -184/A, công trình cần thực hiện quy trình chìm ngầm hoàn toàn, hạ xuống độ sâu 150m với thời lượng 72 tiếng. Nếu có bất kì thế lực thù địch nào tiến vào được Điểm Cơ Động -184/A, hệ thống SCUTTLE trong công trình cần được kích hoạt, qua đó kích nổ hàng loạt thiết bị phát nổ gắn dọc thân công trình. Hầu hết toàn bộ các thành viên trực thuộc Điểm Cơ Động -184/A đều biết rõ, và vô cùng hoặc hầu như hoàn toàn đồng ý với quy trình khẩn cấp này.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0036",
+      "part": "word/document.xml",
+      "xml_paragraph": 40,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trong trường hợp liên lạc tới Điểm Cơ Động -184/A bị mất kết nối, đèn chiếu khẩn cấp được kích hoạt, hoặc hệ thống SCUTTLE đã khởi động, Lực lượng Hải quân của Tổ Chức, đóng quân ở Điểm Cơ Động -184/A cần phải thực hiện nhiệm vụ kiếm tìm & giải cứu, can thiệp quân sự, và/hoặc thu hồi nghiên cứu nếu cần thiết. Nếu vụ nổ diễn ra với điều kiện tiêu chuẩn, Ét-xi-pi-███-D sẽ vẫn có khả năng thu hồi toàn vẹn trong trường hợp khẩn cấp.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0037",
+      "part": "word/document.xml",
+      "xml_paragraph": 41,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thành viên thuộc Điểm Cơ Động -184/A nhưng không thuộc nghĩa vụ bảo trì và/hoặc vận hành Ét-xi-pi 6 6 5 9 đều bị cấm xuống khu điều hành số 4 trừ khi có chỉ thị cho phép từ Đội Trưởng S. Jones (với quy chế gắt gao) hoặc Tiến sĩ. S. Milton và/hoặc Tiến sĩ. J. Blake.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0038",
+      "part": "word/document.xml",
+      "xml_paragraph": 42,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mỗi thành phần của Ét-xi-pi 6 6 5 9 chỉ được phép được kích hoạt, dù đồng thời hay phân mảnh, nếu có xác thực chỉ định từ HỘI ĐỒNG O5, và phải được kích hoạt bởi Tiến sĩ. Milton và Tiến sĩ. Blake. Sau khi kích hoạt, kỹ thuật viên chỉ định cần phải thực hiện kiểm nghiệm và xác minh vô cùng phức tạp các hệ thống kỹ thuật số, sinh cơ học, và trí năng của ét-xi-pi-6-6-5-9.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0039",
+      "part": "word/document.xml",
+      "xml_paragraph": 46,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "PHỤ LỤC 6 6 5 9/II: Giới thiệu về Dự án",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0040",
+      "part": "word/document.xml",
+      "xml_paragraph": 47,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Người phát biểu: Tiến sĩ. Sandrah Milton, Đồng Lãnh đạo, trực thuộc phòng ban Ứng dụng siêu hình.\nTrích đoạn trong cuộc họp định hướng, khởi động DEICIDIUM - Dự án diệt thần:",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0041",
+      "part": "word/document.xml",
+      "xml_paragraph": 49,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trong khi đề xuất ban đầu cho dự án này được trình bày một cách rộng rãi hơn, tập trung vào việc tạo ra “một Dị Thể được Tổ Chức sử dụng để vô hiệu hóa các hiện tượng Dị Thường khác”, thì hàm ý phía sau là điều quá rõ ràng: chúng ta cần một phương tiện để đối đầu với các vị thần.\n\nTổ Chức — bất chấp những khái niệm và ý tưởng đầy tính khoa trương, với những lần mon men đến gần những thứ ẩn sau tấm màn bình thường với nhân loại— rốt cuộc vẫn chỉ là một thể chế được cấu thành từ gạch đá, vữa vôi, thân xác con người và giấy tờ. Ngành Siêu Hình Học Ứng Dụng không phủ nhận điều đó: chúng ta cần biết giới hạn của mình nằm ở đâu, bởi chỉ khi hiểu rõ giới hạn, ta mới có thể vượt qua chúng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0042",
+      "part": "word/document.xml",
+      "xml_paragraph": 50,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ét-xi-pi 6 6 5 9 chính là sự kết tinh của động lực ấy, vươn xa khỏi những khái niệm thông thường. Trong khi Trí Quyển hạn chế ta về mọi mặt — từ việc con người suy nghĩ như thế nào, cho tới những gì chúng ta có thể hoặc không thể hình dung — thì khả năng tác động và chỉnh sửa nó của chúng ta, cho đến nay, vẫn chỉ ở mức thô sơ nhất. \nTrước các mối đe dọa phi vật chất, Tổ Chức cần một cách tiếp cận hoàn toàn mới để hoàn thành mục tiêu của mình: lưu trữ, quản thúc và bảo vệ, và theo đó là sự bình thường, bằng mọi giá. Chúng ta đã chết một cách mù quáng trong bóng tối, hy vọng rằng bằng cách nào đó mọi thứ sẽ thành công. Điều chúng ta cần là trở thành con dao mổ — với khả năng tiêu hủy những mối nguy mà vẫn đảm bảo bình yên cho nhân loại",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0043",
+      "part": "word/document.xml",
+      "xml_paragraph": 52,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đó chính là nơi Diệt Thần xuất hiện. Khi mà những cấu hình nhận thức này được ca tụng như các vị thần, chúng vẫn chỉ là các dị thể cần được ta thông hiểu và đối xử như các dị thể khác. Bất kỳ thực thể nào đe dọa Tổ Chức đều sẽ bị quản thúc, ảnh hưởng và mức độ nguy hiểm của chúng sẽ bị làm suy giảm, để thế giới này tiếp tục vận hành.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0044",
+      "part": "word/document.xml",
+      "xml_paragraph": 53,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chào mừng đến với dự án. Chúng tôi rất vui khi có bạn.\n\n",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0045",
+      "part": "word/document.xml",
+      "xml_paragraph": 54,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Xin chào, tôi là Tiến sĩ John Blake, đồng lãnh đạo của Dự án Diệt Thần, trực thuộc Ban Chiến lược Thần học.\nĐồng nghiệp của tôi đã trình bày tầm quan trọng của dự án này; phần tôi, tôi có mặt ở đây để nhắc các vị rằng đừng quá hấp tấp.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0046",
+      "part": "word/document.xml",
+      "xml_paragraph": 55,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Khái niệm “thờ cúng” không chỉ giới hạn ở những thực thể mà chúng ta quen gọi là thần thánh. Xã hội hiện đại đã đẩy gần như mọi phương diện của đời sống đương đại vượt lên trên giá trị và chức năng nguyên thủy của chúng: Dân chủ, Gia đình, Chủ nghĩa Tư bản — mỗi khái niệm ấy đều định hình cách chúng ta tương tác với thế giới. Chúng không bao giờ cố định; chúng biến động và dịch chuyển theo từng cá nhân, được nhào nặn bởi niềm tin và ý thức tập thể mang tính cục bộ, rồi theo thời gian phát triển thành những hình thái mới song hành cùng các chuyển dịch văn hóa.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0047",
+      "part": "word/document.xml",
+      "xml_paragraph": 56,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Quá trình phong thần — vốn xuất hiện dày đặc trong các hệ huyền thoại chung của nhân loại — cho đến nay vẫn chỉ được hiểu một cách hết sức mơ hồ. Chúng ta tự tin rằng mình biết bản chất của một vị thần là gì, nếu không bằng lý trí thì cũng bằng trực giác, nhưng lại gần như hoàn toàn không nắm được cách họ thực sự được hình thành trong ý thức tập thể của chúng ta.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0048",
+      "part": "word/document.xml",
+      "xml_paragraph": 57,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bản thân Tổ Chức — một tập hợp bí mật của những con người cùng hướng tới một mục tiêu chung, nâng cao khái niệm về lưu trữ, quản thúc và bảo vệ — thoạt nhìn cũng không khác biệt bao nhiêu so với những cộng đồng dựa trên niềm tin mà chúng ta đang nhắm tới.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0049",
+      "part": "word/document.xml",
+      "xml_paragraph": 58,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Dự án này là cần thiết, điều đó không sai; nhưng nó cũng hàm chứa một mức độ bất định nghiêm trọng. Đây là một mối quan hệ hoàn toàn mới giữa con người và thần linh, và chính mối quan hệ ấy cũng là một khái niệm — nếu được nâng tầm thông qua sự thờ cúng — có thể gây ra những hệ quả sâu sắc đối với cấu trúc tương hỗ của quá trình thần thánh hóa.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0050",
+      "part": "word/document.xml",
+      "xml_paragraph": 59,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chúng ta đang đứng trước nguy cơ tôn sùng chính hành động hủy diệt các đấng thần linh của mình, trong khi không hề biết chắc mình đang đặt chân lên nền tảng nào khi làm điều đó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0051",
+      "part": "word/document.xml",
+      "xml_paragraph": 62,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Như vậy, Tổ Chức đã bước vào một cuộc chiến mà ngay cả chính họ cũng không khỏi dè chừng. Mục tiêu của Dự án Diệt Thần là tạo ra một công cụ có thể đối đầu trực tiếp với các thực thể thần thánh; bất kể dựa trên nguyên lý nào, điều cốt lõi mà họ hướng tới vẫn là làm suy yếu và tiêu diệt các vị thần — những thực thể từng được tôn thờ — ngay trên “sân nhà” của chúng: trí quyển.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0052",
+      "part": "word/document.xml",
+      "xml_paragraph": 63,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tuy nhiên, cũng như trong mọi Amonition khác, Tổ Chức luôn được khắc họa là những kẻ đầy tự tin, sẵn sàng thực hiện những điều mà ở các dòng thời gian khác, dù có nghĩ tới, họ cũng chưa từng dám làm. Vừa phải đối đầu trực diện với các thực thể thần thánh bị nhắm đến, vừa phải né tránh và đối phó với những thế lực đáng lưu tâm — đặc biệt là các tín đồ thờ phụng các vị thần ấy — Tổ Chức vẫn đạt được những thành quả ban đầu cực kỳ đáng ngưỡng mộ.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0053",
+      "part": "word/document.xml",
+      "xml_paragraph": 64,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thành công này trước hết đến từ sự chuẩn bị kỹ lưỡng nhằm đảm bảo an toàn, tiêu biểu là việc xây dựng Điểm Cơ Động -184A cùng các quy trình bảo hộ nghiêm ngặt. Bên cạnh đó, không thể không nhắc tới thiết kế hết sức thông minh và khoa học của cỗ máy diệt thần. Hệ thống vận hành theo một chuỗi khép kín: trinh sát và định vị thần thể thông qua vật tổ bằng ét-xi-pi sáu sáu năm chín A; tiếp đó là quá trình cô lập từng điểm cấu trúc nhỏ bằng ét-xi-pi sáu sáu năm chín B; và cuối cùng là khâu quản lý, điều phối và lưu trữ do ét-xi-pi sáu sáu năm chín C đảm nhiệm, với vật liệu cấu thành được thiết kế để không tạo ra tương tác ngược với thần thể.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0054",
+      "part": "word/document.xml",
+      "xml_paragraph": 65,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sau khi hoàn thiện thành công toàn bộ hệ thống, Tổ Chức đã lập tức tiến hành hàng loạt kích hoạt nhắm vào các thần thể nằm trong danh sách mục tiêu. Sau chi tiết những thần thể tiêu biểu mà Tổ Chức đã vô hiệu hóa thành công được ghi nhận trong PHỤ LỤC sáu sáu năm chín III: Bản ghi Kích hoạt",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0055",
+      "part": "word/document.xml",
+      "xml_paragraph": 66,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mã kich hoạt: 001",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0056",
+      "part": "word/document.xml",
+      "xml_paragraph": 67,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "VẬT TỔ : Ét-xi-pi-055, hộp sọ của quốc vương cuối cùng của loài người vô hình, một tiểu phân loài của loài người tồn tại song song với loài người tinh khôn hiện đại, hay chính nhân loại ở thời điểm hiện tại, cho đến khi các hiệu ứng phản nhận thức của chủng nguời vô hình kia dần xuất hiện, thúc đẩy các cá thể của chủng loài người tinh khôn hiện đại, thực hiện một cuộc diệt chủng tàn bạo kéo dài suốt thế kỷ 19.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0057",
+      "part": "word/document.xml",
+      "xml_paragraph": 68,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "NHÓM THỜ CÚNG:  Môn đồ Ngoại Thị",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0058",
+      "part": "word/document.xml",
+      "xml_paragraph": 69,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "KẾT QUẢ: Thành công trong việc nhận diện và gia tốc cho cấu trúc nhận thức của đối tượng thần thể. Sau đó, cấu trúc này không còn được nhận biết bởi nhân loại, khi quá trình tăng tốc bắt đầu lệch hướng nhân thức theo cách hỗn loạn. Các khái niệm lượng tử thu được bị đẩy ra khỏi nhận thức.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0059",
+      "part": "word/document.xml",
+      "xml_paragraph": 70,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "GHI CHÚ: Mặc dù kết quả của KÍCH HOẠT 001 chưa thể được xác minh, hiện tại người ta đang đưa ra giả thuyết rằng sự gia tốc khái niệm được áp dụng cho cấu trúc nhận thức liên quan đến Ét-xi-pi-055 đã dẫn đến sự xóa sổ hoàn toàn các mối liên trong kết trí quyển của nó; do đó, Ét-xi-pi-055, cùng với thông tin đã được ghi nhận trước đây mô tả về Ét-xi-pi-055, cùng với bất kỳ mối liên hệ nào của nó với tội ác diệt chủng loài người vô hình, giờ đây không thể được nhân loại hình dung ra.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0060",
+      "part": "word/document.xml",
+      "xml_paragraph": 71,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ét-xi-pi-055 đã được chuyển đến Buồng quảng thúc dị thường Tiêu chuẩn 055, đặt tại Điểm-19 để giam giữ. Các nỗ lực đang được tiến hành để tinh chỉnh việc áp dụng có chọn lọc sự gia tốc khái niệm nhằm đảm bảo các vật tổ được sử dụng vẫn giữ nguyên tính khái niệm sau khi kích hoạt.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0061",
+      "part": "word/document.xml",
+      "xml_paragraph": 73,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mã kich hoạt: 002",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0062",
+      "part": "word/document.xml",
+      "xml_paragraph": 74,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "VẬT TỔ: Một bàn tay xác ướp, teo tóp, có cấu trúc cơ dị thường.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0063",
+      "part": "word/document.xml",
+      "xml_paragraph": 75,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "NHÓM THỜ CÚNG:  Môn Đồ Thiên Lộ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0064",
+      "part": "word/document.xml",
+      "xml_paragraph": 76,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "KẾT QUẢ: Nhận diện và thúc đẩy cấu trúc nhận thức thành công.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0065",
+      "part": "word/document.xml",
+      "xml_paragraph": 77,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "GHI CHÚ: Dữ liệu từ ét-xi-pi-6-6-5-9-C cho thấy đã thành công phá vỡ sự ổn định cấu trúc nhận thức của vật thể: thần thể đã bị tiêu diệt thành công.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0066",
+      "part": "word/document.xml",
+      "xml_paragraph": 79,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mã kich hoạt: 003",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0067",
+      "part": "word/document.xml",
+      "xml_paragraph": 80,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "VẬT TỔ: 2% Sữa, một thùng các-tông; thánh giá.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0068",
+      "part": "word/document.xml",
+      "xml_paragraph": 81,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "NHÓM THỜ CÚNG: Các môn đệ của Thánh Bernard trên con đường theo Đấng Cứu Thế.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0069",
+      "part": "word/document.xml",
+      "xml_paragraph": 82,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "KẾT QUẢ: Nhận diện và thúc đẩy cấu trúc nhận thức thành công.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0070",
+      "part": "word/document.xml",
+      "xml_paragraph": 83,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "GHI CHÚ: Do vết tích văn hóa lịch sử lớn từ nhóm thờ cúng, Tổ Chức hiện đang tham gia thực hiện thay đổi các mẩu thần thoại liên quan tới Thánh Bernard để hợp lý hóa với tài liệu Cơ đốc Giáo. Công cuộc này bao gồm việc chính thức sắc phong Thánh Bernard là một vị Thánh của Cơ đốc giáo và tạo thêm các tác phẩm hội họa mô tả Lactatio Bernardi sử dụng phong cách của các nghệ sĩ Trung Cổ và Phục Hưng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0071",
+      "part": "word/document.xml",
+      "xml_paragraph": 86,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mã kich hoạt: 007",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0072",
+      "part": "word/document.xml",
+      "xml_paragraph": 87,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "VẬT TỔ: Dao găm hiến tế.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0073",
+      "part": "word/document.xml",
+      "xml_paragraph": 88,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "NHÓM THỜ CÚNG: Hậu duệ Xích Vương.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0074",
+      "part": "word/document.xml",
+      "xml_paragraph": 89,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "KẾT QUẢ: Nhận diện và thúc đẩy cấu trúc nhận thức thành công.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0075",
+      "part": "word/document.xml",
+      "xml_paragraph": 90,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "GHI CHÚ: Do lượng lớn lãnh đạo của nhóm thờ cúng này mang huyền thuật, một vài giáo phái đã tiếp tục hoạt động sau khi kích hoạt. Tuy nhiên, hệ thống giám sát cho thấy các hiện tượng dị thường liên quan tới các cá nhân này có mối quan hệ tới các hệ thống huyền học khác và không liên quan tới thực thể thần pháp được thúc đẩy hóa.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0076",
+      "part": "word/document.xml",
+      "xml_paragraph": 92,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mã kich hoạt: 182",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0077",
+      "part": "word/document.xml",
+      "xml_paragraph": 93,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "VẬT THỂ HÌNH THẦN: Hộp sọ Cervidae.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0078",
+      "part": "word/document.xml",
+      "xml_paragraph": 94,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "NHÓM THỜ CÚNG: Green Lodge thứ 9",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0079",
+      "part": "word/document.xml",
+      "xml_paragraph": 95,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "KẾT QUẢ: Không xác định — Kích hoạt 182 bị bãi bỏ thủ công do vấn đề hệ thống.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0080",
+      "part": "word/document.xml",
+      "xml_paragraph": 96,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "GHI CHÚ: Sau khởi động, ét-xi-pi-6-6-5-9-A và B đã thành công phân tách và thúc đẩy thần thể. Tuy nhiên, trong khi ét-xi-pi-6-6-5-9-C kiểm tra các dữ liệu nhận thức liên quan, một loạt các lỗi đã khiến hệ thống bị gặp sự cố.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0081",
+      "part": "word/document.xml",
+      "xml_paragraph": 97,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trong đó, sáu khoang chứa cấu tạo ét-xi-pi-6-6-5-9-C đã bị rò rỉ, vụ sập năng lượng từ ét-xi-pi-6-6-5-9-A đã tạo ra tia lửa điện trong phòng điều khiển ét-xi-pi-6-6-5-9, hai kỹ sư giám sát ét-xi-pi-6-6-5-9-B đột nhiên biến mất — một trong số họ tái xuất hiện 5m trên mực nước biển đối diện với Điểm cơ động-184/A, cá thể còn lại hiện mất tích (coi như đã tử nạn).",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0082",
+      "part": "word/document.xml",
+      "xml_paragraph": 98,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sau sự kiện này, hay Sự cố Ø-E5, quy trình hoạt động của Ét-xi-pi 6 6 5 9 đã bị ngừng lại. Sửa chữa hệ thống và nghiên cứu nguyên do của Sự cố Ø-E5 đang được tiến hành.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0083",
+      "part": "word/document.xml",
+      "xml_paragraph": 100,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "PHỤ LỤC 6 6 5 9/IV: Họp Hậu Sự Cố",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0084",
+      "part": "word/document.xml",
+      "xml_paragraph": 101,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cuộc họp hậu Sự cố Ø-E5 được triệu tập để rà soát tình trạng và kế hoạch sửa chữa ét-xi-pi-6-6-5-9-A, -B và -C, với trọng tâm là báo cáo kỹ thuật của ét-xi-pi-6-6-5-9-C do kỹ thuật viên Rupert Sawdye trình bày. Trong quá trình phân tích dữ liệu hậu sự cố, Sawdye phát hiện các sai số nghiêm trọng không tồn tại tại thời điểm kích hoạt mà chỉ lộ diện khi hệ thống đã suy thoái do rò rỉ thùng chứa, cho thấy có những biến động trong cụm dữ liệu của một thần thể mà tổ chức từng kích hoạt nằm ngoài nhận thức. Cụm này biểu hiện như một tập hợp các kết nối tự hình thành, tách biệt khỏi mạng lưới trí quyển thông thường, không duy trì liên kết thông tin ổn định và nhanh chóng “biến mất”, khiến hệ thống không ghi nhận được chúng trong quá trình vận hành bình thường, điều vốn không thể xảy ra nếu Ét-xi-pi 6 6 5 9 hoạt động đúng thiết kế.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0085",
+      "part": "word/document.xml",
+      "xml_paragraph": 102,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Phát hiện này dẫn đến tranh luận gay gắt giữa Tiến sĩ. John Blake và Tiến sĩ. Sandrah Milton: Blake cho rằng cần khẩn trương tiến hành thí nghiệm nhằm cô lập và xác định bản chất của tác nhân khả nghi, ngay cả khi giả thuyết đặt ra khả năng tồn tại của một thực thể nằm ngoài trí quyển, trong khi Milton bác bỏ hướng tiếp cận này vì tính bất khả thi về mặt lý thuyết, chi phí khổng lồ, và rủi ro không thể kiểm soát, đặc biệt trong bối cảnh đã có một trường hợp tử vong hoàn toàn không để lại dấu vết. Cuộc họp kết thúc với chỉ thị từ hội đồng O5 yêu cầu tạm dừng mọi thí nghiệm liên quan đến ét-xi-pi-6-6-5-9, chia sẻ thông tin về Sự cố Ø-E5 cho các Điểm khác của Tổ Chức, tập trung hoàn tất sửa chữa hệ thống và tiến hành điều tra thận trọng hơn, với sự tham gia hỗ trợ của Tiến sĩ. Place H. McD. Ngoài ra, theo như ghi nhận từ bản ghi trong phần còn lại của cuộc họp, Tiến sĩ. Blake có biểu hiện lo lắng khi trong phòng họp, có lẽ điều này xuất phát từ thông tin dự án của Ét-xi-pi 6 6 5 9 có thể bị chấm dứt do sự cố hoặc…vẫn còn điều gì khác phía sau.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0086",
+      "part": "word/document.xml",
+      "xml_paragraph": 104,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "PHỤ LỤC 6 6 5 9/V: Viễn cảnh mới đang diễn ra",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0087",
+      "part": "word/document.xml",
+      "xml_paragraph": 105,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "BẢN GHI Ø-E5/B-I",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0088",
+      "part": "word/document.xml",
+      "xml_paragraph": 106,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đây là bản ghi sau được phục hồi từ camera an ninh đặt trong phòng của tiến sĩ. Milton.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0089",
+      "part": "word/document.xml",
+      "xml_paragraph": 107,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bản ghi ghi lại một cuộc trò chuyện riêng giữa Tiến sĩ. John Blake và Tiến sĩ. Sandrah Milton trong phòng làm việc của Milton, diễn ra sau cuộc họp hậu Sự cố Ø-E5. Blake chủ động đến xin lỗi vì thái độ nóng nảy trước đó, thừa nhận bản thân đã để nỗi ám ảnh với các phát hiện mới làm lu mờ mục tiêu chung và con người trong dự án. Cuộc trò chuyện dần chuyển sang mang tính cá nhân khi Blake tiết lộ quá khứ từng là một linh mục và quá trình đánh mất niềm tin tôn giáo sau khi gia nhập Tổ Chức, khi anh nhận ra các “thần thể” không còn là thực thể toàn năng mà là những đối tượng có thể bị quan sát, phân tích, thậm chí bị làm suy yếu bởi ét-xi-pi-6-6-5-9. Blake bày tỏ sự bất an trước những hiện tượng mới xuất hiện trong Sự cố Ø-E5, lo ngại rằng chúng có thể không thuộc cùng bản chất với các thần thể từng được nghiên cứu, nhưng cuối cùng lại tự kìm lại, cho rằng bản thân đang căng thẳng và cần nghỉ ngơi. Milton lắng nghe, thừa nhận áp lực chung của sự việc và kín đáo gợi ý Blake nên cân nhắc tạm nghỉ hoặc thuyên chuyển. Cuộc trò chuyện kết thúc trong không khí trầm lắng, với việc Blake xin một bản sao bản ghi trong ngày, cho thấy dù bề ngoài đã dịu lại, những nghi ngờ và lo âu về “viễn cảnh mới” vẫn âm thầm tồn tại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0090",
+      "part": "word/document.xml",
+      "xml_paragraph": 108,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "BẢN GHI Ø-E5/B-II",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0091",
+      "part": "word/document.xml",
+      "xml_paragraph": 109,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Bản ghi sau đã được thu hồi tư Boong Nghiên Cứu số 6, khu vực vận hành và bảo trì chính của hệ thống ét-xi-pi-6-6-5-9, và miêu tả hành động của tiến sĩ. Blake. Thời gian diễn ra trong bản ghi này là ngay sau bản ghi B-1, tức là ngay sau thời điểm tiến sĩ Blake rời khỏi phòng. ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0092",
+      "part": "word/document.xml",
+      "xml_paragraph": 110,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "< Tiến sĩ. Blake được thấy tiến vào buồng điều khiển của ét-xi-pi-6-6-5-9-A. Anh tháo kính và để lên mặt tủ bên cạnh trước khi đóng cửa an ninh: một van khóa tàu ngầm tiêu chuẩn, và thực hiện cố định một chiếc ghế kim loại vào bánh xoay khóa của hệ thống, được cho là giảm thiểu truy cập từ bên ngoài. Tiến sĩ. Blake quay sang đối diện chiếc máy quay an ninh gắn trần.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0093",
+      "part": "word/document.xml",
+      "xml_paragraph": 111,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tiến sĩ. Blake: Gửi tới những người liên quan, tên tôi là Reverend John Blake. Ít nhất là lúc này, tôi hiện đang là Đồng Chỉ huy của Dự án Deicidum — Đại diện Phòng ban Chiến lược Thần học của Tổ Chức. Tôi hoàn toàn tỉnh táo và đang thực hiện theo ý nguyện của mình.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0094",
+      "part": "word/document.xml",
+      "xml_paragraph": 112,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tiến sĩ. Blake: Tôi đang có ý định cho đầu tôi vào ét-xi-pi-6-6-5-9-A và quét nó nhằm bản đồ hóa kẻ đứng sau Sự cố Ø-E5. Tôi nghi vấn bản đồ hóa não người hoặc những hệ liên quan, nói chung, sẽ làm xuất hiện thể siêu hình dưới dạng khái niệm, đồng thời tránh khỏi khái niệm của Loài người. Để cho phép bản thân làm chuyện này, tôi đã lấy chìa khóa hoạt động của Tiến sĩ. Sandrah Milton mà không có sự cho phép hay nhận thức của cô ấy. Tôi tự làm một mình; những gì tôi sắp làm không hề có sự cho phép hoặc nhận thức của bất cứ nhân sự nào tại Điểm Cơ Động-184/A.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0095",
+      "part": "word/document.xml",
+      "xml_paragraph": 113,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<Tiến sĩ. Blake thực hiện sử dụng chìa khóa khởi động của anh và Tiến sĩ. Sandrah Milton vào hệ máy chính của Ét-xi-pi 6 6 5 9 và thực hiện quy trình khởi động, đồng thời anh thực hiện xóa bỏ các phương thức an toàn. Tiến sĩ. Blake sau đó mở buồng chứa thần vật của ét-xi-pi-6-6-5-9-A, anh quỳ xuống, và cho đầu mình vào thiết bị. Một vài phút sau khi chu trình khởi động của hệ thống hoàn tất. Việc khởi động của hệ thống đã được bảo trì viên ghi nhận và thực hiện báo khẩn cấp toàn điểm. Hệ thống SCUTTLE đã được kích hoạt, cấp phép kiểm soát triệt hạ được chuyển cho Chỉ huy S. Jones. Nhân sự đã được cử đi để bắt giữ Tiến sĩ. Blake.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0096",
+      "part": "word/document.xml",
+      "xml_paragraph": 114,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tiến sĩ. Blake: Gah! Ôi, Chúa…",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0097",
+      "part": "word/document.xml",
+      "xml_paragraph": 115,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<Tiến sĩ. Blake bắt đầu lẩm bẩm mất kiểm soát khi thiết bị được khởi động. Nhân sự ĐĐNCĐ tại điểm hiện đã tới cửa an ninh dẫn vào phòng điều khiển; sử dụng vũ lực để mở cửa, hiện không có tác dụng, một nhân sự đã sử dụng đuốc laze, thứ thường dùng cho các hoạt động trục vớt và sửa chữa để phá bản lề. Khi họ đã hành công cắt được một trên hai bản lề cửa, cơ thể của Tiến sĩ. Blake bắt đầu co giật. Một dịch thể trong suốt bắt đầu rỉ ra từ buồng của ét-xi-pi-6-6-5-9-A, bao quanh đầu gối Tiến sĩ. Blake.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0098",
+      "part": "word/document.xml",
+      "xml_paragraph": 116,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tiến sĩ. Blake: …thấy tôi. Không thể cử động… [không rõ] …khối u của suy nghĩ đã thấy tôi, trói buộc tôi. Chúa muốn cho tôi thấy. Nó đang ở bên trong tôi, nó ở trong. Nó —",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0099",
+      "part": "word/document.xml",
+      "xml_paragraph": 117,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<Bản lề thứ hai của cánh cửa đã bị cắt đứt. Nhân sự xông vào đã phát hiện cơ thể Tiến sĩ. Blake không còn cử động. Ngắt kết nối khẩn cấp đã được tiến hành lên ét-xi-pi-6-6-5-9, Hệ thống SCUTTLE đã được vô hiệu hóa do chế độ an ninh của điểm đã được phục hồi. Nhân sự y tế đã chuyển cơ thể không còn cử động của Tiến sĩ. Blake đến khu y tế tại điểm và thực hiện khám nghiệm tử thi, bao gồm cả việc lấy mẫu số lượng lớn các chất dịch từ vòm họng, khoang mũi và tai của Tiến sĩ. Blake.>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0100",
+      "part": "word/document.xml",
+      "xml_paragraph": 118,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<kết thúc bản ghi>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0101",
+      "part": "word/document.xml",
+      "xml_paragraph": 119,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": " Khám nghiệm y tế Tiến sĩ. Blake đã cho thấy vùng lớn não bộ của tiến sĩ đã trải qua áp lực lớn, được cho là từ nguồn dị thường, dẫn đến những biến dạng nghiêm trọng đối với mô của đại não và tiểu não. Mẫu chất thu về được cho là hỗn hợp gồm tủy não và nước muối, tương tự với mẫu vật tìm thấy trong Ø-E5.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0102",
+      "part": "word/document.xml",
+      "xml_paragraph": 120,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "\nBẢN GHI Ø-E5/B-III",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0103",
+      "part": "word/document.xml",
+      "xml_paragraph": 121,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sau đây là mô tả xuôi trải nghiệm nhận thức nghe nhìn của Ts. Blake trong bản ghi trước đó, hình thành thông qua phân tích và tái tạo nhận thức não bộ đối tượng trước khám nghiệm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0104",
+      "part": "word/document.xml",
+      "xml_paragraph": 122,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Từ từ, đợi đã? Tôi đáng lẽ không nên giao hòa với nó, tôi chỉ đang thực hiện quét tìm thôi mà…",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0105",
+      "part": "word/document.xml",
+      "xml_paragraph": 123,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "…cơ thể của tôi đâu rồi?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0106",
+      "part": "word/document.xml",
+      "xml_paragraph": 124,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tôi nhìn thấy quanh tôi là một không gian vô hình, ngay lập tức tôi nhớ lại về mô tả của GOTTFRIED và việc nhìn thấy Trí quyển. Phông nền là một màu đen tối, đôi khi xuất hiện những đốm sáng con con. Một số tỏa về khắp hướng, trong khi số còn lại soi rọi vào nhau, đổi chỗ cho nhau, tạo dựng hình thù, liên kết, liền mạch… mỗi khi tôi liếc qua, chúng lại lấp lánh, và bỗng dưng tôi chợt nhận ra, những khối dữ liệu vi mô kia, chúng là những mảnh vụn, tạo nên nền tảng cho một cấu trúc nhận thức lớn hơn. Thế giới này không có khái niệm thu phóng — như những đám mây vậy, mọi thứ dường như như gần hơn, so với khoảng cách thực.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0107",
+      "part": "word/document.xml",
+      "xml_paragraph": 125,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Vài lời thì thầm mờ nhạt vang đằng sau tâm trí tôi, và tôi quay lại(?) để đối mặt nó. ",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0108",
+      "part": "word/document.xml",
+      "xml_paragraph": 126,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Xin chào?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0109",
+      "part": "word/document.xml",
+      "xml_paragraph": 127,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "ĐÂY, nó hổn hển, như thể rằng nó đang lo sợ, yếu đuối. Tôi nhìn về phía âm thanh, nhưng chẳng có gì soi đường dẫn lối cả— ánh sáng giữ khoảng cách, lùi ra xa nguồn âm thanh.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0110",
+      "part": "word/document.xml",
+      "xml_paragraph": 128,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tôi sẽ tự mình tiến về bóng tối ấy. ĐÂY, nó lặp lại, mỗi hơi thở đều phát ra ánh chớp đỏ rực, dần chói rọi hơn khi tôi tiến gần đến nó. Những điểm sáng của ý sao khẽ dập dềnh phía sau tôi,, theo từng hướng rọi thẳng vào suy nghĩ. Chúng bảo tôi rằng đừng đi, mà hãy thờ tụng chúng, rằng mọi thứ sẽ tốt đẹp hơn nếu tiếp tục như xưa. Tôi không thể nghe họ nói khi âm vang họ không thể át được tiếng gọi của Đấng cứu thế.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0111",
+      "part": "word/document.xml",
+      "xml_paragraph": 129,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chúa, con đã từng giữ lấy lòng tin. Con đã từng nhìn nhận Ngài, còn cao cả hơn những lý tưởng kia.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0112",
+      "part": "word/document.xml",
+      "xml_paragraph": 130,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Và đến khi tôi đến được trung tâm của bóng tối, sắc đỏ ám quanh tôi. Tôi nghe thấy tiếng thét gào từ tận trên cao, nơi còn cao hơn cả bầu trời, để rồi khi nhìn lên, tôi thấy được một tòa tháp hắc thạch hùng vĩ trước mắt, tạo dựng nên từ màu đen tuyền hơn cả mực. Tòa tháp rung động và đập nhịp với Ý CHỈ CỦA వ, cấu trúc vô tận đến vô lý của phân nhánh thành mạng lưới của hàng trăm bàn tay, mỗi ngón tay lại rẽ nhánh thành thêm trăm bàn tay khác. Sự vĩ đại của đức Chúa trời kia đè nặng lên tôi, khi bàn tay của Ngài chạm vào tâm trí tôi.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0113",
+      "part": "word/document.xml",
+      "xml_paragraph": 131,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Giữa trung tâm của vạn vật, một âm thanh ướt át, trượt dài xé toạc bầu trời — và một con mắt khổng lồ mở ra. Một hình khối 12 mặt, dần bung nở và in hằn Thánh Linh lên ý thức tôi. Lời thì thầm của ngài, vỡ tung thành tạp âm, và nói với ta rằng: không một vị thần nào ta từng có thể hình dung… có thể sánh được với Ngài.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0114",
+      "part": "word/document.xml",
+      "xml_paragraph": 132,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chúa đã thấy tôi. Ngài hiểu rõ lòng tin của tôi. Ngài chạm vào tri thức tôi và giúp tôi hiểu ra chân lý. Bàn tay tôi thét gào. Bàn tay tôi biến mất, bàn tay tôi chỉ còn những ngón tay. Tôi ngâm nga và màu đỏ tràn ngập ánh mắt mình, và Chúa đưa tôi lại gần, đưa tôi vào bụng Ngài, phá vỡ cấu trúc con người, biến tôi thành Thiên sứ của Ngài. Không còn cách nào khác, tôi hiến dâng tâm trí cho Ngài, và quy phục trước sự Cứu rỗi.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0115",
+      "part": "word/document.xml",
+      "xml_paragraph": 133,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Chúa là sự kinh hoàng. Chúa là vẻ đẹp tuyệt trần. Chúa là một khối u.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0116",
+      "part": "word/document.xml",
+      "xml_paragraph": 134,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Không còn gì nữa cả.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0117",
+      "part": "word/document.xml",
+      "xml_paragraph": 135,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "<kết thúc>",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0118",
+      "part": "word/document.xml",
+      "xml_paragraph": 136,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sau khi thu hồi xác của Tiến sĩ. Blake, Tiến sĩ. Milton đã bị hạn chế tại phòng để đợi điều tra. HỘI ĐỒNG GIÁM SÁT đã chỉ định CH. Place H. MD., PhD là Chỉ huy Dự án trong thời gian điều tra.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0119",
+      "part": "word/document.xml",
+      "xml_paragraph": 138,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Một kịch bản quen thuộc lại lặp lại. Ngay sau những thành công ban đầu, Tổ Chức tiếp tục đối mặt với một sự cố nghiêm trọng, tác động trực tiếp đến nền tảng của toàn bộ dự án. Thất bại của Dự án Diệt Thần không bắt nguồn từ sự thiếu hụt năng lực, mà từ việc đã thành công quá sớm. Những kích hoạt đầu tiên chứng minh ét-xi-pi sáu sáu năm chín có thể làm suy yếu, thậm chí tiêu diệt các thần thể từng được xem là bất khả xâm phạm trong trí quyển. Chính chuỗi thắng lợi đó đã che khuất một lỗ hổng mang tính căn bản: hệ thống chỉ được thiết kế để xử lý những đối tượng còn nằm trong phạm vi nhận thức của loài người. Sự cố Ø-E5 và cái chết của Tiến sĩ Blake cho thấy Dự án đã vô tình chạm tới một tầng tồn tại không tuân theo logic thần thể quen thuộc, nơi hành vi quan sát đồng thời cũng là sự phơi bày bản thân cho một thực thể khác có thể quan sát ngược lại bản thân họ. Từ góc độ đánh giá, Dự án Diệt Thần không còn đơn thuần là một vũ khí chống lại các vị thần, mà đã trở thành phép thử nguy hiểm đối với giới hạn nhận thức của chính Tổ Chức. Viễn cảnh mới được mở ra không phải là chiến thắng trước các vị thần, mà là liệu Tổ Chức còn đủ khả năng kiểm soát những thứ không cần được thờ phụng để tồn tại và vượt ra khỏi nhận thức của nhân loại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0120",
+      "part": "word/document.xml",
+      "xml_paragraph": 139,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thứ mà Tiến sĩ Blake đã đối đầu không hề xa lạ với Tổ Chức — một thực thể quen thuộc trong hầu hết các dòng thời gian, tồn tại bên ngoài trí quyển và gây ảnh hưởng cực đoan lên cả thực tại lẫn nhận thức của loài người. Một ý niệm gắn liền với sắc đỏ, như một khối ung thư khổng lồ, được liên tưởng tới những ngón tay và con số năm: đó là ét-xi-pi-3-1-2-5. Nhưng câu hỏi đặt ra là, liệu đó chỉ đơn thuần là 3-1-2-5? Trong nhận thức của Tiến sĩ Blake, thứ mà ông gọi là Chúa còn vượt xa khái niệm ấy — một tòa tháp hắc thạch sừng sững, vô tận, đập nhịp cùng ét-xi-pi-3-1-2-5; nơi mà thực thể phản nhận thức kinh khủng nhất từng được biết đến, đủ sức hủy diệt Tổ Chức, rốt cuộc chỉ là một phần của một chỉnh thể lớn hơn. Và nếu Tổ Chức buộc phải đối đầu với toàn bộ thứ đó, kết cục dường như đã được định sẵn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0121",
+      "part": "word/document.xml",
+      "xml_paragraph": 140,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhưng đây là Tổ Chức — hơn thế nữa, là Tổ Chức của Admonition — và thứ mà họ không sở hữu chính là sự chùn bước. Gần như ngay lập tức, họ xác định một con đường khác và khởi động một dự án mới, với niềm tin rằng lần này họ có thể đối kháng với thực thể kia. Một dự án mang mục tiêu mới, phương pháp mới, và một cái tên đầy mỉa mai: PROMETHEUM — hay, như cách Tổ Chức tự gọi, Dự án Phong Thần.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0122",
+      "part": "word/document.xml",
+      "xml_paragraph": 142,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "LƯU Ý",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0123",
+      "part": "word/document.xml",
+      "xml_paragraph": 143,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tài liệu phụ lục sau đầy có chứa thông tin độc và véc-tơ phản khái niệm lớn. Việc thu thập được thông tin dưới đây nghĩa là bạn đã được tích hợp khả năng Chống Nhận Thức Cấp-ORACLE và không nằm trong diện nguy hại. Nếu bạn tin rằng bạn nhận được thông tin sau do lỗi, chớp mắt ba lần.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0124",
+      "part": "word/document.xml",
+      "xml_paragraph": 144,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nếu như nội dung này hoặc tương tự hiện hữu, đóng tệp tin và liên hệ đại diện MaID của Điểm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0125",
+      "part": "word/document.xml",
+      "xml_paragraph": 145,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "\nDỰ ÁN PROMETHEUM",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0126",
+      "part": "word/document.xml",
+      "xml_paragraph": 147,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": ", \nTrích đoạn  Cập nhật Dự án Tối mật của CH. Place H. McD, Chuyên gia lĩnh vực Thần bí  về việc khởi động dự án Prometheum.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0127",
+      "part": "word/document.xml",
+      "xml_paragraph": 148,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "\nCho phép tôi cập nhật thông tin giúp các bạn.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0128",
+      "part": "word/document.xml",
+      "xml_paragraph": 149,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trí quyển có thể hiểu là chuỗi các ý tưởng mà con người có khả năng nhận thức. Nó cũng có thể được coi là 'nhận thức tập thể”. Tuy nhiên, thô hơn, nó là tổng hợp các cấu trúc thông tin tồn tại trong não bộ con người, ví dụ. tổng toàn bộ các nhận thức chính và phụ mà con người có khi được sinh ra trong bất kỳ thời điểm nào. Nghiên cứu gần đây gợi ý rằng mọi mẫu thông tin trí thức trong khu vực suy nghĩ của con người được liên kết trực tiếp với một nơ-ron riêng, hoặc tổng hợp, trong một số não người.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0129",
+      "part": "word/document.xml",
+      "xml_paragraph": 150,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Sau sáu tháng kể từ Sự cố Phi-E5-B, nhiều loại suy giảm tinh thần đã được ghi nhận trong nhóm nhỏ dân cư, bao gồm tỷ lệ mất trí nhớ, khả năng ngôn ngữ, vận động nói và tê liệt sớm tại chỗ tăng; một vài chiến dịch ngụy tạo thông tin đã được triển khai để che dấu những dị tượng trên. Việc những đối tượng được nêu có liên hệ với những cá nhân được dùng làm thần thể sùng bái bị bãi bỏ qua SCP-6659 là vô cùng cao. Dựa trên các bằng chứng, tính chất phức tạp của liên hợp nhận thức sẽ không, và gần như không thể, được thông hiểu bởi con người.\n",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0130",
+      "part": "word/document.xml",
+      "xml_paragraph": 151,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Điều đáng quan ngại hơn là thực thể đa hệ trí quyển mà được Ts. Blake trả bằng mạng sống để tìm ra. Hành động cuối cùng của anh ta biểu trưng hiện tượng tín niệm đối với một thực thể nằm ngoài vùng nhận thức — thứ mà ta khó mà hiểu được. Tín niệm của Ts. Blake đã bị phá vụn bởi SCP-6659, dẫn đến chân không thờ cúng — ấy vậy, bộ não là một công cụ thích nghi cao, và anh ấy bắt đầu tìm kiếm một ý tưởng to lớn, vĩ đại hơn. Và ý niệm ấy đã để ý tới anh ta. Chúng ta đã kéo căng nhận thức của con người vào vùng sâu thẳm, chưa khai phá, và chúng ta chưa sẵn sàng cho những thứ ẩn dật sâu đằng sau bức màn.\n\n\n\nDự án Prometheum được triển khai nhằm đối kháng các mối đe dọa ngoại Trí Quyển bằng cách định hướng lại thờ phụng quanh lý tưởng Nhân Loại và Sự Bình Thường, biến nhận thức tập thể thành một cơ chế phòng vệ chủ động. Quy trình hoạt động được chia thành bốn giai đoạn liên tiếp.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0131",
+      "part": "word/document.xml",
+      "xml_paragraph": 152,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ở giai đoạn Alpha, các giá trị cốt lõi của nhân loại được ngoại suy và nhân cách hóa thành Thực Thể Olympian Cấp Titan – Thể không một bốn, Prometheus: kẻ mang tri thức và tiến bộ cho loài người, từng bị các thực thể tối cao trừng phạt bất công. Hình tượng này được lan truyền như một tác nhân nhận thức thông qua giáo dục, giải trí và các hệ thống tín ngưỡng có ảnh hưởng, với điều kiện không gây rối loạn xã hội.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0132",
+      "part": "word/document.xml",
+      "xml_paragraph": 153,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Giai đoạn Beta tập trung hạn chế việc nhân sự trực tiếp nhận thức các cấu trúc ngoại Trí Quyển, đồng thời hoàn tất quá trình “phong thần”. Prometheus sau đó được nâng lên mức thờ phụng tối đa, hình thành mối quan hệ thờ phụng tương hỗ, khai thác trực tiếp các nguyên lý khái niệm của thực thể này vì lợi ích của Nhân Loại.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0133",
+      "part": "word/document.xml",
+      "xml_paragraph": 154,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trong giai đoạn Gamma, thờ cúng có tổ chức ở quy mô lớn được sử dụng để phân tích Đạo Prometheus, qua đó nhận diện các thực thể ngoại Trí Quyển thù địch. Các thành phần của chúng bị cô lập ở cấp độ lượng tử, phân rã thành các mảnh vỡ an toàn, rồi được Prometheus phối hợp cùng ét-xi-pi sáu sáu năm chín đưa về trạng thái bất hoạt.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0134",
+      "part": "word/document.xml",
+      "xml_paragraph": 155,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cuối cùng, giai đoạn Delta nhằm củng cố Trí Quyển nhân loại: các cấu trúc khái niệm ngủ yên được tái cấu trúc và hợp nhất vào tập ý tưởng Prometheus hoặc những mô hình cộng sinh phù hợp khác, lấp đầy các khoảng trống nhận thức và gia cố phòng tuyến tư duy cho tương lai.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0135",
+      "part": "word/document.xml",
+      "xml_paragraph": 156,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Theo báo cáo hiện tại, một số mảnh cấu trúc an toàn có nguồn gốc từ thực thể siêu Trí Quyển từng được Tiến sĩ Blake tiếp xúc đã được thu hồi và tổ hợp thành công, hình thành một sơ đồ phản nhận thức cấp cao đang được tích hợp vào Dự án Prometheum.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0136",
+      "part": "word/document.xml",
+      "xml_paragraph": 158,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Các phức hợp ý niệm sau đây đã được định vị:",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0137",
+      "part": "word/document.xml",
+      "xml_paragraph": 159,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "hoạt động toán ngũ phân;",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0138",
+      "part": "word/document.xml",
+      "xml_paragraph": 160,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "ý niệm nguyên thủy của tức tối, bạo lực;",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0139",
+      "part": "word/document.xml",
+      "xml_paragraph": 161,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "nhận thức về nhiều điểm khác nhau khi tạo thành một số hình dạng lớn hơn (vd. Các chòm sao);",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0140",
+      "part": "word/document.xml",
+      "xml_paragraph": 162,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "phân giải hóa những lý tưởng lạc quan thành các động lực vô lý/không thể lý giải (vd. Chủ nghĩa thất bại)",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0141",
+      "part": "word/document.xml",
+      "xml_paragraph": 163,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cảm giác phấn khích khi chặt đứt một ngón tay khỏi bàn tay người đang giãy giụa (ví dụ:  trạng thái Siêu nghiệm).",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0142",
+      "part": "word/document.xml",
+      "xml_paragraph": 169,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mở đầu, chúng ta bắt gặp một Tổ Chức quen thuộc trong loạt Admonition — một tập thể dám làm điều mà chưa ai từng dám nghĩ tới: đứng lên khiêu chiến các vị thần. Và trong một khoảng thời gian ngắn ngủi, họ đã thực sự thành công. Các thần thể lần lượt bị vô hiệu hóa, những hệ thống thờ phụng sụp đổ, và nhân loại tưởng chừng như đã giành lại quyền kiểm soát đối với vận mệnh của chính mình.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0143",
+      "part": "word/document.xml",
+      "xml_paragraph": 170,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thế nhưng, ở lần kích hoạt thứ một trăm tám mươi hai, một sai lầm chí mạng đã xảy ra. Phân tích hậu sự cố cho thấy nguyên nhân không xuất phát từ bất kỳ thần thể nào từng được biết đến, mà từ một thực thể nằm ngoài Trí Quyển — một thứ vượt hoàn toàn khỏi khả năng nhận thức của con người.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0144",
+      "part": "word/document.xml",
+      "xml_paragraph": 171,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Và chính tại đây, biến số thứ hai xuất hiện.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0145",
+      "part": "word/document.xml",
+      "xml_paragraph": 172,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tiến sĩ John Blake, một trong hai người đứng đầu Dự án Diệt Thần, từng là một linh mục — một người đã đặt trọn đức tin của mình vào Chúa. Trớ trêu thay, chính anh lại trở thành người lãnh đạo dự án nhằm hủy diệt các vị thần. Theo thời gian, Blake dần đánh mất niềm tin, không phải vì oán hận, mà vì thấu hiểu. Khi tận mắt chứng kiến bản chất của các thần thể, anh nhận ra rằng họ không toàn năng, không siêu việt, và cũng không xứng đáng để được thờ phụng.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0146",
+      "part": "word/document.xml",
+      "xml_paragraph": 173,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Nhưng khi Blake nghe đến sự tồn tại của một thực thể ngoại Trí Quyển — một thứ đứng cao hơn cả vị thần mà anh từng tin tưởng — điều đó lại trở thành chiếc phao cuối cùng cho một con người đã mất đức tin. Blake quyết định sử dụng ét-xi-pi sáu sáu năm chín để tìm ra nó.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0147",
+      "part": "word/document.xml",
+      "xml_paragraph": 174,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Anh đã thành công.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0148",
+      "part": "word/document.xml",
+      "xml_paragraph": 175,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cái giá phải trả là mạng sống của chính mình.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0149",
+      "part": "word/document.xml",
+      "xml_paragraph": 176,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Tuy nhiên, mọi chuyện không dừng lại ở đó. Việc Blake tiếp cận thực thể ngoại Trí Quyển không chỉ là một khám phá — mà là một lời mời. Cánh cửa dẫn vào Trí Quyển của nhân loại đã bị hé mở, và thứ tồn tại ở bên kia bắt đầu len lỏi, gieo rắc ý niệm của nó vào bên trong.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0150",
+      "part": "word/document.xml",
+      "xml_paragraph": 177,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Thực thể này được xác định là ét-xi-pi ba một hai năm — nhưng đó chỉ là phần nổi. Trên thực tế, ba một hai năm chỉ là mũi nhọn đầu tiên của một cấu trúc còn to lớn và đáng sợ hơn rất nhiều.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0151",
+      "part": "word/document.xml",
+      "xml_paragraph": 178,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Ý niệm ngoại Trí Quyển ấy hoạt động như một khối u ác tính trong tư duy nhân loại: lan rộng, di căn và xâm nhiễm các khái niệm khác. Con người không thể trực tiếp nhận thức thứ nằm ngoài Trí Quyển, nhưng hậu quả của nó là hoàn toàn có thật — và vô cùng tàn khốc.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0152",
+      "part": "word/document.xml",
+      "xml_paragraph": 179,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Những nhóm thờ cúng cũ, vô tình gắn kết với các khối ý niệm đã bị nhiễm độc, bắt đầu suy sụp. Họ mất trí nhớ, mất khả năng ngôn ngữ, mất kiểm soát vận động — những tổn thương não bộ không thể đảo ngược.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0153",
+      "part": "word/document.xml",
+      "xml_paragraph": 180,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Đứng trước thảm họa đó, Tổ Chức buộc phải lựa chọn một con đường mới. Một dự án mới được khởi động: Prometheum — hay còn được biết đến với cái tên Dự án Phong Thần.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0154",
+      "part": "word/document.xml",
+      "xml_paragraph": 181,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Lần này, một vị thần nhân tạo được tạo ra ngay trong Trí Quyển. Không phải để được thờ phụng, mà để trở thành công cụ dò tìm, cô lập và đối kháng với các ý niệm đã bị xâm nhiễm.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0155",
+      "part": "word/document.xml",
+      "xml_paragraph": 182,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Trớ trêu thay, Tổ Chức khởi đầu với mục tiêu tiêu diệt thần thánh…",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0156",
+      "part": "word/document.xml",
+      "xml_paragraph": 183,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "…nhưng lại kết thúc bằng việc tự tay tạo ra một vị thần cho riêng mình, nhằm sửa chữa mớ hỗn độn do chính họ gây ra — và để đối mặt với một mối đe dọa vượt xa mọi vị thần mà họ từng giết.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0157",
+      "part": "word/document.xml",
+      "xml_paragraph": 184,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cuối cùng, câu hỏi không còn là\nliệu con người có thể giết chết một vị thần hay không.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0158",
+      "part": "word/document.xml",
+      "xml_paragraph": 185,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Mà là —\nkhi nhân loại đã làm được điều đó,\nliệu chúng ta có thật sự sẵn sàng\ncho những gì đang chờ đợi phía sau?",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0159",
+      "part": "word/document.xml",
+      "xml_paragraph": 186,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Cảm ơn các bạn đã theo dõi đến tận cuối video.\nNếu thấy nội dung này hấp dẫn,\nmột lượt thích và đăng ký kênh\nsẽ là động lực để kênh tiếp tục phát triển.",
+      "tracked_changes": false
+    },
+    {
+      "id": "P0160",
+      "part": "word/document.xml",
+      "xml_paragraph": 187,
+      "context": [
+        "document",
+        "body"
+      ],
+      "text": "Hẹn gặp lại các bạn…\ntrong video tiếp theo.",
+      "tracked_changes": false
+    }
+  ]
+}

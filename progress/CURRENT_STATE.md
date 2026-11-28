@@ -1,0 +1,373 @@
+# SCP-6820 INTRO v1 — cập nhật mới nhất 2026-11-28
+
+- Đã viết `production/SCP-6820/INTRO_v1.md` theo skill project: lời dẫn
+  ADMONITION EN + dịch VI sát đoạn, dẫn P số corpus; hai treatment khác nhau;
+  khuyến nghị A đi qua các khu, tim máy, đỏ CSS cuối, không lời trong INTRO.
+- Handoff A 40 s có sound-first beat map, 13 chu kỳ tim, shotlist/cue số,
+  CapCut, sổ asset/quyền, A-lite và A-short 32 s; QA chia ba nhóm.
+  Kiểm Python: A 16 khoảng liên tục/1.200 frame, short 12 khoảng/960 frame
+  ở 30 fps tạm tính. Chưa xác nhận FPS project chính.
+- Chỉ đọc nguồn trong ranh giới user cho phép. Không mở inbox SCP-6820
+  hoặc thư mục nguồn Reddit; chỉ công cụ overlap đọc file inbox được chỉ định.
+  Kết quả thực: exit 0, 140 English tokens trích, 0 secondary-only 5-grams.
+  Không nhận kết quả lexical là chứng nhận độc lập ý tưởng.
+- Scouting còn một phần: đã xem ảnh khối cầu và một số khung stock/trang
+  quyền; nhiều Mixkit Restricted bị loại. Hai clip Free đã xem không hợp
+  framing. Hero ballnew.jpg/ball.png vẫn chưa xác minh; chưa có media kit cleared.
+- Mới là tài liệu để review, chưa duyệt; chưa tạo voice Aryice, cue tim
+  đã mix, asset production, project CapCut hoặc render. Không có full body
+  script mới; chỉ có câu NOTICE bàn giao sau INTRO. Workflow vẫn Aryice dry
+  voice → chuẩn bị hình/VFX/SFX toàn tập → CapCut.
+
+---
+
+# SCP-6820 restart — checkpoint trước thiết kế INTRO, 2026-11-28
+
+User yêu cầu bắt đầu lại, output cũ đã xoá: không tìm/phục hồi chúng.
+Các mục lịch sử bên dưới không phải đầu vào thu âm/dựng hoặc trạng thái hoàn
+thành của lượt khởi động lại này.
+
+- Đã đọc trọn TXT nguồn SCP-6820 snapshot 28/11/2026, kiểm HTML/CSS/ảnh/license, sau đó mới đọc Reddit inbox và hai tệp nguồn Reddit được chỉ định.
+- Đã lập mới ba đầu ra ghi chú/kế hoạch: `research/SCP-6820.md`, `production/SCP-6820/EPISODE_BRIEF.md`, `scripts-en/SCP-6820-outline.md`.
+- Quyết định user được khóa trong brief: retelling không cap, EN nguyên bản/dịch nghĩa VI sát từng đoạn ở review sau này, diễn từng vai, giữ thứ tự nguồn và báo nhảy thời gian; lời dẫn series trên đen trước INTRO, im khoảng 2 s, INTRO không giọng/tim máy/đỏ CSS cuối, ceiling trước kết quả kích hoạt.
+- Bao phủ đã lập kế hoạch: NOTICE, hai file, I–VI, đủ sáu test IV, 13 note xâm nhập, 13 khổ kết quả VI, tài liệu cuối/log và media/license. Đây chưa phải script hoàn chỉnh hay script đã duyệt.
+- Đã kiểm chọn lọc thuật ngữ trên guide wiki và một số linked articles; phạm vi đọc/gap có trong research. Hai MP4 chưa phát, SVG chưa render; quyền ballnew.jpg/ball.png chưa khớp, các file thiếu hàng license chưa xác minh.
+- Không có lời kể/thoại/copy màn hình mới, dry voice, asset production, CapCut project hoặc render. Bước sau là viết review đầy đủ theo kế hoạch, không dùng output lịch sử làm recording input.
+
+---
+
+# Current state - authoritative project checkpoint
+Updated: 2026-11-28, Asia/Ho_Chi_Minh.
+
+## Latest SCP-6820 checkpoint — part 1 review
+
+2026-11-28: Wrote `scripts-en/SCP-6820-script-part01-review.md` from the first
+body line after INTRO through the complete Addendum I afterword (M01–M10).
+The current outline has no explicit numbered part01; used A+B, the first
+outline source boundary after approximately ten minutes at 150 words/minute.
+Each English paragraph has an immediate Vietnamese meaning gloss; conference
+roles are separate and all nine redaction positions use the same planned cue.
+Read the entire locked primary TXT (L1–2023) before drafting, plus the required
+contract/knowledge/brief/outline/template and directly cited corpus passages.
+Checked relevant wiki term sections directly. No new audiovisual review.
+Ran `check_overlap.py` against the locked primary and the permitted research
+notes/narrator-moves document; final result zero secondary-only 5-grams in
+those comparisons. Did NOT open or feed the prohibited Reddit/inbox files
+to any checker; no new direct R1 lexical or idea comparison is claimed.
+See the review file and `scripts-en/SCP-6820-part01-overlap-report.txt` for
+counts, running times, coverage, gate limits, and the exact comparison scope.
+Review draft only: no approval, clean voice exports, dry voice, media,
+CapCut project or render. Addendum II onward and the final NOTICE callback
+remain unwritten in this deliverable. Older completion statements below are
+history and do not change this scope.
+
+If older drafts or appended session summaries conflict with this checkpoint,
+use the explicit user decisions here. Preserve history, but do not treat an
+assistant proposal as user approval.
+
+## Confirmed user direction
+
+- 2026-11-28: Folder clean-up (user request). Everything per-SCP now lives in one folder per
+  area; paths in older entries below are historical:
+  `research/SCP-6820/` = notes.md (was research/SCP-6820.md), inbox/ (was research/inbox/SCP-6820/),
+  sources/scp-wiki/ (was research/sources/scp-wiki/SCP-6820/), sources/reddit/18uc3h4-retrieval-log.md
+  and R1-notes.md (were research/sources/reddit/SCP-6820_*). Session prompts moved from progress/ to
+  `production/SCP-6820/prompts/`. Inbox guide → `research/INBOX_GUIDE.md`; paste template →
+  `templates/RESEARCH_SOURCE_PASTE_TEMPLATE.md`. DoD pilot → `scripts-en/Department-of-Deletion/pilot.md`.
+  `progress/` now holds only project-wide logs.
+- 2026-11-28: Episode folder convention adopted (AGENTS.md): one folder per SCP in
+  `scripts-en/SCP-XXXX/` (outline.md, partNN-review.md, partNN-overlap-report.txt, archive/),
+  `production/SCP-XXXX/`, `research/SCP-XXXX.md`. SCP-6820 clean-run outputs moved accordingly:
+  `scripts-en/SCP-6820/{outline.md, part01-review.md, part01-overlap-report.txt}`,
+  `production/SCP-6820/{EPISODE_BRIEF.md, INTRO_v1.md}`, `research/SCP-6820.md`. Not yet reviewed by user.
+- **2026-11-28 RESET of SCP-6820 (user request).** All SCP-6820 outputs were deleted:
+  `production/SCP-6820/` (INTRO v2–v5, teaser, brief, voice, intro_assets, reports, prompts),
+  `experiments/SCP-6820/`, `production/archive/SCP-6820_BRIEF_v2.md`, `research/SCP-6820.md`,
+  all `scripts-en/SCP-6820-*` drafts. Kept only originals and Reddit research:
+  `research/sources/scp-wiki/SCP-6820/` (article snapshot html/txt, RETRIEVAL.md, article image),
+  `research/inbox/SCP-6820/01-reddit-18uc3h4.md`, `research/sources/reddit/SCP-6820_*`.
+  Backup zip outside the project: `~/Projects/SCP-6820-outputs-backup-2026-11-28.zip` (not an input).
+  Entries below that cite deleted SCP-6820 paths are history only. Restart from
+  `progress/SCP-6820_FRESH_START_PROMPT.md`.
+- 2026-11-28: INTRO_v4 sound v2: the machine as a living creature (metal "lub-dub"
+  heartbeat per level, quickening; slow sleeping heartbeat at the reveal; breathing drone).
+  Heartbeat SFX added to `production/SCP-6820/intro_assets/sfx/`. Created
+  `knowledge/NARRATOR_MOVES_EN.md` (13 corpus-evidenced moves, English frames, ear rules from
+  NPR/CBC/RNZ); linked from template, knowledge README and the INTRO skill.
+- 2026-11-28: Clean-context runs produced `production/SCP-6820/INTRO_v5_clean.md`,
+  `SKILL_TEST_REPORT_v1.md`, `scripts-en/SCP-6820-script-part01-review-v2.md` (~2,690 words,
+  ~17.5 min, NOTICE → Add. II update) and `scripts-en/SCP-6820-part01-PROCESS_REPORT.md`.
+  Fixes applied to skill (bounded-source exception, CSS cascade, exact-filename licence match,
+  asset statuses, voice-like SFX note, 3-group QA), templates and overlap tool. Decisions:
+  redaction = fixed SFX; dialogue = perform each role; XK line kept as first body line with
+  callback at the end; keep INTRO v4 and v5 for comparison. Pending: NARRATOR_MOVES_EN.md.
+- 2026-11-28 (clean-context session): Review draft v2 written:
+  `scripts-en/SCP-6820-script-part01-review-v2.md` (NOTICE → File 1 → Add. I → Add. II;
+  ~2,600 spoken words ≈ 17 min machine estimate; proposed ~10–12 min stop at end of Add. I,
+  Add. II kept as written continuation). check_overlap: 0 secondary-only 5-grams.
+  Process self-review: `scripts-en/SCP-6820-part01-PROCESS_REPORT.md`. Open user decision:
+  keep or defer the "irreparable XK-Class Event" clause in the body (S1). Not approved; not TTS input.
+
+- 2026-11-28: User flagged Reddit (R1) influence and weak series-preamble voice.
+  Root causes were process/skill gaps (no secondary-source quarantine, no channel-voice
+  step for spoken copy, no originality check, terms not verified on wiki guides). Fixed in
+  the INTRO skill, research-workflow, NARRATIVE_RETELLING template; added
+  `tools/originality/check_overlap.py`. Contaminated drafts quarantined:
+  `scripts-en/archive/SCP-6820-script-part01-review_QUARANTINED-2026-11-28.md`,
+  `production/SCP-6820/archive/INTRO_v4_S0_preamble_QUARANTINED-2026-11-28.md`;
+  R1 notes moved to `research/sources/reddit/SCP-6820_R1_notes.md`. Rewrite and skill
+  validation to run in fresh sessions: `production/SCP-6820/CLEAN_CONTEXT_PROMPT.md`.
+- 2026-11-28 (QUARANTINED later same day): Review draft of the first ~13 min after INTRO written:
+  `scripts-en/SCP-6820-script-part01-review.md` (NOTICE → File 1 → Add. I–II →
+  first half of Add. III), English narration with Vietnamese meaning translation.
+  Not approved; not TTS input. User is test-building INTRO A-lite meanwhile.
+- 2026-11-28: User is a solo, non-professional CapCut editor and prefers found
+  images/sound/video, cutting and preset effects over custom production. Skill
+  updated (difficulty tiers, asset scouting, build-size summary). SCP-6820
+  INTRO rewritten as `production/SCP-6820/INTRO_v4.md`; v3 kept as history.
+- 2026-11-28: SCP-6820 INTRO_v3 written with the rebuilt skill
+  (`production/SCP-6820/INTRO_v3.md`): A Descent H→A (recommended) and B Waking.
+  User decisions: abridged AU-6820 notice card (no 'irreparable XK-Class Event');
+  red hidden footnotes reserved for the body. Reddit R1 read from user paste.
+  Not approved; no assets, recording or render exist.
+- 2026-11-28: User supplied four reference intros (SCP-6747, Department of
+  Deletions 0:00-0:35, SCP-6659 0:00-0:50, SCP-6488 1:13-2:05), confirmed four
+  are enough, and asked for an INTRO skill that gives each SCP its own identity.
+  Intro segments were measured and CapCut drafts read (not full episodes);
+  findings: `analysis/INTRO_REFERENCE_REVIEW.md`; tools: `tools/intro_analysis/`.
+  Skill rebuilt: `.agents/skills/scp-teaser-director/` (intro-dna, reference
+  library, capcut-recipes); prior version archived in `.agents/skill-archive/`.
+  User confirmed the SCP-6659 pre-final-line 'silence' is relative, not absolute.
+  The rebuilt skill has not yet been tested on a new intro; SCP-6820 INTRO_v2
+  predates it and remains an unapproved proposal.
+- 2026-11-28: User explicitly requested a full-corpus read of every supplied
+  previous video, classification of connected long narratives, individual SCP
+  presentations and Admonition episodes, and a durable evidence-backed core
+  library. Audit continuation updated 2026-11-28: `knowledge/STYLE_SYNTHESIS.md`
+  and three episode dossiers now hold cross-corpus findings and counterexamples.
+  The ledger reports 41/43 text files fully read, one partial, one empty;
+  **zero rendered videos/audio fully reviewed**. File count is
+  not video count. This is a substantial text audit, not a complete AV/canon
+  audit; outside-root materials and dependencies remain open.
+
+- 2026-11-28: User says the review lacks the previous videos' style. Rechecked
+  selected opening/body passages directly in original SCP-6488 and SCP-6659
+  DOCX scripts, not full video playback. Findings and exact text-read scope:
+  `analysis/NARRATION_REFERENCE_CHECK.md`. Correcting narrative depth alone
+  does not recover narrator voice. Preserve audience companionship, accessible
+  inline explanation, detail-led commentary and flexible scene/dialogue modes;
+  independent English prose must not mean abandoning that craft. No revised
+  spoken script or audiovisual match claimed yet.
+
+- 2026-11-28: Main episodes must be detailed narrative retellings, NOT condensed
+  summaries or thesis-led selections. After INTRO, orient ANTIKILL and the
+  weapon/target, then develop the dossier's events, entities, timeline and
+  consequences. Preserve material detail; no runtime/word cap. Analysis
+  supports the story. `production/EDITORIAL_CONTRACT.md` governs; root
+  `AGENTS.md`, workflow, prompts and templates now route to it. Audit:
+  `progress/NARRATIVE_DIRECTION_AUDIT.md`. SCP-6820 outline v2 is a coverage
+  scaffold, not a completed script. PT01 is historical and not representative
+  of the requested main-story depth. Full source mapping and full recordable
+  English prose remain to be written; no media production claimed.
+
+- 2026-11-28: User rejected PT01's INTRO about continued operation after
+  erasure: it reveals outcome information, lacks pressure and substitutes
+  flat explanatory dialogue for mystery/impact. INTRO should first create
+  awe, dread and oppressive presence; music/SFX-only is often preferable,
+  speech must be justified and suggestive. Updated director skill and
+  playbook. Replacement treatments: `INTRO_OPTIONS_v02.md` in PT01,
+  unapproved. Earlier script/voice/cue files are historical and on hold,
+  not the current recording/editing handoff.
+
+- 2026-11-28: User could not review the short technical SCRIPT_MASTER table
+  as a complete screenplay. Added `SCRIPT_REVIEW.md` inside Production Test 01
+  as the reader-facing sample, with continuous scene descriptions, complete
+  English lines and Vietnamese meaning. Explicitly corrected scope: the
+  2:45 sample is NOT a full-episode script; no whole-episode approval can be
+  requested from it. Technical tables are supporting documents, not a
+  substitute for a readable complete script.
+
+- 2026-11-28: Started the isolated SCP-6820 Production Test 01 under
+  `experiments/SCP-6820/production-test-01/`, tracked in `experiments/README.md`.
+  Includes two INTRO treatments, a 230-word English sample, clean Aryice
+  input, provisional visual/SFX/VFX plans and cleanup boundaries.
+  This is a written 2:45 prototype, NOT an approved full episode or rendered
+  test. No media acquired, voice generated, CapCut project or playback QA.
+  Actual stage 5 acquisition/timing remains after dry voice production.
+
+- 2026-11-28: User supplied a five-part CapCut keyword catalog and a
+  ForkFree link. Preserved/normalized all supplied categories and names in
+  `research/CAPCUT_EFFECTS_CATALOG.md`; linked it from effect guide and skill.
+  Direct website access returned 403, web returned no readable content,
+  browser host unavailable. The saved catalog is USER-SUPPLIED, not a crawl
+  or app verification. SCP-6820 shortlist is an untested creative proposal.
+
+- 2026-11-28: CapCut handoff must include effect names/search terms and
+  intended result, not only abstract VFX descriptions. Exact preset names
+  must be verified or explicitly labeled candidates with manual fallbacks.
+  See `production/CAPCUT_EFFECTS_GUIDE.md`. Installed metadata is 9.8.0
+  build 298; the catalog has NOT been inspected (UI access timed out).
+- Imported the image-generation utility pair and README from the user's
+  external philosophy project into `tools/image-generation/`, without
+  credentials. They generate images and make simple still-to-motion clips;
+  neither is an image-search tool. No standalone image-search script found
+  in the inspected source tools tree. No live generation run; FFmpeg absent
+  from PATH at import time.
+
+- 2026-11-28: Add whole-episode visual/footage, VFX and SFX preparation
+  AFTER Aryice Voice production (step 4), before CapCut assembly.
+  Cover INTRO and main body; favor economical, topic-specific scene kits,
+  track reuse, and include brief sound-led action passages where appropriate.
+  Plan narration gaps at script stage; prepare/time the sound sequences
+  after voice. See `production/VISUAL_AND_SOUND_PREPARATION.md` and the
+  current-order notice in `production/WORKFLOW.md`. No actual assets or
+  audio sequences have been acquired/generated for this addition.
+
+- Channel display name: **This Is Not Your First Day** (confirmed 2026-11-27).
+- Independent English channel; old corpus supplies craft principles, not translations.
+- ADMONITION first, with accessible department/concept videos connecting episodes.
+- CapCut.
+- Aim for one video per week, conditional on measured production time.
+- Build the system first; no new full episode script requested yet.
+- Topic-specific cinematic INTRO inside the video, using images/clips, music
+  and effects; not a universal teaser style. Explain the experience in clear
+  Vietnamese; audience-facing dialogue remains English.
+- SCP-6820: colossal machine and dominant red. Each episode needs its own
+  visual motifs, palette, musical rhythm and meaningful transitions.
+- User's SCP-6747 reference: dense, heavy mysterious ambient; images land on
+  bass; glass-breaking SFX; green/numbers/7/spiral and shattered glass carry
+  topic meaning; repeated fast reverse ending suggests a loop. No dialogue.
+- User's SCP-6659 voice example: two layers of the SAME voice, human and
+  dark processed; human gradually recedes as dark layer takes over through
+  the lines. Glitch/stacked-voice impression, pauses and silence serve the
+  narrative. This is an example, not mandatory casting for every intro.
+- Reference observations versus user-described intent are separated in
+  `analysis/INTRO_REFERENCE_REVIEW.md`; audio has not been directly auditioned.
+- INTRO skill now automatically researches a topic-specific approach and
+  defaults to two distinct, fully imaginable Vietnamese treatments with
+  introduction/foreshadowing intent. Old intros are not the available-style
+  limit. Prefer checked wiki imagery, then external candidates or precise
+  user acquisition briefs. User need not repeat these requirements.
+- Separate public identity from the old channel; no guarantee of unlinkability.
+- Voice production tool: **Aryice Voice**, software written by the user
+  (clarified 2026-11-27). This supersedes Read Aloud as the active tool name.
+  Do not substitute another tool without user approval. Backend, models and
+  voice rights are not established by this naming clarification.
+
+## Unconfirmed or unresolved
+
+- Handle availability/selection and visual identity; display name is confirmed.
+- Narrator persona and voice casting.
+- Aryice Voice backend, model/voice rights and exact voice casting remain
+  undocumented. Do not inherit ChatGPT-specific permissions or restrictions
+  solely from the earlier Read Aloud discussion.
+- Production budget and realistic turnaround.
+- Final canonical mapping, dependency graph and publication order.
+- Final intro duration and dialogue casting; these are proposals to test.
+
+## Work completed in this continuation
+
+- Checked existing project paths and source directory accessibility.
+- Read existing naming, progress, voice, roadmap and production drafts.
+- Created a reusable scp-teaser-director skill with playbook, output contract
+  and rights gates.
+- Created/revised intro, originality and dialogue guides.
+- Added revised naming recommendations and an episode production brief.
+- Added `research/ROADMAP_REVIEW.md`: official hub-to-article mapping and a
+  case-first, dependency-based publication proposal, not a completed lore audit.
+- Verified official OpenAI, YouTube, SCP and Creative Commons references.
+- Marked voice/pipeline/roadmap drafts with warnings rather than silently
+  presenting their assumptions as approved facts.
+
+## Important corrections
+
+- Downloadable ChatGPT conversation audio is not established as commercial TTS.
+- CC BY-SA permits commercial use subject to its conditions.
+- No edit percentage or workflow guarantees monetization or a successful appeal.
+- Earlier permanent voice assignments and 30-60 second intro were not user-approved.
+- Earlier canonical episode numbers/finale labels in roadmap V2 are unreliable.
+- Earlier claims of analyzing every source are inherited claims, not independently
+  revalidated by this continuation. Do not claim a new comprehensive source audit.
+- The existing pilot is an unapproved draft, not a production-ready release.
+
+## Active episode workflow - SCP-6820
+
+User selected SCP-6820 on 2026-11-27 and requested workflow kickoff.
+Pre-production is now active; no full episode script requested or written.
+
+- Read the selected primary article's two files, Addenda I-VI, final document
+  and license box; checked the ADMONITION hub and licensing guide.
+- Research/evidence boundaries: `research/SCP-6820.md`.
+- Proposed episode brief: `production/SCP-6820/EPISODE_BRIEF.md`.
+- Original English outline: `scripts-en/SCP-6820-outline-v1.md`.
+- Initial 24-second document-card treatment was rejected; retained as history:
+  `production/SCP-6820/TEASER_v1.md`.
+- Current machine/red proposal: `production/SCP-6820/INTRO_v2.md`, with clean
+  `production/SCP-6820/voice/intro-narrator-v2.txt` and
+  `production/SCP-6820/voice/intro-entity-v2.txt`.
+- INTRO_v2 predates the detailed SCP-6747 rhythm/ending and SCP-6659 layered
+  voice explanation. It is not approved and has not yet been revised against
+  that full explanation; 36 seconds and its entity line are only proposals.
+- Title, thesis, timing, visual direction and casting remain proposals.
+- Linked-source audit, old-treatment comparison, audience/coverage research,
+  actual voice test, asset clearance and rendered QA remain incomplete.
+- Next: review the angle/outline, finish selected dependency checks, then run
+  revise the INTRO against the detailed reference direction, then run a
+  measured Aryice Voice / CapCut intro test. Do not mark production ready.
+
+## Continuing system work, no full script needed
+
+Latest direction (2026-11-28): use a manual text inbox instead of blocking
+research on Reddit downloads. User copies source content into one `.md`/`.txt`
+file per source under `research/inbox/SCP-XXXX/`, then asks for processing.
+Instructions: `research/inbox/README.md`; template:
+`research/inbox/_MAU_NGUON.md`. Empty paste target created for the supplied
+SCP-6820 Reddit link: `research/inbox/SCP-6820/01-reddit-18uc3h4.md`.
+No actual source body has been added to that file yet. Preserve raw copies;
+assistant handles source indexing, summaries and primary-text comparison in
+the episode research notes. Check the inbox on research start/resume; no
+background watcher or further API troubleshooting requested.
+
+Latest user request: include Reddit/community explanations in research,
+provide an annotated reading list, accept user-added links, and make a reusable
+code reader. See `research/RESEARCH_SOURCE_WORKFLOW.md`.
+
+- Added CLI `tools/reddit_reader.py` and usage `tools/REDDIT_READER.md`; standard
+  library only, public JSON/HTML or local saved JSON/HTML, optional existing
+  authorized OAuth token from the environment. Not a registered MCP tool.
+- Added 15 passing tests covering parsing, comment scope, invalid/blocked
+  responses, redirects, local output and overwrite protection.
+- Live test of user-supplied SCPDeclassified post `18uc3h4`: unavailable;
+  JSON HTTP 403, HTML no matching body. Actual analysis NOT read. The parser's
+  offline success is not proof of live access. No credentials configured.
+- Added that link as an unread secondary-source candidate to
+  `research/SCP-6820.md`; updated intro skill to search/list these sources and
+  distinguish interpretations from primary evidence.
+- Correction 2026-11-28: the earlier claim that web confirmed this Reddit
+  post's content was unsupported. No readable body was retrieved; the source
+  file records unavailability. It is NOT research evidence. Manual paste
+  target: `research/inbox/SCP-6820/01-reddit-18uc3h4.md`.
+- Reddit source retrieval is now a fixed 3-step workflow in skill and REDDIT_READER.md:
+  Step 1 Python CLI → Step 2 web tool → Step 3 báo user + chỉ file paste.
+
+Latest tool clarification (2026-11-27): use Aryice Voice, the user's own
+voice-generation software. Earlier Read Aloud screenshot notes are historical,
+not the active production configuration. See production/VOICE_WORKFLOW.md.
+
+1. Design the narration workflow around the confirmed Aryice Voice tool;
+   retain the unresolved rights note and keep narration replaceable.
+2. Audit the ADMONITION hub and linked articles against the old roadmap;
+   separate official episode order, related works and thematic seeder links.
+3. Make a source-backed knowledge dependency graph, not a fixed alternation rule.
+4. Prepare a short intro/dialogue production test using the selected source;
+   do not present the production choice as rights clearance.
+5. Measure research/writing/voice/edit/QA time, then choose a sustainable cadence.
+
+## What has not been done
+
+No production media downloaded/generated, paid service purchased, CapCut project tested,
+intro rendered, voice auditioned or video published during this continuation.
+One archived text source is partial and one is empty; no full rendered
+video/audio has been reviewed. See `knowledge/READ_LEDGER.json`.
+This is why the knowledge base is a strong but still incomplete text-first
+reference, not a claim of having consumed every supplied video.

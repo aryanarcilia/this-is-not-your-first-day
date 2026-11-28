@@ -1,0 +1,127 @@
+SOURCE: SCP-3125/script.docx
+SHA256: 75e4941d1bff045af19d3aa2bf61664c21e58567e39fc979d640c8f1dbfa5bb1
+EXTRACTION: document.xml body paragraphs; tables/textboxes/notes may be incomplete
+
+SCP-3125
+
+IntroductionQuên lãng không phải sự khiếm khuyết, mà là tấm màn cuối cùng che chở nhân loại khỏi những điều không bao giờ nên biết đến.
+
+Ngay từ khi nhân loại khám phá ra sức mạnh của ngôn ngữ và chữ viết, họ đã tin rằng mọi tri thức, mọi tư tưởng đều có thể được ghi chép và truyền lại qua thời gian. Nhưng rồi, không mất nhiều thời gian để nhận ra rằng có những sự thật không bao giờ chịu để mình bị mô tả. Có những khái niệm, có những hiện tượng dường như ăn mòn chính thông tin về chúng. Khắc lên đá, những ký hiệu để lại chỉ còn là vết xước vô nghĩa. Ghi lại trên giấy, câu chữ biến thành những dấu hiệu méo mó, trống rỗng, ngay cả người viết cũng không thể hiểu nổi. Truyền qua lời nói, âm thanh rơi vào tai kẻ  khác rồi lập tức biến dạng, tan vỡ khỏi ý nghĩa ban đầu. Và thậm chí khi đứng đối diện, chúng vẫn vĩnh viễn nằm ngoài tầm nhận thức — như giấc mơ không bao giờ nhớ được, như bí mật không bao giờ có thể thổ lộ, như những câu chuyện trôi dần thành huyền thoại.
+
+Nhưng với bản tính tò mò không biên giới, con người đã không chịu dừng lại. Họ lần theo những mảnh vụn thông tin sót lại, chắp nối những ký ức rời rạc, để rồi nhận ra rằng những hiện tượng ấy không phải sự ngẫu nhiên, mà là một quy luật. Dù được gọi bằng cái tên nào, bản chất của chúng chưa từng thay đổi. 
+
+Và cuối cùng, mọi con đường nghiên cứu, mọi nỗ lực lý giải đều dẫn về cùng một điểm. Ở nơi tận cùng ấy… nhân loại đã đối diện với một trong những thứ khủng khiếp nhất từng biết đến: khởi nguyên của mọi phản nhận thức mà con người đã biết, đang biết và chưa từng biết tới.
+
+SCP-3125
+
+Tài liệu:
+
+Tài liệu về SCP-3125 được ghi nhận có 2 phiên bản. Một phiên bản được công bố trong kho lưu trữ của tổ chức chỉ cung cấp chi tiết kỹ thuật của đơn vị quản thúc, điều khoản cho nhân viên của phân khu phản truyền nhận thức cấp cao, và không có mô tả vật thể. Phiên bản thứ 2 đầy đủ hơn được lưu trữ bên trong  đơn vị quản thúc 3125 và không thể truy cập từ bên ngoài.Đối với phiên bản được công bố của tổ chức, tài liệu ghi nhận vật thể được gán mã định danh: SCP-3125 và phân loại là Keter. Tài liệu chỉ chứa quy trình quản thúc đặc biệt bao gồm việc cách ly dị thể ra khỏi thực tại bằng cách lưu trữ nó bên trong đơn vị quản thúc nhận thức độc 3125 tại tầng 1 của điểm 41. Đơn vị quản thúc là 1 căn phòng lập phương có kích thước 10 x 15 x 3m, được chế tạo đặc biệt để hoàn toàn cách ly thông tin với thế giới bên ngoài bằng kim loại chì, cách âm và ngăn cản trường ngoại cảm. Cửa vào của căn phòng liên kết với 1 hệ thống phòng đệm khoá khí có trang bị hệ thống bom thuốc xoá trí nhớ cực mạnh, đảm bảo rằng nhân sự đi ra từ đơn vị quản thúc, không thể nhớ và mang bất kì thông tin nào, dưới bất kì hình thức ra ngoài. Ngoài ra chỉ có một người có thể vào và ở trong đơn vị quản thúc tại cùng một thời điểm. Một nhân viên cao cấp của Phân khu Phản Lan truyền Nhận thức phải kiểm tra SCP-3125 mỗi sáu tuần (42 ngày).
+
+Đó là tất cả tài liệu được công bố về SCP-3125.Tuy nhiên, bên dưới tài liệu đó có một ô nhập mật khẩu và nếu nhập đúng, chúng ta sẽ có được tài liệu đầy đủ về 3125. Tại liệu đầy đủ này là chính là phiên bản được cất giữ bên trong đơn vị quản thúc 3125.
+
+Mã vật thể: SCP-3125Phân loại quản thúc: KeterQuy trình quản thúc đặc biệt: SCP-3125 phải được quản thúc theo giao thức nghịch đảo, được thiết lập ở mọi nơi trong thực tại ngoại trừ những địa điểm đã được thanh lọc khỏi ảnh hưởng của nó. Cho đến thời điểm hiện tại , không gian bên trong Đơn vị Quản thúc Nhận thức độc 3125 tại Điểm 41, là địa điểm duy nhất trên thế giới được xác nhận là đã thanh lọc thành công khỏi sự ảnh hưởng của SCP-3125 bằng phương thức này.Đơn vị quản thúc là một cấu trúc phỏng lập phương được trang bị các phương pháp cách ly thông tin. Lối vào được kiểm soát thông qua hệ thống phòng đệm kín khí, bố trí tại đoạn cuối hành lang. Hệ thống chỉ cho phép một cá nhân di chuyển vào đơn vị quản thúc tại một thời điểm, và duy trì khóa toàn bộ cho đến khi cá nhân đó rời khỏi.
+
+Mọi dữ liệu và thông tin liên quan tuyệt đối không được phép rời khỏi đơn vị quản thúc dưới bất kì hình thức gì. Hệ thống thanh lọc tại phòng đệm sẽ được kích hoạt: thuốc lú dạng khó sẽ được bơm liên tục trong ba phút, xóa bỏ toàn bộ ký ức của nhân sự bên trong, trước khi rời khỏi đơn vị quản thúc.
+
+Một thư mục thay thế được lưu giữ trong cơ sở dữ liệu chính của Tổ Chức. Thư mục này chỉ chứa thông tin kỹ thuật về đơn vị quản thúc, cùng các điều khoản dành riêng cho nhân sự cấp cao thuộc Phân khu Phản Truyền Nhận Thức. Không bao gồm bất kỳ mô tả nào về bản thân dị thể.
+
+Mô tả: SCP-3125 là một tập hợp khổng lồ các nhận thức và phản nhận thức, như một khối di căn, mang tính chất cực kì thù địch, có nguồn gốc từ bên ngoài thực tại và hiện đang giao thoa với thực tại của tổ chức.SCP-3125 được thích nghi để sinh tồn trong một hệ sinh thái đầy rẫy những ý tưởng có mức độ bạo lực và thù địch vượt xa hệ sinh thái ý tưởng mà con người đang sống. (Trong ngữ cảnh này, "hệ sinh thái ý tưởng mà con người đang sống" được hiểu là tập hợp toàn bộ ý tưởng mà con người đã có, đang có hoặc sẽ có khả năng hình thành về mặt sinh học). Bởi vì con người chưa từng có tiếp xúc tự nhiên nào với những ý tưởng hung hăng ở cấp độ như SCP-3125, não bộ loài người hoàn toàn không sở hữu bất kỳ cơ chế tiến hóa phòng vệ nào để chống lại nó. Điều này, giống như việc các sinh vật sống ở một nơi biệt lập trên trái đất như Châu Úc, không biết và không có khả năng chống lại sự tấn công của các sinh vật ngoại lai đến từ bên ngoài châu lục và dễ dàng bị lép vế trong cuộc chiến sinh tồn.Những cá nhân bị SCP-3125 chiếm hữu sẽ mất hoàn toàn khả năng tiếp nhận các ý tưởng “thông thường” hay yếu hơn. Thay vào đó, cả thể xác lẫn tinh thần của họ bị biến thành thứ công cụ phục vụ cho việc truyền bá các khái niệm cốt lõi của SCP-3125 sang người khác. Dù bề ngoài không có bất kỳ biến đổi rõ rệt nào, nhưng về bản chất, họ đã không còn được xem là con người nữa.
+
+Hiện tại, SCP-3125 vẫn chưa hoàn toàn hiện diện trong thực tại của chúng ta. Một khi sự xâm nhập này hoàn tất, với mức độ kết nối chặt chẽ giữa các hệ thống trao đổi tri thức của nhân loại, nó sẽ chỉ cần tối đa mười hai giờ — và có thể ít nhất chỉ bốn giờ — để bao trùm, thống trị và thay thế toàn bộ tư duy nhân loại. Tại thời điểm này, "nhân loại" như một khái niệm trừu tượng, cùng với các giá trị cốt lõi đi kèm như "văn minh", "văn hóa", "xã hội", "cộng đồng" và "gia đình" sẽ chấm dứt sự tồn tại. Tổ Chức định danh viễn cảnh này là một viễn cảnh tận thế cấp MK.
+
+Tổ Chức hiện sở hữu nhiều kỹ thuật đã được chứng minh có hiệu quả trong việc ngăn chặn sự lan truyền của các nhận thức độc nguy hiểm. Tuy nhiên, tất cả những phương pháp này đều trở nên vô dụng trong thực tế do cơ chế của lớp phòng thủ tự động của SCP-3125.
+
+Việc lắp ghép được trọn vẹn bức tranh về sự hiện diện SCP-3125 và nhận thức được hình dạng thật sự của nó, SCP-3125 cũng sẽ ngay lập tức nhận biết sự tồn tại của người quan sát. Sau đó, nó sẽ tấn công và giết chết họ. Cơ chế của cuộc tấn công vẫn chưa rõ ràng, nhưng dường như ít nhất một phần là do tác động vật lý. Ngoài ra, những “những người tương đồng về tư tưởng” — tức những cá nhân có tư duy hoặc ý tưởng tương đồng và cùng góc nhìn với người quan sát — cũng sẽ trở thành mục tiêu. Điều này gần như luôn bao gồm toàn bộ nhóm nghiên cứu của nạn nhân, và thường cả những người thân cận nhất như cha mẹ và con cái của họ.
+
+Kết quả cuối cùng của cuộc tấn công là việc mọi tri thức về SCP-3125, và chính sự kiện tấn công đều bị xoá sạch khỏi thế giới. Hiệu ứng “tê liệt thông tin” này hoạt động tương tự như lớp nước bọt gây tê của muỗi khi đốt, giúp SCP-3125 lẩn tránh khỏi sự phát hiện cho đến khi nó hoàn toàn xâm nhiễm toàn bộ thực tại.
+
+Trong một số trường hợp, nhân sự của Tổ Chức khi phát hiện SCP-3125 có thể thoát khỏi cuộc tấn công nếu kịp thời sử dụng thuốc lú để xóa bỏ ký ức liên quan đến nó.
+
+Trong bất kỳ trường hợp nào, kết quả cuối cùng là không gian bên trong đơn vị quản thúc được bảo vệ là nơi duy nhất an toàn để quan sát, ghi lại hoặc thậm chí công nhận sự tồn tại của SCP-3125. Bên ngoài đơn vị này, một mô tả chính xác viết về SCP-3125 sẽ ngay lập tức tạo thành một nhận thức độc chết người.
+
+Về lý thuyết, SCP-3125 có thể bị vô hiệu hóa một cách hiệu quả bằng cách sử dụng một cỗ máy được đề xuất bởi Tiến sĩ Bartholomew Hughes gọi là một máy khuyếch đại hằng thực. Tuy nhiên, ngoài việc đòi hỏi khối lượng tài nguyên khổng lồ, thiết bị này còn không thể được chế tạo nếu những người xây dựng không hiểu rõ về mục đích của nó. Và để hiểu mục đích ấy, họ buộc phải có nhận thức về SCP-3125 — và điều chắc chắn sẽ dẫn đến thất bại ngay từ đầu.
+
+Hiện tại, Nếu chỉ bằng những nguồn lực có sẵn trong căn phòng này, thì không có phương pháp nào có thể vô hiệu hóa được SCP-3125.
+
+Lịch sử: Do cơ chế phòng thủ đã được mô tả, lịch sử quan sát SCP-3125 gần như bị mất hoàn toàn. Cụ thể, không rõ chính xác làm thế nào đơn vị quản thúc này được xây dựng và bằng cách nào những thủ tục quản thúc nêu trên được thiết lập.
+
+Nhiều dữ liệu đã được dồn về đơn vị quản thúc này trong suốt các chuyến kiểm tra liên tiếp của các nghiên cứu viên thuộc Tổ Chức. Những dữ liệu này được mang vào từ bên ngoài với hy vọng sẽ hữu ích, và sau đó được lưu lại tại đây theo đúng quy trình quản thúc. Ngoài tài liệu này, người đọc còn có thể tìm thấy nhiều bản sao điện tử của các tài liệu SCP khác, các tập dữ liệu học thuật thuộc nhiều lĩnh vực khác nhau, cũng như một kho lưu trữ tin tức công cộng quy mô lớn.
+
+Như dự kiến, phần lớn của dữ liệu này không tương thích với chủ đề quản thúc SCP-3125. Tuy nhiên, sự tương quan và phân tích của người truy cập liên tiếp đã cho phép các sự kiện sau xuất hiện:
+
+Mặc dù SCP-3125 chưa hoàn toàn hiện diện trong thực tại của chúng ta, các hiệu ứng của nó gián tiếp tác động/tiền chấn (ví dụ, SCP-███, SCP-████, SCP-██▓█ và SCP+█████) dễ dàng bị phát hiện bởi bất kỳ dự án nghiên cứu có trang bị lan truyền nhận thức tốt.
+
+Nghiên cứu lan truyền nhận thức, ngày nay, đã là một ngành nghiên cứu khoa học bị thu hẹp rất nhiều so với khi nó còn ở đỉnh cao. Vào giữa năm 2008 đã tồn tại hơn 400 cơ quan nghiên cứu có khả năng phát hiện ra SCP-3125, bao gồm các cơ quan chính phủ, chi nhánh quân sự, tập đoàn tư nhân, dự án nghiên cứu độc lập, dự án nghiên cứu đại học và nhóm nghiệp dư trứ danh. Nhiều trong số đó là các TLĐLT hoặc các bộ phận nội bộ trong TLĐLT. Không còn nhóm nào trong số này còn tồn tại, ngoại trừ Phân khu Phản Lan truyền Nhận thức của Tổ Chức.
+
+Hầu như không ai trên thế giới nhận thức được sự suy giảm này và vẫn chưa có lời giải thích nào cho sự biến mất của những nhóm này.
+
+Suy luận đơn giản cho rằng những nhóm này cuối cùng đã phát hiện ra SCP-3125 và bị chết dần bởi nó, và trên thực tế, đây là số phận không thể tránh được của tất cả nghiên cứu lan truyền nhận thức tùy ý.
+
+Sự bền bỉ của Phân khu Chống Truyền tin được cho là nhờ vào quá trình đào tạo chuyên môn và khả năng tiếp cận dễ dàng với các loại thuốc gây lú lẫn đáng tin cậy. Mặc dù vậy, Phân khu cũng đã suy giảm đáng kể trong những năm gần đây, từ hơn 4.000 nhân viên được báo cáo vào năm 2012 xuống còn 125 người tính đến tháng 9 năm 2015. Con số này đang trên đà giảm xuống còn 0 trước cuối năm 2015. Trong cùng thời gian, sự hiện diện vật lý của Phân khu trên toàn thế giới cũng giảm tương tự, từ một mạng lưới các Điểm và tiền đồn nhỏ hơn trên khắp các châu lục xuống còn một Điểm duy nhất này, Điểm 41. Đặc biệt, trụ sở của Phân khu tại Điểm 167 hiện đã biến mất khỏi ký ức tập thể của Phân khu và được cho là đã bị vô hiệu hóa bởi phản ứng che giấu của SCP-3125.Do cơ chế phòng thủ đặc thù đã được mô tả, gần như toàn bộ lịch sử quan sát về ét-xi-pi ba-một-hai-năm đã bị xóa sạch. Không rõ đơn vị quản thúc được xây dựng bằng cách nào, cũng như những thủ tục quản thúc hiện tại đã được thiết lập ra sao.
+
+Trong suốt nhiều lần kiểm tra, các nghiên cứu viên của Tổ Chức đã mang về đây vô số dữ liệu từ bên ngoài, với hy vọng sẽ tìm thấy điều gì đó hữu ích. Toàn bộ chúng được lưu giữ tại đơn vị quản thúc theo đúng quy trình. Ngoài tài liệu này, người đọc có thể tìm thấy nhiều bản sao điện tử của các tài liệu ét-xi-pi khác, những tập dữ liệu học thuật thuộc nhiều lĩnh vực, và cả một kho lưu trữ tin tức công cộng khổng lồ.
+
+Phần lớn những dữ liệu ấy, như dự kiến, đều không liên quan trực tiếp đến việc quản thúc ét-xi-pi ba-một-hai-năm. Nhưng nhờ sự phân tích liên tục của những người tiếp cận, một vài sự kiện đáng chú ý đã dần hiện ra:
+
+Thứ nhất, dù ét-xi-pi ba-một-hai-năm chưa hoàn toàn hiện diện trong thực tại của chúng ta, các hiệu ứng gián tiếp của nó — những tiền chấn — đã được ghi nhận rõ rệt thông qua nhiều dị thể khác.
+
+Thứ hai, nghiên cứu về lan truyền nhận thức, vốn từng là một ngành khoa học phát triển mạnh, nay đã suy giảm nghiêm trọng. Vào năm hai-nghìn-lẻ-tám, có hơn bốn trăm cơ quan, từ chính phủ, quân sự, tập đoàn tư nhân, dự án độc lập cho đến các nhóm nghiệp dư nổi tiếng, đều đủ khả năng phát hiện ra ét-xi-pi ba-một-hai-năm. Nhưng giờ đây, tất cả đã biến mất, ngoại trừ Phân khu Phản Truyền Nhận Thức của Tổ Chức.
+
+Thứ ba, hầu như không ai trên thế giới nhận ra sự biến mất ấy, và cho đến nay vẫn chưa có lời giải thích chính thức. Suy luận hợp lý nhất là những nhóm này, sớm muộn cũng đã phát hiện ra ét-xi-pi ba-một-hai-năm, rồi lần lượt bị nó tiêu diệt. Đó là số phận không thể tránh khỏi của bất kỳ nghiên cứu lan truyền nhận thức nào.
+
+Phân khu Phản Truyền Nhận Thức tồn tại được lâu hơn phần còn lại là nhờ vào quá trình đào tạo chuyên sâu cùng khả năng tiếp cận những loại thuốc gây lú đáng tin cậy. Nhưng ngay cả vậy, lực lượng của Phân khu vẫn suy giảm nghiêm trọng. Từ hơn bốn nghìn nhân sự được ghi nhận vào năm hai-nghìn-mười-hai, đến tháng chín năm hai-nghìn-mười-lăm, con số ấy chỉ còn lại một trăm hai mươi lăm người, và được dự đoán sẽ về con số không trước cuối năm.
+
+Song song với sự suy giảm về nhân lực, sự hiện diện vật lý của Phân khu cũng co lại nhanh chóng. Từ một mạng lưới Điểm và tiền đồn trên khắp thế giới, nay chỉ còn lại đúng một Điểm duy nhất — Điểm bốn mốt. Trụ sở chính trước kia đặt tại Điểm một-sáu-bảy thậm chí đã biến mất khỏi ký ức tập thể của toàn bộ Phân khu, và được cho là đã bị vô hiệu hóa bởi chính phản ứng che giấu của ét-xi-pi ba-một-hai-năm.
+
+Phụ lục: Phân tích sâu hơn về dữ liệu hiện có — cụ thể là các sơ đồ kiến trúc của Điểm 41 (tài liệu đính kèm số 38) — cho thấy sự tồn tại của một đơn vị quản thúc thứ hai tại Điểm 41, được thiết kế theo cùng một triết lý cơ bản như đơn vị hiện tại. Đơn vị thứ hai này, ký hiệu S041-B30-000, được xây dựng ở độ sâu 210 mét dưới mặt đất; nó có lớp vỏ thông tin phổ rộng giống hệt nhưng thể tích lớn hơn Đơn vị Quản thúc Nguy cơ Nhận thức 3125 hơn một nghìn lần, cùng với khoang khóa khí amnestic đủ lớn để chứa trọn một container hàng hải tiêu chuẩn 20 feet (TEU).
+
+Thông tin liên quan đến thời điểm xây dựng và mục đích của S041-B30-000 không có trong hồ sơ của Tổ Chức, và được cho là đã bị xóa bỏ có chủ đích. Bản thân đơn vị này hiện đang được niêm phong hoàn toàn, và tình trạng đó đã kéo dài trong một khoảng thời gian không xác định.
+
+Bất kể mục đích ban đầu của S041-B30-000 là gì, nó — cũng như bất kỳ đơn vị quản thúc nào tương tự — đều có khả năng hoạt động như một nơi trú ẩn trước SCP-3125.
+
+Phía trên là toàn bộ thông tin của tài liệu về SCP-3125, có lẽ rằng những ai đã theo dõi về phân khu phản truyền nhận thức, hoặc series There is no antimemetics division, đều sẽ khá quen thuộc với những đặc tính này của ba-một-hai-năm, và cũng liên kết được khá nhiều thứ với nhau. Tuy nhiên, trong bối cảnh lớn hơn về cuộc chiến, và dòng thời gian của phân khu phản truyền nhận thức. Tài liệu này còn đóng vai trò như một bước đệm để liên kết sereis trên division với phần tiếp theo của nó là: “Five five five five five”. Ở câu truyện cuối cùng “your last first day”, chúng ta bị để ngõ về số phận của Marion Wheeler và toàn bộ phân khu phản nhận thức ở điểm bốn mốt, sau khi Marion kích nổ quả bom phản nhận thức của điểm. Và hai phụ lúc cuối cùng của tài liệu này chính là thứ mà chúng ta đang tìm kiếm.Phụ lục 1, được viết bởi Marion Wheeler, Trưởng Phân khu Phản Truyền Nhận Thức vào 30 tháng 11, 2015 cũng chính là ngày mà sự kiện trong “your last first day” diễn ra.
+
+Và những gì còn lại, là hy vọng, hiển hiện rõ ràng đến chói mắt.
+
+Tầng hầm 30 của điểm 41, vốn được xây dựng để đặt một dự án dài hạn, chế tạo máy khuyếch đại hằng thực của Hughes. Trong khi việc này được thực hiện, phần còn lại của bọn tôi đã chiến đấu một cuộc chiến trong vô thức để câu thêm thời gian. Chúng tôi đã thua, nhưng thua trong khả năng của mình và càng chậm càng tốt. Thời gian chúng tôi câu được đã cạn. Việc chưa có bất kì ai phá vỡ niêm phong tại tầng hầm 30 là một dấu hiệu cực kì tồi tệ, nhưng đã quá muộn để quay đầu, phía sau chúng tôi đã là vực thảm, và không còn thứ gì có thể dùng để ném vào dạ dày SCP-3125, để làm nó chậm lại nữa. వ đang ở đây, dù ta đã sẵn sàng đối đầu với nó hay chưa.
+
+Tôi sẽ xuống dưới tầng hầm ấy và sử dụng cỗ máy. Tôi nghĩ mình có thể đưa thông tin ra qua phòng đệm và có thể sống sót để đến được tầng hầm.
+
+Đó là kế hoạch. Nó đã trở nên lộn xộn trong khi thuật lại vì nhiều biến số, nhưng tôi biết đó là kế hoạch của tôi, bởi vì tôi hiểu chính mình. Còn có thể là gì khác được cơ chứ? Giao thức tiêu chuẩn là tôi phải nói cho bạn biết sẽ làm gì tiếp theo nếu việc này không hiệu quả. Đó là giao ước của nghiên cứu bất đồng bộ.
+
+Nhưng tôi không hình dung được, các người có thể là ai, có còn sống sau khi đọc được thứ này hay không. Nếu như các người rơi vào một viễn cảnh tồi tệ hơn, khi không hề có cỗ máy, Hughes mất tích, tôi chết, cơ sở bị tàn phá, thì làm sao các người có thể vào được đây? Các người có thể là Tổ Chức? Liệu các người còn có đủ tỉnh táo? Và có hiểu được những gì được viết trong này không?
+
+Các người sẽ sống trong một thế giới bị nhuốm màu của SCP-3125. Đó là điều kiện thất bại.
+
+Tôi không thể giúp kẻ mà thậm chí còn không tồn tại.
+
+Marion WheelerTrưởng Phân khu Phản Truyền Nhận Thức30 tháng 11, 2015
+
+Phụ lục 2, được viết bởi một người tên Adam Wheeler, tự xưng là Kẻ bên lề vào Ngày bốn, Tháng năm, Năm hai không mười bảy. Hai năm sau phụ lục của Marion. 
+
+Anh đã tìm thấy xác em.
+
+Khoảnh khắc ấy khiến anh choáng váng đến mức khó mà diễn tả thành lời. Anh không ngần ngại thú nhận điều đó. Anh từng biết một Marion khác — một Marion mà anh nhớ là chưa bao giờ dễ dàng cúi đầu trước thất bại như em. Nhưng tất cả những điều đó… đã lùi xa vào quá khứ từ lâu lắm rồi.
+
+Không phải anh muốn can thiệp vào chuyện của em, nhưng anh e là em đã bỏ sót một điều quan trọng. Theo những bằng chứng anh tìm thấy, đây chưa bao giờ là cơ sở duy nhất của "Phân khu Phản Lan truyền Nhận thức". Vẫn còn có những nơi khác. Anh nghĩ giờ chúng cũng đều đã trở nên vô hình, đối với phần lớn những người qua lại, giống như nơi này; nhưng anh cho rằng những cơ sở đó, cũng tương tự như nơi này, vẫn tồn tại về mặt vật lý. Kế hoạch của em, anh nghĩ, đã được lên sẵn lâu hơn em nghĩ. Và vì em không thể lưu giữ thông tin chi tiết, em đã phải thực hiện nó nhiều lần.
+
+Có một tầng hầm trú ẩn khác, phù hợp với mô tả của em, có hệ thống khoá khí và bơm thuốc lú với kích cỡ cho xe tải đi qua. Ký hiệu S167-001-6183.Điểm 167 không hề tồn tại, tất nhiên rồi, có lẽ vì thế nên em mới bỏ sót nó. Nó có khả năng đã bị tàn phá, và khoảng cách từ đây đến đó chắc cũng là một quãng đường xa kinh khủng. Nhưng dù thì có còn hơn không mà, đúng không?
+
+Đương nhiên, anh cũng có thể chết bởi việc làm vô nghĩa này, vì thế giới hiện nay đã trở thành một chương trình thách bé ngủ ngon đêm muộn. Dẫu vậy, anh vẫn tin rằng nếu có bất kỳ ai bước tiếp con đường của anh, khi đọc được những lời nhắn này, sẽ có đủ quyết tâm và tỉnh táo để bước tiếp trên con đường đầy chông gai hiện tại.
+
+Dù sóng gió thế nào, con đường ấy vẫn hiện hữuAdam Wheeler, Kẻ bên lềNgày 4 Tháng 5, Năm 2017
+
+Giờ thì chúng ta cùng lần lượt đi tìm lời giải cho những câu hỏi còn bỏ ngỏ.
+
+Trước hết là số phận của Marion Wheeler và toàn bộ Phân khu Phản Truyền Nhận Thức tại Điểm bốn mốt. Câu trả lời ngắn gọn thôi: Marion đã chết, và phân khu đã tan rã. Chúng ta không biết chính xác điều gì đã xảy ra với những người còn lại, nhưng khả năng cao là họ cũng đã chết, hoặc nếu sống sót thì ký ức về phân khu đã hoàn toàn biến mất. Đúng như chính Marion từng khẳng định: “There is no Antimemetics Division.”
+
+Tiếp theo, Adam Wheeler là ai? Trong câu chuyện mở đầu “Chúng ta cần nói về năm mươi lăm”, có nhắc rằng Marion có chồng và hai cậu con trai. Còn trong “Unforgettable, That’s What You Are”, cũng đề cập rằng họ gốc của Marion là Hutchinson, và họ Wheeler là sau khi cô kết hôn. Vậy thì Adam Wheeler chính là chồng của Marion. Tại sao họ lại không ở bên nhau? Đây là một câu hỏi cần thêm một câu chuyện khác để giải thích rõ ràng. Trong “Case Colourless Green”, Marion từng nói rằng phải có một ai đó đứng ra làm kẻ sống sót cuối cùng — người giỏi nhất. Khi ấy, tất cả chúng ta đều nghĩ rằng người đó chính là cô. Nhưng cuối cùng, Marion đã thất bại. Như những gì SCP-3125 từng nói trong “your last first day” lúc cô rơi vào ảo giác do thuốc ghi nhớ cấp Z gây ra, Marion chỉ tồn tại được nhờ một thứ may mắn chết tiệt nào đó.
+
+Cô không phải là người được chọn. Nhân vật ấy phải là một ai đó giỏi hơn, may mắn hơn — một anh hùng thật sự. Và kẻ đó chính là Adam. Anh sở hữu một thể chất đặc biệt để đối đầu với ba-một-hai-năm: khả năng kháng lại các tác nhân phản truyền nhận thức, hay nói cách khác, khả năng bẩm sinh để thích nghi với những ý tưởng nằm ngoài hệ sinh thái ý tưởng của nhân loại. Adam có thể ghi nhớ các phản truyền nhận thức mà không cần bất kỳ phương pháp tăng cường trí nhớ nào.
+
+Adam Wheeler sẽ trở thành nhân vật trung tâm cho phần tiếp theo — bao gồm cả tiền truyện và hậu truyện của There is no Antimemetics Division, đồng thời dẫn chúng ta đến cái kết thật sự cho cuộc đối đầu với ba-một-hai-năm.
+
+Và cuối cùng, nếu bạn đã theo dõi đến đây, thì xin chúc mừng: tài liệu này chính là hồi kết thực sự của “There is no Antimemetics Division”. Nhưng đồng thời, nó cũng mở ra một khởi đầu mới cho series “Five five five five five”. Cuộc chiến giữa Phân khu Phản Truyền Nhận Thức và ét-xi-pi ba-một-hai-năm — giờ mới thực sự bắt đầu.
+
+Cảm ơn các bạn đã theo dõi. Nếu thấy video này hay và bổ ích, đừng quên like, share và subscribe để ủng hộ kênh. Xin chào, và hẹn gặp lại trong những video tiếp theo.

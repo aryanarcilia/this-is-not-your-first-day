@@ -1,0 +1,4 @@
+SOURCE: CASE COLOURLESS GREEN/Script.docx
+SHA256: bfb367ec3b1081b886b71ec6e286ac029ff89953fec46ca0d32d3b73b8926e73
+EXTRACTION: document.xml body paragraphs; tables/textboxes/notes may be incomplete
+

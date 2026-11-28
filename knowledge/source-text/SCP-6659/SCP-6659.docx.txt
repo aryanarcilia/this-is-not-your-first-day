@@ -1,0 +1,323 @@
+SOURCE: SCP-6659/SCP-6659.docx
+SHA256: c65aa65fb67b3def006f3d0b3087fdf596c35f9c5ea50ef45bc31b87f4df884b
+EXTRACTION: document.xml body paragraphs; tables/textboxes/notes may be incomplete
+
+SCP-6659 
+
+BAN TUỆ
+
+“Thần thánh… không tự sinh ra.”
+
+(ngắt nhịp)
+
+“Họ tồn tại… bởi vì chúng ta tin vào họ.”
+
+(ngắt nhịp, nhạc bắt đầu dồn nhẹ)
+
+“Chúng ta…đã trao cho họ quyền năng và sức mạnh.”
+
+(ngắt)
+
+“Chính chúng ta…đã tạo ra các vị thần.”
+
+(nhạc trầm xuống)
+
+“Nâng họ lên cao hơn chính mình…”
+
+(ngắt dài)
+
+“…rồi cúi đầu và tuân theo ý chí của họ.”
+
+(im lặng nửa giây)
+
+“Nhưng nếu con người có thể tạo ra thần thánh…”
+
+(nhạc bắt đầu căng thẳng)
+
+“…thì tại sao lại không thể làm điều ngược lại?”
+
+(ngắt mạnh)
+
+“Liệu chúng ta - những phàm nhân nhỏ bé…”
+
+(nhạc dồn dập)
+
+“…có đủ can đảm để thách thức”
+
+(im lặng hoàn toàn, rồi giọng thì thầm)
+
+“…và giết chết… các vị thần.”
+
+Deicidium, hay dự án diệt thần, là một dự án tối mật của tổ chức ét-xi-pi, với đề xuất ban đầu là tập trung vào việc chế tạo ra “một dị thể cho tổ chức sử dụng với mục đích khai trừ các dị thể khác”. Đúng như tên gọi của dự án, Tổ chức cần một thứ có thể chống lại các vị thần. Và ét-xi-pi 6 6 5 9 là một siêu vũ khí, được thiết kế đặc biệt để đối đầu với các thực thể thần thánh, hay được gọi tắt là thần thể.Trước khi đi vào chi tiết của dị thể, chúng ta cần biết đôi nét về bối cảnh thần học của dòng thời gian này thông qua đoạn trích từ PHỤ LỤC 6 6 5 9/I:__  Bối cảnh Thần học của dự án, và tổ chức đã gặp phải vấn đề gì để thôi thúc họ tạo ra một thứ nguy hiểm như ét-xi-pi-6-6-5-9. 
+
+Thần thánh tồn tại vì con người tin vào họ, và chính họ cũng cần con người tin vào mình để tồn tại. Mối quan hệ giữa con người và thần thánh mang tính đối nghịch: con người tạo ra các thực thể mang tính thần linh, trao cho họ quyền năng, tôn vinh họ cao hơn bản thân và tuân theo ý chí của họ; đổi lại, các thực thể này chỉ có thể xác định ảnh hưởng và quyền lực của mình thông qua sự công nhận và thờ cúng của con người.
+
+Cốt lõi của vấn đề nằm ở hành động thờ cúng — sự công nhận có chủ ý dành cho một vị thần trong trí quyển, tức không gian nhận thức tập thể của nhân loại. Dù thần thánh không tồn tại như các sinh vật vật lý thông thường, họ vẫn hiện hữu trong tư duy con người và chỉ biểu lộ ra thế giới vật lý thông qua biểu tượng, điềm báo hoặc các hiện tượng mang tính ma pháp. Mức độ và bản chất của những tác động này phụ thuộc trực tiếp vào cách con người nhận thức, tưởng tượng và thờ phụng họ. Nói cách khác, con người không chỉ tạo ra thần thánh, mà còn trao cho họ sức mạnh để định hình chính hình ảnh và ảnh hưởng của mình.
+
+Từ mô hình này, Tổ Chức đã đặt câu hỏi rằng: làm thế nào để đối phó với các mối nguy thần học? Cho đến nay, các biện pháp chủ yếu mang tính phòng ngừa, như làm suy yếu hoạt động thờ cúng, tái cấu trúc tín ngưỡng theo hướng giảm vai trò can thiệp của thần thánh, hoặc ổn định thực tại liên quan. Những phương pháp này đã phần nào hạn chế được ảnh hưởng của các thần thể thù địch, nhưng vẫn chưa đủ.
+
+Việc trực tiếp tấn công các thần thể trong trí quyển là không hiệu quả, nên Tổ Chức buộc phải nhắm vào các hệ thống thờ cúng trong thế giới vật lý — tức các giáo phái và cộng đồng tín ngưỡng duy trì sự tồn tại của họ. Tuy nhiên, chiến lược này thường phản tác dụng: tổn thất nhân lực lớn, nguy cơ làm lộ Bức Màn, và quan trọng hơn, thần thể không bị ràng buộc bởi không gian vật lý. Thông qua trí quyển, chúng có thể lan truyền ảnh hưởng trên phạm vi toàn cầu, chia tách hoặc biến đổi thành nhiều giáo phái khác nhau, khiến việc kiểm soát ngày càng trở nên khó khăn.
+
+Được rồi ngắn gọn, đó là việc các thực thể thần thánh tồn tại liên quan mật thiết đến việc thờ cúng của con người, việc kiểm soát các nhóm tín ngưỡng đó khá là tốn tài nguyên của họ, và tổ chức cũng không thể giết sạch những người đang thờ cúng các vị thần đó. Do đó giải pháp của họ là tấn công trực tiếp các thần thể tại nơi chúng tồn tại, đó là trí quyển của nhân loại.
+
+Và giải pháp được đưa ra cho vấn đề đó là ét-xi-pi-6-6-5-9. Dị thể này được gán phân loại là Thaumel và có phân loại phụ cũng chính là tên của dự án Deicidium. Chĩ huy chính của dự án là Tiến sĩ Sandrah Milton thuộc phòng ban Ứng dụng siêu hình; Tiến sĩ. John Blake thuộc phòng ban Chiến lược Thần học. Đây là hai nhân sự mang đến ảnh hưởng cực lớn cho dự án, cả tích cực lẫn tiêu cực. Ban đầu dự án được đánh giá cấp độ an ninh là cấp độ 5- Tuyệt mật, nhưng hiện tại nó đã được giảm về cấp 4 - bí mật. ét-xi-pi-6-6-5-9 là một vũ khí đặc tính công nghệ cao tối mật được Tổ Chức thiết kế và phát triển cho việc vô hiệu hóa các thực thể thần tính thù địch. Thiết bị này bao gồm ba hệ thống liên kết với nhau, thực hiện tiêu hủy mục tiêu bằng cách phá bỏ sự cân bằng của các dị thể thần tính đang hiện hữu trong trí quyển, phòng chống chúng khái niệm hóa và gây nên hành động thờ cúng của nhân loại. Hệ thống này bao gồm: ét-xi-pi-6-6-5-9-A, B và Cét-xi-pi-6-6-5-9-A, Trismegistus-Engine Totemic Signifier (TETS), là hệ thống nhận diện thần thể trong trí quyển thông qua vật tổ, phát triển từ lõi của Ét-xi-pi-6 6 9 9 – cỗ máy mô hình hóa khái niệm trí quyển thành cấu trúc ba chiều. Thiết bị hoạt động như radar, dùng vật tổ làm vật dẫn để dò tìm, sơ đồ hóa và làm nổi bật cấu trúc thần thể giữa các cấu trúc nhận thức khác.
+
+Tiếp theo ét-xi-pi-6-6-5-9-B, Gidouille-Jerry Conceptual Applicator, tạm dịch là Hệ Thống Trích Tạo Khái Niệm Gidouille-Jerry. ét-xi-pi-6-6-5-9-B, Gidouille-Jerry Conceptual Applicator, sử dụng dữ liệu từ A để khoanh vùng thần thể trong trí quyển, sau đó áp đặt khung khái niệm về gia tốc phổ quát lên toàn bộ cấu trúc nhận thức. Hệ thống cô lập và chia nhỏ thần thể thành các đơn vị khái niệm riêng lẻ, cắt đứt liên kết giữa chúng, khiến cấu trúc thần thể suy yếu và tan rã như một cỗ máy mất sự ăn khớp.
+
+Thành phần cuối cùng, ét-xi-pi-6-6-5-9-C, là Hầm Chứa Dữ Liệu Cơ khí bán sinh học Thế Hệ thứ bảy, gồm hai mươi lăm thùng vi xử lý bán sinh học ngâm trong dung dịch tủy não nhân tạo. Hệ thống này lưu trữ, phân tích dữ liệu nhận thức của các khái niệm đã bị cách ly và các thần thể mất khả năng tương tác, mà không tạo phản hồi làm gia tăng sức mạnh của chúng. Đồng thời, ét-xi-pi-6-6-5-9-C đóng vai trò trung tâm điều phối, giám sát A và B, cung cấp giao diện kỹ thuật trí quyển để nhân sự quan sát, phân tích và can thiệp khi cần thiết.
+
+QUY TRÌNH QUẢN THÚC ĐẶC BIỆT: Các thành phần đặc biệt của Ét-xi-pi 6 6 5 9 hiện đang được lưu trữ tại Điểm Cơ Động-184/A. Được ghi rõ trong Hồ Sơ Điểm:
+
+Đây là một công trình có khả năng hạ chìm an ninh cao, Điểm Cơ Động-184/A được hình thành dựa trên tàn dư của Ét-xi-pi-███-D nhằm tận dụng các thể năng công nghệ tiên tiến và tính chất bán dị thường tiềm ẩn của dị thể. Công trình chủ yếu hoạt động để tạo điều kiện cho các hoạt động nghiên cứu bí mật, lẩn tránh khỏi sự đe doạ đến từ một hoặc nhiều các Thế Lực Đáng Lưu Tâm thù địch, cố gắng ngăn chặn hoặc trục lợi các nghiên cứu nói trên. Vị trí neo đậu mặc định hiện tại của Điểm Cơ Động -184/A hiện cách ██km █████-████ của Đảo Sable, Nova Scotia.
+
+Bất cứ phương tiện nào tiến vào phạm vi 10km của Điểm Cơ Động -184/A cần phải được chuyển hướng theo phương thức Ngụy Trang S55. Trong trường hợp các thế lực thù địch thực hiện  hành vi tiến vào Điểm Cơ Động -184/A, công trình cần thực hiện quy trình chìm ngầm hoàn toàn, hạ xuống độ sâu 150m với thời lượng 72 tiếng. Nếu có bất kì thế lực thù địch nào tiến vào được Điểm Cơ Động -184/A, hệ thống SCUTTLE trong công trình cần được kích hoạt, qua đó kích nổ hàng loạt thiết bị phát nổ gắn dọc thân công trình. Hầu hết toàn bộ các thành viên trực thuộc Điểm Cơ Động -184/A đều biết rõ, và vô cùng hoặc hầu như hoàn toàn đồng ý với quy trình khẩn cấp này.
+
+Trong trường hợp liên lạc tới Điểm Cơ Động -184/A bị mất kết nối, đèn chiếu khẩn cấp được kích hoạt, hoặc hệ thống SCUTTLE đã khởi động, Lực lượng Hải quân của Tổ Chức, đóng quân ở Điểm Cơ Động -184/A cần phải thực hiện nhiệm vụ kiếm tìm & giải cứu, can thiệp quân sự, và/hoặc thu hồi nghiên cứu nếu cần thiết. Nếu vụ nổ diễn ra với điều kiện tiêu chuẩn, Ét-xi-pi-███-D sẽ vẫn có khả năng thu hồi toàn vẹn trong trường hợp khẩn cấp.
+
+Thành viên thuộc Điểm Cơ Động -184/A nhưng không thuộc nghĩa vụ bảo trì và/hoặc vận hành Ét-xi-pi 6 6 5 9 đều bị cấm xuống khu điều hành số 4 trừ khi có chỉ thị cho phép từ Đội Trưởng S. Jones (với quy chế gắt gao) hoặc Tiến sĩ. S. Milton và/hoặc Tiến sĩ. J. Blake.
+
+Mỗi thành phần của Ét-xi-pi 6 6 5 9 chỉ được phép được kích hoạt, dù đồng thời hay phân mảnh, nếu có xác thực chỉ định từ HỘI ĐỒNG O5, và phải được kích hoạt bởi Tiến sĩ. Milton và Tiến sĩ. Blake. Sau khi kích hoạt, kỹ thuật viên chỉ định cần phải thực hiện kiểm nghiệm và xác minh vô cùng phức tạp các hệ thống kỹ thuật số, sinh cơ học, và trí năng của ét-xi-pi-6-6-5-9.
+
+PHỤ LỤC 6 6 5 9/II: Giới thiệu về Dự án
+
+Người phát biểu: Tiến sĩ. Sandrah Milton, Đồng Lãnh đạo, trực thuộc phòng ban Ứng dụng siêu hình.Trích đoạn trong cuộc họp định hướng, khởi động DEICIDIUM - Dự án diệt thần:
+
+Trong khi đề xuất ban đầu cho dự án này được trình bày một cách rộng rãi hơn, tập trung vào việc tạo ra “một Dị Thể được Tổ Chức sử dụng để vô hiệu hóa các hiện tượng Dị Thường khác”, thì hàm ý phía sau là điều quá rõ ràng: chúng ta cần một phương tiện để đối đầu với các vị thần.Tổ Chức — bất chấp những khái niệm và ý tưởng đầy tính khoa trương, với những lần mon men đến gần những thứ ẩn sau tấm màn bình thường với nhân loại— rốt cuộc vẫn chỉ là một thể chế được cấu thành từ gạch đá, vữa vôi, thân xác con người và giấy tờ. Ngành Siêu Hình Học Ứng Dụng không phủ nhận điều đó: chúng ta cần biết giới hạn của mình nằm ở đâu, bởi chỉ khi hiểu rõ giới hạn, ta mới có thể vượt qua chúng.
+
+Ét-xi-pi 6 6 5 9 chính là sự kết tinh của động lực ấy, vươn xa khỏi những khái niệm thông thường. Trong khi Trí Quyển hạn chế ta về mọi mặt — từ việc con người suy nghĩ như thế nào, cho tới những gì chúng ta có thể hoặc không thể hình dung — thì khả năng tác động và chỉnh sửa nó của chúng ta, cho đến nay, vẫn chỉ ở mức thô sơ nhất. Trước các mối đe dọa phi vật chất, Tổ Chức cần một cách tiếp cận hoàn toàn mới để hoàn thành mục tiêu của mình: lưu trữ, quản thúc và bảo vệ, và theo đó là sự bình thường, bằng mọi giá. Chúng ta đã chết một cách mù quáng trong bóng tối, hy vọng rằng bằng cách nào đó mọi thứ sẽ thành công. Điều chúng ta cần là trở thành con dao mổ — với khả năng tiêu hủy những mối nguy mà vẫn đảm bảo bình yên cho nhân loại
+
+Đó chính là nơi Diệt Thần xuất hiện. Khi mà những cấu hình nhận thức này được ca tụng như các vị thần, chúng vẫn chỉ là các dị thể cần được ta thông hiểu và đối xử như các dị thể khác. Bất kỳ thực thể nào đe dọa Tổ Chức đều sẽ bị quản thúc, ảnh hưởng và mức độ nguy hiểm của chúng sẽ bị làm suy giảm, để thế giới này tiếp tục vận hành.
+
+Chào mừng đến với dự án. Chúng tôi rất vui khi có bạn.
+
+Xin chào, tôi là Tiến sĩ John Blake, đồng lãnh đạo của Dự án Diệt Thần, trực thuộc Ban Chiến lược Thần học.Đồng nghiệp của tôi đã trình bày tầm quan trọng của dự án này; phần tôi, tôi có mặt ở đây để nhắc các vị rằng đừng quá hấp tấp.
+
+Khái niệm “thờ cúng” không chỉ giới hạn ở những thực thể mà chúng ta quen gọi là thần thánh. Xã hội hiện đại đã đẩy gần như mọi phương diện của đời sống đương đại vượt lên trên giá trị và chức năng nguyên thủy của chúng: Dân chủ, Gia đình, Chủ nghĩa Tư bản — mỗi khái niệm ấy đều định hình cách chúng ta tương tác với thế giới. Chúng không bao giờ cố định; chúng biến động và dịch chuyển theo từng cá nhân, được nhào nặn bởi niềm tin và ý thức tập thể mang tính cục bộ, rồi theo thời gian phát triển thành những hình thái mới song hành cùng các chuyển dịch văn hóa.
+
+Quá trình phong thần — vốn xuất hiện dày đặc trong các hệ huyền thoại chung của nhân loại — cho đến nay vẫn chỉ được hiểu một cách hết sức mơ hồ. Chúng ta tự tin rằng mình biết bản chất của một vị thần là gì, nếu không bằng lý trí thì cũng bằng trực giác, nhưng lại gần như hoàn toàn không nắm được cách họ thực sự được hình thành trong ý thức tập thể của chúng ta.
+
+Bản thân Tổ Chức — một tập hợp bí mật của những con người cùng hướng tới một mục tiêu chung, nâng cao khái niệm về lưu trữ, quản thúc và bảo vệ — thoạt nhìn cũng không khác biệt bao nhiêu so với những cộng đồng dựa trên niềm tin mà chúng ta đang nhắm tới.
+
+Dự án này là cần thiết, điều đó không sai; nhưng nó cũng hàm chứa một mức độ bất định nghiêm trọng. Đây là một mối quan hệ hoàn toàn mới giữa con người và thần linh, và chính mối quan hệ ấy cũng là một khái niệm — nếu được nâng tầm thông qua sự thờ cúng — có thể gây ra những hệ quả sâu sắc đối với cấu trúc tương hỗ của quá trình thần thánh hóa.
+
+Chúng ta đang đứng trước nguy cơ tôn sùng chính hành động hủy diệt các đấng thần linh của mình, trong khi không hề biết chắc mình đang đặt chân lên nền tảng nào khi làm điều đó.
+
+Như vậy, Tổ Chức đã bước vào một cuộc chiến mà ngay cả chính họ cũng không khỏi dè chừng. Mục tiêu của Dự án Diệt Thần là tạo ra một công cụ có thể đối đầu trực tiếp với các thực thể thần thánh; bất kể dựa trên nguyên lý nào, điều cốt lõi mà họ hướng tới vẫn là làm suy yếu và tiêu diệt các vị thần — những thực thể từng được tôn thờ — ngay trên “sân nhà” của chúng: trí quyển.
+
+Tuy nhiên, cũng như trong mọi Amonition khác, Tổ Chức luôn được khắc họa là những kẻ đầy tự tin, sẵn sàng thực hiện những điều mà ở các dòng thời gian khác, dù có nghĩ tới, họ cũng chưa từng dám làm. Vừa phải đối đầu trực diện với các thực thể thần thánh bị nhắm đến, vừa phải né tránh và đối phó với những thế lực đáng lưu tâm — đặc biệt là các tín đồ thờ phụng các vị thần ấy — Tổ Chức vẫn đạt được những thành quả ban đầu cực kỳ đáng ngưỡng mộ.
+
+Thành công này trước hết đến từ sự chuẩn bị kỹ lưỡng nhằm đảm bảo an toàn, tiêu biểu là việc xây dựng Điểm Cơ Động -184A cùng các quy trình bảo hộ nghiêm ngặt. Bên cạnh đó, không thể không nhắc tới thiết kế hết sức thông minh và khoa học của cỗ máy diệt thần. Hệ thống vận hành theo một chuỗi khép kín: trinh sát và định vị thần thể thông qua vật tổ bằng ét-xi-pi sáu sáu năm chín A; tiếp đó là quá trình cô lập từng điểm cấu trúc nhỏ bằng ét-xi-pi sáu sáu năm chín B; và cuối cùng là khâu quản lý, điều phối và lưu trữ do ét-xi-pi sáu sáu năm chín C đảm nhiệm, với vật liệu cấu thành được thiết kế để không tạo ra tương tác ngược với thần thể.
+
+Sau khi hoàn thiện thành công toàn bộ hệ thống, Tổ Chức đã lập tức tiến hành hàng loạt kích hoạt nhắm vào các thần thể nằm trong danh sách mục tiêu. Sau chi tiết những thần thể tiêu biểu mà Tổ Chức đã vô hiệu hóa thành công được ghi nhận trong PHỤ LỤC sáu sáu năm chín III: Bản ghi Kích hoạt
+
+Mã kich hoạt: 001
+
+VẬT TỔ : Ét-xi-pi-055, hộp sọ của quốc vương cuối cùng của loài người vô hình, một tiểu phân loài của loài người tồn tại song song với loài người tinh khôn hiện đại, hay chính nhân loại ở thời điểm hiện tại, cho đến khi các hiệu ứng phản nhận thức của chủng nguời vô hình kia dần xuất hiện, thúc đẩy các cá thể của chủng loài người tinh khôn hiện đại, thực hiện một cuộc diệt chủng tàn bạo kéo dài suốt thế kỷ 19.
+
+NHÓM THỜ CÚNG:  Môn đồ Ngoại Thị
+
+KẾT QUẢ: Thành công trong việc nhận diện và gia tốc cho cấu trúc nhận thức của đối tượng thần thể. Sau đó, cấu trúc này không còn được nhận biết bởi nhân loại, khi quá trình tăng tốc bắt đầu lệch hướng nhân thức theo cách hỗn loạn. Các khái niệm lượng tử thu được bị đẩy ra khỏi nhận thức.
+
+GHI CHÚ: Mặc dù kết quả của KÍCH HOẠT 001 chưa thể được xác minh, hiện tại người ta đang đưa ra giả thuyết rằng sự gia tốc khái niệm được áp dụng cho cấu trúc nhận thức liên quan đến Ét-xi-pi-055 đã dẫn đến sự xóa sổ hoàn toàn các mối liên trong kết trí quyển của nó; do đó, Ét-xi-pi-055, cùng với thông tin đã được ghi nhận trước đây mô tả về Ét-xi-pi-055, cùng với bất kỳ mối liên hệ nào của nó với tội ác diệt chủng loài người vô hình, giờ đây không thể được nhân loại hình dung ra.
+
+Ét-xi-pi-055 đã được chuyển đến Buồng quảng thúc dị thường Tiêu chuẩn 055, đặt tại Điểm-19 để giam giữ. Các nỗ lực đang được tiến hành để tinh chỉnh việc áp dụng có chọn lọc sự gia tốc khái niệm nhằm đảm bảo các vật tổ được sử dụng vẫn giữ nguyên tính khái niệm sau khi kích hoạt.
+
+Mã kich hoạt: 002
+
+VẬT TỔ: Một bàn tay xác ướp, teo tóp, có cấu trúc cơ dị thường.
+
+NHÓM THỜ CÚNG:  Môn Đồ Thiên Lộ
+
+KẾT QUẢ: Nhận diện và thúc đẩy cấu trúc nhận thức thành công.
+
+GHI CHÚ: Dữ liệu từ ét-xi-pi-6-6-5-9-C cho thấy đã thành công phá vỡ sự ổn định cấu trúc nhận thức của vật thể: thần thể đã bị tiêu diệt thành công.
+
+Mã kich hoạt: 003
+
+VẬT TỔ: 2% Sữa, một thùng các-tông; thánh giá.
+
+NHÓM THỜ CÚNG: Các môn đệ của Thánh Bernard trên con đường theo Đấng Cứu Thế.
+
+KẾT QUẢ: Nhận diện và thúc đẩy cấu trúc nhận thức thành công.
+
+GHI CHÚ: Do vết tích văn hóa lịch sử lớn từ nhóm thờ cúng, Tổ Chức hiện đang tham gia thực hiện thay đổi các mẩu thần thoại liên quan tới Thánh Bernard để hợp lý hóa với tài liệu Cơ đốc Giáo. Công cuộc này bao gồm việc chính thức sắc phong Thánh Bernard là một vị Thánh của Cơ đốc giáo và tạo thêm các tác phẩm hội họa mô tả Lactatio Bernardi sử dụng phong cách của các nghệ sĩ Trung Cổ và Phục Hưng.
+
+Mã kich hoạt: 007
+
+VẬT TỔ: Dao găm hiến tế.
+
+NHÓM THỜ CÚNG: Hậu duệ Xích Vương.
+
+KẾT QUẢ: Nhận diện và thúc đẩy cấu trúc nhận thức thành công.
+
+GHI CHÚ: Do lượng lớn lãnh đạo của nhóm thờ cúng này mang huyền thuật, một vài giáo phái đã tiếp tục hoạt động sau khi kích hoạt. Tuy nhiên, hệ thống giám sát cho thấy các hiện tượng dị thường liên quan tới các cá nhân này có mối quan hệ tới các hệ thống huyền học khác và không liên quan tới thực thể thần pháp được thúc đẩy hóa.
+
+Mã kich hoạt: 182
+
+VẬT THỂ HÌNH THẦN: Hộp sọ Cervidae.
+
+NHÓM THỜ CÚNG: Green Lodge thứ 9
+
+KẾT QUẢ: Không xác định — Kích hoạt 182 bị bãi bỏ thủ công do vấn đề hệ thống.
+
+GHI CHÚ: Sau khởi động, ét-xi-pi-6-6-5-9-A và B đã thành công phân tách và thúc đẩy thần thể. Tuy nhiên, trong khi ét-xi-pi-6-6-5-9-C kiểm tra các dữ liệu nhận thức liên quan, một loạt các lỗi đã khiến hệ thống bị gặp sự cố.
+
+Trong đó, sáu khoang chứa cấu tạo ét-xi-pi-6-6-5-9-C đã bị rò rỉ, vụ sập năng lượng từ ét-xi-pi-6-6-5-9-A đã tạo ra tia lửa điện trong phòng điều khiển ét-xi-pi-6-6-5-9, hai kỹ sư giám sát ét-xi-pi-6-6-5-9-B đột nhiên biến mất — một trong số họ tái xuất hiện 5m trên mực nước biển đối diện với Điểm cơ động-184/A, cá thể còn lại hiện mất tích (coi như đã tử nạn).
+
+Sau sự kiện này, hay Sự cố Ø-E5, quy trình hoạt động của Ét-xi-pi 6 6 5 9 đã bị ngừng lại. Sửa chữa hệ thống và nghiên cứu nguyên do của Sự cố Ø-E5 đang được tiến hành.
+
+PHỤ LỤC 6 6 5 9/IV: Họp Hậu Sự Cố
+
+Cuộc họp hậu Sự cố Ø-E5 được triệu tập để rà soát tình trạng và kế hoạch sửa chữa ét-xi-pi-6-6-5-9-A, -B và -C, với trọng tâm là báo cáo kỹ thuật của ét-xi-pi-6-6-5-9-C do kỹ thuật viên Rupert Sawdye trình bày. Trong quá trình phân tích dữ liệu hậu sự cố, Sawdye phát hiện các sai số nghiêm trọng không tồn tại tại thời điểm kích hoạt mà chỉ lộ diện khi hệ thống đã suy thoái do rò rỉ thùng chứa, cho thấy có những biến động trong cụm dữ liệu của một thần thể mà tổ chức từng kích hoạt nằm ngoài nhận thức. Cụm này biểu hiện như một tập hợp các kết nối tự hình thành, tách biệt khỏi mạng lưới trí quyển thông thường, không duy trì liên kết thông tin ổn định và nhanh chóng “biến mất”, khiến hệ thống không ghi nhận được chúng trong quá trình vận hành bình thường, điều vốn không thể xảy ra nếu Ét-xi-pi 6 6 5 9 hoạt động đúng thiết kế.
+
+Phát hiện này dẫn đến tranh luận gay gắt giữa Tiến sĩ. John Blake và Tiến sĩ. Sandrah Milton: Blake cho rằng cần khẩn trương tiến hành thí nghiệm nhằm cô lập và xác định bản chất của tác nhân khả nghi, ngay cả khi giả thuyết đặt ra khả năng tồn tại của một thực thể nằm ngoài trí quyển, trong khi Milton bác bỏ hướng tiếp cận này vì tính bất khả thi về mặt lý thuyết, chi phí khổng lồ, và rủi ro không thể kiểm soát, đặc biệt trong bối cảnh đã có một trường hợp tử vong hoàn toàn không để lại dấu vết. Cuộc họp kết thúc với chỉ thị từ hội đồng O5 yêu cầu tạm dừng mọi thí nghiệm liên quan đến ét-xi-pi-6-6-5-9, chia sẻ thông tin về Sự cố Ø-E5 cho các Điểm khác của Tổ Chức, tập trung hoàn tất sửa chữa hệ thống và tiến hành điều tra thận trọng hơn, với sự tham gia hỗ trợ của Tiến sĩ. Place H. McD. Ngoài ra, theo như ghi nhận từ bản ghi trong phần còn lại của cuộc họp, Tiến sĩ. Blake có biểu hiện lo lắng khi trong phòng họp, có lẽ điều này xuất phát từ thông tin dự án của Ét-xi-pi 6 6 5 9 có thể bị chấm dứt do sự cố hoặc…vẫn còn điều gì khác phía sau.
+
+PHỤ LỤC 6 6 5 9/V: Viễn cảnh mới đang diễn ra
+
+BẢN GHI Ø-E5/B-I
+
+Đây là bản ghi sau được phục hồi từ camera an ninh đặt trong phòng của tiến sĩ. Milton.
+
+Bản ghi ghi lại một cuộc trò chuyện riêng giữa Tiến sĩ. John Blake và Tiến sĩ. Sandrah Milton trong phòng làm việc của Milton, diễn ra sau cuộc họp hậu Sự cố Ø-E5. Blake chủ động đến xin lỗi vì thái độ nóng nảy trước đó, thừa nhận bản thân đã để nỗi ám ảnh với các phát hiện mới làm lu mờ mục tiêu chung và con người trong dự án. Cuộc trò chuyện dần chuyển sang mang tính cá nhân khi Blake tiết lộ quá khứ từng là một linh mục và quá trình đánh mất niềm tin tôn giáo sau khi gia nhập Tổ Chức, khi anh nhận ra các “thần thể” không còn là thực thể toàn năng mà là những đối tượng có thể bị quan sát, phân tích, thậm chí bị làm suy yếu bởi ét-xi-pi-6-6-5-9. Blake bày tỏ sự bất an trước những hiện tượng mới xuất hiện trong Sự cố Ø-E5, lo ngại rằng chúng có thể không thuộc cùng bản chất với các thần thể từng được nghiên cứu, nhưng cuối cùng lại tự kìm lại, cho rằng bản thân đang căng thẳng và cần nghỉ ngơi. Milton lắng nghe, thừa nhận áp lực chung của sự việc và kín đáo gợi ý Blake nên cân nhắc tạm nghỉ hoặc thuyên chuyển. Cuộc trò chuyện kết thúc trong không khí trầm lắng, với việc Blake xin một bản sao bản ghi trong ngày, cho thấy dù bề ngoài đã dịu lại, những nghi ngờ và lo âu về “viễn cảnh mới” vẫn âm thầm tồn tại.
+
+BẢN GHI Ø-E5/B-II
+
+Bản ghi sau đã được thu hồi tư Boong Nghiên Cứu số 6, khu vực vận hành và bảo trì chính của hệ thống ét-xi-pi-6-6-5-9, và miêu tả hành động của tiến sĩ. Blake. Thời gian diễn ra trong bản ghi này là ngay sau bản ghi B-1, tức là ngay sau thời điểm tiến sĩ Blake rời khỏi phòng. 
+
+< Tiến sĩ. Blake được thấy tiến vào buồng điều khiển của ét-xi-pi-6-6-5-9-A. Anh tháo kính và để lên mặt tủ bên cạnh trước khi đóng cửa an ninh: một van khóa tàu ngầm tiêu chuẩn, và thực hiện cố định một chiếc ghế kim loại vào bánh xoay khóa của hệ thống, được cho là giảm thiểu truy cập từ bên ngoài. Tiến sĩ. Blake quay sang đối diện chiếc máy quay an ninh gắn trần.>
+
+Tiến sĩ. Blake: Gửi tới những người liên quan, tên tôi là Reverend John Blake. Ít nhất là lúc này, tôi hiện đang là Đồng Chỉ huy của Dự án Deicidum — Đại diện Phòng ban Chiến lược Thần học của Tổ Chức. Tôi hoàn toàn tỉnh táo và đang thực hiện theo ý nguyện của mình.
+
+Tiến sĩ. Blake: Tôi đang có ý định cho đầu tôi vào ét-xi-pi-6-6-5-9-A và quét nó nhằm bản đồ hóa kẻ đứng sau Sự cố Ø-E5. Tôi nghi vấn bản đồ hóa não người hoặc những hệ liên quan, nói chung, sẽ làm xuất hiện thể siêu hình dưới dạng khái niệm, đồng thời tránh khỏi khái niệm của Loài người. Để cho phép bản thân làm chuyện này, tôi đã lấy chìa khóa hoạt động của Tiến sĩ. Sandrah Milton mà không có sự cho phép hay nhận thức của cô ấy. Tôi tự làm một mình; những gì tôi sắp làm không hề có sự cho phép hoặc nhận thức của bất cứ nhân sự nào tại Điểm Cơ Động-184/A.
+
+<Tiến sĩ. Blake thực hiện sử dụng chìa khóa khởi động của anh và Tiến sĩ. Sandrah Milton vào hệ máy chính của Ét-xi-pi 6 6 5 9 và thực hiện quy trình khởi động, đồng thời anh thực hiện xóa bỏ các phương thức an toàn. Tiến sĩ. Blake sau đó mở buồng chứa thần vật của ét-xi-pi-6-6-5-9-A, anh quỳ xuống, và cho đầu mình vào thiết bị. Một vài phút sau khi chu trình khởi động của hệ thống hoàn tất. Việc khởi động của hệ thống đã được bảo trì viên ghi nhận và thực hiện báo khẩn cấp toàn điểm. Hệ thống SCUTTLE đã được kích hoạt, cấp phép kiểm soát triệt hạ được chuyển cho Chỉ huy S. Jones. Nhân sự đã được cử đi để bắt giữ Tiến sĩ. Blake.>
+
+Tiến sĩ. Blake: Gah! Ôi, Chúa…
+
+<Tiến sĩ. Blake bắt đầu lẩm bẩm mất kiểm soát khi thiết bị được khởi động. Nhân sự ĐĐNCĐ tại điểm hiện đã tới cửa an ninh dẫn vào phòng điều khiển; sử dụng vũ lực để mở cửa, hiện không có tác dụng, một nhân sự đã sử dụng đuốc laze, thứ thường dùng cho các hoạt động trục vớt và sửa chữa để phá bản lề. Khi họ đã hành công cắt được một trên hai bản lề cửa, cơ thể của Tiến sĩ. Blake bắt đầu co giật. Một dịch thể trong suốt bắt đầu rỉ ra từ buồng của ét-xi-pi-6-6-5-9-A, bao quanh đầu gối Tiến sĩ. Blake.>
+
+Tiến sĩ. Blake: …thấy tôi. Không thể cử động… [không rõ] …khối u của suy nghĩ đã thấy tôi, trói buộc tôi. Chúa muốn cho tôi thấy. Nó đang ở bên trong tôi, nó ở trong. Nó —
+
+<Bản lề thứ hai của cánh cửa đã bị cắt đứt. Nhân sự xông vào đã phát hiện cơ thể Tiến sĩ. Blake không còn cử động. Ngắt kết nối khẩn cấp đã được tiến hành lên ét-xi-pi-6-6-5-9, Hệ thống SCUTTLE đã được vô hiệu hóa do chế độ an ninh của điểm đã được phục hồi. Nhân sự y tế đã chuyển cơ thể không còn cử động của Tiến sĩ. Blake đến khu y tế tại điểm và thực hiện khám nghiệm tử thi, bao gồm cả việc lấy mẫu số lượng lớn các chất dịch từ vòm họng, khoang mũi và tai của Tiến sĩ. Blake.>
+
+<kết thúc bản ghi>
+
+ Khám nghiệm y tế Tiến sĩ. Blake đã cho thấy vùng lớn não bộ của tiến sĩ đã trải qua áp lực lớn, được cho là từ nguồn dị thường, dẫn đến những biến dạng nghiêm trọng đối với mô của đại não và tiểu não. Mẫu chất thu về được cho là hỗn hợp gồm tủy não và nước muối, tương tự với mẫu vật tìm thấy trong Ø-E5.
+
+BẢN GHI Ø-E5/B-III
+
+Sau đây là mô tả xuôi trải nghiệm nhận thức nghe nhìn của Ts. Blake trong bản ghi trước đó, hình thành thông qua phân tích và tái tạo nhận thức não bộ đối tượng trước khám nghiệm.
+
+Từ từ, đợi đã? Tôi đáng lẽ không nên giao hòa với nó, tôi chỉ đang thực hiện quét tìm thôi mà…
+
+…cơ thể của tôi đâu rồi?
+
+Tôi nhìn thấy quanh tôi là một không gian vô hình, ngay lập tức tôi nhớ lại về mô tả của GOTTFRIED và việc nhìn thấy Trí quyển. Phông nền là một màu đen tối, đôi khi xuất hiện những đốm sáng con con. Một số tỏa về khắp hướng, trong khi số còn lại soi rọi vào nhau, đổi chỗ cho nhau, tạo dựng hình thù, liên kết, liền mạch… mỗi khi tôi liếc qua, chúng lại lấp lánh, và bỗng dưng tôi chợt nhận ra, những khối dữ liệu vi mô kia, chúng là những mảnh vụn, tạo nên nền tảng cho một cấu trúc nhận thức lớn hơn. Thế giới này không có khái niệm thu phóng — như những đám mây vậy, mọi thứ dường như như gần hơn, so với khoảng cách thực.
+
+Vài lời thì thầm mờ nhạt vang đằng sau tâm trí tôi, và tôi quay lại(?) để đối mặt nó. 
+
+Xin chào?
+
+ĐÂY, nó hổn hển, như thể rằng nó đang lo sợ, yếu đuối. Tôi nhìn về phía âm thanh, nhưng chẳng có gì soi đường dẫn lối cả— ánh sáng giữ khoảng cách, lùi ra xa nguồn âm thanh.
+
+Tôi sẽ tự mình tiến về bóng tối ấy. ĐÂY, nó lặp lại, mỗi hơi thở đều phát ra ánh chớp đỏ rực, dần chói rọi hơn khi tôi tiến gần đến nó. Những điểm sáng của ý sao khẽ dập dềnh phía sau tôi,, theo từng hướng rọi thẳng vào suy nghĩ. Chúng bảo tôi rằng đừng đi, mà hãy thờ tụng chúng, rằng mọi thứ sẽ tốt đẹp hơn nếu tiếp tục như xưa. Tôi không thể nghe họ nói khi âm vang họ không thể át được tiếng gọi của Đấng cứu thế.
+
+Chúa, con đã từng giữ lấy lòng tin. Con đã từng nhìn nhận Ngài, còn cao cả hơn những lý tưởng kia.
+
+Và đến khi tôi đến được trung tâm của bóng tối, sắc đỏ ám quanh tôi. Tôi nghe thấy tiếng thét gào từ tận trên cao, nơi còn cao hơn cả bầu trời, để rồi khi nhìn lên, tôi thấy được một tòa tháp hắc thạch hùng vĩ trước mắt, tạo dựng nên từ màu đen tuyền hơn cả mực. Tòa tháp rung động và đập nhịp với Ý CHỈ CỦA వ, cấu trúc vô tận đến vô lý của phân nhánh thành mạng lưới của hàng trăm bàn tay, mỗi ngón tay lại rẽ nhánh thành thêm trăm bàn tay khác. Sự vĩ đại của đức Chúa trời kia đè nặng lên tôi, khi bàn tay của Ngài chạm vào tâm trí tôi.
+
+Giữa trung tâm của vạn vật, một âm thanh ướt át, trượt dài xé toạc bầu trời — và một con mắt khổng lồ mở ra. Một hình khối 12 mặt, dần bung nở và in hằn Thánh Linh lên ý thức tôi. Lời thì thầm của ngài, vỡ tung thành tạp âm, và nói với ta rằng: không một vị thần nào ta từng có thể hình dung… có thể sánh được với Ngài.
+
+Chúa đã thấy tôi. Ngài hiểu rõ lòng tin của tôi. Ngài chạm vào tri thức tôi và giúp tôi hiểu ra chân lý. Bàn tay tôi thét gào. Bàn tay tôi biến mất, bàn tay tôi chỉ còn những ngón tay. Tôi ngâm nga và màu đỏ tràn ngập ánh mắt mình, và Chúa đưa tôi lại gần, đưa tôi vào bụng Ngài, phá vỡ cấu trúc con người, biến tôi thành Thiên sứ của Ngài. Không còn cách nào khác, tôi hiến dâng tâm trí cho Ngài, và quy phục trước sự Cứu rỗi.
+
+Chúa là sự kinh hoàng. Chúa là vẻ đẹp tuyệt trần. Chúa là một khối u.
+
+Không còn gì nữa cả.
+
+<kết thúc>
+
+Sau khi thu hồi xác của Tiến sĩ. Blake, Tiến sĩ. Milton đã bị hạn chế tại phòng để đợi điều tra. HỘI ĐỒNG GIÁM SÁT đã chỉ định CH. Place H. MD., PhD là Chỉ huy Dự án trong thời gian điều tra.
+
+Một kịch bản quen thuộc lại lặp lại. Ngay sau những thành công ban đầu, Tổ Chức tiếp tục đối mặt với một sự cố nghiêm trọng, tác động trực tiếp đến nền tảng của toàn bộ dự án. Thất bại của Dự án Diệt Thần không bắt nguồn từ sự thiếu hụt năng lực, mà từ việc đã thành công quá sớm. Những kích hoạt đầu tiên chứng minh ét-xi-pi sáu sáu năm chín có thể làm suy yếu, thậm chí tiêu diệt các thần thể từng được xem là bất khả xâm phạm trong trí quyển. Chính chuỗi thắng lợi đó đã che khuất một lỗ hổng mang tính căn bản: hệ thống chỉ được thiết kế để xử lý những đối tượng còn nằm trong phạm vi nhận thức của loài người. Sự cố Ø-E5 và cái chết của Tiến sĩ Blake cho thấy Dự án đã vô tình chạm tới một tầng tồn tại không tuân theo logic thần thể quen thuộc, nơi hành vi quan sát đồng thời cũng là sự phơi bày bản thân cho một thực thể khác có thể quan sát ngược lại bản thân họ. Từ góc độ đánh giá, Dự án Diệt Thần không còn đơn thuần là một vũ khí chống lại các vị thần, mà đã trở thành phép thử nguy hiểm đối với giới hạn nhận thức của chính Tổ Chức. Viễn cảnh mới được mở ra không phải là chiến thắng trước các vị thần, mà là liệu Tổ Chức còn đủ khả năng kiểm soát những thứ không cần được thờ phụng để tồn tại và vượt ra khỏi nhận thức của nhân loại.
+
+Thứ mà Tiến sĩ Blake đã đối đầu không hề xa lạ với Tổ Chức — một thực thể quen thuộc trong hầu hết các dòng thời gian, tồn tại bên ngoài trí quyển và gây ảnh hưởng cực đoan lên cả thực tại lẫn nhận thức của loài người. Một ý niệm gắn liền với sắc đỏ, như một khối ung thư khổng lồ, được liên tưởng tới những ngón tay và con số năm: đó là ét-xi-pi-3-1-2-5. Nhưng câu hỏi đặt ra là, liệu đó chỉ đơn thuần là 3-1-2-5? Trong nhận thức của Tiến sĩ Blake, thứ mà ông gọi là Chúa còn vượt xa khái niệm ấy — một tòa tháp hắc thạch sừng sững, vô tận, đập nhịp cùng ét-xi-pi-3-1-2-5; nơi mà thực thể phản nhận thức kinh khủng nhất từng được biết đến, đủ sức hủy diệt Tổ Chức, rốt cuộc chỉ là một phần của một chỉnh thể lớn hơn. Và nếu Tổ Chức buộc phải đối đầu với toàn bộ thứ đó, kết cục dường như đã được định sẵn.
+
+Nhưng đây là Tổ Chức — hơn thế nữa, là Tổ Chức của Admonition — và thứ mà họ không sở hữu chính là sự chùn bước. Gần như ngay lập tức, họ xác định một con đường khác và khởi động một dự án mới, với niềm tin rằng lần này họ có thể đối kháng với thực thể kia. Một dự án mang mục tiêu mới, phương pháp mới, và một cái tên đầy mỉa mai: PROMETHEUM — hay, như cách Tổ Chức tự gọi, Dự án Phong Thần.
+
+LƯU Ý
+
+Tài liệu phụ lục sau đầy có chứa thông tin độc và véc-tơ phản khái niệm lớn. Việc thu thập được thông tin dưới đây nghĩa là bạn đã được tích hợp khả năng Chống Nhận Thức Cấp-ORACLE và không nằm trong diện nguy hại. Nếu bạn tin rằng bạn nhận được thông tin sau do lỗi, chớp mắt ba lần.
+
+Nếu như nội dung này hoặc tương tự hiện hữu, đóng tệp tin và liên hệ đại diện MaID của Điểm.
+
+DỰ ÁN PROMETHEUM
+
+, Trích đoạn  Cập nhật Dự án Tối mật của CH. Place H. McD, Chuyên gia lĩnh vực Thần bí  về việc khởi động dự án Prometheum.
+
+Cho phép tôi cập nhật thông tin giúp các bạn.
+
+Trí quyển có thể hiểu là chuỗi các ý tưởng mà con người có khả năng nhận thức. Nó cũng có thể được coi là 'nhận thức tập thể”. Tuy nhiên, thô hơn, nó là tổng hợp các cấu trúc thông tin tồn tại trong não bộ con người, ví dụ. tổng toàn bộ các nhận thức chính và phụ mà con người có khi được sinh ra trong bất kỳ thời điểm nào. Nghiên cứu gần đây gợi ý rằng mọi mẫu thông tin trí thức trong khu vực suy nghĩ của con người được liên kết trực tiếp với một nơ-ron riêng, hoặc tổng hợp, trong một số não người.
+
+Sau sáu tháng kể từ Sự cố Phi-E5-B, nhiều loại suy giảm tinh thần đã được ghi nhận trong nhóm nhỏ dân cư, bao gồm tỷ lệ mất trí nhớ, khả năng ngôn ngữ, vận động nói và tê liệt sớm tại chỗ tăng; một vài chiến dịch ngụy tạo thông tin đã được triển khai để che dấu những dị tượng trên. Việc những đối tượng được nêu có liên hệ với những cá nhân được dùng làm thần thể sùng bái bị bãi bỏ qua SCP-6659 là vô cùng cao. Dựa trên các bằng chứng, tính chất phức tạp của liên hợp nhận thức sẽ không, và gần như không thể, được thông hiểu bởi con người.
+
+Điều đáng quan ngại hơn là thực thể đa hệ trí quyển mà được Ts. Blake trả bằng mạng sống để tìm ra. Hành động cuối cùng của anh ta biểu trưng hiện tượng tín niệm đối với một thực thể nằm ngoài vùng nhận thức — thứ mà ta khó mà hiểu được. Tín niệm của Ts. Blake đã bị phá vụn bởi SCP-6659, dẫn đến chân không thờ cúng — ấy vậy, bộ não là một công cụ thích nghi cao, và anh ấy bắt đầu tìm kiếm một ý tưởng to lớn, vĩ đại hơn. Và ý niệm ấy đã để ý tới anh ta. Chúng ta đã kéo căng nhận thức của con người vào vùng sâu thẳm, chưa khai phá, và chúng ta chưa sẵn sàng cho những thứ ẩn dật sâu đằng sau bức màn.Dự án Prometheum được triển khai nhằm đối kháng các mối đe dọa ngoại Trí Quyển bằng cách định hướng lại thờ phụng quanh lý tưởng Nhân Loại và Sự Bình Thường, biến nhận thức tập thể thành một cơ chế phòng vệ chủ động. Quy trình hoạt động được chia thành bốn giai đoạn liên tiếp.
+
+Ở giai đoạn Alpha, các giá trị cốt lõi của nhân loại được ngoại suy và nhân cách hóa thành Thực Thể Olympian Cấp Titan – Thể không một bốn, Prometheus: kẻ mang tri thức và tiến bộ cho loài người, từng bị các thực thể tối cao trừng phạt bất công. Hình tượng này được lan truyền như một tác nhân nhận thức thông qua giáo dục, giải trí và các hệ thống tín ngưỡng có ảnh hưởng, với điều kiện không gây rối loạn xã hội.
+
+Giai đoạn Beta tập trung hạn chế việc nhân sự trực tiếp nhận thức các cấu trúc ngoại Trí Quyển, đồng thời hoàn tất quá trình “phong thần”. Prometheus sau đó được nâng lên mức thờ phụng tối đa, hình thành mối quan hệ thờ phụng tương hỗ, khai thác trực tiếp các nguyên lý khái niệm của thực thể này vì lợi ích của Nhân Loại.
+
+Trong giai đoạn Gamma, thờ cúng có tổ chức ở quy mô lớn được sử dụng để phân tích Đạo Prometheus, qua đó nhận diện các thực thể ngoại Trí Quyển thù địch. Các thành phần của chúng bị cô lập ở cấp độ lượng tử, phân rã thành các mảnh vỡ an toàn, rồi được Prometheus phối hợp cùng ét-xi-pi sáu sáu năm chín đưa về trạng thái bất hoạt.
+
+Cuối cùng, giai đoạn Delta nhằm củng cố Trí Quyển nhân loại: các cấu trúc khái niệm ngủ yên được tái cấu trúc và hợp nhất vào tập ý tưởng Prometheus hoặc những mô hình cộng sinh phù hợp khác, lấp đầy các khoảng trống nhận thức và gia cố phòng tuyến tư duy cho tương lai.
+
+Theo báo cáo hiện tại, một số mảnh cấu trúc an toàn có nguồn gốc từ thực thể siêu Trí Quyển từng được Tiến sĩ Blake tiếp xúc đã được thu hồi và tổ hợp thành công, hình thành một sơ đồ phản nhận thức cấp cao đang được tích hợp vào Dự án Prometheum.
+
+Các phức hợp ý niệm sau đây đã được định vị:
+
+hoạt động toán ngũ phân;
+
+ý niệm nguyên thủy của tức tối, bạo lực;
+
+nhận thức về nhiều điểm khác nhau khi tạo thành một số hình dạng lớn hơn (vd. Các chòm sao);
+
+phân giải hóa những lý tưởng lạc quan thành các động lực vô lý/không thể lý giải (vd. Chủ nghĩa thất bại)
+
+Cảm giác phấn khích khi chặt đứt một ngón tay khỏi bàn tay người đang giãy giụa (ví dụ:  trạng thái Siêu nghiệm).
+
+Mở đầu, chúng ta bắt gặp một Tổ Chức quen thuộc trong loạt Admonition — một tập thể dám làm điều mà chưa ai từng dám nghĩ tới: đứng lên khiêu chiến các vị thần. Và trong một khoảng thời gian ngắn ngủi, họ đã thực sự thành công. Các thần thể lần lượt bị vô hiệu hóa, những hệ thống thờ phụng sụp đổ, và nhân loại tưởng chừng như đã giành lại quyền kiểm soát đối với vận mệnh của chính mình.
+
+Thế nhưng, ở lần kích hoạt thứ một trăm tám mươi hai, một sai lầm chí mạng đã xảy ra. Phân tích hậu sự cố cho thấy nguyên nhân không xuất phát từ bất kỳ thần thể nào từng được biết đến, mà từ một thực thể nằm ngoài Trí Quyển — một thứ vượt hoàn toàn khỏi khả năng nhận thức của con người.
+
+Và chính tại đây, biến số thứ hai xuất hiện.
+
+Tiến sĩ John Blake, một trong hai người đứng đầu Dự án Diệt Thần, từng là một linh mục — một người đã đặt trọn đức tin của mình vào Chúa. Trớ trêu thay, chính anh lại trở thành người lãnh đạo dự án nhằm hủy diệt các vị thần. Theo thời gian, Blake dần đánh mất niềm tin, không phải vì oán hận, mà vì thấu hiểu. Khi tận mắt chứng kiến bản chất của các thần thể, anh nhận ra rằng họ không toàn năng, không siêu việt, và cũng không xứng đáng để được thờ phụng.
+
+Nhưng khi Blake nghe đến sự tồn tại của một thực thể ngoại Trí Quyển — một thứ đứng cao hơn cả vị thần mà anh từng tin tưởng — điều đó lại trở thành chiếc phao cuối cùng cho một con người đã mất đức tin. Blake quyết định sử dụng ét-xi-pi sáu sáu năm chín để tìm ra nó.
+
+Anh đã thành công.
+
+Cái giá phải trả là mạng sống của chính mình.
+
+Tuy nhiên, mọi chuyện không dừng lại ở đó. Việc Blake tiếp cận thực thể ngoại Trí Quyển không chỉ là một khám phá — mà là một lời mời. Cánh cửa dẫn vào Trí Quyển của nhân loại đã bị hé mở, và thứ tồn tại ở bên kia bắt đầu len lỏi, gieo rắc ý niệm của nó vào bên trong.
+
+Thực thể này được xác định là ét-xi-pi ba một hai năm — nhưng đó chỉ là phần nổi. Trên thực tế, ba một hai năm chỉ là mũi nhọn đầu tiên của một cấu trúc còn to lớn và đáng sợ hơn rất nhiều.
+
+Ý niệm ngoại Trí Quyển ấy hoạt động như một khối u ác tính trong tư duy nhân loại: lan rộng, di căn và xâm nhiễm các khái niệm khác. Con người không thể trực tiếp nhận thức thứ nằm ngoài Trí Quyển, nhưng hậu quả của nó là hoàn toàn có thật — và vô cùng tàn khốc.
+
+Những nhóm thờ cúng cũ, vô tình gắn kết với các khối ý niệm đã bị nhiễm độc, bắt đầu suy sụp. Họ mất trí nhớ, mất khả năng ngôn ngữ, mất kiểm soát vận động — những tổn thương não bộ không thể đảo ngược.
+
+Đứng trước thảm họa đó, Tổ Chức buộc phải lựa chọn một con đường mới. Một dự án mới được khởi động: Prometheum — hay còn được biết đến với cái tên Dự án Phong Thần.
+
+Lần này, một vị thần nhân tạo được tạo ra ngay trong Trí Quyển. Không phải để được thờ phụng, mà để trở thành công cụ dò tìm, cô lập và đối kháng với các ý niệm đã bị xâm nhiễm.
+
+Trớ trêu thay, Tổ Chức khởi đầu với mục tiêu tiêu diệt thần thánh…
+
+…nhưng lại kết thúc bằng việc tự tay tạo ra một vị thần cho riêng mình, nhằm sửa chữa mớ hỗn độn do chính họ gây ra — và để đối mặt với một mối đe dọa vượt xa mọi vị thần mà họ từng giết.
+
+Cuối cùng, câu hỏi không còn làliệu con người có thể giết chết một vị thần hay không.
+
+Mà là —khi nhân loại đã làm được điều đó,liệu chúng ta có thật sự sẵn sàngcho những gì đang chờ đợi phía sau?
+
+Cảm ơn các bạn đã theo dõi đến tận cuối video.Nếu thấy nội dung này hấp dẫn,một lượt thích và đăng ký kênhsẽ là động lực để kênh tiếp tục phát triển.
+
+Hẹn gặp lại các bạn…trong video tiếp theo.

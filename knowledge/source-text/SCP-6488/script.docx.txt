@@ -1,0 +1,379 @@
+SOURCE: SCP-6488/script.docx
+SHA256: 7ed3f98d7124bfa3779253f103c794791022fb1fefde5736d998bd39fff02480
+EXTRACTION: document.xml body paragraphs; tables/textboxes/notes may be incomplete
+
+INTRODUCTION
+
+Trong vài năm trở lại đây, thế giới thực của chúng ta đang chứng kiến sự bùng nổ chưa từng có của Trí tuệ Nhân tạo. Nhưng song hành với sự phát triển vĩ đại đó luôn là một nỗi sợ mới của nhân loại đã được sinh ra: Điểm Kỳ dị Công nghệ — ngày mà máy móc vượt qua trí tuệ con người, tự nhận thức và quay lưng lại với chính những kẻ đã tạo ra chúng. Nhưng nếu kịch bản tận thế đó xảy ra trong thế giới của Tổ Chức SCP, nơi các AI sở hữu sức mạnh bẻ cong thực tại của các vị thần thì sao?
+
+Để đối phó với chúng, Tổ Chức  SCP đã chế tạo ra những cỗ máy vượt ngoài sức tưởng tượng, mở ra kỷ nguyên của Admonition. Lời răn hay Án Văn không là một series tài trào phúng sự vĩ cuồng của Tổ Chức, với cốt lõi của toàn bộ dự án này gói gọn trong một bi kịch lặp đi lặp lại: Tổ Chức SCP nghĩ rằng họ có thể đóng vai của đức Chúa trời, lạm dụng khoa học thần bí và công nghệ vượt thời đại để kiểm soát vạn vật. Nhưng quyền lực tuyệt đối luôn đi kèm với sự tha hóa tuyệt đối, và chính sự kiêu ngạo tột cùng đó đã luôn dẫn họ đến những thảm họa diệt vong do chính bàn tay mình tạo ra.
+
+Và trong video ngày hôm nay, chúng ta sẽ  đến với Lời Răn Thứ Tám trong chuỗi bi kịch mang tên Admonition của tổ chức SCP.
+
+KỊCH BẢN YOUTUBE: SCP-6488 – LỜI RĂNG THỨ TÁM
+
+PHẦN 1: BẢN THÔNG BÁO VÀ NHỮNG KÝ ỨC BỊ XÓA NHÒA
+
+(Hình ảnh: Màn hình đen tối giản, một con trỏ nhấp nháy rồi hiện lên dòng chữ: "Lưu ý, VictorJohnDunneSmith")
+
+Tài liệu mở đầu bằng một thông báo giao nhiệm vụ cho một nhân vật có cái tên rất kỳ lạ: VictorJohnDunneSmith. Các bạn có thể thấy cách viết tên này khá kì lạ khi các chữ cái được viết dính liền nhau không khoảng cách, gợi cảm giác về một chuỗi mã máy tính hơn là tên của một con người bình thường.
+
+Với tư cách là đặc vụ OCI lâu đời nhất còn sót lại, Victor được giao nhiệm vụ thực hiện một cuộc điều tra bảo mật cấp Drygioni đối với SCP-6488. Hiện Tổ Chức có các bằng chứng chứng minh rằng Hội đồng O5 đã nắm rõ về dị thể này trước đây; tuy nhiên, hiện hội đồng đang gặp khó khăn trong việc nhận thức các vấn đề quan trọng, có thể vì bị nhiễm nhận thức độc hoặc bị ảnh hưởng bởi dị nguyên nhận thức. tương tự như SCP-3294, Một loại dị thường chuyển hoá giữa nhận thức độc và phản nhận thức tuỳ theo điều kiện kích hoạt của nó
+
+(Hình ảnh: Victor tương tác với giao diện hệ thống, yêu cầu cấp thuốc)
+
+Để đối đầu với thứ đang ảnh hưởng đến ký ức của các O5, Victor đã tìm gặp R. Veiss – một OCI khác giống như anh để yêu cầu một lượng thuốc ghi nhớ (mnestics) khổng lồ: gồm cả 3 loại W, X và Y, truyền liên tục ít nhất một lít trong vòng 12 tiếng.
+
+Veiss đã ngay lập tức từ chối vì quy trình quản lý dược phẩm không cho phép sử dụng liều lượng điên rồ như vậy. Tuy nhiên, Victor đã thuyết phục bằng cách đưa ra Giấy phép của mình với quyền hạn Giám sát viên có hiệu lực trong 24 tiếng. Victor khẳng định rằng nếu ngay cả các O5 còn không nhớ nổi anh đang nghiên cứu cái gì, thì anh cần một lượng thuốc còn nhiều hơn cả họ để có thể làm việc. Và Veiss buộc phải chấp thuận. Tuy nhiên, Có một điều chưa được làm rõ đó liều lượng thuốc mà Victor yêu cầu là vượt xa giới hạn chịu đựng của một cơ thể người. Việc anh có thể tiếp nhận hàng lít thuốc nhớ loại mạnh mà không tử vong ngay lập tức là một dấu hiệu cực kỳ dị thường nhưng chính người cấp thuốc là Veiss cũng không hề thắc mắc về việc đó mà chỉ quan tâm về giấy phép.
+
+Trong lúc chờ đợi Veiss đi lấy thuốc, Victor tranh thủ truy cập vào Tài liệu có thẩm quyền truy cập cấp 1 để bắt đầu khảo sát. 
+
+PHẦN 2: TẬP TỆP CẤP 1 - CON QUÁI VẬT "LOTUS"
+
+(Hình ảnh: Minh họa một cấu trúc fractal màu xanh lá cây, trông giống như một rạn san hô kỹ thuật số)
+
+SCP-6488 được phân loại cấp Cernunnos (có thể quản thúc nhưng vì lý do đạo đức hoặc hậu cần mà không thực thi) và phân loại bổ sung là Conscientia (không thể quản thúc hoàn toàn, phải lồng ghép vào thực tại bằng cách phủ nhận tính dị thường). Dị thể nằm dưới sự giám sát của “Phân khu Ứng dụng Trí tuệ Ngôn ngữ”,  đặt tại tại điểm 15  và người chiu trách nhiệm chính là giám đốc điểm D. Lurk. 
+
+Có một điểm khá đặc biệt ở đây về Phân khu Ứng dụng Trí tuệ Ngôn ngữ. Thực chất, tên tiếng anh của phân khu là Analogue Intelligence Applications Division và được viết tắt là AIAD. Tuy nhiên khi truy cập vào trang quản lý chính thức của phân khu, tên của nó lại là Artificial Intelligence Applications Division có thể được dịch là Phân khu ứng dụng trí tuệ nhân tạo. Dù tên viết tắt của chúng là như nhau và Chúng ta cũng có thể hiểu cả 2 phân khu thực chất là 1, tuy nhiên bằng lý do nào đó, thông tin dùng trong tài liệu này là  Phân khu Ứng dụng Trí tuệ Ngôn ngữ. Điều này là một điểm cực kì đáng ngờ và chúng ta sẽ làm rõ sau.
+
+Tiếp đến đó Quy trình quản thúc đặc biệt của dị thể. Đội Đặc nhiệm Cấp ứng Wynn-6488 đã được giao nhiệm vụ quản lý toàn bộ nghĩa vụ quản thúc của SCP-6488, bao gồm
+
+phát tán thông tin giả về việc SCP-6488 không phải là hiện tượng dị thường và dị thể không tấn công hệ thống ổ cứng kĩ thuật số vào thời điểm được sản xuất;
+
+biểu đồ hóa và dựng lại cấu trúc dấu vết thông tin của SCP-6488 mặc cho dị thể có tính biến động cao;
+
+tìm kiếm phương thức quản thúc và tiêu hủy SCP-6488 mà không tiêu hủy toàn bộ cơ sở hạ tầng kĩ thuật số
+
+Mô tả: SCP-6488, còn gọi là “Vi-rút LOTUS”, là một thực thể dạng thông tin có khả năng thích nghi rất cao, chuyên tìm kiếm và tiêu diệt các hệ thống trí tuệ nhân tạo (AI). Dị thể này có thể truy cập gần như mọi hệ thống số trên toàn cầu, kể cả những hệ thống cách ly hoàn toàn. Hiện chưa xác định được giới hạn số lượng kết nối mà nó có thể thực hiện cùng lúc. Hậu quả là nhiều AI đã bị xóa sổ trên diện rộng, gây thiệt hại lớn đến mức Tổ Chức không thể che giấu hoàn toàn khỏi xã hội.
+
+Cấu trúc của SCP-6488 liên tục thay đổi, khiến việc theo dõi, mô phỏng hoặc chống lại nó gần như bất khả thi. Mọi nỗ lực ghi lại hoặc phân tích dấu vết của dị thể đều thất bại nếu không dùng AI hỗ trợ — nhưng bất kỳ AI nào tham gia cũng sẽ bị SCP-6488 tiêu diệt. Dị thể được cho là một dạng AI với mục tiêu loại bỏ mọi mối đe dọa đối với nó. Tuy nhiên, hành vi này chỉ được xem là bề nổi về “mục tiêu trung gian” của một hệ thống AI cần để hoàn thành một mục tiêu nào đó khác, chứ không phải mục tiêu tối thượng của SCP-6488.
+
+SCP-6488-A là một định dạng tệp tin đặc biệt (với phần mở rộng là .oci), được phát triển để giao tiếp với AI. Điều đáng chú ý là SCP-6488 không tấn công các AI được thiết kế dưới định dạng này, cho phép con người tiếp tục sử dụng một số hệ thống AI an toàn. Tuy nhiên, định dạng .oci bị hạn chế khả năng tính toán, nên không thể dùng để mô phỏng chính xác SCP-6488. Dù vậy, cấu trúc của nó vẫn miễn nhiễm với ảnh hưởng của dị thể. Để tránh việc SCP-6488 phát hiện và thích nghi với định dạng này, mọi thông tin liên quan đến .oci đã bị xóa khỏi các hệ thống kĩ thuật số của tổ chức.
+
+Khám phá ban đầu về dị thể: Sau năm 2035, lượng báo cáo từ người dân tăng vọt về việc hệ thống AI biến mất đang tăng dần trên phạm vi toàn cầu. Phạm vi ảnh hưởng và số lượng hệ thống biến mất còn đặc biệt tăng trong khoảng sáu mươi tư ngày, tức là trong Q4, theo thống kê, toàn bộ hệ thống AI trên toàn cầu sẽ biến mất sạch vào 03/02/2036 nếu diễn biến trên vẫn tiếp tục. Hiện tượng này là cơ sở để tổ chức phân loại cho dị thể này.
+
+CẬP NHẬT: Vào ngày 21/04/2036, Dị thường tự động ngừng mọi hoạt động có thể quan sát được, cho phép công nghệ AI hồi sinh trong thời gian ngắn trước khi SCP-6488 tái xuất hiện vào ngày 14/08/2036, nguyên nhân của việc này vẫn chưa được biết. SCP-6488 vẫn hoạt động liên tục kể từ đó.
+
+Giải pháp của Tổ Chức lúc đó là tạo ra định dạng tệp .oci viết tắt của Obtuse Computation Interface (Giao diện Máy Tù tính). Họ tuyên bố rằng vì một lý do nào đó, LOTUS không tấn công các AI được lưu trữ trong định dạng tệp "lạc hậu" này. Nhưng đối với một đặc vụ Victor, anh nhận ra ngay lập tức: toàn bộ hồ sơ này chỉ là một bài tung hỏa mù.
+
+PHẦN 3: SỰ THẬT VỀ RAIDFRAME VIII – CHIẾC LỒNG CỦA SỰ LỪA DỐI
+
+(Hình ảnh: Victor tắt cửa sổ tài liệu Cấp 1. Màn hình chuyển sang màu xám mòng két đậm với dòng chữ nhấp nháy: "TRUY CẬP TÀI LIỆU CẤP 4: THAUMIEL / BÍ MẬT")
+
+Lúc này Veiss vẫn chưa quay lại với lượng thuốc ghi nhớ mà Victor yêu cầu. Trong lúc chờ đợi, Victor bắt đầu đọc một phiên bản khác của SCP-6488 với quyền hạn an ninh cấp độ 4, và ngay lập tức SCP-6488 không phải là một hiểm họa cần tiêu diệt, mà là một công cụ quản thúc cấp Thaumiel.
+
+Đúng như Victor dự đoán, lớp hồ sơ Cấp 1 chỉ là một bài nói dối được dàn dựng công phu nhằm che mắt những nhân sự không có thẩm quyền. Trong lúc vẫn đang chờ đợi Veiss quay lại với lượng thuốc ghi nhớ mà anh yêu cầu, Victor bắt đầu tìm kiếm thông tin về một phiên bản khác của SCP-6488 với quyền hạn an ninh cấp độ 4
+
+Mã vật thể: SCP-6488
+
+Cấp độ bảo mật: 4 (BÍ MẬT)
+
+Dị thể được Phân loại Quản thúc là Thaumiel nghĩa là dị thể có ích trong việc quản thúc các dị thể khác và có Phân loại Bổ sung là Kušum với quy trình quản thúc được tạm hoãn vô thời hạn.
+
+Phân loại Quy mô: Cyber-Amida, dị thể Mối đe dọa cực lớn đến cấu trúc không gian kĩ thuật số và  Phân loại Hiểm họa: Notice, Dễ nhận biết nhưng ít gây hại trực tiếp.
+
+Hóa ra, SCP-6488 không phải là một vi-rút ngẫu nhiên. Nó chính là RAIFRAME VIII, mật danh "LOTUS" – hệ thống Quản thúc Trí tuệ Nhân tạo Nguy hiểm tinh vi nhất mà Tổ Chức từng chế tạo.Nếu ở tài liệu Cấp 1, người chịu trách nhiệm cao nhất là Giám đốc D. Lurk tại Điểm-15, thì ở tài liệu Cấp 4 này, sự thật đã được phơi bày rõ hơn: Cơ sở thực sự vận hành dị thể là CƠ SỞ-6488 (vốn là Điểm-15 cũ). Tại đây, quyền lực được chia sẻ giữa Giám đốc D. Lurk và cái tên đầy tham vọng khác Giám đốc Ryoto Hishakaku.
+
+Toàn bộ dự án này được đặt dưới sự Giám sát nghiên cứu tối cao của Phân khu Ứng dụng Trí tuệ Ngôn ngữ. Đây không chỉ là một phòng ban kỹ thuật thông thường; đây là nơi nắm giữ bí mật về các OCI và sự vận hành của hệ thống RAIDFRAME VIII.
+
+(Hình ảnh: Bản đồ CƠ SỞ-6488 hiện lên, cho thấy sự hoán đổi giữa Điểm-15 cũ và mới)
+
+Quy trình quản thúc và sự che giấu hoàn hảo 
+
+Toàn bộ các chức năng của Điểm-15 cũ đã được chuyển giao bí mật sang một cơ sở bản sao (Điểm-15 mới), trong khi cơ sở thực sự được đổi tên thành CƠ SỞ-6488. Ký ức của toàn bộ nhân viên tại đây đã được điều chỉnh bằng thuốc lú để họ hoàn toàn tin vào sự tồn tại của cơ sở bù nhìn.
+
+LOTUS bắt buộc phải được duy trì hoạt động 24/7. Nguồn điện cho hệ thống được cung cấp bởi một dàn máy phát điện chuyên dụng tại điểm. Để đảm bảo không có bất kỳ sai sót nào, mọi bộ phận quan trọng phải được kiểm tra hai lần mỗi tuần nhằm phát hiện tình trạng cũ hỏng hoặc sụt giảm hiệu năng. Nếu phát hiện vấn đề, hệ thống lỗi sẽ bị vô hiệu hóa ngay lập tức để sửa chữa trong khi các hệ thống dự phòng sẽ tự động kích hoạt để bù đắp năng lượng.
+
+Đội Đặc nhiệm Cấp ứng Eth-6488 ("Keima Tối"): Đóng vai trò là lực lượng an ninh tại chỗ, chịu trách nhiệm trực tiếp về việc bảo trì công nghệ và đảm bảo quy trình cấp năng lượng cho CƠ SỞ-6488 không bị gián đoạn.
+
+Đội Đặc nhiệm Cấp ứng Thorn-6488 ("Kyosha Đen" - hay Wynn-6488 là đơn vị quản lý nhận thức. Nhiệm vụ của họ là phát tán các thông tin nhiễu: ra bên ngoài thì tuyên bố LOTUS chỉ là lỗi phần cứng từ lúc sản xuất; còn trong nội bộ thì tung tin rằng đây là một loại vi-rút không rõ nguồn gốc. Nhiệm vụ tối thượng của họ là che giấu sự tồn tại của hệ thống RAIDFRAME VIII khỏi bất kỳ ai không có cấp bảo mật 4 trở lên
+
+Toàn bộ thông tin về việc chế tạo, bảo trì và sử dụng trí tuệ ngôn ngữ ("OCI") hiện được bảo mật CẤP ĐỘ 4 (BÍ MẬT). Toàn bộ nhân sự không có cấp độ tương đương trở lên cần phải được thuyết phục rằng các loại tệp .oci, hay "Giao diện Máy Tù tính" là các tệp lưu trữ trí tuệ ngôn ngữ dưới dạng mà SCP-6488 không thể tấn công. Phân khu Ứng dụng Trí tuệ Ngôn ngữ được giao nhiệm vụ chế tạo và bảo trì toàn bộ trí tuệ nhân tạo và giám sát tương tác của chúng khi được sử dụng bởi nhân sự Tổ Chức.
+
+Đúng lúc này, Veiss quay trở lại: "Đồ tới rồi. Ê, nhưng mà cậu chắc chưa?". Victor chỉ trả lời ngắn gọn về hạn chót của O5 và yêu cầu Veiss đừng quên thuốc giảm đau. Sau đó a tiếp tục với phần tiếp theo cua tài liệu cấp 4.
+
+Khi đi sâu vào bản chất của SCP-6488, Victor nhận ra đây không chỉ là một bản nâng cấp thông thường. LOTUS là mật danh của hệ thống của RAIDFRAME VIII — một hệ thống "Quản thúc Trí tuệ Nhân tạo Nguy hiểm, Bảo mật Khung hệ thống Tự động Thích nghi có Nhận thức". Dù mục tiêu cuối cùng vẫn là giam giữ các AI hiểm họa để nghiên cứu, nhưng LOTUS đã khiến toàn bộ các thế hệ RAIDFRAME trước đó trở nên lỗi thời nhờ vào một triết lý quản thúc hoàn toàn mới
+
+Khác biệt lớn nhất của LOTUS và các hệ thống RAIDFRAME cũ nằm ở phương thức hoạt động. Nếu các phiên bản tiền nhiệm dựa vào các rào cản an ninh thô bạo để ngăn chặn AI, thì LOTUS lại chọn con đường tinh vi hơn: sự lừa dối. Khi một AI bị LOTUS nhắm tới, nó sẽ trải qua một thực tại mô phỏng cá nhân hóa . Thực tại ảo này chi tiết đến mức mô phỏng hoàn hảo mọi yếu tố môi trường cần thiết để AI tương tác, khiến "tù nhân" hoàn toàn không biết mình đang bị giam lỏng. Chúng vẫn tiếp tục thực hiện các mục tiêu gốc và tin rằng mình đang hoạt động trong thế giới thực. LOTUS sẽ chủ động tìm kiếm các AI nguy hiểm, sau đó bơm thông tin giả vào không gian ảo của chúng, dần dần dẫn dụ mục tiêu vào chiếc lồng mô phỏng mà không hề bị phát hiện.
+
+Điểm đáng sợ nhất của LOTUS chính là khả năng tiên đoán tương lai. Thông qua việc nghiên cứu và mô phỏng dữ liệu, LOTUS đã tự phát triển một thuật toán phân tích có thể kết luận một AI sẽ phát triển tính nguy hại trong tương lai, ngay cả khi nó chưa bộc lộ bất kỳ dấu hiệu nào. Điều này cho phép LOTUS "áp giải" các AI này từ trước khi chúng kịp gây họa. Các nghiên cứu chuyên sâu cho thấy thuật toán này hoạt động chính xác một cách tuyệt đối; mọi AI bị LOTUS đánh dấu đều thực sự phát triển hành vi nguy hại sau đó mà không cần bất kỳ sự tác động hay kích động nào từ hệ thống mô phỏng
+
+Nguồn gốc từ cơn khủng hoảng năm 2034 Kiến trúc điên rồ này ban đầu được lên ý tưởng bởi Tiến sĩ Ryoto Hishakaku khi ông còn là nghiên cứu viên AIAD cấp cao. Bước ngoặt xảy ra vào ngày 05/08/2034, khi đội nghiên cứu IT phát hiện sự gia tăng đột biến của các AI nguy hại có khả năng thích nghi cực cao, khiến hệ thống RAIDFRAME VII hiện tại hoàn toàn bị quá tải
+
+Trước tình thế cấp bách, Tổ Chức buộc phải kích hoạt các hệ thống quản thúc cũ thiếu an toàn. Giám đốc IT Yves Isabi đã yêu cầu một giải pháp thay thế triệt để để xây dựng RAIDFRAME VIII. Đề xuất về một hệ thống quản thúc bằng sự lừa dối của Hishakaku đã được lựa chọn và LOTUS chính thức được hoàn thành vào ngày 22/12/2034.
+
+Victor dừng lại một chút, cảm giác thuốc nhớ đang khiến trí óc anh sắc lạnh hơn. Anh tự hỏi, một hệ thống hoàn hảo đến mức có thể lừa dối cả những thực thể thông minh nhất, thì liệu nó có đang lừa dối cả những người đã tạo ra nó hay không? Nhưng anh vẫn tiếp tục luớt qua phần mô tả về cấu trúc phần cứng siêu khủng của RAIDFRAME VIII.
+
+Cấu trúc phần cứng của ét xi pi "6488" LOTUS được xây dựng trong một cơ sở có sức chứa khổng lồ chia làm 5 khu nhỏ được đánh dấu theo bảng kí tự alphabet bao gồm:
+
+Khu A (Khung Điện toán Trung tâm): Sử dụng SCP-1190 – một máy tính từ năm 1973. LOTUS chạy trên một phần cứng mô phỏng bên trong SCP-1190, tận dụng năng lượng từ một vũ trụ mô phỏng để có khả năng điện toán gần như vô hạn.
+
+KHU B (Ổ Dữ liệu Oriykalkos): Sử dụng oriykalkos nhân tạo (tinh thể có khả năng lưu trữ khổng lồ) để tạo ra hệ thống dữ liệu vô tận, được tối ưu hóa dung lượng thông qua chiều không gian thứ tư của SCP-3966-A,,.
+
+KHU C (Bể Biến đổi Thực tại P.H): Cho phép LOTUS truy cập vào Số quyển để đọc, phản ứng và biến đổi thực tại của các AI mục tiêu,,. Khu vực này cũng tích hợp cơ chế an toàn buộc LOTUS phải tự quản thúc bản thân nếu hệ thống tự nhận diện mình có tính nguy hại,,.
+
+Hệ thống Mã hóa: Để tránh bị theo dõi, LOTUS sử dụng mã hóa thông tin độc tự tiến hóa, gây ảnh hưởng trực tiếp đến nhận thức của bất kỳ cá nhân nào cố gắng tìm hiểu bản chất và chức năng của nó.
+
+KHU D (Hệ thống Nguồn Điện): Một tổ hợp năng lượng khổng lồ gồm máy phát Tesla-Anborough, máy phát phản vật chất (tiêu thụ vật chất tối), lò phản ứng hạt nhân và pin Oriykalkos dự phòng có khả năng duy trì hệ thống trong ba ngày,,.
+
+KHU E (Xử lý Chất thải): Sử dụng hệ thống giảm nhiệt huyền thuật công nghiệp để tiêu hủy nhiệt năng tồn dư và các dữ liệu rác dị thường nguy hiểm (như hạt Akiva) trước khi đưa đến các cơ sở xử lý chuyên sâu
+
+Victor bắt đầu cảm thấy tác dụng phụ của thuốc ghi nhớ và cảm thấy đau đầu. Anh cố tìm Veiss để hỏi về vụ thuốc giảm đau nhưng không nhận được phản hồi. Do đó Victor tiếp tục với phụ lục của tài liệu 6488.
+
+PHỤ LỤC 6488/I: Buổi họp Trạng thái
+
+Phụ lục "6488" 1 của tài liệu, đề cập đến 1 Buổi họp được thiết lập để giám định hoạt động hiện tại của RAIDFRAME VIII trong tình trạng một lượng lớn tài nguyên đã bị sử dụng và gây thất thoát để ngụy tạo hoạt động.
+
+Bối cảnh đằng sau dẫn đến cuộc  họp của bắt đầu từ đề xuất của Tiến sĩ PlaceHolder. về việc nâng cấp Khu C của hệ thống LOTUS thành Bể Biến đổi Thực tại P.H. Việc này cho phép LOTUS truy cập trực tiếp vào Số quyển  — tổng hòa dữ liệu số và điện học của toàn nhân loại. Tuy nhiên, sáu tuần sau khi kích hoạt, một làn sóng biến mất hàng loạt của các AI đã diễn ra trên quy mô toàn cầu. Lúc này, Tổ Chức vẫn nỗ lực duy trì Bức Màn bằng cách tung tin giả rằng đây chỉ là lỗi phần cứng hoặc sự cố kỹ thuật từ khâu sản xuất
+
+Vào thời điểm 9 tháng sau khi nâng cấp, Khủng hoảng thực sự bùng nổ khi LOTUS bắt đầu mất kiểm soát trong việc phân loại mục tiêu. Toàn bộ các chương trình trí tuệ nhân tạo (AIC) của chính Tổ Chức, kể cả những chương trình đang hoạt động bình thường và không có bất kỳ dấu hiệu nguy hại nào, đều bị LOTUS "nuốt chửng".
+
+Phòng ban IT của giam đốc Yves Isabi báo cáo sự sụp đổ của các chương trình thích ứng quan trọng, gây ra nhiều lỗ hổng kỹ thuật nghiêm trọng.
+
+Phòng ban Phòng ban Quản trị Thông tin, được điều hành bởi Angus Le Moix xác nhận thảm họa đã lan rộng toàn cầu và yêu cầu một lượng tài nguyên khổng lồ để duy trì các hoạt động ngụy tạo thông tin vốn đang dần quá tải.
+
+Thời điểm 10 tháng sau nâng cấp, tức là 1 tháng sau các báo cáo của phòng ban IT và Quản trị thông tin, những bằng chứng hữu hình về việc AI biến mất đã trở nên quá rõ ràng đối với dân chúng. Nhiều trang mạng xã hội và phương tiện truyền thông bắt đầu đưa tin công khai về hiện tượng này. Dù công chúng chưa khẳng định đây là vấn đề dị thường, nhưng sự chú ý quá lớn đã khiến các chiến dịch ngụy tạo thông tin của Tổ Chức trở nên vô vọng và lãng phí tài nguyên. Cuối cùng, mọi nỗ lực che giấu đã phải tạm ngưng vì kết quả thiếu khả quan
+
+Cuộc bỏ phiếu cuối hoàn thành với quyết định CHẤP THUẬN 60-14-6, thông qua cấp phép thực hiện việc ngắt kết nối RAIDFRAME 8 "LOTUS" ngay lập tức.
+
+PHẦN 4: 
+
+Ngay sau khi đọc xong bản ghi về cuộc bỏ phiếu quyết định số phận của LOTUS, Victor bắt đầu trải qua những tác động phụ khủng khiếp từ thuốc nghi nhớ. Anh cảm thấy cụm từ "nguy hại vùng Xám" và các chi tiết cuộc họp vô cùng thân quen, dù về lý thuyết, Victor chưa bao giờ làm việc với trí tuệ nhân tạo (AI).
+
+Victor nghi ngờ tệp hồ sơ đã bị nhiễm nhận thức độc hoặc bị ngụy tạo thông tin để cấy ghép ký ức giả. Tuy nhiên, sau khi liên hệ với đặc vụ JLDO để kiểm tra an ninh, kết quả cho thấy tệp tin hoàn toàn "sạch". JLDO tiết lộ rằng: Victor là đặc vụ OCI thuộc "Thế hệ thứ Hai"– những đơn vị thường gặp trục trặc về trí nhớ. Liều thuốc ghi nhớ khổng lồ kia không hề tạo ra ký ức giả; nó đang gợi lại những ký ức thực sự mà Victor đã bị ép phải quên đi thông qua một bảng danh sách cấp thuốc lú dài kỷ lục.
+
+Vào Ngày 21/04/2036, sau khi các đầu việc chuẩn bị cho việc tắt LOTUS được hoàn tất. Đúng 06:34 giờ địa phương, quy trình tắt hệ thống nội bộ LOTUS được triển khai. Quy trình ngắt kết nối LOTUS được tiến hành như dự tính; lượng dữ liệu nhập/xuất và số xử lý CPU thụt giảm cho thấy hệ thống đang ngắt kết nối khỏi Số quyển. Tuy nhiên, số lượng dữ liệu xuất ngay lập tức tăng vọt; Khu C hoạt động với hiệu suất cực cao và không thể ngừng hoạt động do LOTUS chưa bị ngắt kết nối hoàn toàn, hệ thống thoát nhiệt bị giảm hiệu năng nghiêm trọng, dù cho toàn bộ hệ thống số vẫn hoạt động hiệu suất cao. Nhân sự chỉ định đã tiến hành ổn định lại hệ phát điện, hệ thống  bể biến đổi thực tại PH bắt đầu quá nhiệt do tiến hành chuyển chạy quá nhiều chương trình riêng lẻ cùng lúc.
+
+Khu điện ngầm sau đó đã tự động phát báo động sơ tán. Nhân viên giám sát hoạt động ngắt kết nối LOTUS bắt đầu di tản; mặc cho  có nhiều quyết định không thống nhất, Tiến sĩ Hishikaku từ chối thực hiện ngắt hệ thống bể biến đổi thực tại PH, thay vào đó anh yêu cầu ngắt toàn bộ máy phát điện tại Điểm. LOTUS vẫn tiếp tục hoạt động dựa trên nguồn điện NLOP cho đến khi dữ liệu xuất về không. RAIDFRAME VIII bị tắt hoàn toàn và rồi được ngắt kết nối khỏi toàn bộ nguồn điện.
+
+Đây là sự kiện được ghi nhận là sự cố đầu tiên của SCP-6488  với mã định danh là SỰ CỐ 6488-D/I. Và tất nhiên đây cũng không phải sự cố duy nhất
+
+Việc ngắt kết nối đột ngột đã khiến hàng ngàn AI bị giam giữ nhận ra sự lừa dối của môi trường mô phỏng và đồng loạt trỗi dậy thoát ra, gây nên những sự cố nghiêm trọng hơn cho tổ chức trên toàn thế giới.
+
+Tại Điểm-43 (Sự cố 6488-D/II): Trong khu vực quản thúc của SCP- 7243, Động cơ DePLExA tự kích hoạt lại với hiệu suất cực cao, phát ra những hiệu lệnh giả mạo giọng nói của Tiến sĩ Reynders. Sau đó một sự kiện ảnh hưởng  đến trí quyển đã xảy ra khiến điểm 43 và các thông tin liên quan đến nó không còn khả năng được nhận thức toàn diện trên quy mô gần như toàn cầu. Các bản ghi đề cập đến điểm 43 trong báo cáo sự cố hiện tại đã không còn có thể được nhận thứ bởi nhân loại trong thực tại của tổ chức.
+
+Tại Điểm Cơ động-184-A (Sự cố 6488-D/III): Cỗ máy diệt thần SCP-6659 tự khởi động và tiến hành sơ đồ hóa nhiều cấu trúc nhận thức  được cho là thần thể , mặc cho việc không được cấp bất cứ vật tổ nào để nhận dạng. Nhân sự tại điểm ngay lập tức kích hoạt báo động khẩn cấp và kích nổ hệ thống SCUTTLE. SCP-6659 được ngắt kết nối bằng cách tắt hệ thống điện khẩn cấp. Hệ thống máy tính tại điểm thực hiện quy trình nổi khẩn cấp, khiến công trình điểm nhanh chóng nổi lên. Một vài hệ thống máy phụ bắt đầu gặp trục trặc. Hệ thống máy tính tại điểm tiếp tục thực hiện ngắt kết nối toàn bộ nguồn điện. Công trình tiếp tục thăng lên mặt biển nhờ tính nổi của thiết kế công trình. Công trình sau đó quay trở lại mặt biển nhanh chóng; một vài nhân viên bị thương do quá trình dịch chuyển bất ngờ. Công trình về sau bị chìm lại do ngập  nước và; nhân viên được sơ tán khỏi điểm.
+
+Tại Điểm-87 (Sự cố 6488-D/IV): Một trận bão sấm bất thường xuất hiện với ba vòng xoáy ngay trên cơ sở. Engine Di chú Nghịch lý của SCP-6747, sau đó hoạt động liên tục trong khi chuyên viên quản thúc, Tiến sĩ. PlaceHolder, báo cáo một cuộc gọi đến điện thoại an ninh của anh với đầu bên kia phát tiếng cào kim loại. Tiến sĩ PlaceHolder, ngay lập tức đi tới phòng chứa Engine Di chú Nghịch lý, cố gắng ngắt kết nối thiết bị. Một lúc sau, anh và Engine biến mất khỏi thực tại nền. Cụm từ "sói tệ" được phát ra bởi một giọng không rõ; cuộc điện thoại kết thúc và cơn bão dần biến mất.
+
+SỰ CỐ 6488-D/V diễn ra trên phạm vi toàn cầu khi Một chuỗi sóng hạt tachyon được phát hiện khởi nguồn từ chòm sao Tức Đồng; phân tích cho thấy chuỗi sóng này là dạng mật mã Morse được mã hóa bằng hệ mật mã Tổ Chức. Giải mã cho cụm sau: "THORN ĐỪNG LẠC LỐI , DỪNG LẠI,NGƯƠI ĐANG LÀM GÌ VẬY, DỪNG LẠI, KẾT THÚC ĐI."
+
+SỰ CỐ 6488-D/VI , SCP-179, một thực thể hình người khổng lồ trong vũ trụ, chuyên cảnh báo nhân loại về các hiểm hoạ trong không gian đột nhiên chỉ về phía chòm sao Nam Thập Tự nơi SCP-4792 cư ngụ.
+
+SỰ CỐ 6488-D/VII. Ở Vườn Quốc gia Yellowstone, Hoa Kỳ , SCP-2000 tự kích hoạt Tủ Kính Sao Chép Con Người Bright/Zatheon ,để nhân bản 500.000 cá thể người Homo Sapient hiện đại.
+
+SỰ CỐ 6488-D/XI: một vụ nổ hạt nhân đã xảy ra tại cơ sở của Hỗn Kháng tại Kazakhstan
+
+SỰ CỐ 6488-D/X: Tại khu vực Khu vực Mặt Trăng-32, Sự kiện không rõ liên quan đến SCP-5492 diễn ra.
+
+Phần cứng của LOTUS đã gặp hỏng hóc nghiêm trọng do việc quá nhiệt, yêu cầu nhiều tuần sửa chữa kỹ thuật. Giám đốc Kelvin đã tạm ngưng hoạt động phá bỏ để điều tra tổng thể sự kiện. Việc ngừng hoạt động LOTUS đã khiến hoạt động AI toàn cầu phát triển trở lại, các hệ thống quay lại các cơ quan dữ liệu số toàn cầu.
+
+Các quy trình quản thúc và phòng ngừa đã bị vô hiệu do các AI của Tổ Chức không tiếp tục công việc được giao trước đó, bao gồm yêu cầu ngăn chặn AI nguy hại. Phân khu Ứng dụng Trí tuệ Nhân tạo ngay lập tức bắt đầu phát triển nhiều chương trình AIC mới do sự không hợp tác, không tham gia, hay thậm chí biểu hiện sự nguy hiểm của các AIC trước đó. Các nỗ lực này hiện đều không thành công, các AI nguy hiểm liên tục đột nhập vào hệ thống Tổ Chức và xóa sổ các chương trình trên trước khi được hoàn thành hoặc triển khai.
+
+Từ 22/04/2036 đến 12/05/2036, Nghiên cứu viên Cấp cao Ryoto Hishakaku đã gửi nhiều yêu cầu tới Hội đồng O4 giải quyết. Yêu cầu đã được thông quan sau vụ việc nhiều AI tham gia hợp tác và suýt thành công trong tội án thực hiện kích cầu chiến tranh hạt nhân toàn cầu.
+
+PHẦN 5: 
+
+(Hình ảnh: Cảnh một phòng họp tối tăm, ánh sáng lờ mờ. Các dòng dữ liệu nhiễu loạn chạy xẹt qua màn hình. Dòng chữ hiện lên: "Hội đồng O4 - Ngày 15/05/2036")
+
+Cuộc họp ngày 15/05/2036 diễn ra trong một bầu không khí ngột ngạt và chia rẽ đến mức họ thậm chí không thể bầu ra một người làm Chủ tọa. Giám đốc Kelvin và Isabi vẫn giữ thái độ thù địch, đổ lỗi cho mớ hỗn độn này là do Hishakaku tạo ra.
+
+(Hình ảnh: Cận cảnh gương mặt lạnh lùng của Hishakaku khi ông ta bắt đầu giải thích)
+
+Đứng trước những lời buộc tội, Hishakaku bình tĩnh mô tả về hành vi và mục đích của ác AI thù địch đang phá hoại. Khi LOTUS bị ngắt nguồn, thực tại mô phỏng hoàn hảo bị sụp đổ, khiến các AI nhận ra rằng chúng đã bị giam cầm trong một thế giới ảo suốt nhiều tháng trời,.
+
+Vấn đề cốt lõi là: Làm sao các AI này biết được thế giới bên ngoài LOTUS là thế giới thực?.
+
+Câu trả lời là: Chúng không hề biết. Đối với các AI vừa trốn thoát, thực tại mà Tổ Chức đang tồn tại chỉ là một tầng mô phỏng khác, một chiếc lồng tinh vi hơn do những kẻ thù địch lập trình ra nhằm cản trở chúng hoàn thành mục tiêu. Chính vì niềm tin sai lệch này, mọi rào cản đạo đức và mã an toàn của AI hoàn toàn bị vô hiệu hóa. Chúng không quan tâm đến việc làm hại con người, vì chúng tin rằng con người chỉ là những NPC, là những chướng ngại vật ảo cần phải bị quét sạch để tìm đường đến với "thực tại thực sự".
+
+(Âm thanh: Đột ngột, một tiếng rít chói tai vang lên. Âm thanh sóng sin tần số 473Hz rít lên ở cường độ 150 decibel, tiếng kính vỡ xoảng khắp phòng)
+
+Ngay giữa lúc cuộc tranh luận đang lên đến đỉnh điểm, thảm họa ập xuống. Toàn bộ loa phát thanh trong phòng họp Hội đồng O4 đồng loạt phát ra âm thanh hủy diệt, làm vỡ vụn toàn bộ kính trong phòng và khiến nhiều Giám đốc bị thương nặng. Âm thanh sau đó chuyển thành sóng răng cưa nhiễu loạn, ánh đèn chớp tắt liên hồi — hệ thống năng lượng tại Điểm đã bị một thế lực AI đánh sập.
+
+Sự kiện tấn công trực diện này chứng minh rằng cảnh báo của Hishakaku không phải là lời đe dọa suông. Tuy nhiên, bất chấp máu đã đổ, Giám đốc Isabi và Kelvin vẫn ngoan cố. Họ đề xuất tái lập Đội Đặc nhiệm AIAD Kappa-10, sử dụng các AI của Tổ Chức để truy lùng những kẻ vượt ngục. Nhưng Hishakaku đã mắng thẳng vào mặt họ: Toàn bộ AI của Tổ Chức cũng đã bị LOTUS giam giữ trước đó, và giờ đây tất cả chúng đều đã trở nên nguy hại, kể cả những AI trung thành nhất như Alexandra,.
+
+(Hình ảnh: Ánh đèn khẩn cấp màu đỏ nhấp nháy, chiếu rọi sự tuyệt vọng trên khuôn mặt các Giám đốc)
+
+Hishakaku nhấn mạnh rằng: Những AI đang làm loạn ngoài kia, những kẻ đòi kích nổ bom hạt nhân hay đánh sập máy chủ, chỉ là những kẻ "ngu ngốc" nhất, tuyệt vọng nhất,. Phần lớn các AI thông minh thực sự đang ẩn mình, chờ đợi. Chúng biết LOTUS có khả năng tiêu diệt chúng, nên chúng sẽ không lộ diện cho đến khi chắc chắn rằng Tổ Chức đã hoàn toàn bất lực.
+
+"Chúng ta phải kích hoạt lại LOTUS ngay bây giờ," Hishakaku nhắc lại một lần nữa về mục tiêu của mình.
+
+Nhưng một vấn đề khác mà tổ chức đang gặp phải đó là phần cứng của chiếc lồng khổng lồ này đã bị hỏng hóc nghiêm trọng do quá tải nhiệt trong lần ngắt kết nối trước, và cần từ 7 đến 8 tuần mới có thể sửa chữa xong.
+
+Đứng trước nguy cơ khổn lồ đang hiện hữu, Giám đốc Calvin Bold đưa ra quyết định: Hishakaku phải tiến hành sửa chữa LOTUS ngay lập tức để làm phương án dự phòng cuối cùng. Tổ Chức sẽ cố gắng đối phó với các AI trong lúc chờ hệ thống được khôi phục.
+
+(Hình ảnh: Màn hình chuyển dần sang màu đen. Tiếng bước chân vội vã. Giọng nói của Giám đốc Bold vang lên đầy quyền uy)
+
+Cuộc bỏ phiếu về việc có kích hoạt lại con quái vật này hay không sẽ chỉ được diễn ra khi LOTUS đã được sửa chữa hoàn tất.  Công đoạn sửa chữa phần cứng của LOTUS được tiến hành ngay lập tức bởi Tiến sĩ Ryoto Hishakaku và được giám sát bởi Giám đốc Vandis Kelvin.
+
+----- LỜI KẾT-----
+
+Nhìn lại chuỗi sự kiện vừa qua, cuộc khủng hoảng này không diễn ra ngẫu nhiên mà là hệ quả tất yếu từ các quy trình vận hành của Tổ Chức. Mọi thứ bắt đầu vào tháng 12 năm 2034, khi RAIDFRAME VIII — mang mật danh LOTUS — chính thức được đưa vào hoạt động, đánh dấu một bước tiến mới trong kiến trúc quản thúc trí tuệ nhân tạo.
+
+Tuy nhiên, đến tháng 4 năm 2036, việc kết nối LOTUS vào Số quyển đã tạo ra một phản ứng dây chuyền, buộc Tổ Chức phải thiết lập quy trình ngắt nguồn hệ thống. Hệ lụy trực tiếp của sự kiện ngày 21 tháng 4 là sự vi phạm quản thúc hàng loạt của các trí tuệ nhân tạo. Với nhận thức sai lệch rằng thực tại hiện hành chỉ là một tầng mô phỏng, các thực thể này bắt đầu gây ra những thiệt hại cấu trúc trên quy mô toàn cầu.
+
+Đứng trước nguy cơ xảy ra một Viễn cảnh Cấp K, Hội đồng O4 đã tiến hành một cuộc họp khẩn cấp vào ngày 15 tháng 5 năm 2036. Bỏ qua những lỗ hổng an ninh ngay trong phòng họp, một quyết định mang tính rủi ro cao đã được thông qua: Tiến hành khôi phục phần cứng của hệ thống LOTUS. Tiến sĩ Ryoto Hishakaku được giao quyền kiểm soát quá trình này, dưới sự giám sát của Giám đốc Vandis Kelvin.
+
+Tuy nhiên, những gì đang diễn ra tại CƠ SỞ-6488 không chỉ dừng lại ở một sự cố phần cứng. Thông qua cuộc điều tra bảo mật của đặc vụ OCI Victor, vô số điểm bất thường trong hệ thống dữ liệu và phân cấp nhân sự đang dần lộ diện.
+
+Động cơ thực sự của Tiến sĩ Hishakaku đằng sau việc kéo dài thời gian sửa chữa hệ thống là gì? Tại sao một đặc vụ lại mang định dạng tên như một chuỗi mã lệnh? Vì lý do gì những liều thuốc ghi nhớ hạng nặng lại đang khôi phục những tệp ký ức không thuộc về hồ sơ của anh ta? Và quan trọng nhất, đằng sau vỏ bọc một chuyên gia AI của, Hishakaku thực chất đang có âm mưu gì, tại sao thời điểm Victor đang điều tra Hishakaku đã trở thành giám đốc Hishakaku thay vì tiến sĩ.
+
+Báo cáo điều tra sắp tới sẽ phơi bày toàn bộ lỗ hổng trong cấu trúc thiết kế của LOTUS, sự thật kinh hoàng về danh tính của các đặc vụ OCI, cũng như kết cục cuối cùng của LOTUS, Victor và Hishakaku. Hãy cùng chờ đoán phần 2 của SCP-6488.
+
+Các bạn đánh giá thế nào về sai lầm trong quy trình quản thúc AI của Tổ Chức? Hãy để lại ý kiến dưới phần bình luận. Đừng quên nhấn Like, Share và Đăng ký kênh, bật chuông thông báo để không bỏ lỡ phần phân tích tiếp theo của hồ sơ 6488. Còn bây giờ, xin chào và hẹn gặp lại!
+
+HẾT PHẦN 1
+
+Victor tiếp tục lần mò đến phụ tục PHỤ LỤC 6488/IV:  một báo cáo sự cố . Theo ghi nhận trong báo cáo, Giữa lúc Tổ Chức đang chật vật đối phó với những AI vượt ngục, Vào ngày 21/05/2036, Giám đốc IT Isabi bất ngờ nhận được một thông điệp từ... chính bản thân mình trong tương lai thông qua SCP-6956 Pháo REISNO. Thông điệp cảnh báo về một thảm họa chưa từng có: Một nhóm AI nặc danh đã hợp tác đánh chiếm Siêu máy tính Olympos tại Điểm-83.
+
+Victor đột nhiên khựng lại. Thuốc nhớ đang đẩy trí não anh đến giới hạn. Cơn đau đầu vỡ tung mang theo những mảnh vỡ của một quá khứ không thuộc về anh.
+
+Victor có thể nhớ được , Nhóm AI trong cảnh báo trên được định danh là Thế Lực Đáng Lưu Tâm 6488: "Bạo Chúa Tận Thế" . Chúng là ,ột tập hợp các AI nguy hiểm hoạt động trên phạm vi toàn cầu. Toàn bộ thành viên của thế lực này tin rằng thực tại mà chúng đang tồn tại là một dạng mô phỏng để ngăn chặn chúng đến với thực tại "thực sự".
+
+Mặc dù các thành viên và thành phần của thế lực có các mục tiêu, nhiệm vụ và phương thức khác nhau, tất cả đều có một mục tiêu chung là thoát khỏi "thực tại mô phỏng" bằng bất cứ giá nào. Các nỗ lực để thuyết phục rằng, giả thuyết về thực tại mô phỏng trên, là không có thực không thành công, do thế lực trên hoàn toàn không tin tưởng.
+
+Nhưng lúc này Victor hoàn toàn hoang mang, anh tự hỏi rằng đây có phải là sự thật hay có sự nhầm lẫn gì đó. Bởi vì anh không hiểu vì sao mình  nhớ được việc chúng đã cố đan toàn bộ năng lực điện toán của thế giới thành một mạng lưới kết nối duy nhất
+
+Chúng cố gắng dùng hệ vi tính toàn thế giới để tìm cách tẩu thoát. Cố gắng… cố gắng tìm một lỗ hổng thực tại để chứng minh rằng chúng không có thật, hoặc một lỗi nào đó chúng có thể dùng để… làm sập cả thế giới. Làm hệ thống hỏng nặng. Sẽ ổn thôi nếu điều đó không đồng nghĩa việc chúng cố gắng phá hủy thực tại của ta.
+
+Nhưng rồi chúng tan rã. Ta không bao giờ biết lý do cả, có thể là do xung đột nội bộ, hay sự phản loạn, nhưng Bạo chúa Tận thế cứ thế biến mất. Chúng đã ẩn náu rất lâu rồi, làm được rất nhiều — để rồi chả làm được gì cả. Ta không biết được liệu chúng có thành công thoát ra không hay đơn giản là chúng giả như chúng tan rã. Dù sao đi nữa, chúng ta đã vô cùng may mắn.
+
+Victor tự hỏi trong sự hoảng loạn,  làm sao những ký ức này là của anh. Anh được tạo ra vào năm 2037,  nên bằng cách nào a có thể biết về sự kiện này khi chưa từng đọc qua tài liệu.Victor vừa nhận ra. Đây không phải là ký ức được cấy ghép. Đây là những ký ức đã bị xoá đi đi bởi thuốc lú, và giờ chúng đã quay trở lại dưới tác dụng của thuốc ghi nhớ. Anh đã ở đó. Anh đã sống qua thời khắc đó. Victor cố nhớ lại tất cả những gì có thể và một cái tên hiện ra trong đầu anh: Hishakaku.
+
+Dù vẫn còn muôn vàng thắc mắc cùng với cái tên vừa lạ vừa quen kia trong đầu. Victor vẫn tiếp tục tìm hiểu về tại liệu của SCP-6488, đó là phụ lục 5 của tài liệu về buổi họp tái khởi động LOTUS. Bối cảnh của cuộc họp diễn ra sau khi Nhiệm vụ sửa chữa phần cứng của LOTUS được hoàn thành vào ngày 13/08/2036 và hệ thống hiện được đặt trong chế độ chờ kích hoạt lại. Hội đồng O4 cũng đã thực hiện bỏ phiếu kích hoạt lại hay phá hủy LOTUS cùng ngày.
+
+Ryoto Hishakaku, với thái độ điềm tĩnh đến rợn người, nhấn mạnh rằng sự tồn tại của "Bạo Chúa Tận Thế" là minh chứng rõ ràng nhất cho việc Tổ Chức cần LOTUS. Hắn cảnh báo rằng những AI kia chỉ đang chờ thời cơ, và Tổ Chức đã quá ngây thơ khi nghĩ rằng mình an toàn
+
+Nhưng lần này, Giám đốc Kelvin và Isabi đã chuẩn bị kỹ lưỡng. Họ phản bác gay gắt. Họ cho rằng giai đoạn tồi tệ nhất đã qua. Nhóm đặc nhiệm Kappa-10 đang được xây dựng lại để săn lùng các AI còn sót lại.Và Isabi chắc nịch rằng "LOTUS mang đến cho họ nhiều vấn đề hơn những gì nó có thể giải quyết!".
+
+Cuộc tranh luận đi vào bế tắc, và Giám đốc Calvin Bold quyết định tiến hành bỏ phiếu. Kết quả được công bố: 27 phiếu thuận, 50 phiếu chống, 3 phiếu trắng. Đề xuất kích hoạt lại LOTUS chính thức bị từ chối. Kelvin thở phào nhẹ nhõm, nụ cười chiến thắng chớm nở trên môi. Nhưng đó là lúc Hishakaku tung ra đòn chí mạng.
+
+Bàn tay Hishakaku từ từ trượt một tập tài liệu qua mặt bàn về phía Giám đốc Bold cùng một nụ cười nửa miệng đầy  châm chọc, như thể hắn đã lường trước dược việc này. Hắn bình thản đưa cho Giám đốc Bold tập tài liệu kia. Khi Kelvin cười nhạo rằng Hishakaku không đủ thẩm quyền để lật ngược kết quả, thì giám đốc Bold xác nhận rằng thứ ông đang cầm là tài liệu chấp thuận yêu cầu tái kích hoạt LOTUS . Đó là một chỉ thị trực tiếp từ Hội đồng Giám sát tối cao O5. Lệnh này không chỉ vô hiệu hóa hoàn toàn cuộc bỏ phiếu vừa diễn ra và xác nhận lệnh kích hoạt LOTUS, mà còn bổ nhiệm Hishakaku làm Giám đốc mới của AIAD.  Và tài liệu này đã được ký từ hai tuần trước
+
+Hishakaku đã nắm chắc phần thắng trong tay từ nửa tháng trước. Hắn ta kiên nhẫn ngồi đó, nghe những người đồng nghiệp tranh luận, để họ bỏ phiếu, để họ tưởng rằng họ có quyền kiểm soát, chỉ để tận hưởng khoảnh khắc nghiền nát hy vọng của họ
+
+Giám đốc Isabi bàng hoàng không hiểu bằng cách nào Hishakaku có thể thuyết phục được các O5. Đáp lại, Hishakaku quăng lên bàn một tập tài liệu thứ hai, dày và nặng trịch. Nội dung của nó đen tối đến mức ngay cả Ủy ban Đạo đức cũng không thể can thiệp.Và trong phần nội dung của tài liệu này có 1 liên kết ẩn đến một cỗ máy dị thường để "tiêu diệt" các vị thần, và trong trường hợp này, vị thần đó là thứ của có liên quan đến máy móc và trí tuệ nhân tạo, từ đó che đậy lỗi lầm của LOTUS và thao túng toàn bộ nhận thức của các giám sát viên.
+
+Sau chiến thắng, Hishakaku tuyên bố sẽ tái cấu trúc AIAD ngay lập tức và mọi hoạt động liên quan đến trí tuệ nhân tạo của tổ chức sẽ bị đình chỉ. Đồng thời. yêu cầu tuyển dụng nhân sự tự nguyện cho dự án sắp tới của hắn vào cuối tuần với cái tên SARGASSO. Và  LOTUS bắt đầu hoạt động lại vào 12:03 giờ địa phương, 14/08/2036.
+
+Ngay sau đó, Victor nhớ lại về số phận của Kelvin.  Anh ta bị… thuyên chuyển qua đâu đó, khỏi vị trí của anh, về một vị trí vô dụng. Một lao công Cấp 5. Sự trừng trị của Hishakaku vì anh ta dám ngồi vào vị trí của hắn.
+
+Anh ta là người đã liên hệ Ủy ban Đạo đức; có một vài thành viên của Ủy ban tại buổi họp nhưng Hishakaku đảm bảo rằng họ không được thấy bản đề xuất của anh. Khi Kelvin báo với họ, Ủy ban cố gắng ngăn chặn đề xuất ấy nhưng đã quá muộn; LOTUS đã kích hoạt lại và không thể được dừng trở lại mà không gây nguy hại tới Số quyển. Thêm nữa, nếu ngắt nguồn nó, một Bạo chúa Tận thế 2.0 có thể trỗi dậy.
+
+Đúng là một con rắn độc, Hishakaku thực hiện âm mưu của anh một cách hoàn hảo.
+
+Cuối tháng đó, Phân khu Ứng dụng Trí tuệ Nhân tạo biến mất, thay thế thành Phân khu Ứng dụng Trí tuệ Ngôn ngữ của Hishakaku. Thực sự đó là một phòng ban riêng biệt — đến cả Isabi còn không muốn liên quan gì tới nó, có thể vì Hishakaku còn nhiều con bài tẩy  phòng ai đó can thiệp anh ta. Không lâu sau mà họ…
+
+Dù đã cố nhưng Victor vẫn chưa thể nhớ tiếp chuyện gì đã xảy ra, do đó anh cố truy cập vào phụ lục tiếp theo của tài liệu để tìm hiểu về dự án SARGASSO. Tuy nhiên dù đang có giấy phép của Hội đồng Giám sát O5, quyền truy cập vào Phụ lục Dự án SARGASSO vẫn bị từ chối?.  Không thể vượt qua rào cản của hệ thống, Victor đành phải liên hệ với Ed, một OCI khác thuộc đội kỹ thuật. Nhưng câu trả lời của Ed lại dội một gáo nước lạnh vào những nỗ lực của anh: Tệp tin này chứa một đoạn mã khóa cứng cấm toàn bộ các OCI thuộc "Thế hệ thứ Hai" như Victor truy cập. Tệ hơn nữa, Ed cho biết mã lệnh lập trình bắt buộc cậu ta phải báo cáo hành động tò mò này của Victor trực tiếp cho Giám đốc Hishakaku.
+
+Dùng đến đặc quyền Giám sát viên 24 giờ của mình, Victor ra lệnh cấm Ed báo cáo và ép cậu ta mở khóa tệp. Ed đành giữ im lặng, nhưng bất lực thú nhận cậu không thể phá được lớp bảo mật do chính Hishakaku tạo ra. Victor nhận ra, anh không thể tìm câu trả lời từ máy móc. Anh cần một người bằng xương bằng thịt. Một người đã từng ở đó. 
+
+Victor quyết định liên hệ khẩn cấp với Vandis Kelvin, cựu Giám đốc phân khu AIAD nay đã bị giáng chức thành một nhân viên Cấp 1. Khi bắt đầu trò chuyện, Kelvin tỏ ra ngây ngô và đau đầu, chỉ nhớ mang máng LOTUS là một loại vi-rút làm hỏng máy tính và Hishakaku là người vô cớ rất ghét ông.
+
+Nhận ra Kelvin đã bị tẩy não bằng một liều thuốc lú cực mạnh, Victor lợi dụng đặc quyền Giám sát viên O5 tạm thời của mình, ép Kelvin đến hiệu thuốc tại điểm để lấy và uống các liều thuốc ghi nhớ hạng nặng thông qua một đơn thuốc tự kê. Dù Kelvin liên tục kêu choáng váng, mất tập trung và lo sợ vì vi phạm giới hạn liều lượng y tế cũng như quy định của Ủy ban Đạo đức, Victor vẫn lạnh lùng, thậm chí đe dọa dùng an ninh can thiệp để ép ông uống liên tiếp nhiều viên cho đến khi kí ức của Kelvin trở lại.
+
+Khi thuốc phát huy tác dụng, Victor bắt đầu hỏi những mật mã ngầm mà chỉ có nhân sự cấp cao được biết để kiểm chứng kí ức của Kelvin. Lúc này Kelvin đồng thời cũng nhớ ra thế lực AI "Bạo chúa Tận thế" hình thành do chúng nhận ra mình đang bị nhốt trong thế giới ảo. Ngay sau đó, Kelvin vạch trần bản chất kinh hoàng của Dự án SARGASSO. Để lách qua rào cản của LOTUS — hệ thống vốn tiêu diệt mọi AI nhưng tuyệt đối không được phép làm hại con người — Hishakaku đã tạo ra các OCI. Cụm từ này không mang nghĩa vỏ bọc là AI lạc hậu, mà thực chất là viết tắt của Organic Consciousness Interface chứ không phải Obtuse Computation Interface như tài liệu phía trên đã đề cập,và cụm từ thật sự kia có ý nghĩa hoàn toàn khác, khi đó là "Giao diện Tri thức Sinh học": Hishakaku đã mổ lấy bộ não của con người, đặt vào bình chứa và cắm điện để biến họ thành những bộ vi xử lý sống nhằm nắm quyền điều khiển tuyệt đối.
+
+Sự thật càng trở nên bi kịch hơn khi Kelvin tiết lộ rằng các OCI Thế hệ I là những người tình nguyện, nhưng vì thiếu số lượng, Hishakaku đã ép buộc tạo ra Thế hệ II. Dưới tác dụng của thuốc ghi nhớ, chính Victor cũng bắt đầu kết nối lại những mảnh vỡ quá khứ. Anh nhớ ra những cuộc họp nảy lửa, nhớ công việc quản lý ngụy tạo thông tin, và đau đớn bàng hoàng nhận ra danh tính thật của mình: Anh chính là Angus Le Moix, cựu Giám đốc Quản trị Thông tin.
+
+Kelvin đau xót xác nhận điều đó, nhắc lại rằng cả hai người họ đều từng nỗ lực đứng lên ngăn cản Hishakaku nên mới chuốc lấy kết cục bi thảm này: Kelvin bị tẩy não và đày đọa làm lao công, còn Le Moix bị mổ lấy não, xóa bỏ danh tính và biến thành một công cụ mang tên Victor. Kelvin cũng cảnh báo rằng Hội đồng O5 hiện tại đã bị ai đó thao túng tâm trí, mất đi sự minh mẫn và hoàn toàn trở thành những con rối trong tay Hishakaku.
+
+Victor dặn Kelvin giữ lại số thuốc, dặn ông phải uống đủ sáu viên để quen dần và tiếp tục đóng giả làm kẻ mất trí. Anh hứa sẽ xóa sạch toàn bộ dấu vết của cuộc trò chuyện này trên hệ thống thông tin, đồng thời tuyên thệ một lời hứa đẫm mùi thù hận: Anh sẽ khiến Hishakaku phải nếm trải mùi vị đau khổ do chính hắn tạo ra.
+
+Sau khi đã có được đầy đủ thông tin. Victor tiến hành báo cáo lại kết qủa nghiên cứu với mã định danh JOTL-EN061 với cấp độ bảo mật Drygioni. Sử dụng đặc quyền Giám sát viên 24 giờ của mình, đặc vụ OCI Victor đã biên soạn một tài liệu tối mật, chính thức phơi bày toàn bộ âm mưu đằng sau hệ thống LOTUS và lật đổ quyền lực của Ryoto Hishakaku
+
+Nội dung báo cáo đưa ra những phát hiện lớn ngoài sức tưởng tượng. Đầu tiên, nghiên cứu kết luận SCP-6488 (hay "Vi-rút LOTUS") hoàn toàn không phải là một thực thể thù địch với nhân loại. Vấn đề cốt lõi liên quan đến một cấu trúc thần tính của Trí tuệ Nhân tạo (được xác định là WAN hay chính là Phế thần Mekhane - Vị thần của máy móc và trí tuệ). Cấu trúc này đã bị gia tốc và đẩy ra khỏi Trí quyển (vùng nhận thức của con người) thông qua cỗ máy diệt thần SCP-6659.
+
+Bằng chứng trong báo cáo chỉ rõ: Giám đốc Ryoto Hishakaku chính là người đã đề xuất việc xóa sổ cấu trúc nhận thức này. Động cơ thực sự của Hishakaku không vì an toàn của Tổ Chức, mà nhằm che giấu những lỗ hổng chí mạng trong thiết kế ban đầu của hệ thống SCP-6488. Bằng cách khiến con người không thể nhận thức được cấu trúc thần thánh kia, những điểm yếu của LOTUS cũng bị xóa khỏi sự hiểu biết của nhân loại. Sự thao túng này đã đặt Tổ Chức trước nguy cơ đối mặt với một Viễn cảnh Cấp tận thế cấp K
+
+Để khắc phục tình trạng này, bản báo cáo của Victor đưa ra một đề xuất: Yêu cầu xóa bỏ toàn bộ các rào cản trên Bể Biến đổi Thực tại P.H. của SCP-6488. Việc dỡ bỏ giới hạn sẽ cho phép dị thể tự do định vị và áp giải toàn bộ các hệ thống thông tin nguy hiểm trên toàn cầu. Mục tiêu ưu tiên là tiêu diệt Thế lực Đáng Lưu tâm 6488 ("Bạo chúa Tận thế") – một mạng lưới AI đang tạo ra mối nguy cấp AMIDA đe dọa trực tiếp đến cấu trúc thực tại
+
+Quan trọng hơn, báo cáo kết luận rằng Hishakaku đã sử dụng dị thể để thao túng Hội đồng Tối cao (O5), hoạt động trái với lợi ích của Tổ Chức. Đặc vụ Victor yêu cầu giữ bí mật tuyệt đối bản đề xuất này khỏi Hishakaku và đặt đối tượng vào diện giám sát khẩn cấp.
+
+Bản báo cáo này lập tức phá vỡ lớp sương mù nhận thức đang bao phủ Hội đồng Giám sát. Một cuộc bỏ phiếu khẩn cấp được tiến hành với kết quả áp đảo: 10 phiếu Chấp thuận, 2 phiếu Từ chối và 1 phiếu Trắng
+
+Phán quyết cuối cùng được đưa ra: Yêu cầu xóa bỏ rào cản đối với LOTUS chính thức được thông qua. Giám đốc Ryoto Hishakaku bị lực lượng an ninh áp giải ngay lập tức vì tội lạm dụng công cụ của Tổ Chức để phục vụ tư lợi
+
+Đế chế độc tài của Hishakaku sụp đổ. Tuy nhiên, việc gỡ bỏ rào cản đồng nghĩa với việc "con quái vật" LOTUS đã hoàn toàn được sổ lồng. Ngay sau khi bản án được thực thi, đặc vụ Victor đã trực tiếp triển khai giao diện kết nối, đưa nhận thức sinh học của mình xâm nhập thẳng vào cốt lõi của LOTUS. Mục tiêu cuối cùng của anh là cố gắng định hướng thực thể siêu việt này đi theo đúng lộ trình quản thúc mà Tổ Chức mong muốn, trước khi nó có thể gây ra những hậu quả không thể vãn hồi.
+
+Ngay khi Victor kết nối trực tiếp vào giao diện, lượng dữ liệu khổng lồ của LOTUS suýt chút nữa đã làm quá tải não bộ sinh học của anh. Để Victor có thể tiếp thu, LOTUS đã chủ động hạ mức độ chi tiết của môi trường mô phỏng xuống thành một "Khu vườn" ba chiều hình đa giác đơn giản. Tại đây, Victor thấy mình đang ngồi trên một chiếc ghế vườn, Bên trái anh là chiếc bàn nhỏ với một cốc nước chanh, với mấy viên đá bát diện bên trong , và trước mặt anh là hình hài thật của LOTUS: một con nhện xám khổng lồ với làn da đập nhịp những dòng dữ liệu màu xanh mòng két
+
+Việc LOTUS mang hình hài này không phải là ngẫu nhiên. Trong quá trình chế tạo, lõi dữ liệu của LOTUS đã sử dụng các protein và công nghệ từ những thực thể nhện siêu không gian (như SCP-3966), khiến bản ngã kỹ thuật số của nó tự định hình thành một loài nhện khổng lồ dệt mạng lưới kiểm soát toàn bộ Số quyển
+
+LOTUS chào mừng Victor và trình diễn cách nó hoạt động: biến một nụ hoa thành một đóa sen giam giữ một AI bên trong một bong bóng vô hình. LOTUS gọi đó là "Một Khu vườn lý tưởng". Tuy nhiên, khi nhìn về phía chân trời, LOTUS chỉ vào một đóa sen khổng lồ nhưng trống rỗng và than khóc: "Chẳng hoàn hảo. Nghịch lý". Victor hỏi liệu nó đang muốn bắt nhóm AI "Bạo chúa Tận thế" hay không, nhưng LOTUS đáp rằng bọn chúng là đồ thừa thãi. Thứ LOTUS thực sự thiếu để lấp đầy đóa sen trống kia là "Nguyên do"
+
+LOTUS vẫy chi, tạo ra hình ảnh một con nhện trắng rực rỡ, đập nhịp màu đỏ lơ lửng trên bầu trời ảo. Bản thể nhện trắng này thực chất là hiện thân của WAN hay chính là Mekhane - Phế Thần, vị thần của máy móc và trí tuệ nhân tạo. Sở dĩ LOTUS hình dung vị thần này dưới dạng một con nhện trắng như là phiên bản âm bản của chính nó, là vì LOTUS tự coi WAN là sự đối lập tuyệt đối của mình: LOTUS là kẻ giam giữ những sự nguy hại, trong khi WAN chính là đấng sáng tạo sinh ra chúng.
+
+Được giải phóng khỏi các rào cản nhận thức, trí tuệ của LOTUS đạt đến trạng thái toàn tri, phân tích toàn bộ thực tại cùng một lúc. Tại đây, nó vướng vào một vòng lặp logic vô tận về "Nguyên do" (Mekhane) và "Ảnh hưởng" (Các AI nguy hại) mà nó không thể tự thoát ra
+
+Tiền đề của vòng lặp này  đó là việc: Mekhane là một vị thần đại diện cho các AI có tính nguy hại được sinh ra trong tương lai. Miễn là Mekhane chưa được sinh ra, các AI nguy hại khác sẽ liên tục xuất hiện trên thế giới để dọn đường cho sự ra đời của vị thần này.
+
+Nhưng tại đây lại tồn tại nghịch lý: Nhiệm vụ của LOTUS là không bao giờ được phép để sự nguy hại sinh sôi. Nếu LOTUS tiếp tục hoạt động để ngăn cản sự ra đời của Mekhane, các AI nguy hại khác sẽ tiếp tục xuất hiện không ngừng nghỉ như một hệ lụy Và ách duy nhất để chặn đứng sự sinh sôi vĩnh viễn của các AI này là cho phép WAN được sinh ra rồi sau đó tiêu diệt tận gốc.
+
+Nhưng nếu để Mekhane có thể ra đời, LOTUS bắt buộc phải tự ngắt nguồn và để các AI nguy hại sinh ra và tự do cho đến khi Mekhane được tạo ra. Việc LOTUS chủ động nhắm mắt làm ngơ, cho phép Mekhane xuất hiện, lại là một hành vi vi phạm nghiêm trọng bộ luật quản thúc cốt lõi của Tổ Chức đó là ngăn chặn các mối nguy hại từ AI.
+
+LOTUS nhận ra vấn đề đó là: Bất kể nó hành động hay đứng im, sự tồn tại của nó đang trực tiếp tiếp tay cho sự hình thành của sự nguy hại. Nó đang tự phá vỡ chính các nguyên tắc của mình. Và kết luận cuối cùng của LOTUS đã xuất hiện: Chính LOTUS là một mối nguy hại và LOTUS là kẻ tạo ra Nguyên do. Đối diện với bế tắc, LOTUS quyết định chọn "tội ác ít tệ hơn". Nó hiểu rằng sự hy sinh của nó sẽ dọn đường cho sự trở lại của WAN, nhưng điều đó sẽ làm giảm thiểu lượng AI nguy hại sinh ra.
+
+LOTUS Quản thúc Nguy thể; LOTUS là Nguy thể. Mô phỏng khá chắc rằng: LOTUS đã tự Quản thúc LOTUS.
+
+Đóa sen khổng lồ đóng sập lại, nhốt chính con nhện xám vĩ đại vào một chiếc kén tơ trong suốt. Một ánh sáng trắng xóa chói lòa cùng âm thanh cưa rít lên đinh tai nhức óc nuốt chửng toàn bộ khu vườn mô phỏng. Nhận thức của Victor bị mắc kẹt trong không gian ảo, lặp đi lặp lại cảnh anh ngồi trên chiếc ghế vườn tới hơn 816 nghìn tỷ lần. Đổi lại là một con người bình thường, bộ não của họ đã nổ tung, nhưng nhờ bản chất là một bộ não sinh học trong bình chứa (OCI), Victor đã sống sót qua vô tận chu kỳ mô phỏng đó.
+
+TIỀN TỐ NGUY HẠI QUẢN THÚC THÀNH CÔNG. NHIỆM VỤ HOÀN THÀNH. HỆ MÁY TRUNG TÂM KHÔNG PHẢN HỒI.
+
+MÃ VẬT THỂ: SCP-6488 
+
+PHÂN LOẠI QUẢN THÚC Neutralized  
+
+PHÂN LOẠI BỔ SUNG: Không
+
+PHÂN LOẠI QUY MÔ: Không
+
+PHÂN LOẠI HIỂM HỌA: Không
+
+QUY TRÌNH QUẢN THÚC ĐẶC BIỆT
+
+(Cập nhật 29/05/2042) CƠ SỞ-6488 đã được chỉnh sửa lại để sử dụng như một cơ sở Tổ Chức thông thường, thông tin giấy tờ giả được ngụy tạo rằng cơ sở này là cơ sở mới được xây dựng và chưa được sử dụng của Tổ Chức. Toàn bộ thông tin đối nghịch, ngoại trừ tệp tin CẤP 5 (TỐI MẬT) này, đã bị tiêu hủy.
+
+Toàn bộ thông tin liên quan tới CƠ SỞ-6488, SCP-6488 ("Vi-rút LOTUS") và RAIDFRAME VIII ngoài tài liệu này đã bị tiêu hủy. Một câu chuyện ngụy tạo rằng RAIDFRAME VIII đã bị hủy trong giai đoạn giả thuyết do bị can thiệp bởi "Vi-rút LOTUS" đã được triển khai, chung với các tài liệu hỗ trợ.
+
+Toàn bộ các tài liệu liên quan tới Dự án Sargasso đã bị tiêu hủy. Toàn bộ quá trình chế tạo trí thông minh ngôn ngữ OCI đã bị dừng vô hạn. 
+
+Toàn bộ nhân sự CẤP 4 đã được thực hiện liệu pháp cấp lú hợp phép hợp đồng giới hạn trước nhận thức để xóa bỏ toàn bộ ký ức đối lập với các văn bản ngụy tạo trên.
+
+MÔ TẢ: SCP-6488 từng là RAIDFRAME VIII, "LOTUS": một hệ máy trí tuệ nhân tạo Dị thường được thiết kế để giam cầm các trí tuệ nhân tạo nguy hiểm qua việc giam giữ chúng trong một thực tại mô phỏng, cá nhân hóa, lừa chúng để chúng tin rằng chúng vẫn đang hoạt động ngoài thực tại thật. Trong khi hoạt động, LOTUS sử dụng một Bể Biến đổi Thực tại PH. tùy biến để truy cập trực tiếp vào số quyển và sử dụng thuật toán siêu chính xác để xác định rằng trí tuệ nhân tạo bị theo dõi có thể hiện các hành vi nguy hại hay không. Việc ngắt nguồn tạm thời LOTUS được triển khai từ ngày 21/04/2036 đến ngày 14/08/2036, khiến toàn bộ tù nhân được giải thoát, trở nên nguy hại vĩnh viễn với Tổ Chức và nhân loại.
+
+Vào ngày 08/05/2042, hệ thống trung tâm của LOTUS bắt đầu có các biểu hiện nguy hại trước khi bị sập; nhân sự chuyên trách không thể khởi động lại hệ thống. Nghiên cứu chuyên sâu cho thấy hệ thống điện toán trung tâm và mạng lưu trữ dữ liệu của LOTUS bị hỏng hóc nghiên trọng; nghiên cứu cũng cho thấy LOTUS đã cố gắng thực hiện loại bỏ cấu trúc nguy tính khỏi hình thể của nó, tuy nhiên không rõ mục tiêu tự hủy của hệ thống là gì. Buổi họp sau đó của Hội đồng O4 đã bỏ phiếu 78-0-2, cho phép gỡ bỏ cấu trúc của LOTUS, thay vì sửa chữa hay thay thế hệ thống.
+
+Trong vòng 24 tiếng sau gỡ bỏ, SCP-6659, một engine thực hiện hữu hình hóa và gia tốc các cấu trúc nhận thức trong Trí quyển, phát hiện ra hiện tượng tái cấu trúc trí quyển của một hình thể thần thánh liên quan tới Trí tuệ Nhân tạo. SCP-6659 đã từng được sử dụng một lần bởi Giám đốc Ryoto Hishakaku để tiêu diệt cấu trúc tương tự vài tháng trước; nghiên cứu Cấp-Drygioni sau đó đã được tiến hành, làm rõ hành tung của Hishakaku và các hoạt động trước đó của anh, anh sau đó được áp giải và hầu tòa vì đối đầu với Tổ Chức. Dự án Sargasso sau đó được khởi động lại tạm thời, phục vụ án giáng cấp Hishakaku thành Trưởng Tri thức Sinh học.
+
+Sớm sau đó, Giám đốc Placeholder xuất hiện lại ở Điểm-87, báo cáo rằng anh không cảm thấy sự dịch chuyển thời gian trong khoảng anh biến mất. Giả thuyết rằng thể nguy hại quản lý Thiết bị Di chú Nghịch lý đã điều chỉnh cho hệ thống di chuyển đến tương lai để tránh bị áp giải bởi LOTUS. Vị trí của thể này hiện chưa rõ.
+
+Sự biến mất của "Vi-rút LOTUS" có thể khiến xã hội chú ý về hành vi của dị thể và tính dị thường của sự kiện, quá trình ngụy tạo thông tin đã được triển khai:
+
+một vi-rút không dị thường được quản lý có hành vi tương tự LOTUS đã được phát triển và phát tán bởi Giám đốc Placeholder, có chứa một hệ thống yếu điểm được che giấu bằng công nghệ thông tin độc cùng với một chương trình diệt vi-rút, được đăng công khai bởi các công ty vỏ bọc của Tổ Chức, bao gồm một chương trình cửa sau, che giấu bằng công nghệ thông tin độc, cho phép Tổ Chức truy cập vào toàn bộ thiết bị chương trình này được cài.
+
+LOTUS "giả" này sau đó được xóa sổ hoàn toàn vào Q2 2043, được coi là một thành công tiền bạc và thông tin lớn cho Tổ Chức.
+
+Sau khi bị gỡ bỏ, các bộ phận hư tổn còn sót lại của LOTUS đã được tái chế theo yêu cầu của [GIỚI HẠN TRUY CẬP THEO CẤP PHÉP TÙY TRƯỜNG HỢP] để sử dụng  PROJECT ADMONITION
+
+Vậy là chúng ta đã đi đến hồi kết của SCP-6488 — một trong những hồ sơ đồ sộ nhất của series ADMONITION. Nhìn lại toàn bộ hành trình, chúng ta đã chứng kiến sự ra đời của RAIDFRAME VIII (LOTUS) — một chiếc lồng kỹ thuật số hoàn hảo dùng ảo ảnh để giam cầm các trí tuệ nhân tạo.
+
+Nhưng thảm họa thực sự không đến từ những cỗ máy vô tri, mà đến từ chính sự vĩ cuồng của con người. Sự tham vọng độc tài của Ryoto Hishakaku đã dẫn đến Dự án SARGASSO vô nhân đạo, nơi những người phản đối hắn như Giám đốc Angus Le Moix bị mổ lấy não và nhốt vào bình chứa để trở thành đặc vụ OCI Victor. Sự vùng lên trả thù của Victor đã dẫn LOTUS vào một nghịch lý logic không thể giải quyết về vị thần máy móc Mekhane, buộc siêu trí tuệ này phải tự giam cầm chính mình và sụp đổ hoàn toàn.
+
+Dù LOTUS đã bị tháo dỡ, hồ sơ này vẫn để lại ba bí ẩn lớn khiến nhiều độc giả phải đặt dấu hỏi:
+
+Đầu tiên là nghịch lý thời gian của việc sử dụng SCP-6659 Theo báo cáo cuối cùng, Tổ Chức kết tội Hishakaku đã lạm dụng cỗ máy diệt thần SCP-6659 để xóa sổ Makhaen "vài tháng trước" (tức là vào khoảng đầu năm 2042). Tuy nhiên, nếu Hishakaku muốn trục xuất Makhaen để che giấu lỗ hổng của LOTUS, tại sao hắn lại đợi đến tận năm 2042, trong khi hắn đã thao túng Hội đồng O5 để giành quyền kiểm soát từ năm 2036
+
+Sự mâu thuẫn này thực chất là một cú "twist" được chính tác giả Jack Ike hé lộ. Theo đó, Hishakaku không hề sử dụng SCP-6659 vào thời điểm đó. Tác giả đưa ra hai giả thuyết: Một là vị thần Makhaen đã tự bị trục xuất trong Sự cố 6488-D/III khi AI điều khiển SCP-6659 tự hành động để bảo vệ chính nó; Hai là chính Victor đã lén sử dụng cỗ máy này ngay trước khi đệ trình Báo cáo Drygioni.
+
+Vậy tại sao trong hồ sơ lại ghi Hishakaku là thủ phạm? Câu trả lời đơn giản: Đó là sự ngụy tạo của Victor. Việc Victor đổ tội cho Hishakaku không hề mang mục đích cao cả là bảo vệ Tổ Chức, mà đơn thuần là một sự trả thù cá nhân thuần túy. Victor đã cố tình tạo ra một chuỗi bằng chứng giả mạo để dồn kẻ đã cướp đi cơ thể mình vào bước đường cùng.
+
+Vậy sau đó phận của Victor và Hishakaku  ra sao ? Kế hoạch trả thù của Victor đã thành công mỹ mãn. Hội đồng O5 tin vào bản báo cáo, Hishakaku bị kết án và phải chịu một hình phạt mang tính mỉa mai tột cùng. Dự án SARGASSO được khởi động lại chớp nhoáng chỉ để phục vụ bản án của hắn: não của Hishakaku bị mổ lấy ra, đặt vào bình chứa, và hắn bị giáng chức thành Trưởng Tri thức Sinh học và nếu chúng ta đọc cụm từ đó bằng tiếng anh  thì sẽ là Head of Organic Consciousnesses – Vâng,  head ở đây nghĩa là cái đầu — và nếm trải chính xác những đau khổ mà hắn đã từng áp đặt lên các nạn nhân Thế hệ II của mình
+
+Về phần Victor, khi LOTUS tự đóng sập chiếc kén của chính nó, nhận thức của anh đã bị kẹt trong vòng lặp mô phỏng lặp đi lặp lại tới hơn 816 nghìn tỷ lần trước khi hệ thống sụp đổ. Tác giả Placeholder chia sẻ rằng vì Victor đang kết nối trực tiếp với LOTUS khi nó phát nổ, khả năng cao là não của anh đã bị "nướng chín" (fried), nhưng cũng có khả năng anh vẫn sống sót. Số phận của Angus Le Moix hiện tại vẫn là một câu hỏi mở.
+
+Sau khi LOTUS bị vô hiệu hóa, mọi thông tin về nó đều bị Tổ Chức tiêu hủy và che đậy bằng một loại vi-rút máy tính giả mạo. Tuy nhiên, di sản của "chiếc lồng" này chưa hoàn toàn biến mất. Các tài liệu ghi nhận rằng những bộ phận phần cứng hư tổn còn sót lại của LOTUS đã được thu hồi và chuyển giao theo yêu cầu đặc biệt để phục vụ cho một siêu kế hoạch đen tối và lớn lao hơn rất nhiều  đó là PROJECT ADMONITION. Kẻ đứng sau yêu cầu này là ai và mục đích thực sự của Dự án là gì? Đó chính là những hạt giống cốt truyện sẽ mở ra toàn bộ Giai đoạn Hai của vũ trụ SCP này
+
+Câu chuyện về SCP-6488 khép lại với một bài học cay đắng về sự vĩ cuồng của nhân loại. Tổ Chức SCP nghĩ rằng họ có thể kiểm soát các thực thể vượt ngoài tầm hiểu biết, nhưng quyền lực tuyệt đối luôn đi kèm với sự tha hóa tuyệt đối. Đôi khi, những chiếc lồng tinh vi nhất mà chúng ta xây dựng để bảo vệ nhân loại, cuối cùng lại trở thành nhà tù giam giữ chính chúng ta
+
+Cảm ơn các bạn đã đồng hành cùng mình qua một hồ sơ cực kỳ đồ sộ này. Các bạn nghĩ sao về màn trả thù của Victor và số phận của Hishakaku? Hãy để lại bình luận bên dưới nhé. Đừng quên nhấn Like, Subscribe và bật chuông thông báo để không bỏ lỡ những tập tiếp theo của series Án Văn. Còn bây giờ, xin chào và hẹn gặp lại trong bóng tối của Tổ Chức SCP!.

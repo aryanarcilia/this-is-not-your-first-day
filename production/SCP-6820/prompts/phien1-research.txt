@@ -1,0 +1,47 @@
+Bắt đầu lại SCP-6820 từ đầu. Mọi output cũ đã bị xoá; đừng tìm chúng.
+QUYẾT ĐỊNH ĐÃ CÓ CHO SCP-6820 (áp dụng, không hỏi lại):
+Sản phẩm
+- Kể lại chi tiết theo production/EDITORIAL_CONTRACT.md (không phải video essay, không giới hạn thời lượng).
+- Lời kể/thoại tiếng Anh gốc; bản review có bản dịch nghĩa tiếng Việt NGAY DƯỚI mỗi đoạn tiếng Anh.
+- Người dựng làm một mình bằng CapCut, không chuyên: dùng tài sản có sẵn (stock, ảnh của bài),
+  cắt theo âm, preset; không mask bám chuyển động, không tự thu âm.
+Mở đầu video
+- Trước INTRO: một đoạn lời dẫn ngắn trên nền đen giới thiệu series ADMONITION (6820 là tập I),
+  giọng kênh cũ (knowledge/NARRATOR_MOVES_EN.md, mục B8), rồi đen và im khoảng 2 s.
+- INTRO không có lời dẫn. Hướng hình: cỗ máy khổng lồ, ánh đỏ (lấy màu từ CSS của trang, giá trị
+  cuối cùng có hiệu lực). Cỗ máy phải có cảm giác là MỘT SINH VẬT SỐNG: mỗi lần âm thanh dồn tới
+  là một nhịp tim của cỗ máy (không tiếng gầm, không tiếng người).
+- User từng thích cấu trúc "đi xuống qua các khu được đánh chữ của cơ sở" hơn một bản chỉ 2 clip;
+  được dùng lại hoặc đề xuất hướng tốt hơn, nhưng phải dựng được bằng tài sản có sẵn.
+- Thẻ mở trong INTRO được dùng thông báo đầu bài (NOTICE) bản rút gọn: KHÔNG có "irreparable
+  XK-Class Event", KHÔNG có mã "AU-6820". INTRO dừng trước kết quả kích hoạt.
+- Không gợi danh tính thực của SCP-6820-A trong INTRO; các chú thích ẩn màu đỏ của bài để dành cho thân bài.
+Thân bài
+- Câu NOTICE có "irreparable XK-Class Event" là câu đầu tiên của thân bài, đọc phẳng và lạnh; gọi lại
+  ở cuối tập. (XK = kịch bản tận thế; CK = tái cấu trúc thực tại, tức lúc kích hoạt.)
+- Không đọc mã "AU-6820" (phá nhập tâm); nói "một dòng thời gian khác".
+- Không đọc các số hiệu thử nghiệm "-096, -173, -217" ở Addendum II; không gợi danh tính 6820-A sớm hơn bài gốc.
+- Vạch đen ███ trong thoại: thay bằng MỘT tiếng nhiễu ngắn cố định, giống nhau ở mọi Addendum.
+- Các cảnh hội thoại: DIỄN TỪNG VAI (dùng ID vai cho đến khi chọn giọng).
+- Theo thứ tự trình bày của bài; báo rõ mỗi lần nhảy thời gian.
+Tài sản
+- Mixkit nhãn "Restricted License" KHÔNG dùng cho YouTube. Pexels, Pixabay, Mixkit "Free": kiểm từng file.
+- Ảnh khối cầu của bài: tác giả syuzhet, CC BY-SA 3.0; hàng license box ghi `admo-6820-ball.png`
+  khác tên file hiển thị `admo-6820-ballnew.jpg`: ghi "chưa xác minh" cho tới khi khớp.
+
+Đọc theo AGENTS.md: production/EDITORIAL_CONTRACT.md, production/WORKFLOW.md, knowledge/README.md,
+knowledge/STYLE_SYNTHESIS.md, knowledge/episodes/ADMONITION.md, research/RESEARCH_SOURCE_WORKFLOW.md.
+Đọc TRỌN bài gốc research/SCP-6820/sources/scp-wiki/scp-6820-2026-11-28.txt (và .html để xem CSS,
+ảnh, license box). Sau đó mới đọc Reddit (research/SCP-6820/inbox/01-reddit-18uc3h4.md và
+research/SCP-6820/sources/reddit/) để kiểm tra mình hiểu đúng chưa. Kiểm thuật ngữ trên trang hướng dẫn của wiki.
+
+Đầu ra (chỉ ghi chú và kế hoạch, KHÔNG có câu lời kể hay chữ trên màn hình viết sẵn):
+1. research/SCP-6820/notes.md: nguồn và phạm vi đã đọc; bản đồ từng đơn vị nguồn (NOTICE, File 1, Add. I–VI,
+   File 2, tài liệu cuối, chú thích ẩn, ảnh/video, license box) với ngày trong truyện, thứ tự trình bày,
+   nhân vật, hành động, kết quả, độ chắc chắn; điểm Reddit nêu và đối chiếu với bài gốc ghi dưới dạng
+   "nhận định cần kiểm/đã kiểm", KHÔNG chép câu chữ, ví dụ, biệt danh hay thứ tự đi bài của Reddit.
+2. production/SCP-6820/EPISODE_BRIEF.md: khối quyết định trên + spoiler ceiling cho INTRO + kế hoạch
+   tiết lộ (reveal plan) cho thân bài + danh sách manh mối cần gieo và nơi trả.
+3. scripts-en/SCP-6820/outline.md: chia phần/cảnh theo nguồn, chỗ dừng tự nhiên mỗi phần, chế độ thoại
+   (vai nào ở cảnh nào), chưa có câu thoại/lời kể.
+Ghi rõ những gì chưa đọc được. Trả lời user bằng tiếng Việt.
