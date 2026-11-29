@@ -1,0 +1,30 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, monospace;
+  --color-ink-950: #0c0d0f;
+  --color-ink-900: #131518;
+  --color-ink-850: #191c20;
+  --color-ink-800: #20242a;
+  --color-ink-700: #2c3139;
+  --color-ink-500: #6b7380;
+  --color-ink-300: #a9b0bb;
+  --color-ink-100: #e6e8ec;
+  --color-signal: #d23c3c;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-ink-950 text-ink-100 antialiased;
+}
+
+.prose-studio {
+  @apply prose prose-invert max-w-none prose-headings:font-semibold prose-a:text-sky-300 prose-code:before:content-none prose-code:after:content-none prose-pre:bg-ink-900 prose-table:text-sm;
+}

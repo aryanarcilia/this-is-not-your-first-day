@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "media-lock.schema.json",
+  "title": "Media ↔ Google Drive lock",
+  "description": "production/SCP-XXXX/media.lock.json (outside data/). Written ONLY by SCP Studio's Drive sync (studio/server/src/sync); git-tracked so another machine can pull exactly these files and verify them by md5. studio.py validate reads it: a file listed here is safe on Drive even when it is not on this disk.",
+  "type": "object",
+  "required": ["schema_version", "files"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "note": { "type": "string" },
+    "files": {
+      "type": "object",
+      "description": "Repo-relative POSIX path -> uploaded copy",
+      "propertyNames": { "type": "string", "pattern": "^production/[^/]+/.+" },
+      "additionalProperties": {
+        "type": "object",
+        "required": ["size", "md5", "drive_id", "uploaded_at"],
+        "additionalProperties": false,
+        "properties": {
+          "size": { "type": "integer", "minimum": 0 },
+          "md5": { "type": "string", "pattern": "^[0-9a-f]{32}$" },
+          "drive_id": { "type": "string" },
+          "uploaded_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T" }
+        }
+      }
+    }
+  }
+}

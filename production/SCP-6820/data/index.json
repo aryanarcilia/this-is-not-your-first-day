@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-11-28T14:50:04+00:00",
+  "updated_at": "2026-11-28T15:08:33+00:00",
   "script": {
     "parts": [
       {
@@ -35,6 +35,18 @@
       }
     ]
   },
+  "timeline": {
+    "parts": [
+      {
+        "part": "P01",
+        "built_at": "2026-11-28T15:08:33+00:00",
+        "provisional": true,
+        "duration_s": 680.0,
+        "subtitles": 200,
+        "stale": false
+      }
+    ]
+  },
   "images": {
     "requests": {}
   },
@@ -46,5 +58,5 @@
     "by_type": {},
     "by_status": {}
   },
-  "revision": 1
+  "revision": 4
 }

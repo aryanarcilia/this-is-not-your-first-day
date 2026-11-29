@@ -112,12 +112,127 @@ class ScriptSpineTests(unittest.TestCase):
         music.unlink()
         self.assertTrue(any("not on disk" in p for p in store.validate_episode("SCP-0000")))
 
+    def test_freed_asset_listed_in_media_lock_is_not_a_problem(self):
+        import json
+        run(studio, "asset", "--episode", "SCP-0000", "--id", "MUS-BODY-01", "--status", "downloaded",
+            "--path", str(self.repo.root / "production/SCP-0000/assets/music/found/MUS-BODY-01.mp3"))
+        self.assertTrue(any("not on disk" in p for p in store.validate_episode("SCP-0000")))
+        lock = self.repo.root / "production/SCP-0000/media.lock.json"
+        entry = {"size": 3, "md5": "0" * 32, "drive_id": "abc", "uploaded_at": "2026-11-29T00:00:00Z"}
+        lock.write_text(json.dumps({"schema_version": 1, "files": {
+            "production/SCP-0000/assets/music/found/MUS-BODY-01.mp3": entry}}), encoding="utf-8")
+        self.assertEqual(store.validate_episode("SCP-0000"), [])
+        lock.write_text(json.dumps({"schema_version": 1, "files": {"production/SCP-9999/x.wav": {"size": 1}}}), encoding="utf-8")
+        problems = " ".join(store.validate_episode("SCP-0000"))
+        self.assertIn("outside this project", problems)
+        self.assertIn("missing 'md5'", problems)
+
     def test_stage_and_part_status(self):
         run(studio, "stage", "--episode", "SCP-0000", "--stage", "voice", "--status", "in_progress", "--note", "pilot M05")
         run(studio, "part", "--episode", "SCP-0000", "--part", "1", "--status", "approved")
         episode = self.repo.load("episode")
         self.assertEqual(episode["stages"]["voice"]["status"], "in_progress")
         self.assertEqual(episode["parts"][0]["status"], "approved")
+
+
+class VideoTests(unittest.TestCase):
+    """A project has one implicit video V01 until the user asks for a split."""
+
+    def setUp(self):
+        self.repo = TempRepo()
+        part2 = self.repo.root / "scripts-en/SCP-0000/part02-review.md"
+        part2.write_text("## M07 — x\n**NARRATOR:** Second part.\n", encoding="utf-8")
+        out, code = run(studio, "sync-script", str(part2), "--episode", "SCP-0000")
+        self.assertEqual(code, 0, out)
+
+    def tearDown(self):
+        self.repo.close()
+
+    def test_default_is_one_implicit_video(self):
+        self.assertNotIn("videos", self.repo.load("episode"))
+        videos = self.repo.load("index")["videos"]
+        self.assertEqual([(v["id"], v["parts"], v["implicit"]) for v in videos], [("V01", ["P01", "P02"], True)])
+        self.assertEqual(store.validate_episode("SCP-0000"), [])
+
+    def test_split_moves_parts_and_new_parts_join_last_video(self):
+        out, code = run(studio, "video", "--episode", "SCP-0000", "--id", "V02", "--parts", "P02", "--title", "Two")
+        self.assertEqual(code, 0, out)
+        videos = self.repo.load("episode")["videos"]
+        self.assertEqual([(v["id"], v["parts"]) for v in videos], [("V01", ["P01"]), ("V02", ["P02"])])
+        part3 = self.repo.root / "scripts-en/SCP-0000/part03-review.md"
+        part3.write_text("## M09 — y\n**NARRATOR:** Third.\n", encoding="utf-8")
+        run(studio, "sync-script", str(part3), "--episode", "SCP-0000")
+        self.assertEqual(self.repo.load("episode")["videos"][1]["parts"], ["P02", "P03"])
+        self.assertEqual(store.validate_episode("SCP-0000"), [])
+
+    def test_split_cannot_empty_a_video(self):
+        _, code = run(studio, "video", "--episode", "SCP-0000", "--id", "V02", "--parts", "P01", "P02")
+        self.assertEqual(code, 1)
+        self.assertNotIn("videos", self.repo.load("episode"))
+
+    def test_validate_reports_unassigned_and_double_assigned_parts(self):
+        doc = self.repo.load("episode")
+        doc["videos"] = [{"id": "V01", "title": "", "parts": ["P01"], "status": "planned", "note_vi": ""},
+                         {"id": "V02", "title": "", "parts": ["P01"], "status": "planned", "note_vi": ""}]
+        store.save("SCP-0000", "episode", doc)
+        problems = " ".join(store.validate_episode("SCP-0000"))
+        self.assertIn("already belongs to V01", problems)
+        self.assertIn("P02: not assigned", problems)
+
+
+class JsonModeTests(unittest.TestCase):
+    """The web app calls studio.py --json and relies on ok/conflict/error."""
+
+    def setUp(self):
+        self.repo = TempRepo()
+
+    def tearDown(self):
+        self.repo.close()
+
+    def call(self, *argv):
+        import json
+        out, code = run(studio, "--json", *argv)
+        return json.loads(out), code
+
+    def test_success_and_stale_revision(self):
+        revision = self.repo.load("episode")["revision"]
+        result, code = self.call("stage", "--episode", "SCP-0000", "--stage", "voice", "--status", "done",
+                                 "--revision", str(revision))
+        self.assertEqual((code, result["ok"], result["conflict"]), (0, True, False))
+        self.assertIn("voice: done", result["output"])
+        result, code = self.call("stage", "--episode", "SCP-0000", "--stage", "qa", "--status", "done",
+                                 "--revision", str(revision))
+        self.assertEqual((code, result["ok"], result["conflict"]), (1, False, True))
+        self.assertEqual(self.repo.load("episode")["stages"]["qa"]["status"], "unknown")
+
+    def test_document_without_revision_counts_as_zero(self):
+        path = store.doc_path("SCP-0000", "episode")
+        import json
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        doc.pop("revision")
+        path.write_text(json.dumps(doc), encoding="utf-8")
+        result, code = self.call("stage", "--episode", "SCP-0000", "--stage", "voice", "--status", "done", "--revision", "0")
+        self.assertEqual((code, result["ok"]), (0, True), result)
+        self.assertEqual(self.repo.load("episode")["revision"], 1)
+
+    def test_asset_edit_is_locked_and_never_creates(self):
+        result, code = self.call("asset", "--episode", "SCP-0000", "--id", "MUS-X-01", "--status", "cleared",
+                                 "--existing", "--revision", "0")
+        self.assertEqual((code, result["ok"]), (1, False))
+        self.assertIn("not in assets.json", result["error"])
+        run(studio, "asset", "--episode", "SCP-0000", "--id", "MUS-X-01", "--license", "CC0")
+        result, code = self.call("asset", "--episode", "SCP-0000", "--id", "MUS-X-01", "--license-class", "ok",
+                                 "--existing", "--revision", "1")
+        self.assertEqual((code, result["ok"]), (0, True), result)
+        result, code = self.call("asset", "--episode", "SCP-0000", "--id", "MUS-X-01", "--status", "cleared",
+                                 "--existing", "--revision", "1")
+        self.assertTrue(result["conflict"])
+        self.assertEqual(self.repo.load("assets")["assets"][0]["license"]["class"], "ok")
+
+    def test_usage_error_is_reported(self):
+        result, code = self.call("part", "--episode", "SCP-0000", "--part", "9", "--status", "approved")
+        self.assertEqual((code, result["ok"]), (1, False))
+        self.assertIn("P09 not registered", result["error"])
 
 
 if __name__ == "__main__":

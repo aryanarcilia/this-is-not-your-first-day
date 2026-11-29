@@ -44,6 +44,16 @@
       "type": "integer",
       "minimum": 1,
       "description": "Incremented on every save; writers must hold the revision they loaded (optimistic lock)"
+    },
+    "timeline": {
+      "type": "object"
+    },
+    "videos": {
+      "type": "array",
+      "description": "Effective videos of the project (implicit V01 when episode.json has none)",
+      "items": {
+        "type": "object"
+      }
     }
   },
   "$id": "index.schema.json"

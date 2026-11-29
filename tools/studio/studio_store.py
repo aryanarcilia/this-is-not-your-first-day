@@ -34,6 +34,7 @@ KINDS = {
     "images": ("images.schema.json", "images.json"),
     "sounds": ("sounds.schema.json", "sounds.json"),
     "assets": ("assets.schema.json", "assets.json"),
+    "timeline": ("timeline.schema.json", "timeline/part{part:02d}.json"),
     "index": ("index.schema.json", "index.json"),
 }
 
@@ -206,6 +207,16 @@ def empty(kind, episode):
     }[kind]}
 
 
+def effective_videos(episode_doc):
+    """Videos of a project. No explicit list = one implicit V01 holding every part (the default).
+    Parts not claimed by any explicit video are reported by validate_episode, not silently assigned."""
+    explicit = (episode_doc or {}).get("videos") or []
+    if explicit:
+        return explicit
+    return [{"id": "V01", "title": (episode_doc or {}).get("title", ""), "status": "in_progress", "note_vi": "",
+             "parts": [p["part"] for p in (episode_doc or {}).get("parts", [])], "implicit": True}]
+
+
 def script_parts(episode, repo=None):
     folder = episode_dir(episode, repo) / "data" / "script"
     return sorted(int(p.stem[4:]) for p in folder.glob("part[0-9]*.json"))
@@ -229,6 +240,15 @@ def voice_state(line, voice_line):
     return "not_rendered"
 
 
+def timeline_inputs_hash(lines, voice, settings):
+    """Identity of what a timeline was built from: each line's take (or estimate) and text, plus settings."""
+    keys = []
+    for line in lines:
+        take = current_take(line, voice["lines"].get(line["id"]))
+        keys.append(f"{line['id']}:{take['take'] if take else 'EST'}:{line['text_hash']}")
+    return short_hash("|".join(keys) + json.dumps(settings, sort_keys=True))
+
+
 def current_take(line, voice_line):
     takes = [t for t in (voice_line or {}).get("takes", [])
              if t["status"] in {"generated", "chosen"} and t["text_hash"] == line["text_hash"]]
@@ -248,6 +268,7 @@ def _count(items, key):
 def build_index(episode, repo=None):
     parts = []
     voice_parts = []
+    timeline_parts = []
     for number in script_parts(episode, repo):
         script = load(episode, "script_part", number, repo)
         lines = script["lines"]
@@ -265,15 +286,26 @@ def build_index(episode, repo=None):
             take = current_take(line, voice["lines"].get(line["id"]))
             duration += (take or {}).get("duration_s") or 0
         voice_parts.append({"part": script["part"], "states": states, "rendered_duration_s": round(duration, 1)})
+        timeline = load(episode, "timeline", number, repo, default={})
+        if timeline:
+            timeline_parts.append({
+                "part": script["part"], "built_at": timeline["built_at"], "provisional": timeline["provisional"],
+                "duration_s": timeline["audio"]["duration_s"], "subtitles": len(timeline["subtitles"]),
+                "stale": timeline["inputs_hash"] != timeline_inputs_hash(lines, voice if "lines" in voice else {"lines": {}}, timeline["settings"])})
     images = load(episode, "images", repo=repo, default=empty("images", episode))
     sounds = load(episode, "sounds", repo=repo, default=empty("sounds", episode))
     assets = load(episode, "assets", repo=repo, default=empty("assets", episode))
     cast = load(episode, "voice_cast", repo=repo, default=empty("voice_cast", episode))
+    registry = load(episode, "episode", repo=repo, default={})
+    videos = [{"id": v["id"], "title": v["title"], "status": v["status"], "parts": v["parts"],
+               "implicit": bool(v.get("implicit"))} for v in effective_videos(registry)]
     return {
         "schema_version": SCHEMA_VERSION, "episode": episode, "updated_at": now(),
+        "videos": videos,
         "script": {"parts": parts},
         "voice": {"cast_roles": _count([{"s": r["status"]} for r in cast["roles"].values()], "s"),
                   "parts": voice_parts},
+        "timeline": {"parts": timeline_parts},
         "images": {"requests": _count(images["requests"], "status")},
         "sounds": {"cues": _count(sounds["cues"], "status"),
                    "candidates": sum(len(c["candidates"]) for c in sounds["cues"])},
@@ -305,6 +337,30 @@ def validate_episode(episode, repo=None):
                     scene_ids |= {s["id"] for s in doc["scenes"]}
                 else:
                     problems += [f"voice_part {number}: unknown line {lid}" for lid in doc["lines"] if lid not in line_ids]
+        path = doc_path(episode, "timeline", number, repo)
+        if path.is_file():
+            doc = json.loads(path.read_text(encoding="utf-8"))
+            problems += [f"timeline {number}: {p}" for p in validate(doc, schema("timeline"))]
+            problems += [f"timeline {number}: unknown line {l['line_id']}" for l in doc.get("lines", []) if l["line_id"] not in line_ids]
+            for key in ("srt", "map"):
+                ref = doc.get("exports", {}).get(key)
+                if ref and not (Path(repo or REPO) / ref).exists():
+                    problems.append(f"timeline {number}: export {ref} missing")
+    if docs.get("episode", {}).get("videos"):
+        known_parts = {p["part"] for p in docs["episode"]["parts"]}
+        seen_videos, owner = set(), {}
+        for video in docs["episode"]["videos"]:
+            if video["id"] in seen_videos:
+                problems.append(f"video {video['id']}: duplicate id")
+            seen_videos.add(video["id"])
+            for part in video["parts"]:
+                if part not in known_parts:
+                    problems.append(f"video {video['id']}: part {part} not registered in parts[]")
+                if part in owner:
+                    problems.append(f"video {video['id']}: part {part} already belongs to {owner[part]}")
+                owner.setdefault(part, video["id"])
+        for part in sorted(known_parts - set(owner)):
+            problems.append(f"part {part}: not assigned to any video")
     asset_ids = {a["id"] for a in docs.get("assets", {}).get("assets", [])}
     for req in docs.get("images", {}).get("requests", []):
         problems += _ref_problems(f"image {req['id']}", req, scene_ids, line_ids, asset_ids, "asset_id")
@@ -316,16 +372,36 @@ def validate_episode(episode, repo=None):
         for cand in cue["candidates"]:
             if cand.get("asset_id") and cand["status"] == "downloaded" and cand["asset_id"] not in asset_ids:
                 problems.append(f"cue {cue['id']} {cand['id']}: asset {cand['asset_id']} not in assets.json")
+    on_drive, lock_problems = media_lock(episode, repo)
+    problems += lock_problems
     for asset in docs.get("assets", {}).get("assets", []):
         if asset.get("parent_id") and asset["parent_id"] not in asset_ids:
             problems.append(f"asset {asset['id']}: parent {asset['parent_id']} missing")
         for use in asset.get("uses", []):
             problems += _ref_problems(f"asset {asset['id']} use", use, scene_ids, line_ids, asset_ids, None)
-        if asset.get("path") and not (Path(repo or REPO) / asset["path"]).exists() and asset["status"] not in {"missing", "candidate", "rejected"}:
-            problems.append(f"asset {asset['id']}: file {asset['path']} not on disk")
+        if (asset.get("path") and not (Path(repo or REPO) / asset["path"]).exists() and asset["path"] not in on_drive
+                and asset["status"] not in {"missing", "candidate", "rejected"}):
+            problems.append(f"asset {asset['id']}: file {asset['path']} not on disk (nor on Drive per media.lock.json)")
     if not data_dir.is_dir():
         problems.append(f"{rel(data_dir, repo)} does not exist")
     return problems
+
+
+def media_lock(episode, repo=None):
+    """(paths safe on Google Drive, problems) from production/SCP-XXXX/media.lock.json.
+    The lock is written by SCP Studio's Drive sync, not by Python; it is read-only here."""
+    path = episode_dir(episode, repo) / "media.lock.json"
+    if not path.is_file():
+        return set(), []
+    try:
+        lock = json.loads(path.read_text(encoding="utf-8"))
+    except ValueError as exc:
+        return set(), [f"media.lock.json: not valid JSON ({exc})"]
+    sch = json.loads((SCHEMA_DIR / "media-lock.schema.json").read_text(encoding="utf-8"))
+    problems = [f"media.lock.json: {p}" for p in validate(lock, sch)]
+    prefix = f"production/{episode}/"
+    problems += [f"media.lock.json: {p} is outside this project" for p in lock.get("files", {}) if not p.startswith(prefix)]
+    return set(lock.get("files", {})), problems
 
 
 def _ref_problems(label, item, scene_ids, line_ids, asset_ids, asset_key):

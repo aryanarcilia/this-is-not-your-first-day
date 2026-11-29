@@ -1,3 +1,44 @@
+# Studio web app — quyết định 2026-11-28
+
+- Thuật ngữ: **Project** = một SCP (`SCP-6820`), trải trên `research/`,
+  `production/` và `scripts-en/`. Field JSON `episode` chính là ID project,
+  giữ nguyên tên. Một project gồm một hoặc nhiều **video** (`V01`…), mặc định
+  là 1 video ngầm định; chỉ tách khi user yêu cầu (`studio.py video`).
+- Stack: NestJS + React (TypeScript) trong `studio/` ở gốc repo. Không dùng
+  database: file JSON vẫn là nguồn chuẩn. Python (`studio.py --json`) vẫn là
+  đường ghi dữ liệu duy nhất.
+- Sync media: Google Drive API (OAuth Desktop + PKCE, `drive.file`), port từ
+  review-studio cũ. Lock file theo git; token và cache để ngoài repo.
+- Đã làm: `videos` (tuỳ chọn) trong schema, index và validate; lệnh `video`;
+  `--revision` cho stage/part/video (file chưa có revision tính là 0); chế độ
+  `--json`; test qua.
+- Bước 2 xong: `studio/` (NestJS 12 + React 19 + Vite 8), có page Projects,
+  chi tiết project (stage/part sửa được, việc cần làm suy ra từ data,
+  validate, tài liệu, link VS Code), Skills & thiết lập và trình xem file.
+  Có SSE tự tải lại. Đã kiểm trên bản sao repo: ghi 200, revision cũ 409, chặn
+  đường dẫn 400. 16 test vitest qua, `npm audit` 0. Chưa xem UI trong trình
+  duyệt. User đã chạy thử UI bước 2, thấy ổn (2026-11-29).
+- Bước 3 xong (2026-11-29): page Assets theo project, gồm các tab Đã đăng ký
+  (sửa trạng thái và loại license qua `studio.py asset --existing
+  --revision`), Ảnh AI, Cue âm thanh, Voice theo line, Audition, Timeline &
+  phụ đề, Script & tài liệu, và Chưa đăng ký. Có nghe/xem media qua stream
+  Range. Đã sửa lỗ hổng `..` trong đường dẫn media (test bắt được). Đã kiểm
+  trên bản sao repo: 206 Range, 409 khi revision cũ, 422 với asset lạ, 400/404
+  khi chặn đường dẫn. 21 test vitest và test Python qua. Chưa có nút duyệt
+  ảnh/SFX/voice trên UI (bước 3b).
+- Bước 4, code xong (2026-11-29): trang Đồng bộ Google Drive, port từ
+  review-studio và dùng lại OAuth client cũ (`studio/.env` trỏ tới
+  /Volumes/PLExt/YOUTUBE/Credentials/…). Lock `production/SCP-XXXX/media.lock.json`
+  có schema; `studio.py validate` coi file có trong lock là an toàn trên Drive.
+  File không có trên máy thì Assets stream từ Drive.
+  - Đã kiểm: 27 test vitest (có kịch bản máy A push → máy B pull với Drive
+    giả, sửa file, free, lock bị mất, tải về bị hỏng), test Python, URL đăng
+    nhập trên repo thật (drive.file, PKCE S256, loopback).
+  - **Chưa kiểm với Google Drive thật:** cần user đăng nhập rồi upload thử
+    SCP-6820 (4 file audition, khoảng 340 KB).
+
+---
+
 # SCP-6820 INTRO v1 — cập nhật mới nhất 2026-11-28
 
 - Đã viết `production/SCP-6820/INTRO_v1.md` theo skill project: lời dẫn
@@ -217,6 +258,19 @@ assistant proposal as user approval.
   neither is an image-search tool. No standalone image-search script found
   in the inspected source tools tree. No live generation run; FFmpeg absent
   from PATH at import time.
+
+- 2026-11-28: Voice timeline + subtitles. New domain `data/timeline/partNN.json`
+  and `tools/timeline/timeline_tool.py` (build/show): assembles chosen takes
+  (head/tail silence trimmed; Aryice adds ~0.8 s tail) with planned gaps
+  (0.30 same speaker / 0.45 speaker change / 1.20 scene / AUDIO_SCENE N s)
+  into `voice/assembled/partNN.wav`, writes `subtitles/partNN.en.srt` and a
+  time-coded line/asset map `subtitles/partNN.map.md`; stale detection via
+  inputs_hash. User decisions: no whisper install for now (proportional cue
+  split snapped to detected pauses; line start/end exact), English SRT only,
+  redaction shown as █████, speaker name on speaker change (cast
+  display_name). SCP-6820 P01 provisional (--estimate) build: 200 cues,
+  ~11:20 estimated at 15 chars/s, no WAV (no takes yet). CapCut SRT import
+  NOT verified; YouTube Studio accepts SRT. Tests: 54 passing.
 
 - 2026-11-28: CENTRAL DATA CONTRACT (user request: everything must later be
   manageable from one web app). Skill `.agents/skills/scp-studio-data/` is

@@ -21,11 +21,14 @@ production/SCP-XXXX/
 │   ├── images.json           # AI image requests, attempts, review
 │   ├── sounds.json           # sound cues, candidates, selection (music cues = manual)
 │   ├── assets.json           # registry of every media file: provenance, license, status, uses
+│   ├── timeline/partNN.json  # line timings, gaps, subtitle cues (timeline_tool.py)
 │   └── index.json            # derived summary (never edit)
 ├── voice/
 │   ├── auditions/<ROLE>/     # casting samples
 │   ├── raw/                  # takes as returned (AAC) + WAV copy - never edited
+│   ├── assembled/partNN.wav  # chosen takes + planned gaps; same timebase as the SRT
 │   └── edited/               # trimmed/cleaned takes used in CapCut
+├── subtitles/                # partNN.en.srt + partNN.map.md (generated; rebuild, don't edit)
 ├── assets/
 │   ├── visuals/
 │   │   ├── found/            # downloaded wiki/stock images and clips, original files
@@ -85,6 +88,14 @@ imagery, motifs and signature sounds stay in the episode folder.
 - Git tracks `data/*.json`, the sidecars and the license evidence text.
   **Git is therefore not a backup of the media.** Back up
   `production/SCP-*/assets/` and `voice/` separately.
+- 2026-11-29: the media backup is **Google Drive, through SCP Studio's Sync page**
+  (`studio/`). Every non-git media file in `production/SCP-XXXX/` is uploaded,
+  registered or not. `production/SCP-XXXX/media.lock.json` (git-tracked, outside
+  `data/`, written only by the studio) maps each path to its Drive file and md5.
+  To set up another machine: `git pull`, open Sync, then **Pull**. Every file is
+  md5-checked. "Lost" means the data references a file that is neither on this
+  disk nor on Drive. Commit the lock files and `studio/media-sync.json` after
+  each upload.
 - 2026-11-28: the internal disk had about 12 GB free and `/Volumes/PLExt` about
   5.8 GB (both 98% full). Check space before bulk footage/WAV downloads. If
   media is moved to another drive, do it **before** importing into CapCut.

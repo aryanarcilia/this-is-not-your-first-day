@@ -4,6 +4,7 @@
   init         create data/episode.json (finds brief, INTRO, outline, research notes, script parts)
   stage        set a production stage status
   part         set a script part's status (draft|review|approved|superseded)
+  video        split the project into videos (default: one implicit V01 with every part)
   sync-script  extract scripts-en/SCP-XXXX/partNN-review.md into data/script/partNN.json
                with STABLE line IDs (kept across revisions, never reused)
   asset        register or update a media asset (e.g. music the user found)
@@ -15,7 +16,9 @@ Data contract: .agents/skills/scp-studio-data/SKILL.md
 """
 
 import argparse
+import contextlib
 import difflib
+import io
 import hashlib
 import json
 import re
@@ -224,12 +227,31 @@ def default_episode(episode):
     }
 
 
+def add_part(doc, part, script_path):
+    """Register a part; with explicit videos, a new part joins the last video (split later on request)."""
+    if any(p["part"] == part for p in doc["parts"]):
+        return False
+    doc["parts"].append({"part": part, "script_path": script_path, "status": "draft", "note_vi": ""})
+    doc["parts"].sort(key=lambda p: p["part"])
+    if doc.get("videos"):
+        doc["videos"][-1]["parts"].append(part)
+    return True
+
+
 def ensure_episode_part(episode, part, script_path):
     doc = store.load(episode, "episode", default={}) or default_episode(episode)
-    if not any(p["part"] == part for p in doc["parts"]):
-        doc["parts"].append({"part": part, "script_path": script_path, "status": "draft", "note_vi": ""})
-        doc["parts"].sort(key=lambda p: p["part"])
+    if add_part(doc, part, script_path):
         store.save(episode, "episode", doc)
+
+
+def load_locked(episode, kind, args):
+    """Load for editing; --revision (sent by the web app) makes a stale edit fail instead of overwriting."""
+    doc = store.load(episode, kind)
+    expected = getattr(args, "revision", None)
+    current = doc.get("revision") or 0          # documents written before revisions existed count as 0
+    if expected is not None and current != expected:
+        raise store.ConflictError(f"{kind} is at revision {current}, edit was based on {expected}; reload")
+    return doc
 
 
 def cmd_init(args):
@@ -242,22 +264,21 @@ def cmd_init(args):
         doc["title"] = args.title
     for script in sorted((store.REPO / "scripts-en" / args.episode).glob("part[0-9]*-review.md")):
         part = f"P{int(re.search(r'part(\d+)', script.name).group(1)):02d}"
-        if not any(p["part"] == part for p in doc["parts"]):
-            doc["parts"].append({"part": part, "script_path": store.rel(script), "status": "draft", "note_vi": ""})
+        add_part(doc, part, store.rel(script))
     store.save(args.episode, "episode", doc)
     print(json.dumps(doc["docs"], ensure_ascii=False, indent=1))
     print("parts:", [p["part"] for p in doc["parts"]])
 
 
 def cmd_stage(args):
-    doc = store.load(args.episode, "episode")
+    doc = load_locked(args.episode, "episode", args)
     doc["stages"][args.stage] = {"status": args.status, "note_vi": args.note or "", "updated_at": store.now()}
     store.save(args.episode, "episode", doc)
     print(f"{args.stage}: {args.status}")
 
 
 def cmd_part(args):
-    doc = store.load(args.episode, "episode")
+    doc = load_locked(args.episode, "episode", args)
     part = f"P{args.part:02d}"
     entry = next((p for p in doc["parts"] if p["part"] == part), None)
     if not entry:
@@ -267,6 +288,47 @@ def cmd_part(args):
         entry["note_vi"] = args.note
     store.save(args.episode, "episode", doc)
     print(f"{part}: {args.status}")
+
+
+def video_id(value):
+    if not re.match(r"^V[0-9]{2,}$", value):
+        raise argparse.ArgumentTypeError("video ID looks like V01")
+    return value
+
+
+def cmd_video(args):
+    """Create/update a video. Giving --parts moves those parts into it (out of any other video).
+    The first explicit call materialises the implicit V01, so splitting never loses a part."""
+    doc = load_locked(args.episode, "episode", args)
+    if not doc.get("videos"):
+        doc["videos"] = [{k: v for k, v in video.items() if k != "implicit"} for video in store.effective_videos(doc)]
+    video = next((v for v in doc["videos"] if v["id"] == args.id), None)
+    if video is None:
+        if not args.parts:
+            sys.exit(f"{args.id} is new: give --parts for it (a video must hold at least one part).")
+        video = {"id": args.id, "title": "", "parts": [], "status": "planned", "note_vi": "", "youtube_url": None}
+        doc["videos"].append(video)
+    if args.parts:
+        known = {p["part"] for p in doc["parts"]}
+        wanted = [f"P{int(str(p).lstrip('Pp')):02d}" for p in args.parts]
+        unknown = [p for p in wanted if p not in known]
+        if unknown:
+            sys.exit(f"unknown parts {unknown}; registered: {sorted(known)}")
+        for other in doc["videos"]:
+            other["parts"] = [p for p in other["parts"] if p not in wanted]
+        video["parts"] = sorted(set(video["parts"]) | set(wanted))
+        emptied = [v["id"] for v in doc["videos"] if not v["parts"] and v is not video]
+        if emptied:
+            sys.exit(f"moving {wanted} would leave {emptied} with no parts; move or merge explicitly.")
+    for key in ("title", "status", "youtube_url"):
+        if getattr(args, key) is not None:
+            video[key] = getattr(args, key)
+    if args.note is not None:
+        video["note_vi"] = args.note
+    doc["videos"].sort(key=lambda v: v["id"])
+    store.save(args.episode, "episode", doc)
+    for v in doc["videos"]:
+        print(f"{v['id']}: {v['status']} {v['parts']} {v['title']}")
 
 
 # ---------------------------------------------------------------- assets
@@ -279,7 +341,11 @@ def cmd_asset(args):
     if prefix not in ASSET_TYPES:
         sys.exit("asset ID must start with IMG-, CLIP-, SFX-, AMB- or MUS-")
     doc = store.load(args.episode, "assets", default=store.empty("assets", args.episode))
+    if getattr(args, "revision", None) is not None and (doc.get("revision") or 0) != args.revision:
+        raise store.ConflictError(f"assets is at revision {doc.get('revision') or 0}, edit was based on {args.revision}; reload")
     current = next((a for a in doc["assets"] if a["id"] == args.id), None)
+    if current is None and getattr(args, "existing", False):
+        sys.exit(f"{args.id} is not in assets.json")
     asset = dict(current) if current else {
         "id": args.id, "type": ASSET_TYPES[prefix], "origin": args.origin or "found", "path": None, "sidecar": None,
         "parent_id": None, "request": None,
@@ -344,6 +410,8 @@ def cmd_show(args):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--json", action="store_true",
+                        help="machine output for the web app: one JSON object {ok, command, output, error, conflict}")
     sub = parser.add_subparsers(dest="command", required=True)
     p = sub.add_parser("init")
     p.add_argument("--episode", required=True)
@@ -359,6 +427,17 @@ def main():
     p.add_argument("--part", type=int, required=True)
     p.add_argument("--status", required=True, choices=["draft", "review", "approved", "superseded"])
     p.add_argument("--note")
+    p = sub.add_parser("video")
+    p.add_argument("--episode", required=True)
+    p.add_argument("--id", required=True, type=video_id)
+    p.add_argument("--parts", nargs="+", help="parts to put in this video, e.g. P03 P04 (moved out of other videos)")
+    p.add_argument("--title")
+    p.add_argument("--status", choices=["planned", "in_progress", "review", "done", "published"])
+    p.add_argument("--youtube-url")
+    p.add_argument("--note")
+    for name in ("stage", "part", "video"):
+        sub.choices[name].add_argument("--revision", type=int,
+                                       help="revision of episode.json the edit is based on (optimistic lock)")
     p = sub.add_parser("sync-script")
     p.add_argument("script")
     p.add_argument("--episode", required=True)
@@ -380,17 +459,41 @@ def main():
     p.add_argument("--use-lines", nargs="+")
     p.add_argument("--use-note")
     p.add_argument("--note")
+    p.add_argument("--revision", type=int, help="revision of assets.json the edit is based on (optimistic lock)")
+    p.add_argument("--existing", action="store_true", help="fail instead of creating a new asset (web app edits)")
     p = sub.add_parser("validate")
     p.add_argument("--episode")
     for name in ("index", "show"):
         p = sub.add_parser(name)
         p.add_argument("--episode", required=True)
     args = parser.parse_args()
+    command = {"init": cmd_init, "stage": cmd_stage, "part": cmd_part, "video": cmd_video,
+               "sync-script": cmd_sync_script, "asset": cmd_asset,
+               "validate": cmd_validate, "index": cmd_index, "show": cmd_show}[args.command]
+    if not args.json:
+        try:
+            command(args)
+        except store.DataError as exc:
+            sys.exit(f"ERROR: {exc}")
+        return
+    buffer = io.StringIO()
+    result = {"ok": True, "command": args.command, "episode": getattr(args, "episode", None),
+              "output": "", "error": None, "conflict": False}
     try:
-        {"init": cmd_init, "stage": cmd_stage, "part": cmd_part, "sync-script": cmd_sync_script, "asset": cmd_asset,
-         "validate": cmd_validate, "index": cmd_index, "show": cmd_show}[args.command](args)
+        with contextlib.redirect_stdout(buffer):
+            command(args)
+    except store.ConflictError as exc:
+        result.update(ok=False, error=str(exc), conflict=True)
     except store.DataError as exc:
-        sys.exit(f"ERROR: {exc}")
+        result.update(ok=False, error=str(exc))
+    except SystemExit as exc:
+        if exc.code not in (0, None):
+            result.update(ok=False, error=exc.code if isinstance(exc.code, str) else None)
+    result["output"] = buffer.getvalue()
+    if not result["ok"] and result["error"] is None:
+        result["error"] = result["output"].strip() or "failed"
+    print(json.dumps(result, ensure_ascii=False))
+    sys.exit(0 if result["ok"] else 1)
 
 
 if __name__ == "__main__":

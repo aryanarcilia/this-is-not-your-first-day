@@ -165,7 +165,7 @@ Create these under `production/SCP-XXXX/` when producing an episode:
 
 | Deliverable | Required contents |
 |---|---|
-| `SCENE_ASSET_MAP.md` | INTRO/body scene IDs, line IDs, visual purpose, asset IDs, expected duration, economical/enhanced treatment, coverage gaps |
+| `SCENE_ASSET_MAP.md` | INTRO/body scene IDs, line IDs, visual purpose, asset IDs, expected duration, economical/enhanced treatment, coverage gaps. Timings come from `subtitles/partNN.map.md` (`timeline_tool.py`; `--estimate` before voice exists) |
 | `data/assets.json` | Every media file: provenance, license and evidence, clearance status, uses by scene/line ID (written by tools / `studio.py asset`) |
 | `data/images.json`, `data/sounds.json` | AI image requests and sound cues with candidates, each with its approval/selection state |
 | `VISUAL_BIBLE.md` | Only if images are generated: the episode's style, palette and hero anchors (user-approved) |

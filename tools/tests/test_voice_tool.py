@@ -41,6 +41,8 @@ class VoiceTests(unittest.TestCase):
         cast = self.repo.load("voice_cast")
         self.assertEqual(cast["roles"]["NARRATOR"]["voice"], "orbit")
         self.assertEqual(cast["roles"]["ROLE_GEARS"]["status"], "approved")
+        self.v("cast", "--episode", "SCP-0000", "--role", "ROLE_GEARS", "--display-name", "Gears")
+        self.assertEqual(self.repo.load("voice_cast")["roles"]["ROLE_GEARS"]["display_name"], "Gears")
         self.assertNotIn("ROLE_PHMD", cast["roles"])
         self.assertEqual(vt.validate_cast({"roles": {"NARRATOR": {"voice": "cove"}}}, VOICES)[0][:8], "NARRATOR")
 

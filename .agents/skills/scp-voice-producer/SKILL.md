@@ -121,11 +121,46 @@ Re-run `studio.py sync-script` on the revised file. Line IDs are stable:
 Then run `synth`, which renders only the stale and new lines. Tell the user
 what changed.
 
-## 6. Handoff to CapCut
+## 6. Timeline, assembled voice and subtitles
+
+Build these once a part's lines have takes. Before that, run with
+`--estimate` to get a provisional time map for planning pictures; it marks the
+durations as estimates and writes no WAV.
+
+```sh
+python3 tools/timeline/timeline_tool.py build --episode SCP-XXXX --part N [--estimate]
+python3 tools/timeline/timeline_tool.py show  --episode SCP-XXXX --part N
+```
+
+The build writes four outputs:
+- `voice/assembled/partNN.wav`: chosen takes, trimmed, joined with the planned gaps;
+- `subtitles/partNN.en.srt`;
+- `subtitles/partNN.map.md`: a time-coded table of lines with their linked images and sounds;
+- `data/timeline/partNN.json`.
+
+The timeline goes stale whenever a take, the text or the settings change.
+`show` and `data/index.json` report this. Rebuild after every review session
+that changes takes.
+
+Report to the user:
+- the total duration and the number of cues;
+- warnings: reading speed over 21 chars/s, cues over 7 s, AUDIO_SCENE markers without a duration;
+- whether the result is PROVISIONAL.
+
+Method and limits are in `tools/timeline/README.md`:
+- line start/end is exact;
+- cue splits inside a line are proportional and snapped to real pauses;
+- word-level timing would need whisper.cpp, which the user has not installed (2026-11-28).
+
+Before building, set subtitle names during casting with
+`voice_tool.py cast --display-name "O5-8"`.
+
+## 7. Handoff to CapCut
 
 The part is ready when every line is `approved`. Hand over:
-- the chosen take per line, in the spine's `order`;
-- the `.wav` paths;
+- `voice/assembled/partNN.wav`, `subtitles/partNN.en.srt` and `partNN.map.md`,
+  built from the final takes (not STALE);
+- the chosen take per line in the spine's `order`, with its `.wav` path, for line-level fixes;
 - the redaction split points (`text_marked`);
 - the total duration from `data/index.json` (`studio.py show`).
 

@@ -1,0 +1,2325 @@
+{
+  "part": "P01",
+  "built_at": "2026-11-28T15:08:33+00:00",
+  "provisional": true,
+  "inputs_hash": "5c71455c1b2fdaa9",
+  "settings": {
+    "gap_same_speaker_s": 0.3,
+    "gap_speaker_change_s": 0.45,
+    "gap_scene_s": 1.2,
+    "aligner": "proportional+pauses",
+    "max_line_chars": 42,
+    "max_lines": 2,
+    "min_cue_s": 0.8,
+    "max_cue_s": 7.0,
+    "redaction_text": "█████",
+    "speaker_labels": true,
+    "estimate_cps": 15.0
+  },
+  "audio": {
+    "file": null,
+    "sample_rate": null,
+    "duration_s": 680.0,
+    "sha256": null
+  },
+  "lines": [
+    {
+      "line_id": "P01-M01-001",
+      "scene": "M01",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 0.0,
+      "end_s": 20.867,
+      "speech_start_s": 0.0,
+      "speech_end_s": 20.867
+    },
+    {
+      "line_id": "P01-M01-002",
+      "scene": "M01",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 21.167,
+      "end_s": 35.433,
+      "speech_start_s": 21.167,
+      "speech_end_s": 35.433
+    },
+    {
+      "line_id": "P01-M01-003",
+      "scene": "M01",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 35.733,
+      "end_s": 43.867,
+      "speech_start_s": 35.733,
+      "speech_end_s": 43.867
+    },
+    {
+      "line_id": "P01-M02-001",
+      "scene": "M02",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 45.067,
+      "end_s": 64.733,
+      "speech_start_s": 45.067,
+      "speech_end_s": 64.733
+    },
+    {
+      "line_id": "P01-M02-002",
+      "scene": "M02",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 65.033,
+      "end_s": 81.3,
+      "speech_start_s": 65.033,
+      "speech_end_s": 81.3
+    },
+    {
+      "line_id": "P01-M02-003",
+      "scene": "M02",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 81.6,
+      "end_s": 100.4,
+      "speech_start_s": 81.6,
+      "speech_end_s": 100.4
+    },
+    {
+      "line_id": "P01-M02-004",
+      "scene": "M02",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 100.7,
+      "end_s": 112.367,
+      "speech_start_s": 100.7,
+      "speech_end_s": 112.367
+    },
+    {
+      "line_id": "P01-M02-005",
+      "scene": "M02",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 112.667,
+      "end_s": 140.0,
+      "speech_start_s": 112.667,
+      "speech_end_s": 140.0
+    },
+    {
+      "line_id": "P01-M03-001",
+      "scene": "M03",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 141.2,
+      "end_s": 157.733,
+      "speech_start_s": 141.2,
+      "speech_end_s": 157.733
+    },
+    {
+      "line_id": "P01-M03-002",
+      "scene": "M03",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 158.033,
+      "end_s": 171.367,
+      "speech_start_s": 158.033,
+      "speech_end_s": 171.367
+    },
+    {
+      "line_id": "P01-M03-003",
+      "scene": "M03",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 171.667,
+      "end_s": 188.333,
+      "speech_start_s": 171.667,
+      "speech_end_s": 188.333
+    },
+    {
+      "line_id": "P01-M03-004",
+      "scene": "M03",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 188.633,
+      "end_s": 211.367,
+      "speech_start_s": 188.633,
+      "speech_end_s": 211.367
+    },
+    {
+      "line_id": "P01-M03-005",
+      "scene": "M03",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 211.667,
+      "end_s": 226.267,
+      "speech_start_s": 211.667,
+      "speech_end_s": 226.267
+    },
+    {
+      "line_id": "P01-M03-006",
+      "scene": "M03",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 226.567,
+      "end_s": 234.433,
+      "speech_start_s": 226.567,
+      "speech_end_s": 234.433
+    },
+    {
+      "line_id": "P01-M04-001",
+      "scene": "M04",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 235.633,
+      "end_s": 252.567,
+      "speech_start_s": 235.633,
+      "speech_end_s": 252.567
+    },
+    {
+      "line_id": "P01-M04-002",
+      "scene": "M04",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 252.867,
+      "end_s": 270.467,
+      "speech_start_s": 252.867,
+      "speech_end_s": 270.467
+    },
+    {
+      "line_id": "P01-M04-003",
+      "scene": "M04",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 270.767,
+      "end_s": 284.367,
+      "speech_start_s": 270.767,
+      "speech_end_s": 284.367
+    },
+    {
+      "line_id": "P01-M04-004",
+      "scene": "M04",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 284.667,
+      "end_s": 306.067,
+      "speech_start_s": 284.667,
+      "speech_end_s": 306.067
+    },
+    {
+      "line_id": "P01-M04-005",
+      "scene": "M04",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 306.367,
+      "end_s": 330.5,
+      "speech_start_s": 306.367,
+      "speech_end_s": 330.5
+    },
+    {
+      "line_id": "P01-M04-006",
+      "scene": "M04",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 330.8,
+      "end_s": 351.933,
+      "speech_start_s": 330.8,
+      "speech_end_s": 351.933
+    },
+    {
+      "line_id": "P01-M04-007",
+      "scene": "M04",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 352.233,
+      "end_s": 366.367,
+      "speech_start_s": 352.233,
+      "speech_end_s": 366.367
+    },
+    {
+      "line_id": "P01-M05-001",
+      "scene": "M05",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 367.567,
+      "end_s": 386.567,
+      "speech_start_s": 367.567,
+      "speech_end_s": 386.567
+    },
+    {
+      "line_id": "P01-M05-002",
+      "scene": "M05",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 386.867,
+      "end_s": 404.667,
+      "speech_start_s": 386.867,
+      "speech_end_s": 404.667
+    },
+    {
+      "line_id": "P01-M05-003",
+      "scene": "M05",
+      "role": "ROLE_O5_8",
+      "take": null,
+      "estimated": true,
+      "start_s": 405.117,
+      "end_s": 412.317,
+      "speech_start_s": 405.117,
+      "speech_end_s": 412.317
+    },
+    {
+      "line_id": "P01-M05-004",
+      "scene": "M05",
+      "role": "ROLE_GENEVIEVE",
+      "take": null,
+      "estimated": true,
+      "start_s": 412.767,
+      "end_s": 416.633,
+      "speech_start_s": 412.767,
+      "speech_end_s": 416.633
+    },
+    {
+      "line_id": "P01-M05-005",
+      "scene": "M05",
+      "role": "ROLE_GEARS",
+      "take": null,
+      "estimated": true,
+      "start_s": 417.083,
+      "end_s": 419.75,
+      "speech_start_s": 417.083,
+      "speech_end_s": 419.75
+    },
+    {
+      "line_id": "P01-M05-006",
+      "scene": "M05",
+      "role": "ROLE_O5_8",
+      "take": null,
+      "estimated": true,
+      "start_s": 420.2,
+      "end_s": 429.133,
+      "speech_start_s": 420.2,
+      "speech_end_s": 429.133
+    },
+    {
+      "line_id": "P01-M05-007",
+      "scene": "M05",
+      "role": "ROLE_PHMD",
+      "take": null,
+      "estimated": true,
+      "start_s": 429.583,
+      "end_s": 432.583,
+      "speech_start_s": 429.583,
+      "speech_end_s": 432.583
+    },
+    {
+      "line_id": "P01-M05-008",
+      "scene": "M05",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 433.033,
+      "end_s": 434.833,
+      "speech_start_s": 433.033,
+      "speech_end_s": 434.833
+    },
+    {
+      "line_id": "P01-M05-009",
+      "scene": "M05",
+      "role": "ROLE_O5_8",
+      "take": null,
+      "estimated": true,
+      "start_s": 435.283,
+      "end_s": 437.617,
+      "speech_start_s": 435.283,
+      "speech_end_s": 437.617
+    },
+    {
+      "line_id": "P01-M05-010",
+      "scene": "M05",
+      "role": "ROLE_GENEVIEVE",
+      "take": null,
+      "estimated": true,
+      "start_s": 438.067,
+      "end_s": 441.267,
+      "speech_start_s": 438.067,
+      "speech_end_s": 441.267
+    },
+    {
+      "line_id": "P01-M05-011",
+      "scene": "M05",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 441.717,
+      "end_s": 443.517,
+      "speech_start_s": 441.717,
+      "speech_end_s": 443.517
+    },
+    {
+      "line_id": "P01-M05-012",
+      "scene": "M05",
+      "role": "ROLE_GENEVIEVE",
+      "take": null,
+      "estimated": true,
+      "start_s": 443.967,
+      "end_s": 460.167,
+      "speech_start_s": 443.967,
+      "speech_end_s": 460.167
+    },
+    {
+      "line_id": "P01-M05-013",
+      "scene": "M05",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 460.617,
+      "end_s": 461.35,
+      "speech_start_s": 460.617,
+      "speech_end_s": 461.35
+    },
+    {
+      "line_id": "P01-M06-001",
+      "scene": "M06",
+      "role": "ROLE_GENEVIEVE",
+      "take": null,
+      "estimated": true,
+      "start_s": 462.55,
+      "end_s": 480.883,
+      "speech_start_s": 462.55,
+      "speech_end_s": 480.883
+    },
+    {
+      "line_id": "P01-M06-002",
+      "scene": "M06",
+      "role": "ROLE_GENEVIEVE",
+      "take": null,
+      "estimated": true,
+      "start_s": 481.183,
+      "end_s": 492.383,
+      "speech_start_s": 481.183,
+      "speech_end_s": 492.383
+    },
+    {
+      "line_id": "P01-M06-003",
+      "scene": "M06",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 492.833,
+      "end_s": 497.5,
+      "speech_start_s": 492.833,
+      "speech_end_s": 497.5
+    },
+    {
+      "line_id": "P01-M06-004",
+      "scene": "M06",
+      "role": "ROLE_GENEVIEVE",
+      "take": null,
+      "estimated": true,
+      "start_s": 497.95,
+      "end_s": 510.083,
+      "speech_start_s": 497.95,
+      "speech_end_s": 510.083
+    },
+    {
+      "line_id": "P01-M06-005",
+      "scene": "M06",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 510.533,
+      "end_s": 523.467,
+      "speech_start_s": 510.533,
+      "speech_end_s": 523.467
+    },
+    {
+      "line_id": "P01-M07-001",
+      "scene": "M07",
+      "role": "ROLE_GENEVIEVE",
+      "take": null,
+      "estimated": true,
+      "start_s": 524.667,
+      "end_s": 540.067,
+      "speech_start_s": 524.667,
+      "speech_end_s": 540.067
+    },
+    {
+      "line_id": "P01-M07-002",
+      "scene": "M07",
+      "role": "ROLE_GEARS",
+      "take": null,
+      "estimated": true,
+      "start_s": 540.517,
+      "end_s": 543.917,
+      "speech_start_s": 540.517,
+      "speech_end_s": 543.917
+    },
+    {
+      "line_id": "P01-M07-003",
+      "scene": "M07",
+      "role": "ROLE_GENEVIEVE",
+      "take": null,
+      "estimated": true,
+      "start_s": 544.367,
+      "end_s": 544.967,
+      "speech_start_s": 544.367,
+      "speech_end_s": 544.967
+    },
+    {
+      "line_id": "P01-M07-004",
+      "scene": "M07",
+      "role": "ROLE_O5_8",
+      "take": null,
+      "estimated": true,
+      "start_s": 545.417,
+      "end_s": 554.017,
+      "speech_start_s": 545.417,
+      "speech_end_s": 554.017
+    },
+    {
+      "line_id": "P01-M07-005",
+      "scene": "M07",
+      "role": "ROLE_PHMD",
+      "take": null,
+      "estimated": true,
+      "start_s": 554.467,
+      "end_s": 558.067,
+      "speech_start_s": 554.467,
+      "speech_end_s": 558.067
+    },
+    {
+      "line_id": "P01-M07-006",
+      "scene": "M07",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 558.517,
+      "end_s": 563.317,
+      "speech_start_s": 558.517,
+      "speech_end_s": 563.317
+    },
+    {
+      "line_id": "P01-M08-001",
+      "scene": "M08",
+      "role": "ROLE_GENEVIEVE",
+      "take": null,
+      "estimated": true,
+      "start_s": 564.517,
+      "end_s": 576.183,
+      "speech_start_s": 564.517,
+      "speech_end_s": 576.183
+    },
+    {
+      "line_id": "P01-M08-002",
+      "scene": "M08",
+      "role": "ROLE_GENEVIEVE",
+      "take": null,
+      "estimated": true,
+      "start_s": 576.483,
+      "end_s": 584.417,
+      "speech_start_s": 576.483,
+      "speech_end_s": 584.417
+    },
+    {
+      "line_id": "P01-M08-003",
+      "scene": "M08",
+      "role": "ROLE_GEARS",
+      "take": null,
+      "estimated": true,
+      "start_s": 584.867,
+      "end_s": 591.8,
+      "speech_start_s": 584.867,
+      "speech_end_s": 591.8
+    },
+    {
+      "line_id": "P01-M08-004",
+      "scene": "M08",
+      "role": "ROLE_GENEVIEVE",
+      "take": null,
+      "estimated": true,
+      "start_s": 592.25,
+      "end_s": 595.917,
+      "speech_start_s": 592.25,
+      "speech_end_s": 595.917
+    },
+    {
+      "line_id": "P01-M08-005",
+      "scene": "M08",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 596.367,
+      "end_s": 610.233,
+      "speech_start_s": 596.367,
+      "speech_end_s": 610.233
+    },
+    {
+      "line_id": "P01-M09-001",
+      "scene": "M09",
+      "role": "ROLE_PHMD",
+      "take": null,
+      "estimated": true,
+      "start_s": 611.433,
+      "end_s": 619.967,
+      "speech_start_s": 611.433,
+      "speech_end_s": 619.967
+    },
+    {
+      "line_id": "P01-M09-002",
+      "scene": "M09",
+      "role": "ROLE_GENEVIEVE",
+      "take": null,
+      "estimated": true,
+      "start_s": 620.417,
+      "end_s": 632.683,
+      "speech_start_s": 620.417,
+      "speech_end_s": 632.683
+    },
+    {
+      "line_id": "P01-M09-003",
+      "scene": "M09",
+      "role": "ROLE_O5_8",
+      "take": null,
+      "estimated": true,
+      "start_s": 633.133,
+      "end_s": 636.267,
+      "speech_start_s": 633.133,
+      "speech_end_s": 636.267
+    },
+    {
+      "line_id": "P01-M09-004",
+      "scene": "M09",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 636.717,
+      "end_s": 642.583,
+      "speech_start_s": 636.717,
+      "speech_end_s": 642.583
+    },
+    {
+      "line_id": "P01-M09-005",
+      "scene": "M09",
+      "role": "ROLE_GENEVIEVE",
+      "take": null,
+      "estimated": true,
+      "start_s": 643.033,
+      "end_s": 645.5,
+      "speech_start_s": 643.033,
+      "speech_end_s": 645.5
+    },
+    {
+      "line_id": "P01-M10-001",
+      "scene": "M10",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 646.7,
+      "end_s": 662.167,
+      "speech_start_s": 646.7,
+      "speech_end_s": 662.167
+    },
+    {
+      "line_id": "P01-M10-002",
+      "scene": "M10",
+      "role": "NARRATOR",
+      "take": null,
+      "estimated": true,
+      "start_s": 662.467,
+      "end_s": 680.0,
+      "speech_start_s": 662.467,
+      "speech_end_s": 680.0
+    }
+  ],
+  "gaps": [
+    {
+      "kind": "scene_break",
+      "label": "M01→M02",
+      "start_s": 43.867,
+      "end_s": 45.067
+    },
+    {
+      "kind": "scene_break",
+      "label": "M02→M03",
+      "start_s": 140.0,
+      "end_s": 141.2
+    },
+    {
+      "kind": "scene_break",
+      "label": "M03→M04",
+      "start_s": 234.433,
+      "end_s": 235.633
+    },
+    {
+      "kind": "scene_break",
+      "label": "M04→M05",
+      "start_s": 366.367,
+      "end_s": 367.567
+    },
+    {
+      "kind": "scene_break",
+      "label": "M05→M06",
+      "start_s": 461.35,
+      "end_s": 462.55
+    },
+    {
+      "kind": "scene_break",
+      "label": "M06→M07",
+      "start_s": 523.467,
+      "end_s": 524.667
+    },
+    {
+      "kind": "scene_break",
+      "label": "M07→M08",
+      "start_s": 563.317,
+      "end_s": 564.517
+    },
+    {
+      "kind": "scene_break",
+      "label": "M08→M09",
+      "start_s": 610.233,
+      "end_s": 611.433
+    },
+    {
+      "kind": "scene_break",
+      "label": "M09→M10",
+      "start_s": 645.5,
+      "end_s": 646.7
+    }
+  ],
+  "subtitles": [
+    {
+      "line_id": "P01-M01-001",
+      "start_s": 0.0,
+      "end_s": 2.944,
+      "text": "These documents arrived\nfrom another timeline",
+      "cps": 15.3,
+      "n": 1
+    },
+    {
+      "line_id": "P01-M01-001",
+      "start_s": 3.024,
+      "end_s": 6.689,
+      "text": "under Statement three point one\nof the nineteen eighty-one",
+      "cps": 15.8,
+      "n": 2
+    },
+    {
+      "line_id": "P01-M01-001",
+      "start_s": 6.769,
+      "end_s": 9.355,
+      "text": "Multi-Foundation Coalition Agreement,",
+      "cps": 14.3,
+      "n": 3
+    },
+    {
+      "line_id": "P01-M01-001",
+      "start_s": 9.435,
+      "end_s": 12.109,
+      "text": "which requires relevant records to be sent",
+      "cps": 15.7,
+      "n": 4
+    },
+    {
+      "line_id": "P01-M01-001",
+      "start_s": 12.189,
+      "end_s": 14.674,
+      "text": "automatically to every other signatory",
+      "cps": 15.3,
+      "n": 5
+    },
+    {
+      "line_id": "P01-M01-001",
+      "start_s": 14.754,
+      "end_s": 18.535,
+      "text": "as a warning in the event\nof an irreparable XK-Class Event,",
+      "cps": 15.6,
+      "n": 6
+    },
+    {
+      "line_id": "P01-M01-001",
+      "start_s": 18.615,
+      "end_s": 20.867,
+      "text": "or a comparable catastrophe.",
+      "cps": 12.4,
+      "n": 7
+    },
+    {
+      "line_id": "P01-M01-002",
+      "start_s": 21.167,
+      "end_s": 23.93,
+      "text": "XK is an end-of-the-world classification.",
+      "cps": 14.8,
+      "n": 8
+    },
+    {
+      "line_id": "P01-M01-002",
+      "start_s": 24.01,
+      "end_s": 28.598,
+      "text": "The important part here is the condition\nattached to it: irreparable.",
+      "cps": 15.0,
+      "n": 9
+    },
+    {
+      "line_id": "P01-M01-002",
+      "start_s": 28.678,
+      "end_s": 31.385,
+      "text": "This is an agreement\nfor passing on a warning",
+      "cps": 16.6,
+      "n": 10
+    },
+    {
+      "line_id": "P01-M01-002",
+      "start_s": 31.465,
+      "end_s": 35.433,
+      "text": "when the originating Foundation\ncannot put things right.",
+      "cps": 14.1,
+      "n": 11
+    },
+    {
+      "line_id": "P01-M01-003",
+      "start_s": 35.733,
+      "end_s": 38.748,
+      "text": "We are not given a date\nfor that transmission.",
+      "cps": 15.3,
+      "n": 12
+    },
+    {
+      "line_id": "P01-M01-003",
+      "start_s": 38.828,
+      "end_s": 41.619,
+      "text": "What we have are the documents it carried.",
+      "cps": 15.1,
+      "n": 13
+    },
+    {
+      "line_id": "P01-M01-003",
+      "start_s": 41.699,
+      "end_s": 43.867,
+      "text": "The first is a file on SCP-6820.",
+      "cps": 14.8,
+      "n": 14
+    },
+    {
+      "line_id": "P01-M02-001",
+      "start_s": 45.067,
+      "end_s": 48.606,
+      "text": "File one requires Level Four clearance:\nsecret material,",
+      "cps": 15.8,
+      "n": 15
+    },
+    {
+      "line_id": "P01-M02-001",
+      "start_s": 48.686,
+      "end_s": 52.83,
+      "text": "normally restricted to the Foundation's\nadministrative staff.",
+      "cps": 14.7,
+      "n": 16
+    },
+    {
+      "line_id": "P01-M02-001",
+      "start_s": 52.91,
+      "end_s": 55.97,
+      "text": "Its containment\nclassification is Thaumiel.",
+      "cps": 14.1,
+      "n": 17
+    },
+    {
+      "line_id": "P01-M02-001",
+      "start_s": 56.05,
+      "end_s": 58.846,
+      "text": "That is the label\nfor an anomaly the Foundation",
+      "cps": 16.8,
+      "n": 18
+    },
+    {
+      "line_id": "P01-M02-001",
+      "start_s": 58.926,
+      "end_s": 61.222,
+      "text": "uses to contain other anomalies.",
+      "cps": 13.9,
+      "n": 19
+    },
+    {
+      "line_id": "P01-M02-001",
+      "start_s": 61.302,
+      "end_s": 64.733,
+      "text": "Here, it identifies something\nbeing used as a tool.",
+      "cps": 14.9,
+      "n": 20
+    },
+    {
+      "line_id": "P01-M02-002",
+      "start_s": 65.033,
+      "end_s": 69.281,
+      "text": "Beside it is Drygioni. That means\nthe Overseer Council is officially",
+      "cps": 16.0,
+      "n": 21
+    },
+    {
+      "line_id": "P01-M02-002",
+      "start_s": 69.361,
+      "end_s": 72.16,
+      "text": "investigating the item's authenticity.",
+      "cps": 13.6,
+      "n": 22
+    },
+    {
+      "line_id": "P01-M02-002",
+      "start_s": 72.24,
+      "end_s": 76.582,
+      "text": "Keep those labels separate:\none tells us how the Foundation uses it;",
+      "cps": 15.7,
+      "n": 23
+    },
+    {
+      "line_id": "P01-M02-002",
+      "start_s": 76.662,
+      "end_s": 81.3,
+      "text": "the other tells us that the Council\nstill has questions to resolve.",
+      "cps": 14.4,
+      "n": 24
+    },
+    {
+      "line_id": "P01-M02-003",
+      "start_s": 81.6,
+      "end_s": 85.914,
+      "text": "Its disruption class is Ekhi.\nOn that scale, known disruption can reach",
+      "cps": 16.5,
+      "n": 25
+    },
+    {
+      "line_id": "P01-M02-003",
+      "start_s": 85.994,
+      "end_s": 89.383,
+      "text": "from a large metropolitan\narea to an entire country,",
+      "cps": 15.3,
+      "n": 26
+    },
+    {
+      "line_id": "P01-M02-003",
+      "start_s": 89.463,
+      "end_s": 92.285,
+      "text": "with the potential to spread worldwide.",
+      "cps": 13.8,
+      "n": 27
+    },
+    {
+      "line_id": "P01-M02-003",
+      "start_s": 92.365,
+      "end_s": 94.092,
+      "text": "Its risk class is Caution:",
+      "cps": 15.1,
+      "n": 28
+    },
+    {
+      "line_id": "P01-M02-003",
+      "start_s": 94.172,
+      "end_s": 97.611,
+      "text": "mild to moderate anomalous\neffects on an individual,",
+      "cps": 15.1,
+      "n": 29
+    },
+    {
+      "line_id": "P01-M02-003",
+      "start_s": 97.691,
+      "end_s": 100.4,
+      "text": "with a mild danger to someone nearby.",
+      "cps": 13.7,
+      "n": 30
+    },
+    {
+      "line_id": "P01-M02-004",
+      "start_s": 100.7,
+      "end_s": 103.146,
+      "text": "Those are different measurements.",
+      "cps": 13.5,
+      "n": 31
+    },
+    {
+      "line_id": "P01-M02-004",
+      "start_s": 103.226,
+      "end_s": 106.481,
+      "text": "Caution is not the probability\nof the world ending,",
+      "cps": 15.7,
+      "n": 32
+    },
+    {
+      "line_id": "P01-M02-004",
+      "start_s": 106.561,
+      "end_s": 109.254,
+      "text": "and Ekhi is not a description\nof what happens",
+      "cps": 16.7,
+      "n": 33
+    },
+    {
+      "line_id": "P01-M02-004",
+      "start_s": 109.334,
+      "end_s": 112.367,
+      "text": "to one person standing\nnext to the machine.",
+      "cps": 14.2,
+      "n": 34
+    },
+    {
+      "line_id": "P01-M02-005",
+      "start_s": 112.667,
+      "end_s": 116.225,
+      "text": "Three sites are assigned:\nSites One, Two, and Nineteen.",
+      "cps": 15.5,
+      "n": 35
+    },
+    {
+      "line_id": "P01-M02-005",
+      "start_s": 116.305,
+      "end_s": 119.586,
+      "text": "O5-Eight, the Foundation's\nSpecial Projects Advisor,",
+      "cps": 15.8,
+      "n": 36
+    },
+    {
+      "line_id": "P01-M02-005",
+      "start_s": 119.666,
+      "end_s": 122.736,
+      "text": "leads the project\nalongside Director Gears.",
+      "cps": 14.0,
+      "n": 37
+    },
+    {
+      "line_id": "P01-M02-005",
+      "start_s": 122.816,
+      "end_s": 125.907,
+      "text": "Gears also appears among\nthe research heads.",
+      "cps": 14.2,
+      "n": 38
+    },
+    {
+      "line_id": "P01-M02-005",
+      "start_s": 125.987,
+      "end_s": 130.634,
+      "text": "The departments span artificial\nintelligence, essophysics, mathematics,",
+      "cps": 15.3,
+      "n": 39
+    },
+    {
+      "line_id": "P01-M02-005",
+      "start_s": 130.714,
+      "end_s": 135.15,
+      "text": "metaphysics, the Noosphere,\nreality manipulation, temporal anomalies,",
+      "cps": 15.6,
+      "n": 40
+    },
+    {
+      "line_id": "P01-M02-005",
+      "start_s": 135.23,
+      "end_s": 140.0,
+      "text": "and xenobiology, with several\nspecialist sections at Site Forty-Three.",
+      "cps": 14.7,
+      "n": 41
+    },
+    {
+      "line_id": "P01-M03-001",
+      "start_s": 141.2,
+      "end_s": 145.087,
+      "text": "The special containment\nprocedures begin with paperwork.",
+      "cps": 14.4,
+      "n": 42
+    },
+    {
+      "line_id": "P01-M03-001",
+      "start_s": 145.167,
+      "end_s": 147.637,
+      "text": "Every file connected to Project ANTIKILL",
+      "cps": 16.2,
+      "n": 43
+    },
+    {
+      "line_id": "P01-M03-001",
+      "start_s": 147.717,
+      "end_s": 150.207,
+      "text": "must be reviewed by the assigned staff,",
+      "cps": 15.7,
+      "n": 44
+    },
+    {
+      "line_id": "P01-M03-001",
+      "start_s": 150.287,
+      "end_s": 154.545,
+      "text": "working with the Records\nand Information Security Administration,",
+      "cps": 15.3,
+      "n": 45
+    },
+    {
+      "line_id": "P01-M03-001",
+      "start_s": 154.625,
+      "end_s": 157.733,
+      "text": "Internal Security,\nand the Overseer Council.",
+      "cps": 14.2,
+      "n": 46
+    },
+    {
+      "line_id": "P01-M03-002",
+      "start_s": 158.033,
+      "end_s": 161.115,
+      "text": "There are five things\nthey need to establish.",
+      "cps": 14.6,
+      "n": 47
+    },
+    {
+      "line_id": "P01-M03-002",
+      "start_s": 161.195,
+      "end_s": 163.001,
+      "text": "First: what was SCP-6820-A?",
+      "cps": 15.0,
+      "n": 48
+    },
+    {
+      "line_id": "P01-M03-002",
+      "start_s": 163.081,
+      "end_s": 166.765,
+      "text": "That is the designation\nfor the subject of the project.",
+      "cps": 14.9,
+      "n": 49
+    },
+    {
+      "line_id": "P01-M03-002",
+      "start_s": 166.845,
+      "end_s": 171.367,
+      "text": "The file does not yet give us enough\nto say what kind of thing it was.",
+      "cps": 15.5,
+      "n": 50
+    },
+    {
+      "line_id": "P01-M03-003",
+      "start_s": 171.667,
+      "end_s": 175.038,
+      "text": "Second: why did they\ndecommission it irreversibly?",
+      "cps": 14.8,
+      "n": 51
+    },
+    {
+      "line_id": "P01-M03-003",
+      "start_s": 175.118,
+      "end_s": 177.775,
+      "text": "The procedures call\nthat action unnecessary",
+      "cps": 16.2,
+      "n": 52
+    },
+    {
+      "line_id": "P01-M03-003",
+      "start_s": 177.855,
+      "end_s": 180.284,
+      "text": "and contrary to standard protocol.",
+      "cps": 14.0,
+      "n": 53
+    },
+    {
+      "line_id": "P01-M03-003",
+      "start_s": 180.364,
+      "end_s": 184.906,
+      "text": "The investigation is not merely\nasking whether the operation worked.",
+      "cps": 15.0,
+      "n": 54
+    },
+    {
+      "line_id": "P01-M03-003",
+      "start_s": 184.986,
+      "end_s": 188.333,
+      "text": "It is asking why they chose\nto carry it out at all.",
+      "cps": 15.2,
+      "n": 55
+    },
+    {
+      "line_id": "P01-M03-004",
+      "start_s": 188.633,
+      "end_s": 190.368,
+      "text": "Third: why spend so much money",
+      "cps": 17.3,
+      "n": 56
+    },
+    {
+      "line_id": "P01-M03-004",
+      "start_s": 190.448,
+      "end_s": 194.383,
+      "text": "and so many diplomatic resources\ntrying to neutralize it?",
+      "cps": 14.5,
+      "n": 57
+    },
+    {
+      "line_id": "P01-M03-004",
+      "start_s": 194.463,
+      "end_s": 196.817,
+      "text": "Fourth: why create Project ANTIKILL,",
+      "cps": 15.3,
+      "n": 58
+    },
+    {
+      "line_id": "P01-M03-004",
+      "start_s": 196.897,
+      "end_s": 199.934,
+      "text": "then keep that project\nrunning for decades?",
+      "cps": 14.2,
+      "n": 59
+    },
+    {
+      "line_id": "P01-M03-004",
+      "start_s": 200.014,
+      "end_s": 203.92,
+      "text": "Those are related questions,\nbut they are not the same one.",
+      "cps": 15.1,
+      "n": 60
+    },
+    {
+      "line_id": "P01-M03-004",
+      "start_s": 204.0,
+      "end_s": 208.027,
+      "text": "A costly operation is one thing.\nAn institution committing itself",
+      "cps": 16.1,
+      "n": 61
+    },
+    {
+      "line_id": "P01-M03-004",
+      "start_s": 208.107,
+      "end_s": 211.367,
+      "text": "to that operation\nfor generations is another.",
+      "cps": 13.8,
+      "n": 62
+    },
+    {
+      "line_id": "P01-M03-005",
+      "start_s": 211.667,
+      "end_s": 216.086,
+      "text": "And fifth: why was hatred of SCP-6820-A\nuniversal and unconditional?",
+      "cps": 15.4,
+      "n": 63
+    },
+    {
+      "line_id": "P01-M03-005",
+      "start_s": 216.166,
+      "end_s": 219.858,
+      "text": "Not just an assessment\nthat the subject was dangerous.",
+      "cps": 14.6,
+      "n": 64
+    },
+    {
+      "line_id": "P01-M03-005",
+      "start_s": 219.938,
+      "end_s": 222.365,
+      "text": "Hatred. The procedures list that feeling",
+      "cps": 16.5,
+      "n": 65
+    },
+    {
+      "line_id": "P01-M03-005",
+      "start_s": 222.445,
+      "end_s": 226.267,
+      "text": "as something requiring\ninvestigation in its own right.",
+      "cps": 14.1,
+      "n": 66
+    },
+    {
+      "line_id": "P01-M03-006",
+      "start_s": 226.567,
+      "end_s": 230.932,
+      "text": "So this is where we begin:\nwith a project the Foundation carried out,",
+      "cps": 15.8,
+      "n": 67
+    },
+    {
+      "line_id": "P01-M03-006",
+      "start_s": 231.012,
+      "end_s": 234.433,
+      "text": "and an investigation\ninto why it ever wanted to.",
+      "cps": 14.0,
+      "n": 68
+    },
+    {
+      "line_id": "P01-M04-001",
+      "start_s": 235.633,
+      "end_s": 239.924,
+      "text": "The description identifies SCP-6820\nas an advanced eigenweapon.",
+      "cps": 14.7,
+      "n": 69
+    },
+    {
+      "line_id": "P01-M04-001",
+      "start_s": 240.004,
+      "end_s": 242.282,
+      "text": "An eigenweapon is an anomalous weapon",
+      "cps": 16.2,
+      "n": 70
+    },
+    {
+      "line_id": "P01-M04-001",
+      "start_s": 242.362,
+      "end_s": 245.294,
+      "text": "capable of changing the nature of warfare.",
+      "cps": 14.3,
+      "n": 71
+    },
+    {
+      "line_id": "P01-M04-001",
+      "start_s": 245.374,
+      "end_s": 248.419,
+      "text": "This one sits inside ANTIKILL\nFacility A, a complex",
+      "cps": 16.7,
+      "n": 72
+    },
+    {
+      "line_id": "P01-M04-001",
+      "start_s": 248.499,
+      "end_s": 252.567,
+      "text": "built underground beneath\nSecure Administration Site One.",
+      "cps": 14.0,
+      "n": 73
+    },
+    {
+      "line_id": "P01-M04-002",
+      "start_s": 252.867,
+      "end_s": 256.76,
+      "text": "Keep the two designations straight.\nSCP-6820 is the weapon.",
+      "cps": 15.2,
+      "n": 74
+    },
+    {
+      "line_id": "P01-M04-002",
+      "start_s": 256.84,
+      "end_s": 260.382,
+      "text": "SCP-6820-A is what the weapon\nwas built to neutralize.",
+      "cps": 15.2,
+      "n": 75
+    },
+    {
+      "line_id": "P01-M04-002",
+      "start_s": 260.462,
+      "end_s": 263.771,
+      "text": "Project ANTIKILL is the operation\nthat produced it,",
+      "cps": 15.4,
+      "n": 76
+    },
+    {
+      "line_id": "P01-M04-002",
+      "start_s": 263.851,
+      "end_s": 265.546,
+      "text": "with a very specific goal:",
+      "cps": 15.3,
+      "n": 77
+    },
+    {
+      "line_id": "P01-M04-002",
+      "start_s": 265.626,
+      "end_s": 270.467,
+      "text": "neutralization that could not be reversed\nand would apply universally.",
+      "cps": 14.5,
+      "n": 78
+    },
+    {
+      "line_id": "P01-M04-003",
+      "start_s": 270.767,
+      "end_s": 274.356,
+      "text": "The file takes us back\nto January nineteen sixty-eight,",
+      "cps": 15.3,
+      "n": 79
+    },
+    {
+      "line_id": "P01-M04-003",
+      "start_s": 274.436,
+      "end_s": 279.358,
+      "text": "when ANTIKILL began. It continued\nwithout interruption until August fifth,",
+      "cps": 15.0,
+      "n": 80
+    },
+    {
+      "line_id": "P01-M04-003",
+      "start_s": 279.438,
+      "end_s": 284.367,
+      "text": "two thousand twenty-one. On that date,\nthe Foundation activated SCP-6820.",
+      "cps": 14.8,
+      "n": 81
+    },
+    {
+      "line_id": "P01-M04-004",
+      "start_s": 284.667,
+      "end_s": 287.04,
+      "text": "According to this first description,",
+      "cps": 15.2,
+      "n": 82
+    },
+    {
+      "line_id": "P01-M04-004",
+      "start_s": 287.12,
+      "end_s": 291.139,
+      "text": "activation produced a CK-Class event:\nreality restructuring.",
+      "cps": 14.9,
+      "n": 83
+    },
+    {
+      "line_id": "P01-M04-004",
+      "start_s": 291.219,
+      "end_s": 294.143,
+      "text": "Unlike the XK condition\nin the opening notice,",
+      "cps": 15.7,
+      "n": 84
+    },
+    {
+      "line_id": "P01-M04-004",
+      "start_s": 294.223,
+      "end_s": 296.709,
+      "text": "CK names a change to reality itself.",
+      "cps": 14.5,
+      "n": 85
+    },
+    {
+      "line_id": "P01-M04-004",
+      "start_s": 296.789,
+      "end_s": 299.901,
+      "text": "In this case,\nthe change worked retroactively.",
+      "cps": 14.8,
+      "n": 86
+    },
+    {
+      "line_id": "P01-M04-004",
+      "start_s": 299.981,
+      "end_s": 303.324,
+      "text": "SCP-6820-A, together\nwith its content in the Noosphere,",
+      "cps": 16.5,
+      "n": 87
+    },
+    {
+      "line_id": "P01-M04-004",
+      "start_s": 303.404,
+      "end_s": 306.067,
+      "text": "was erased from consensus existence.",
+      "cps": 13.5,
+      "n": 88
+    },
+    {
+      "line_id": "P01-M04-005",
+      "start_s": 306.367,
+      "end_s": 308.788,
+      "text": "The Noosphere is human thought-space:",
+      "cps": 15.3,
+      "n": 89
+    },
+    {
+      "line_id": "P01-M04-005",
+      "start_s": 308.868,
+      "end_s": 312.135,
+      "text": "the ideas human beings\nare capable of thinking.",
+      "cps": 14.4,
+      "n": 90
+    },
+    {
+      "line_id": "P01-M04-005",
+      "start_s": 312.215,
+      "end_s": 316.96,
+      "text": "So the stated result is not simply\na missing object or a destroyed body.",
+      "cps": 15.2,
+      "n": 91
+    },
+    {
+      "line_id": "P01-M04-005",
+      "start_s": 317.04,
+      "end_s": 321.487,
+      "text": "The erasure also reaches the subject's\nplace within human thought.",
+      "cps": 14.8,
+      "n": 92
+    },
+    {
+      "line_id": "P01-M04-005",
+      "start_s": 321.567,
+      "end_s": 325.964,
+      "text": "The description cannot even settle\nwhether the target was an object,",
+      "cps": 15.5,
+      "n": 93
+    },
+    {
+      "line_id": "P01-M04-005",
+      "start_s": 326.044,
+      "end_s": 330.5,
+      "text": "an entity, a phenomenon,\nor something else, anomalous or otherwise.",
+      "cps": 15.0,
+      "n": 94
+    },
+    {
+      "line_id": "P01-M04-006",
+      "start_s": 330.8,
+      "end_s": 334.771,
+      "text": "Now the file returns to its present,\nafter that activation.",
+      "cps": 14.9,
+      "n": 95
+    },
+    {
+      "line_id": "P01-M04-006",
+      "start_s": 334.851,
+      "end_s": 336.929,
+      "text": "The weapon is still running.",
+      "cps": 13.5,
+      "n": 96
+    },
+    {
+      "line_id": "P01-M04-006",
+      "start_s": 337.009,
+      "end_s": 341.43,
+      "text": "Preliminary investigation has\nfound no clear way to shut it down.",
+      "cps": 14.7,
+      "n": 97
+    },
+    {
+      "line_id": "P01-M04-006",
+      "start_s": 341.51,
+      "end_s": 344.909,
+      "text": "There may be one surviving\nrecord of the target reduced",
+      "cps": 16.2,
+      "n": 98
+    },
+    {
+      "line_id": "P01-M04-006",
+      "start_s": 344.989,
+      "end_s": 347.631,
+      "text": "to its underlying concept,\nbut the file says",
+      "cps": 16.7,
+      "n": 99
+    },
+    {
+      "line_id": "P01-M04-006",
+      "start_s": 347.711,
+      "end_s": 351.933,
+      "text": "that record is probably inside\nSCP-6820 itself, inaccessible.",
+      "cps": 14.4,
+      "n": 100
+    },
+    {
+      "line_id": "P01-M04-007",
+      "start_s": 352.233,
+      "end_s": 356.698,
+      "text": "That leaves the investigators\nwith the weapon, the project records,",
+      "cps": 15.0,
+      "n": 101
+    },
+    {
+      "line_id": "P01-M04-007",
+      "start_s": 356.778,
+      "end_s": 360.94,
+      "text": "and the questions we just heard.\nTo see how this plan took shape,",
+      "cps": 15.6,
+      "n": 102
+    },
+    {
+      "line_id": "P01-M04-007",
+      "start_s": 361.02,
+      "end_s": 364.011,
+      "text": "the dossier next takes\nus back to a meeting held",
+      "cps": 16.0,
+      "n": 103
+    },
+    {
+      "line_id": "P01-M04-007",
+      "start_s": 364.091,
+      "end_s": 366.367,
+      "text": "before the weapon's proposal.",
+      "cps": 12.7,
+      "n": 104
+    },
+    {
+      "line_id": "P01-M05-001",
+      "start_s": 367.567,
+      "end_s": 370.895,
+      "text": "We are going back to June the sixth,\ntwo thousand six,",
+      "cps": 16.2,
+      "n": 105
+    },
+    {
+      "line_id": "P01-M05-001",
+      "start_s": 370.975,
+      "end_s": 373.983,
+      "text": "more than fifteen years before activation.",
+      "cps": 14.0,
+      "n": 106
+    },
+    {
+      "line_id": "P01-M05-001",
+      "start_s": 374.063,
+      "end_s": 378.059,
+      "text": "Addendum One records an informal\nconference at Site Nineteen,",
+      "cps": 15.3,
+      "n": 107
+    },
+    {
+      "line_id": "P01-M05-001",
+      "start_s": 378.139,
+      "end_s": 380.274,
+      "text": "after the day's ANTIKILL work.",
+      "cps": 14.0,
+      "n": 108
+    },
+    {
+      "line_id": "P01-M05-001",
+      "start_s": 380.354,
+      "end_s": 383.498,
+      "text": "Director Genevieve has\ncalled it to present an idea",
+      "cps": 16.2,
+      "n": 109
+    },
+    {
+      "line_id": "P01-M05-001",
+      "start_s": 383.578,
+      "end_s": 386.567,
+      "text": "and find out whether it might be feasible.",
+      "cps": 14.1,
+      "n": 110
+    },
+    {
+      "line_id": "P01-M05-002",
+      "start_s": 386.867,
+      "end_s": 391.033,
+      "text": "Four people sit at a black desk\nin the administrative offices.",
+      "cps": 14.9,
+      "n": 111
+    },
+    {
+      "line_id": "P01-M05-002",
+      "start_s": 391.113,
+      "end_s": 394.183,
+      "text": "O5-Eight, the project advisor.\nDirector Gears.",
+      "cps": 15.0,
+      "n": 112
+    },
+    {
+      "line_id": "P01-M05-002",
+      "start_s": 394.263,
+      "end_s": 398.217,
+      "text": "The master paratechnician listed\nas Place H., M.D., Ph.D., or PHMD.",
+      "cps": 16.9,
+      "n": 113
+    },
+    {
+      "line_id": "P01-M05-002",
+      "start_s": 398.297,
+      "end_s": 401.062,
+      "text": "And Genevieve, director of Essophysics.",
+      "cps": 14.1,
+      "n": 114
+    },
+    {
+      "line_id": "P01-M05-002",
+      "start_s": 401.142,
+      "end_s": 404.667,
+      "text": "The recording opens\nwith Eight already objecting.",
+      "cps": 13.9,
+      "n": 115
+    },
+    {
+      "line_id": "P01-M05-003",
+      "start_s": 405.117,
+      "end_s": 408.616,
+      "text": "O5-8: And nobody thought to tell\nthe scheduling algorithm?",
+      "cps": 16.6,
+      "n": 116
+    },
+    {
+      "line_id": "P01-M05-003",
+      "start_s": 408.696,
+      "end_s": 412.317,
+      "text": "You do realize this isn't\nthe only project I supervise.",
+      "cps": 15.2,
+      "n": 117
+    },
+    {
+      "line_id": "P01-M05-004",
+      "start_s": 412.767,
+      "end_s": 416.633,
+      "text": "GENEVIEVE: I'm sorry, Advisor.\nThe idea only came up a few hours ago.",
+      "cps": 17.8,
+      "n": 118
+    },
+    {
+      "line_id": "P01-M05-005",
+      "start_s": 417.083,
+      "end_s": 419.75,
+      "text": "GEARS: With respect,\nthis project has priority.",
+      "cps": 17.6,
+      "n": 119
+    },
+    {
+      "line_id": "P01-M05-006",
+      "start_s": 420.2,
+      "end_s": 423.383,
+      "text": "O5-8: The project, yes.\nNot necessarily this meeting.",
+      "cps": 16.7,
+      "n": 120
+    },
+    {
+      "line_id": "P01-M05-006",
+      "start_s": 423.463,
+      "end_s": 426.809,
+      "text": "Unless you've solved\nthe containment crisis that's been",
+      "cps": 16.4,
+      "n": 121
+    },
+    {
+      "line_id": "P01-M05-006",
+      "start_s": 426.889,
+      "end_s": 429.133,
+      "text": "with us longer than any other.",
+      "cps": 13.4,
+      "n": 122
+    },
+    {
+      "line_id": "P01-M05-007",
+      "start_s": 429.583,
+      "end_s": 432.583,
+      "text": "PHMD: Well.\nSomeone's feeling hopeful today, Eight.",
+      "cps": 17.0,
+      "n": 123
+    },
+    {
+      "line_id": "P01-M05-008",
+      "start_s": 433.033,
+      "end_s": 434.833,
+      "text": "Eight gestures toward PHMD.",
+      "cps": 15.0,
+      "n": 124
+    },
+    {
+      "line_id": "P01-M05-009",
+      "start_s": 435.283,
+      "end_s": 437.617,
+      "text": "O5-8: Is his presence actually necessary?",
+      "cps": 17.6,
+      "n": 125
+    },
+    {
+      "line_id": "P01-M05-010",
+      "start_s": 438.067,
+      "end_s": 441.267,
+      "text": "GENEVIEVE: Is there a reason\nwe're putting off the meeting?",
+      "cps": 18.4,
+      "n": 126
+    },
+    {
+      "line_id": "P01-M05-011",
+      "start_s": 441.717,
+      "end_s": 443.517,
+      "text": "The recording falls silent.",
+      "cps": 15.0,
+      "n": 127
+    },
+    {
+      "line_id": "P01-M05-012",
+      "start_s": 443.967,
+      "end_s": 447.404,
+      "text": "GENEVIEVE: Then let's begin.\nOverseer, you've watched tens of thousands",
+      "cps": 20.7,
+      "n": 128
+    },
+    {
+      "line_id": "P01-M05-012",
+      "start_s": 447.484,
+      "end_s": 449.582,
+      "text": "of attempts to terminate █████.",
+      "cps": 14.8,
+      "n": 129
+    },
+    {
+      "line_id": "P01-M05-012",
+      "start_s": 449.662,
+      "end_s": 452.87,
+      "text": "I know how successful\nthose attempts have been.",
+      "cps": 14.7,
+      "n": 130
+    },
+    {
+      "line_id": "P01-M05-012",
+      "start_s": 452.95,
+      "end_s": 456.227,
+      "text": "You have every reason\nto doubt another proposal.",
+      "cps": 14.6,
+      "n": 131
+    },
+    {
+      "line_id": "P01-M05-012",
+      "start_s": 456.307,
+      "end_s": 460.167,
+      "text": "All I'm asking is that you give\nthis one a serious hearing.",
+      "cps": 15.3,
+      "n": 132
+    },
+    {
+      "line_id": "P01-M05-013",
+      "start_s": 460.617,
+      "end_s": 461.417,
+      "text": "Eight nods.",
+      "cps": 13.7,
+      "n": 133
+    },
+    {
+      "line_id": "P01-M06-001",
+      "start_s": 462.55,
+      "end_s": 464.83,
+      "text": "GENEVIEVE:\nMy department studies essophysics:",
+      "cps": 19.7,
+      "n": 134
+    },
+    {
+      "line_id": "P01-M06-001",
+      "start_s": 464.91,
+      "end_s": 468.228,
+      "text": "the way concepts acquire\nembodiments in reality.",
+      "cps": 14.5,
+      "n": 135
+    },
+    {
+      "line_id": "P01-M06-001",
+      "start_s": 468.308,
+      "end_s": 471.786,
+      "text": "An embodiment is a concept\nmade physically present.",
+      "cps": 14.7,
+      "n": 136
+    },
+    {
+      "line_id": "P01-M06-001",
+      "start_s": 471.866,
+      "end_s": 474.189,
+      "text": "Take red. Something embodying red would",
+      "cps": 16.8,
+      "n": 137
+    },
+    {
+      "line_id": "P01-M06-001",
+      "start_s": 474.269,
+      "end_s": 476.361,
+      "text": "carry all the qualities associated",
+      "cps": 16.2,
+      "n": 138
+    },
+    {
+      "line_id": "P01-M06-001",
+      "start_s": 476.441,
+      "end_s": 479.39,
+      "text": "with that color,\nincluding anger, desirability,",
+      "cps": 15.9,
+      "n": 139
+    },
+    {
+      "line_id": "P01-M06-001",
+      "start_s": 479.47,
+      "end_s": 480.883,
+      "text": "and malevolence.",
+      "cps": 11.3,
+      "n": 140
+    },
+    {
+      "line_id": "P01-M06-002",
+      "start_s": 481.183,
+      "end_s": 485.527,
+      "text": "That's a simplified example.\nMore precisely, a tangible entity conforms",
+      "cps": 16.3,
+      "n": 141
+    },
+    {
+      "line_id": "P01-M06-002",
+      "start_s": 485.607,
+      "end_s": 489.07,
+      "text": "to an ideal pattern of ideas\nwithin the Noosphere.",
+      "cps": 14.4,
+      "n": 142
+    },
+    {
+      "line_id": "P01-M06-002",
+      "start_s": 489.15,
+      "end_s": 492.383,
+      "text": "It gives a memetic\nstructure a physical form.",
+      "cps": 13.9,
+      "n": 143
+    },
+    {
+      "line_id": "P01-M06-003",
+      "start_s": 492.833,
+      "end_s": 497.5,
+      "text": "PHMD follows along, nodding.\nEight and Gears exchange a confused look.",
+      "cps": 15.0,
+      "n": 144
+    },
+    {
+      "line_id": "P01-M06-004",
+      "start_s": 497.95,
+      "end_s": 499.888,
+      "text": "GENEVIEVE: Let me put that another way.",
+      "cps": 20.1,
+      "n": 145
+    },
+    {
+      "line_id": "P01-M06-004",
+      "start_s": 499.968,
+      "end_s": 503.082,
+      "text": "A physical thing can take\nits form from an idea.",
+      "cps": 15.4,
+      "n": 146
+    },
+    {
+      "line_id": "P01-M06-004",
+      "start_s": 503.162,
+      "end_s": 507.008,
+      "text": "As human intelligence develops,\nthe idea's shape can change.",
+      "cps": 15.6,
+      "n": 147
+    },
+    {
+      "line_id": "P01-M06-004",
+      "start_s": 507.088,
+      "end_s": 510.083,
+      "text": "Its physical embodiment\ncan change with it.",
+      "cps": 14.4,
+      "n": 148
+    },
+    {
+      "line_id": "P01-M06-005",
+      "start_s": 510.533,
+      "end_s": 513.718,
+      "text": "Here, a memetic structure\nmeans a pattern of ideas,",
+      "cps": 16.0,
+      "n": 149
+    },
+    {
+      "line_id": "P01-M06-005",
+      "start_s": 513.798,
+      "end_s": 515.541,
+      "text": "not a computer program.",
+      "cps": 13.2,
+      "n": 150
+    },
+    {
+      "line_id": "P01-M06-005",
+      "start_s": 515.621,
+      "end_s": 520.094,
+      "text": "Genevieve is describing a connection\nbetween something people can think",
+      "cps": 15.9,
+      "n": 151
+    },
+    {
+      "line_id": "P01-M06-005",
+      "start_s": 520.174,
+      "end_s": 523.467,
+      "text": "and something physically\npresent in the world.",
+      "cps": 14.0,
+      "n": 152
+    },
+    {
+      "line_id": "P01-M07-001",
+      "start_s": 524.667,
+      "end_s": 527.607,
+      "text": "GENEVIEVE: If we suspect\nthat an entity is an embodiment,",
+      "cps": 19.4,
+      "n": 153
+    },
+    {
+      "line_id": "P01-M07-001",
+      "start_s": 527.687,
+      "end_s": 530.178,
+      "text": "we can compare the changes in that entity",
+      "cps": 16.5,
+      "n": 154
+    },
+    {
+      "line_id": "P01-M07-001",
+      "start_s": 530.258,
+      "end_s": 533.156,
+      "text": "with changes in human concepts over time.",
+      "cps": 14.2,
+      "n": 155
+    },
+    {
+      "line_id": "P01-M07-001",
+      "start_s": 533.236,
+      "end_s": 535.043,
+      "text": "If the two track each other,",
+      "cps": 15.5,
+      "n": 156
+    },
+    {
+      "line_id": "P01-M07-001",
+      "start_s": 535.123,
+      "end_s": 537.622,
+      "text": "that correlation would almost certainly",
+      "cps": 15.6,
+      "n": 157
+    },
+    {
+      "line_id": "P01-M07-001",
+      "start_s": 537.702,
+      "end_s": 540.067,
+      "text": "point to a causal relationship.",
+      "cps": 13.1,
+      "n": 158
+    },
+    {
+      "line_id": "P01-M07-002",
+      "start_s": 540.517,
+      "end_s": 543.917,
+      "text": "GEARS: And your department has found\nthat correlation for █████?",
+      "cps": 18.8,
+      "n": 159
+    },
+    {
+      "line_id": "P01-M07-003",
+      "start_s": 544.367,
+      "end_s": 545.167,
+      "text": "GENEVIEVE: We have.",
+      "cps": 23.8,
+      "n": 160
+    },
+    {
+      "line_id": "P01-M07-004",
+      "start_s": 545.417,
+      "end_s": 548.154,
+      "text": "O5-8: Other people have\nsuggested this before.",
+      "cps": 16.8,
+      "n": 161
+    },
+    {
+      "line_id": "P01-M07-004",
+      "start_s": 548.234,
+      "end_s": 550.38,
+      "text": "Even if █████ is a conceptual entity,",
+      "cps": 17.2,
+      "n": 162
+    },
+    {
+      "line_id": "P01-M07-004",
+      "start_s": 550.46,
+      "end_s": 554.017,
+      "text": "that doesn't get the project\nany closer to succeeding.",
+      "cps": 15.2,
+      "n": 163
+    },
+    {
+      "line_id": "P01-M07-005",
+      "start_s": 554.467,
+      "end_s": 558.067,
+      "text": "PHMD: Then what do you think\nshe brought us here to discuss?",
+      "cps": 16.7,
+      "n": 164
+    },
+    {
+      "line_id": "P01-M07-006",
+      "start_s": 558.517,
+      "end_s": 563.317,
+      "text": "Eight opens their mouth, closes it,\nthen motions for Genevieve to go on.",
+      "cps": 15.0,
+      "n": 165
+    },
+    {
+      "line_id": "P01-M08-001",
+      "start_s": 564.517,
+      "end_s": 567.056,
+      "text": "GENEVIEVE: Over time,\n█████ has become increasingly █████",
+      "cps": 22.4,
+      "n": 166
+    },
+    {
+      "line_id": "P01-M08-001",
+      "start_s": 567.136,
+      "end_s": 569.462,
+      "text": "and █████ in response to our containment",
+      "cps": 17.2,
+      "n": 167
+    },
+    {
+      "line_id": "P01-M08-001",
+      "start_s": 569.542,
+      "end_s": 573.406,
+      "text": "and termination efforts.\nThat change corresponds to the growth",
+      "cps": 16.0,
+      "n": 168
+    },
+    {
+      "line_id": "P01-M08-001",
+      "start_s": 573.486,
+      "end_s": 576.183,
+      "text": "of humanity's intellectual capacity.",
+      "cps": 13.3,
+      "n": 169
+    },
+    {
+      "line_id": "P01-M08-002",
+      "start_s": 576.483,
+      "end_s": 580.149,
+      "text": "The concept embodied by █████\nis extraordinarily complex.",
+      "cps": 15.5,
+      "n": 170
+    },
+    {
+      "line_id": "P01-M08-002",
+      "start_s": 580.229,
+      "end_s": 584.417,
+      "text": "It is so vast that only part of it\nintersects with the Noosphere.",
+      "cps": 15.5,
+      "n": 171
+    },
+    {
+      "line_id": "P01-M08-003",
+      "start_s": 584.867,
+      "end_s": 587.405,
+      "text": "GEARS: Then it isn't\nnative to human thought.",
+      "cps": 17.7,
+      "n": 172
+    },
+    {
+      "line_id": "P01-M08-003",
+      "start_s": 587.485,
+      "end_s": 591.8,
+      "text": "We should be able to remove it\nwithout putting ourselves at risk.",
+      "cps": 15.1,
+      "n": 173
+    },
+    {
+      "line_id": "P01-M08-004",
+      "start_s": 592.25,
+      "end_s": 595.917,
+      "text": "GENEVIEVE: Within the limits of what\nwe currently understand, yes.",
+      "cps": 18.0,
+      "n": 174
+    },
+    {
+      "line_id": "P01-M08-005",
+      "start_s": 596.367,
+      "end_s": 598.567,
+      "text": "Notice the limit on that answer.",
+      "cps": 14.5,
+      "n": 175
+    },
+    {
+      "line_id": "P01-M08-005",
+      "start_s": 598.647,
+      "end_s": 601.481,
+      "text": "Gears proposes that removal would be safe.",
+      "cps": 14.8,
+      "n": 176
+    },
+    {
+      "line_id": "P01-M08-005",
+      "start_s": 601.561,
+      "end_s": 605.953,
+      "text": "Genevieve agrees only as far\nas their present understanding allows.",
+      "cps": 15.3,
+      "n": 177
+    },
+    {
+      "line_id": "P01-M08-005",
+      "start_s": 606.033,
+      "end_s": 610.233,
+      "text": "They have an approach to investigate,\nnot a demonstrated result.",
+      "cps": 15.2,
+      "n": 178
+    },
+    {
+      "line_id": "P01-M09-001",
+      "start_s": 611.433,
+      "end_s": 613.502,
+      "text": "PHMD: Let me check that I've got this.",
+      "cps": 18.4,
+      "n": 179
+    },
+    {
+      "line_id": "P01-M09-001",
+      "start_s": 613.582,
+      "end_s": 617.218,
+      "text": "We take █████ out of human thought,\nand everyone forgets it.",
+      "cps": 16.5,
+      "n": 180
+    },
+    {
+      "line_id": "P01-M09-001",
+      "start_s": 617.298,
+      "end_s": 619.967,
+      "text": "How does forgetting solve our problem?",
+      "cps": 14.2,
+      "n": 181
+    },
+    {
+      "line_id": "P01-M09-002",
+      "start_s": 620.417,
+      "end_s": 622.375,
+      "text": "GENEVIEVE: That's not what I'm proposing.",
+      "cps": 20.9,
+      "n": 182
+    },
+    {
+      "line_id": "P01-M09-002",
+      "start_s": 622.455,
+      "end_s": 625.819,
+      "text": "I want to force the █████\nconcept out of the Noosphere.",
+      "cps": 16.4,
+      "n": 183
+    },
+    {
+      "line_id": "P01-M09-002",
+      "start_s": 625.899,
+      "end_s": 628.1,
+      "text": "If no mind can comprehend a concept,",
+      "cps": 16.3,
+      "n": 184
+    },
+    {
+      "line_id": "P01-M09-002",
+      "start_s": 628.18,
+      "end_s": 630.119,
+      "text": "its embodiments break down.",
+      "cps": 13.9,
+      "n": 185
+    },
+    {
+      "line_id": "P01-M09-002",
+      "start_s": 630.199,
+      "end_s": 632.683,
+      "text": "They have to obey natural law again.",
+      "cps": 14.5,
+      "n": 186
+    },
+    {
+      "line_id": "P01-M09-003",
+      "start_s": 633.133,
+      "end_s": 636.267,
+      "text": "O5-8: And that means what?\nThey stop being anomalous?",
+      "cps": 16.9,
+      "n": 187
+    },
+    {
+      "line_id": "P01-M09-004",
+      "start_s": 636.717,
+      "end_s": 639.035,
+      "text": "PHMD and Genevieve exchange a look.",
+      "cps": 15.1,
+      "n": 188
+    },
+    {
+      "line_id": "P01-M09-004",
+      "start_s": 639.115,
+      "end_s": 642.583,
+      "text": "The transcript describes it\nas apparent realization.",
+      "cps": 15.0,
+      "n": 189
+    },
+    {
+      "line_id": "P01-M09-005",
+      "start_s": 643.033,
+      "end_s": 645.5,
+      "text": "GENEVIEVE:\nBetter than that. They can be killed.",
+      "cps": 19.5,
+      "n": 190
+    },
+    {
+      "line_id": "P01-M10-001",
+      "start_s": 646.7,
+      "end_s": 649.412,
+      "text": "That closes the conference transcript.",
+      "cps": 14.0,
+      "n": 191
+    },
+    {
+      "line_id": "P01-M10-001",
+      "start_s": 649.492,
+      "end_s": 651.808,
+      "text": "Its afterword records the next step:",
+      "cps": 15.5,
+      "n": 192
+    },
+    {
+      "line_id": "P01-M10-001",
+      "start_s": 651.888,
+      "end_s": 654.503,
+      "text": "a new ANTIKILL sub-proposal\nis being drafted",
+      "cps": 16.8,
+      "n": 193
+    },
+    {
+      "line_id": "P01-M10-001",
+      "start_s": 654.583,
+      "end_s": 657.364,
+      "text": "for express approval by Administration.",
+      "cps": 14.0,
+      "n": 194
+    },
+    {
+      "line_id": "P01-M10-001",
+      "start_s": 657.444,
+      "end_s": 662.167,
+      "text": "Relevant, loyal personnel are to be\nreassigned in advance where needed.",
+      "cps": 15.0,
+      "n": 195
+    },
+    {
+      "line_id": "P01-M10-002",
+      "start_s": 662.467,
+      "end_s": 665.689,
+      "text": "They have not yet described\nthe weapon's design.",
+      "cps": 14.9,
+      "n": 196
+    },
+    {
+      "line_id": "P01-M10-002",
+      "start_s": 665.769,
+      "end_s": 668.942,
+      "text": "They have established what\nthey want it to change:",
+      "cps": 15.8,
+      "n": 197
+    },
+    {
+      "line_id": "P01-M10-002",
+      "start_s": 669.022,
+      "end_s": 671.641,
+      "text": "not just the target's physical condition,",
+      "cps": 15.7,
+      "n": 198
+    },
+    {
+      "line_id": "P01-M10-002",
+      "start_s": 671.721,
+      "end_s": 675.875,
+      "text": "but the conceptual conditions\nthat let it resist termination.",
+      "cps": 14.7,
+      "n": 199
+    },
+    {
+      "line_id": "P01-M10-002",
+      "start_s": 675.955,
+      "end_s": 680.0,
+      "text": "The next document is the proposal\nfor building that weapon.",
+      "cps": 14.6,
+      "n": 200
+    }
+  ],
+  "exports": {
+    "srt": "production/SCP-6820/subtitles/part01.en.srt",
+    "map": "production/SCP-6820/subtitles/part01.map.md"
+  },
+  "warnings": [
+    "PROVISIONAL: 57 of 57 lines estimated at 15.0 chars/s; no WAV assembled",
+    "cue 160 (P01-M07-003) reads at 23.8 chars/s",
+    "cue 166 (P01-M08-001) reads at 22.4 chars/s"
+  ],
+  "schema_version": 1,
+  "episode": "SCP-6820",
+  "updated_at": "2026-11-28T15:08:33+00:00",
+  "revision": 3
+}

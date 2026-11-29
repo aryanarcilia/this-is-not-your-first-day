@@ -10,6 +10,16 @@ manageable later from **one web app**. To make that possible, all structured
 data follows one design. Build to this contract. Do not invent a new format
 for each tool.
 
+**Terms (2026-11-28).** A **project** is one SCP (`SCP-6820`): its
+`research/`, `production/` and `scripts-en/` folders share that ID. The JSON
+field `episode` *is the project ID*. It keeps that name for compatibility and
+must not be renamed. A project publishes one or more **videos** (`V01`, `V02`…),
+and each video is made of script **parts** (`P01`…). By default a project has
+one implicit `V01` holding every part (no `videos` field in `episode.json`). A
+split is made only when the user asks for it, with `studio.py video`. After a
+split, a newly synced part joins the last video, and `validate` reports any
+part that is unassigned or assigned twice.
+
 ## 1. Storage decision (and why)
 
 **A file-based JSON document store**, with one schema per document, written only
@@ -40,8 +50,10 @@ production/SCP-XXXX/
 │   ├── images.json               AI image requests → attempts → review
 │   ├── sounds.json               sound cues → candidates → selection
 │   ├── assets.json               every media file: provenance, license, status, uses
+│   ├── timeline/partNN.json      line timings, gaps, subtitle cues of the assembled voice
 │   └── index.json                DERIVED summary for dashboards (never edit)
-├── assets/ voice/raw/ voice/auditions/   ← media binaries (git-ignored)
+├── assets/ voice/raw/ voice/auditions/ voice/assembled/   ← media binaries (git-ignored)
+├── subtitles/partNN.en.srt, partNN.map.md   ← exports generated from data/timeline (tracked)
 └── *.md                          ← human documents (brief, INTRO, Visual Bible…)
 scripts-en/SCP-XXXX/partNN-review.md      ← authored script (Markdown stays the source)
 ```
@@ -135,6 +147,7 @@ for human readers.
 | sound cue | open · shortlisted · selected · fulfilled · gap · manual (music) | user selects a candidate |
 | sound candidate | candidate · rejected · selected · downloaded · failed | — |
 | asset | candidate · missing · downloaded · generated · inspected · cleared · rejected | user clears the rights |
+| timeline (derived) | provisional (estimated) · current · stale (`inputs_hash` mismatch) | none (rebuild) |
 
 ## 5. Daily commands
 
@@ -144,14 +157,21 @@ python3 tools/studio/studio.py sync-script scripts-en/SCP-XXXX/part01-review.md 
 python3 tools/studio/studio.py part  --episode SCP-XXXX --part 1 --status approved
 python3 tools/studio/studio.py stage --episode SCP-XXXX --stage voice --status in_progress --note "..."
 python3 tools/studio/studio.py asset --episode SCP-XXXX --id MUS-BODY-01 --path <file> --license "..." --use-scene M05
+python3 tools/studio/studio.py video --episode SCP-XXXX --id V02 --parts P03 P04 [--title ...]   # only on the user's request
 python3 tools/studio/studio.py validate [--episode SCP-XXXX]
 python3 tools/studio/studio.py show --episode SCP-XXXX
+python3 tools/studio/studio.py --json <command> ...   # one JSON object {ok, command, output, error, conflict}
 ```
+
+`stage`, `part` and `video` accept `--revision N` (the `episode.json` revision
+the edit was based on). A stale edit fails with `conflict: true`, and nothing is
+written.
 
 Domain tools:
 - `tools/voice/voice_tool.py` for cast, audition, synth, review and report;
 - `tools/image-generation/image_tool.py` for request, approve, generate, review and list;
-- `tools/audio-library/sfx_tool.py` for cue, search, select, reject, fetch and list.
+- `tools/audio-library/sfx_tool.py` for cue, search, select, reject, fetch and list;
+- `tools/timeline/timeline_tool.py` for build and show (assembled voice, SRT, time map).
 
 Run `validate` after any multi-step session and before reporting a stage as
 done.
@@ -168,9 +188,22 @@ done.
    `tools/tests/studio_fixture.py`.
 4. Document the domain in its skill and in the data map above.
 
-## 7. Notes for the future web app
+## 7. Notes for the web app (`studio/`, decided 2026-11-28)
 
-- **Read:** `index.json` for dashboards; part files for the script/voice
+Stack: NestJS + React (TypeScript) in `studio/` at the repo root. There is
+**no database**. The files remain the source of truth, and the server keeps an
+in-memory cache that a file watcher refreshes. Python stays the **only writer** of
+`data/` documents: the server calls `studio.py --json …` (or a domain tool) and
+re-reads the files. Media sync to Google Drive (OAuth Desktop + PKCE, scope
+`drive.file`) lives in the server. Its per-project path → Drive map is the
+git-tracked `production/SCP-XXXX/media.lock.json`. It sits outside `data/`, is
+written only by the studio, and its schema is `tools/studio/schemas/media-lock.schema.json`.
+`validate` treats a path listed in the lock as safe on Drive. Machine-local state
+(token, md5 cache, upload sessions) lives under `~/.config/no-first-day-studio/`,
+never in the repo. The AI must not edit lock files by hand. If media was moved,
+re-run push or pull from the Sync page.
+
+- **Read:** `index.json` for dashboards (`videos` lists the effective videos); part files for the script/voice
   review view (join `script/partNN.json` lines with `voice/partNN.json` by line
   ID); `assets.json` for the media library.
 - **Write:** go through the same library (or an API wrapping it) so validation,

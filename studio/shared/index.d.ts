@@ -1,0 +1,388 @@
+// API contract between studio/server and studio/web. Types only.
+// Data documents themselves are defined by tools/studio/schemas/*.schema.json;
+// the shapes here are the subset the studio reads, plus derived views.
+
+export type StageStatus = 'unknown' | 'not_started' | 'in_progress' | 'review' | 'done' | 'blocked';
+export type PartStatus = 'draft' | 'review' | 'approved' | 'superseded';
+export type VideoStatus = 'planned' | 'in_progress' | 'review' | 'done' | 'published';
+
+export interface Stage {
+  status: StageStatus;
+  note_vi: string;
+  updated_at: string | null;
+}
+
+export interface Part {
+  part: string;
+  script_path: string;
+  status: PartStatus;
+  note_vi: string;
+}
+
+export interface Video {
+  id: string;
+  title: string;
+  parts: string[];
+  status: VideoStatus;
+  note_vi?: string;
+  youtube_url?: string | null;
+  /** true when episode.json has no `videos` (default single video). */
+  implicit?: boolean;
+}
+
+/** data/episode.json (the PROJECT registry; field `episode` is the project ID). */
+export interface EpisodeDoc {
+  schema_version: 1;
+  episode: string;
+  updated_at: string;
+  revision?: number;
+  title: string;
+  docs: Record<string, string | string[] | null>;
+  parts: Part[];
+  stages: Record<string, Stage>;
+  videos?: Video[];
+}
+
+export type TodoSeverity = 'blocker' | 'review' | 'todo' | 'info';
+
+/** A derived "what to do next" item. Never stored; recomputed from data. */
+export interface Todo {
+  id: string;
+  severity: TodoSeverity;
+  area: string;
+  title_vi: string;
+  detail_vi?: string;
+  /** Repo-relative files/folders to look at. */
+  paths: string[];
+  count?: number;
+}
+
+export interface StageProgress {
+  key: string;
+  status: StageStatus;
+  note_vi: string;
+  updated_at: string | null;
+}
+
+export interface ProjectSummary {
+  id: string;
+  title: string;
+  initialized: boolean;
+  revision: number | null;
+  updated_at: string | null;
+  /** 0..1, weighted by stage status. */
+  progress: number;
+  stages: StageProgress[];
+  next_stage: string | null;
+  videos: Video[];
+  parts: number;
+  todo_counts: Record<TodoSeverity, number>;
+  folders: { research: boolean; production: boolean; scripts: boolean };
+}
+
+export interface DocLink {
+  key: string;
+  label_vi: string;
+  path: string | null;
+  exists: boolean;
+}
+
+export interface ProjectDetail extends ProjectSummary {
+  episode: EpisodeDoc | null;
+  index: Record<string, unknown> | null;
+  docs: DocLink[];
+  parts_detail: Part[];
+  todos: Todo[];
+  validation: { ok: boolean; problems: string[]; checked_at: string } | null;
+  folder_paths: { research: string; production: string; scripts: string };
+}
+
+export interface Meta {
+  repo_root: string;
+  project_name: string;
+  stages: string[];
+  stage_statuses: StageStatus[];
+  part_statuses: PartStatus[];
+  video_statuses: VideoStatus[];
+}
+
+export interface SkillInfo {
+  name: string;
+  description: string;
+  path: string;
+  files: string[];
+  updated_at: string;
+}
+
+export interface HandbookDoc {
+  path: string;
+  title: string;
+  updated_at: string;
+}
+
+export interface HandbookGroup {
+  key: string;
+  label_vi: string;
+  docs: HandbookDoc[];
+}
+
+export interface Handbook {
+  skills: SkillInfo[];
+  groups: HandbookGroup[];
+}
+
+export interface FileContent {
+  path: string;
+  content: string;
+  updated_at: string;
+  bytes: number;
+}
+
+/** Body of every write; `revision` is the episode.json revision the edit is based on. */
+export interface StageUpdate {
+  status: StageStatus;
+  note_vi?: string;
+  revision: number;
+}
+export interface PartUpdate {
+  status: PartStatus;
+  note_vi?: string;
+  revision: number;
+}
+
+export interface ApiError {
+  statusCode: number;
+  message: string;
+  conflict?: boolean;
+}
+
+// ------------------------------------------------------------------ assets (step 3)
+
+export type MediaKind = 'image' | 'video' | 'audio' | 'text' | 'other';
+export type AssetType = 'image' | 'clip' | 'sfx' | 'ambience' | 'music';
+export type AssetStatus = 'candidate' | 'missing' | 'downloaded' | 'generated' | 'inspected' | 'cleared' | 'rejected';
+export type LicenseClass = 'ok' | 'sharealike' | 'unverified' | 'reject' | 'generated';
+export type VoiceState = 'not_rendered' | 'stale' | 'rendered' | 'needs_retake' | 'approved';
+
+/** A file on disk referenced by the data (or found untracked). */
+export interface FileRef {
+  path: string;
+  exists: boolean;
+  /** Recorded in media.lock.json: safe on Google Drive (streamable even when not on this disk). */
+  on_drive?: boolean;
+  bytes: number | null;
+  media: MediaKind;
+  mime: string;
+}
+
+/** Entry of data/assets.json plus disk facts. */
+export interface AssetItem {
+  id: string;
+  type: AssetType;
+  origin: string;
+  status: AssetStatus;
+  file: FileRef | null;
+  sidecar: string | null;
+  parent_id: string | null;
+  request: { kind: string; id: string } | null;
+  source: { site: string | null; page_url: string | null; file_url: string | null; creator: string | null };
+  license: { name: string | null; class: LicenseClass; evidence: string | null; credit_text: string | null };
+  tech: Record<string, unknown>;
+  uses: { scene_id: string | null; line_ids: string[]; note: string }[];
+  notes: string;
+  updated_at: string;
+}
+
+export interface ImageAttemptView {
+  n: number;
+  status: string;
+  model: string;
+  file: FileRef | null;
+  width: number | null;
+  height: number | null;
+  error: string | null;
+  created_at: string;
+}
+
+export interface ImageRequestView {
+  id: string;
+  status: string;
+  scene_id: string | null;
+  purpose_vi: string;
+  prompt: string;
+  aspect_ratio: string;
+  asset_id: string | null;
+  attempts: ImageAttemptView[];
+  updated_at: string;
+}
+
+export interface SoundCandidateView {
+  id: string;
+  source: string;
+  title: string;
+  duration_s: number | null;
+  license: string;
+  license_class: string;
+  creator: string;
+  page_url: string;
+  preview_url: string;
+  status: string;
+  asset_id: string | null;
+  notes: string;
+}
+
+export interface SoundCueView {
+  id: string;
+  kind: string;
+  status: string;
+  scene_id: string | null;
+  brief_vi: string;
+  queries: { vi: string; en: string };
+  candidates: SoundCandidateView[];
+  asset_ids: string[];
+  updated_at: string;
+}
+
+export interface VoiceTakeView {
+  take: number;
+  voice: string;
+  status: string;
+  file: FileRef | null;
+  duration_s: number | null;
+  text_match: number | null;
+  current: boolean;
+}
+
+export interface VoiceLineView {
+  id: string;
+  scene: string;
+  role: string;
+  text: string;
+  text_vi: string;
+  state: VoiceState;
+  review: { status: string; chosen_take: number | null; notes: string; actor: string | null };
+  takes: VoiceTakeView[];
+}
+
+export interface VoicePartView {
+  part: string;
+  states: Partial<Record<VoiceState, number>>;
+  lines: VoiceLineView[];
+}
+
+export interface AuditionView {
+  id: string;
+  role: string;
+  text: string;
+  created_at: string;
+  results: { voice: string; verdict: string | null; notes: string; file: FileRef | null }[];
+}
+
+export interface OutputView {
+  label_vi: string;
+  part: string | null;
+  file: FileRef;
+  note?: string;
+}
+
+export interface AssetLibrary {
+  project: string;
+  revisions: { assets: number };
+  registered: AssetItem[];
+  images: ImageRequestView[];
+  sounds: SoundCueView[];
+  voice: VoicePartView[];
+  auditions: AuditionView[];
+  outputs: OutputView[];
+  documents: FileRef[];
+  untracked: FileRef[];
+  totals: { files: number; bytes: number; missing: number; untracked: number };
+  vocab: { asset_statuses: AssetStatus[]; license_classes: LicenseClass[] };
+}
+
+export interface AssetUpdate {
+  revision: number;
+  status?: AssetStatus;
+  license_class?: LicenseClass;
+  license?: string;
+  credit?: string;
+  note?: string;
+}
+
+// ------------------------------------------------------------------ Drive sync (step 4)
+
+export type FileState = 'synced' | 'local' | 'modified' | 'remote' | 'unchecked' | 'lost';
+export type SyncKind = 'push' | 'pull' | 'free';
+
+export interface ScopeFile {
+  path: string;
+  state: FileState;
+  size: number;
+  local: boolean;
+  drive_id: string | null;
+  uploaded_at: string | null;
+}
+
+export interface ScopeStatus {
+  /** production/SCP-XXXX */
+  scope: string;
+  label: string;
+  summary: Partial<Record<FileState, { count: number; bytes: number }>>;
+  files: ScopeFile[];
+  lock_file: string;
+}
+
+export interface SyncAuth {
+  configured: boolean;
+  loggedIn: boolean;
+  expired: boolean;
+  expiredAt: number | null;
+  mode: 'testing' | 'production';
+  obtainedAt: number | null;
+  expiresAt: number | null;
+  problem: string | null;
+  clientFile: string | null;
+  clientAtRisk: boolean;
+  configDir: string;
+  login: { pending: boolean; error: string | null };
+}
+
+export interface SyncJob {
+  id: string;
+  kind: SyncKind;
+  scopes: string[];
+  paths: string[];
+  resumeOf: string | null;
+  resumedBy?: string;
+  status: 'queued' | 'running' | 'done' | 'partial' | 'failed' | 'cancelled' | 'interrupted' | 'resumed';
+  phase: string | null;
+  total: number;
+  index: number;
+  bytesTotal: number;
+  bytesDone: number;
+  current: string | null;
+  currentDone: number;
+  currentTotal: number;
+  speed: number;
+  eta: number | null;
+  ok: number;
+  failed: number;
+  errors: { path: string | null; message: string }[];
+  created: number;
+  started?: number;
+  finished?: number;
+  note?: string | null;
+  authExpired?: boolean;
+}
+
+export interface SyncState {
+  auth: SyncAuth;
+  account: { name: string | null; email: string | null; usage: number | null; limit: number | null } | null;
+  accountError: string | null;
+  drive_root: { id: string | null; name: string | null };
+  repo_config_file: string;
+  scopes: string[];
+  selected: string[] | null;
+  hashing: { running: boolean; done: number; total: number; current: string | null };
+  busy: boolean;
+}

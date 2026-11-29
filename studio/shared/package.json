@@ -1,0 +1,7 @@
+{
+  "name": "@studio/shared",
+  "private": true,
+  "version": "0.1.0",
+  "description": "API types shared by server and web (types only, no runtime code).",
+  "types": "index.d.ts"
+}

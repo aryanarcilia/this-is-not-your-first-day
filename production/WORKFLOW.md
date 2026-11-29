@@ -52,6 +52,8 @@ narrator `orbit`; other roles cast from stable voices, user-approved, then
 Keep dry takes, role assignments, pronunciation and retake records.
 Keep pauses, mix instructions and effect tags out of clean speech inputs.
 Long episodes may use recording sessions; do not shorten story to fit a session.
+Then `tools/timeline/timeline_tool.py build` per part: assembled voice WAV,
+English SRT and a time-coded line/asset map for picture planning.
 
 ## 5. Prepare whole-episode visuals, VFX and sound
 

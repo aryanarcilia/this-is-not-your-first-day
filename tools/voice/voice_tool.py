@@ -217,7 +217,7 @@ def cmd_cast(args):
         entry = cast["roles"].setdefault(args.role, {"voice": args.voice or "", "status": "proposed"})
         if args.voice:
             entry["voice"] = args.voice
-        for key in ("profile_vi", "rationale_vi"):
+        for key in ("profile_vi", "rationale_vi", "display_name"):
             if getattr(args, key) is not None:
                 entry[key] = getattr(args, key)
         if args.alternates is not None:
@@ -448,6 +448,7 @@ def main():
     c.add_argument("--profile-vi", dest="profile_vi")
     c.add_argument("--rationale-vi", dest="rationale_vi")
     c.add_argument("--pronounce", help="WRITTEN=SPOKEN pronunciation override")
+    c.add_argument("--display-name", dest="display_name", help="name shown in subtitles, e.g. 'O5-8'")
     a = sub.add_parser("audition")
     a.add_argument("--voices", required=True, help="comma list or 'all'")
     a.add_argument("--text")

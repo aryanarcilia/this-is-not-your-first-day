@@ -78,6 +78,10 @@
               "string",
               "null"
             ]
+          },
+          "display_name": {
+            "type": "string",
+            "description": "Name shown in subtitles on a speaker change (e.g. 'O5-8')"
           }
         }
       }
