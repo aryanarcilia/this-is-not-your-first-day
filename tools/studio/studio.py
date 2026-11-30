@@ -41,17 +41,23 @@ MARK = "⟦R⟧"
 # ---------------------------------------------------------------- cleaning
 
 def clean_line(text):
-    """(spoken, marked, redactions, removed_tags). Redaction cue -> spoken pause; marked keeps [REDACTION]."""
+    """(spoken, marked, redactions, removed_tags). A redaction cue is spoken as the placeholder
+    "redacted" (timeline_tool.py replaces it with the fixed noise); marked keeps [REDACTION]."""
     text = re.sub(r"\*\*|__|(?<!\w)[*_](?=\S)|(?<=\S)[*_](?!\w)|`", "", text)
     redactions = len(REDACTION.findall(text))
-    text = REDACTION.sub(f" {MARK} ", text)
+    text = re.sub(REDACTION.pattern + r"((?:['’\-]\w+)*)", lambda m: f" {MARK}{m.group(1)} ", text)
     others = TAG.findall(text)
     text = TAG.sub(" ", text)
     text = re.sub(r"\s+([,.;:?!])", r"\1", re.sub(r"\s{2,}", " ", text)).strip()
     marked = text.replace(MARK, "[REDACTION]")
-    spoken = re.sub(r"\s{2,}", " ", text.replace(MARK, " — "))
+    # " — redacted — " gives the voice a slot of its own; a suffix such as 's stays attached.
+    spoken = re.sub(MARK + r"((?:['’\-]\w+)*)", lambda m: f" — redacted{m.group(1)} — ", text)
+    spoken = re.sub(r"\s{2,}", " ", spoken)
     spoken = re.sub(r"(—\s*){2,}", "— ", spoken)
     spoken = re.sub(r"\s*—\s*([,.;:?!])", r"\1", spoken)   # sentence punctuation already pauses
+    spoken = re.sub(r"\s*—\s*$", "", spoken).strip()
+    if spoken.startswith("— redacted"):
+        spoken = "Redacted" + spoken[len("— redacted"):]
     spoken = re.sub(r"^—\s*", "", spoken).strip()
     return spoken, marked, redactions, others
 
@@ -408,6 +414,24 @@ def cmd_show(args):
     print(json.dumps(store.build_index(args.episode), ensure_ascii=False, indent=1))
 
 
+def cmd_voice_review(args):
+    # Keep CLI and Studio verdict semantics in one domain tool (no gateway calls).
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "voice"))
+    from voice_tool import cmd_review
+    args.actor = "user"
+    cmd_review(args)
+
+def cmd_voice_bulk_review(args):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "voice"))
+    from voice_tool import cmd_bulk_review
+    cmd_bulk_review(args)
+
+def cmd_voice_casting(args):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "voice"))
+    from voice_tool import cmd_casting
+    cmd_casting(args)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--json", action="store_true",
@@ -463,13 +487,35 @@ def main():
     p.add_argument("--existing", action="store_true", help="fail instead of creating a new asset (web app edits)")
     p = sub.add_parser("validate")
     p.add_argument("--episode")
+    p = sub.add_parser("voice-review", help="record a user's voice verdict via voice_tool")
+    p.add_argument("--episode", required=True)
+    p.add_argument("--part", type=int, required=True)
+    p.add_argument("--line", required=True)
+    p.add_argument("--choose", type=int)
+    p.add_argument("--status", required=True, choices=["pending", "approved", "needs_retake"])
+    p.add_argument("--note")
+    p.add_argument("--revision", type=int, required=True)
+    p.add_argument("--script-revision", type=int, required=True)
+    p.add_argument("--cast-revision", type=int)
+    p = sub.add_parser("voice-bulk-review", help="approve several routine takes on the user's request")
+    p.add_argument("--episode", required=True)
+    p.add_argument("--part", type=int, required=True)
+    p.add_argument("--lines", nargs="+", required=True)
+    p.add_argument("--revision", type=int, required=True)
+    p.add_argument("--script-revision", type=int, required=True)
+    p.add_argument("--cast-revision", type=int, required=True)
+    p = sub.add_parser("voice-casting", help="offline casting proposals, approvals, audition plans and verdicts")
+    p.add_argument("--episode", required=True)
+    p.add_argument("--payload", required=True, help="JSON mutation with cast and script revisions")
     for name in ("index", "show"):
         p = sub.add_parser(name)
         p.add_argument("--episode", required=True)
     args = parser.parse_args()
     command = {"init": cmd_init, "stage": cmd_stage, "part": cmd_part, "video": cmd_video,
                "sync-script": cmd_sync_script, "asset": cmd_asset,
-               "validate": cmd_validate, "index": cmd_index, "show": cmd_show}[args.command]
+               "validate": cmd_validate, "index": cmd_index, "show": cmd_show,
+               "voice-review": cmd_voice_review, "voice-bulk-review": cmd_voice_bulk_review,
+               "voice-casting": cmd_voice_casting}[args.command]
     if not args.json:
         try:
             command(args)

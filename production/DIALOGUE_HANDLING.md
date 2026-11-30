@@ -1,12 +1,15 @@
 # Dialogue direction and adaptation system
 Updated: 2026-11-28. Follow `production/EDITORIAL_CONTRACT.md`; casting unconfirmed.
 
-## Editorial choice, not line-count formula
-Use detailed narrative paraphrase or performed dialogue according to the scene.
-Paraphrase changes wording, not the amount of material information: retain
-objections, decisions, qualifications, action stages and consequences. Do not
-collapse an entire conference or experiment into its conclusion. Perform an
-exchange where delivery matters; analysis is optional support, not a replacement. More than four turns does not automatically require more voices.
+## Type first, not line-count formula
+Classify each exchange under `production/EDITORIAL_CONTRACT.md` "Source
+dialogue: two types" (2026-11-29): type 1 is performed verbatim by role; type 2
+may be retold by the narrator. Paraphrase (type 2 only) changes wording, not
+the amount of material information: retain objections, decisions,
+qualifications, action stages and consequences. Do not collapse an entire
+conference or experiment into its conclusion. The modes and casting ceiling
+below are options for type 2 only; they never merge roles or reword lines in a
+type 1 exchange.
 Do not apply an arbitrary 3-2-1 cut if it changes the causal argument.
 
 | Mode | Use when | Production cost / benefit |
@@ -58,7 +61,8 @@ creative framing. It is not a universal SCP trick.
 |---|---|
 | Scene purpose | What changes after the exchange? |
 | Source span | URL, log, exact beginning/end and checked date |
-| Editorial mode | QUOTE / PARAPHRASE / DRAMATIZATION |
+| Dialogue type | 1 or 2, with reason and any split boundary |
+| Editorial mode | QUOTE (type 1) / PARAPHRASE (type 2) / DRAMATIZATION |
 | Speakers | Confirmed key, role IDs, no speculative identity |
 | Retained / omitted lines | Why each choice preserves meaning |
 | Delivery | Intent and emotional turn, not generic "scary" tone |
@@ -93,6 +97,8 @@ Check clean speech first, then the designed mix. Do not rely only on pitch
 shifts to distinguish voices or bury a weak take under effects.
 
 ## QA
+- Does every type 1 line match the primary text, apart from the allowed technical changes?
+- Does a split exchange still play as one coherent scene?
 - Does selection preserve the original causal meaning and uncertainty?
 - Are all quotation/paraphrase/dramatization boundaries clear?
 - Are identities verified, spoilers controlled and pronouns easy to follow?

@@ -21,7 +21,9 @@ overlap output: `scripts-en/SCP-XXXX/partNN-overlap-report.txt`; superseded draf
 - INTRO proposal / approval state / spoiler ceiling:
 - Presentation order and dated flashbacks:
 - Duration: estimate only after complete spoken draft; no cap.
-- Dialogue mode: per scene, performed roles vs narrated paraphrase; role list for casting.
+- Dialogue classification (user-approved before drafting; editorial contract
+  "Source dialogue: two types"): exchange / source span / type 1 or 2 / reason /
+  split boundary; role list for casting.
 - Redaction policy: how bars (███) in quoted speech are voiced (episode decision; SCP-6820 uses one fixed SFX).
 
 ## Gates before and after drafting (added 2026-11-28)
@@ -58,8 +60,9 @@ what the listener needs to understand, and how it follows the previous scene.
 Use ordinary readable Vietnamese in the completed document.
 
 **English narration and dialogue:** Write every spoken line in continuous,
-recordable prose. Identify actual speakers; distinguish quotation from
-paraphrase and optional invented dramatization. Do not write instructions
+recordable prose. Identify actual speakers; copy type 1 lines verbatim from
+the primary text, retell type 2 in narrator prose, and keep both distinct from
+optional invented dramatization. Do not write instructions
 such as "summarize the remaining tests" in place of finished speech.
 
 **Ý nghĩa / điểm cần review:** Explain difficult English passages in Vietnamese
@@ -79,5 +82,8 @@ result -> consequence.
 - Unknown identities and missing data stay unknown until supported.
 - No recap/thesis substituted for a multi-stage scene.
 - All narration/dialogue written; no mandatory duration-driven cuts.
+- Every type 1 line checked against the primary text; any non-technical change
+  listed and approved by the user.
+- Split exchanges read aloud as one coherent scene.
 - User reviews this readable document, not only a production table.
 - Clean voice exports match the approved spoken draft exactly.

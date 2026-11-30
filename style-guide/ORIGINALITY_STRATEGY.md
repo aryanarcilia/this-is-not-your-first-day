@@ -7,6 +7,10 @@ Do not promise anonymity or that viewers/platforms cannot associate channels.
 Do not remove required SCP attribution to make the channel appear independent.
 No claim here about hidden YouTube identity-linking mechanisms.
 
+Scope (user, 2026-11-29): fresh wording applies to narration and to type 2
+retellings. Type 1 dialogue from the primary article stays verbatim
+(`production/EDITORIAL_CONTRACT.md` "Source dialogue: two types").
+
 ## Keep craft, replace fingerprints
 Keep analytical care, deliberate pacing, respect for characters and thematic
 payoffs. Reconsider the narrator's distance and humor rather than copying the

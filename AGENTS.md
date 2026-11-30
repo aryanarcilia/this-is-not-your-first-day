@@ -10,8 +10,13 @@ and sample scripts do not override it.
   Track source coverage and omissions; never silently compress to fit resources.
 - Separate in-universe chronology from document/reveal order. Explain time jumps;
   do not spoil a later discovery simply by sorting dates.
-- Audience narration/dialogue: original English. User-facing scene explanations
-  and review guidance: clear Vietnamese.
+- Audience language: English. Narration is newly written in the channel voice.
+  Source dialogue follows `production/EDITORIAL_CONTRACT.md` "Source dialogue:
+  two types": type 1 (significant clue, conflict or setting) keeps the primary
+  article's exact lines and form of address; type 2 (information-only format)
+  may be retold by the narrator. The outline classifies every exchange and the
+  user approves it before drafting. User-facing scene explanations and review
+  guidance: clear Vietnamese.
 - Preserve the old channel's narrator craft as well as detail. Before drafting,
   follow `knowledge/README.md` → `knowledge/STYLE_SYNTHESIS.md` →
   `knowledge/CORPUS_REGISTER.md` and the relevant episode dossiers. Inspect
@@ -22,13 +27,16 @@ and sample scripts do not override it.
   The evolving evidence library is `knowledge/`; only promote a style rule to
   project-wide guidance when it is supported across the corpus and exceptions
   are recorded.
+- Main-body script (write or revise): use
+  `.agents/skills/scp-script-writer/SKILL.md`. `.claude/skills` is a link to
+  `.agents/skills`; edit skills in `.agents/skills`.
 - INTRO: atmospheric, topic-specific and spoiler-controlled; use
   `.agents/skills/scp-teaser-director/SKILL.md`. It does not write the main story.
 - One folder per SCP (episode file layout, 2026-11-28):
   `research/SCP-XXXX/` (notes.md, inbox/ for user-pasted sources, sources/scp-wiki/, sources/reddit/);
   `production/SCP-XXXX/` (EPISODE_BRIEF.md, INTRO_vN.md, data/, voice/, assets/ — layout
   and IDs per `production/ASSET_LAYOUT.md`);
-  `scripts-en/SCP-XXXX/` (outline.md, partNN-review.md, partNN-overlap-report.txt, archive/).
+  `scripts-en/SCP-XXXX/` (outline.md, partNN-review.md, partNN-overlap-report.txt, partNN-dialogue-check*.md, archive/).
   Never write episode files loose in `scripts-en/` or `production/`.
   New SCP: start from `templates/NEW_SCP_SESSION_PROMPTS.md` (3 clean sessions).
 - Structured production data (script spine, voice, images, sounds, assets,
@@ -40,9 +48,13 @@ and sample scripts do not override it.
   `.agents/skills/scp-image-prompter/SKILL.md`; user approves each prompt batch
   before any gateway call. Generated images are illustrations, not evidence.
 - Voice: cast with `.agents/skills/scp-voice-caster/SKILL.md`, produce with
-  `.agents/skills/scp-voice-producer/SKILL.md` (JSON per part). NARRATOR is always `orbit`;
-  other roles use stable Aryice voices chosen per character, user-approved
-  before rendering.
+  `.agents/skills/scp-voice-producer/SKILL.md` (JSON per part). NARRATOR defaults to `orbit`
+  but is not locked (user, 2026-11-29): it can be auditioned and recast like any
+  role. All roles use stable Aryice voices, user-approved before rendering.
+- Timeline is a default step (user, 2026-11-29): once every line of a part has
+  a take, or the timeline is `STALE`, run `tools/timeline/timeline_tool.py
+  build` without being asked (producer skill, step 6). CapCut voice presets per
+  character are recorded in `production/VOICE_LIBRARY.md` (caster skill).
 - SFX/ambience for INTRO or body: `.agents/skills/scp-sound-finder/SKILL.md`;
   user selects candidates before download. Music is manual (brief only).
 - Active workflow: `production/WORKFLOW.md`. Aryice Voice, then whole-episode

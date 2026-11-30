@@ -38,6 +38,13 @@
           "review"
         ],
         "properties": {
+          "review_history": {
+            "type": "array",
+            "description": "Append-only user/AI verdict snapshots; legacy records may omit this.",
+            "items": {
+              "$ref": "#/$defs/review"
+            }
+          },
           "takes": {
             "type": "array",
             "items": {
@@ -124,50 +131,17 @@
                 },
                 "notes": {
                   "type": "string"
+                },
+                "redaction_cuts": {
+                  "type": "array",
+                  "description": "Hand-set [start_s, end_s] ranges of the raw take replaced by the redaction noise; set by tools/timeline/redaction.py set-cuts. Absent = automatic.",
+                  "items": {"type": "array", "items": {"type": "number", "minimum": 0}}
                 }
               }
             }
           },
           "review": {
-            "type": "object",
-            "required": [
-              "status",
-              "chosen_take",
-              "notes",
-              "reviewed_at",
-              "actor"
-            ],
-            "properties": {
-              "status": {
-                "enum": [
-                  "pending",
-                  "approved",
-                  "needs_retake"
-                ]
-              },
-              "chosen_take": {
-                "type": [
-                  "integer",
-                  "null"
-                ]
-              },
-              "notes": {
-                "type": "string"
-              },
-              "reviewed_at": {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              "actor": {
-                "enum": [
-                  null,
-                  "user",
-                  "ai"
-                ]
-              }
-            }
+            "$ref": "#/$defs/review"
           }
         }
       }
@@ -178,5 +152,48 @@
       "description": "Incremented on every save; writers must hold the revision they loaded (optimistic lock)"
     }
   },
-  "$id": "voice-part.schema.json"
+  "$id": "voice-part.schema.json",
+  "$defs": {
+    "review": {
+      "type": "object",
+      "required": [
+        "status",
+        "chosen_take",
+        "notes",
+        "reviewed_at",
+        "actor"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "pending",
+            "approved",
+            "needs_retake"
+          ]
+        },
+        "chosen_take": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        },
+        "reviewed_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "actor": {
+          "enum": [
+            null,
+            "user",
+            "ai"
+          ]
+        }
+      }
+    }
+  }
 }

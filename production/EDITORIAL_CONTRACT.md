@@ -24,8 +24,8 @@ does not count as that script.
   actual stages, result, and any later consequence. Do not replace a sequence
   with "they tried several anomalies; it adapted."
 - Preserve consequential dialogue exchanges, qualifications, uncertainty and
-  speaker knowledge. Detailed narrated paraphrase is valid; full detail does
-  not require verbatim reading of every sentence or casting every speaker.
+  speaker knowledge. Whether an exchange stays verbatim or may be narrated is
+  decided by "Source dialogue: two types" below.
 - Explain entities, roles and unfamiliar concepts when they become necessary.
   Use linked sources only after checking them. Keep character hypotheses,
   article assertions and editorial interpretations distinguishable.
@@ -35,6 +35,40 @@ does not count as that script.
 - Repetitive administrative text may be streamlined when no information is
   lost. Log the affected span and reason; material omissions or proposed
   abridgement require user review, not silent discretion.
+
+## Source dialogue: two types
+
+Confirmed by the user 2026-11-29. Classify every dialogue, interview or
+transcript-like exchange in the source by its effect on the story. This
+section governs dialogue wherever another file says otherwise.
+
+| | Type 1: keep verbatim | Type 2: may be retold |
+|---|---|---|
+| Test | Meets AT LEAST ONE: gives a significant clue; plants or carries a conflict; introduces the setting/background | Meets none. The dialogue is only a presentation format for delivering information, e.g. an on-scene recording used in place of an incident report (an illustration, not a template for every story) |
+| Wording | The primary article's exact lines, every turn, in order, performed by role | No line-by-line fidelity needed |
+| Attitude and address | Unchanged: titles, nicknames, sarcasm, bluntness, hedges | Mentioned when it matters |
+| Form | Roles speak | Third-person narrator in the channel voice; reported speech is fine ("Person A says they want to get out") |
+| Limits | No rewriting, merging, cutting or reordering of turns | All material information kept; nothing invented; certainty unchanged (a conditional stays a conditional) |
+
+1. **Technical changes allowed in type 1, and only these:** a redaction bar
+   `███` becomes the episode's redaction cue; action text in `< >` goes to the
+   narrator; pronunciation spellings change the spoken audio only, never the
+   script or subtitle wording. Ask the user before any other change.
+2. **Narrator around type 1:** fresh prose in the channel voice. Interject only
+   when the listener needs it; never restate what a role has just said.
+3. **Classification table first:** the outline lists every exchange with source
+   span, type, reason and, for split exchanges, the boundary. The user approves
+   it before the script is written.
+4. **When unsure, use type 1.**
+5. **Mixed exchanges** may be split: key passages stay type 1, information-only
+   passages become type 2, with the boundary recorded. The script must still
+   flow as one coherent scene: the narrator bridges each boundary so the
+   listener knows who is speaking, nothing reads as a cut or a jump, and every
+   performed line keeps the context it answers. If a split cannot stay
+   coherent, widen the type 1 passage.
+
+Quoted source lines are SCP material: keep attribution and share-alike terms
+(`research/POLICY_AND_RIGHTS_CHECK.md`).
 
 ## Sequence and reveals
 
@@ -96,8 +130,10 @@ they help; do not replace them with impersonal abstract conclusions.
 Detailed narration is not dry dossier recitation. Local recap for comprehension
 is welcome; compressing the whole story into conclusions is not.
 
-Write fresh English prose and use independent explanation, imagery and sound
-design. Canonical chronology, events and reveal structure can remain shared.
+Write fresh English narration and use independent explanation, imagery and
+sound design. This independence requirement is toward other creators and older
+renderings; it does NOT license rewriting the primary article's type 1
+dialogue (see "Source dialogue: two types"). Canonical chronology, events and reveal structure can remain shared.
 Do not omit or reorder evidence just to differ from an older channel.
 No forced thesis, philosophical opener or universal-truth ending.
 

@@ -13,6 +13,9 @@ import type {
   SyncJob,
   SyncKind,
   SyncState,
+  VoiceReviewUpdate,
+  VoiceBulkReview,
+  CastingUpdate,
 } from '@studio/shared';
 import { useEffect } from 'react';
 
@@ -104,6 +107,14 @@ export const syncApi = {
 };
 
 export const api = {
+  setCasting: (id: string, body: CastingUpdate) =>
+    request<AssetLibrary>(`/api/projects/${encodeURIComponent(id)}/casting`, { method: 'PUT', body: JSON.stringify(body) }),
+  reviewVoice: (id: string, part: string, line: string, body: VoiceReviewUpdate) =>
+    request<AssetLibrary>(`/api/projects/${encodeURIComponent(id)}/voice/${encodeURIComponent(part)}/${encodeURIComponent(line)}/review`,
+      { method: 'PUT', body: JSON.stringify(body) }),
+  bulkReviewVoice: (id: string, part: string, body: VoiceBulkReview) =>
+    request<AssetLibrary>(`/api/projects/${encodeURIComponent(id)}/voice/${encodeURIComponent(part)}/bulk-review`,
+      { method: 'PUT', body: JSON.stringify(body) }),
   setStage: (id: string, stage: string, body: StageUpdate) =>
     request<ProjectDetail>(`/api/projects/${encodeURIComponent(id)}/stages/${stage}`, { method: 'PUT', body: JSON.stringify(body) }),
   setPart: (id: string, part: string, body: PartUpdate) =>

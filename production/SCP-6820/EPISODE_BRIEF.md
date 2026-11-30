@@ -11,7 +11,7 @@ Tiến trình cảnh: `scripts-en/SCP-6820/outline.md`.
 
 - Kể lại chi tiết, có nguồn, không video essay, không tuyển vài ví dụ chứng minh luận đề; không trần thời lượng/số từ.
 - Giữ từng sự kiện quan trọng, trao đổi, quyết định, phép thử, hậu quả và những thay đổi mức hiểu biết. Chi phí dựng không được làm lý do cắt chuyện.
-- Lời kể và thoại là tiếng Anh nguyên bản sáng tác. Khi có script review, bản dịch nghĩa tiếng Việt nằm **ngay dưới từng đoạn tiếng Anh**, không gom ở cuối cảnh.
+- Lời kể là tiếng Anh viết mới. Thoại nguồn theo hai loại (user chốt 2026-11-29, EDITORIAL_CONTRACT "Source dialogue: two types"): loại 1 giữ nguyên văn P1, loại 2 được kể lại. Khi có script review, bản dịch nghĩa tiếng Việt nằm **ngay dưới từng đoạn tiếng Anh**, không gom ở cuối cảnh.
 - Ghi chú cảnh, hướng dẫn diễn/dựng, giải thích review bằng tiếng Việt, nằm ngoài text đọc.
 - Tập này có hình thức hồ sơ hai phiên bản, hội thoại diễn vai, thực nghiệm, tiếng nói xâm nhập và tài liệu kết bị biến đổi. Continuity: ADMONITION, Episode I theo P1. Phiên bản: snapshot 28/11/2026, revision 148; không tự hòa các canon 682 khác.
 - Bám giọng người dẫn của kênh cũ: đồng hành với khán giả, nghĩa thường ngay lúc cần, chỉ chi tiết lạ rồi trở lại hành động; không dịch lại câu cũ hoặc mượn prose Reddit.
@@ -35,7 +35,7 @@ Tiến trình cảnh: `scripts-en/SCP-6820/outline.md`.
 - Không đọc `AU-6820`; phân biệt mã này với `AO-6820`, tên dự kiến trong đề xuất II. Không cần đọc AO chỉ để khoe mã; không xóa sự khác nhau trong research.
 - Addendum II không đọc các số `-096, -173, -217`; không dùng ảnh của chúng như cách lách quyết định giữ danh tính.
 - Mỗi nhóm vạch ẩn trong thoại dùng **một tiếng nhiễu ngắn cố định**, cùng file/cùng độ dài/chất âm mọi Addendum; không gầm, không biến chữ bị xoá thành lời suy đoán. Chọn sample sau, chưa tạo âm.
-- Các cảnh hội thoại diễn từng vai bằng ID; không nhập O5-7/10/12 vào một vai vì ít câu. Chưa chọn provider/giọng.
+- Hội thoại loại 1 diễn từng vai bằng ID (hội nghị Addendum I, M05–M09, là loại 1; các đoạn khác phân loại trong outline và chờ user duyệt); không nhập O5-7/10/12 vào một vai vì ít câu. Chưa chọn provider/giọng.
 - Theo trật tự trình bày P1; báo rõ từng đổi ngày/hồi tưởng, kể cả nhảy 2006 → 2021 và cảnh cuối không có ngày.
 - Không tự khôi phục data lost, tên bác sĩ cuối, số phận O5-7, nguyên nhân thật của mọi thích nghi.
 

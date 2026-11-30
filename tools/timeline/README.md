@@ -14,6 +14,8 @@ python3 tools/timeline/timeline_tool.py show  --episode SCP-XXXX --part 1       
 | File | Use |
 |---|---|
 | `voice/assembled/partNN.wav` | One continuous voice track for the part. It contains the chosen (else latest current) take of every line, trimmed of the take's own leading/trailing silence, joined with the planned gaps. It is not written with `--estimate`. |
+| `voice/assembled/stems/partNN/partNN.<ROLE>.wav` | One track per speaking role, as long as the assembled WAV and silent elsewhere. Stacked at the same start point they equal the assembled WAV. Used to apply a CapCut voice effect to one role. Written on every non-estimate build. |
+| `voice/assembled/lines/partNN/<LINE>.wav` | Each redacted line as it sounds in the assembled track, played by Studio during review. Not written with `--estimate`. |
 | `subtitles/partNN.en.srt` | English subtitles in the same timebase as the assembled WAV |
 | `subtitles/partNN.map.md` | Time-coded table: scene, line ID, role, text, and the images/sounds/assets linked to that line. Use it to place pictures against the voice. |
 | `data/timeline/partNN.json` | Everything above as data: line start/end, speech span, gaps, cues, settings, `inputs_hash` |
@@ -54,19 +56,55 @@ Display rules (user decisions 2026-11-28):
   (`voice_tool.py cast --display-name`), otherwise from the role ID. The
   narrator gets no label.
 
-Possible upgrade (not installed): word-level timing with whisper.cpp
-(`brew install whisper-cpp` plus the `base.en` model, about 140 MB, offline).
-It would replace step 2 only. The text always comes from the script, never
-from speech recognition.
+## Redaction noise (`redaction.py`, added 2026-11-30)
+
+1. `studio.py sync-script` turns `[REDACTION SFX]` into the spoken placeholder
+   "redacted" (suffixes stay attached: "redacted's"). The voice therefore
+   leaves a natural slot. `text_marked` and the subtitles keep the redaction.
+2. At build time whisper.cpp finds each placeholder in the take, the cut points
+   move to the nearest quiet dip in the audio, and the cut is replaced by
+   0.08 s silence + the fixed noise + 0.08 s silence. Raw takes are not changed.
+3. The noise is in the assembled WAV and in its own stem
+   `partNN.REDACTION.wav`; role stems are silent there, so a CapCut voice
+   effect never changes it. Subtitle times include the new lengths.
+4. `data/timeline/partNN.json` records each position (`lines[].redactions`).
+   A cut with no quiet dip, or on a hyphenated word, is reported as
+   `CHECK BY EAR`. A take where whisper hears a different number of
+   placeholders stops the build. The cut rules were tuned on three sample takes
+   (five redactions): listen to every redaction after a build.
+
+**A wrong cut** (a "re" or "ted" left audible) happens when the voice runs the
+placeholder into the next word. Fix it by hand, then rebuild; the setting
+belongs to that take only:
+
+```sh
+python3 tools/timeline/redaction.py set-cuts --episode SCP-XXXX --line P01-M05-012 --cuts 5.94-7.00
+```
+
+The noise is the derived asset `SFX-REDACTION-CUT`, one per episode:
+
+```sh
+python3 tools/timeline/redaction.py prepare-noise --episode SCP-XXXX [--source SFX-REDACTION] [--length 0.5]
+python3 tools/timeline/redaction.py apply --episode SCP-XXXX --in take.wav --out preview.wav
+```
+
+whisper.cpp v1.9.6 is built from source (Homebrew would have compiled 35
+dependencies on this Intel Mac) in `~/.local/share/scp-tools/whisper/`: binary
+`build/bin/whisper-cli`, model `models/ggml-base.en.bin` (offline).
+`SCP_WHISPER_DIR` overrides the folder. It only locates the placeholder; text
+always comes from the script.
 
 ## Editing notes
 
+- Use **either** the assembled WAV (no per-role effects) **or** all the stems
+  (one track each, all starting at 00:00), never both, or the voice doubles.
+- A rebuild overwrites the stems in place. A CapCut effect or processed export
+  made from an older stem does not update itself: re-check the changed role.
 - Import the assembled WAV and the SRT together, starting at the same point
   of the timeline, and they stay in sync. If you move or cut voice clips, the
   SRT no longer matches. Rebuild it instead: change the gaps with the
   `--gap-*` options, or change the takes.
-- The redaction sting should be **laid over** the pause at the `█████` point,
-  not inserted. Inserting it shifts everything after it.
+- The redaction noise is already in the audio. Do not add a second sting.
 - **Not verified:** whether the installed CapCut (9.8) can import an `.srt`
   file under Captions. Check it in the app. YouTube Studio accepts the SRT
   directly at upload, either as a captions track or as the source for burnt-in

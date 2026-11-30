@@ -224,10 +224,25 @@ def script_parts(episode, repo=None):
 
 # ------------------------------------------------------------------ voice state (shared by tools + index)
 
-def voice_state(line, voice_line):
+def effective_spoken_text(text, cast):
+    for written, spoken in (cast or {}).get("pronunciations", {}).items():
+        # Same word boundaries as spokenText() in studio/server/src/assets/media.ts.
+        text = re.sub(rf"(?<!\w){re.escape(written)}(?!\w)", lambda _m: spoken, text)
+    return text
+
+def take_matches(line, take, cast=None):
+    if take["text_hash"] != line["text_hash"]:
+        return False
+    if cast is None:
+        return True  # Legacy callers without a cast document.
+    entry = cast.get("roles", {}).get(line["role"], {})
+    return (entry.get("status") == "approved" and take.get("voice") == entry.get("voice")
+            and (take.get("spoken_text") or line["text"]) == effective_spoken_text(line["text"], cast))
+
+def voice_state(line, voice_line, cast=None):
     """Derived state of one script line's voice: not_rendered|stale|rendered|needs_retake|approved."""
     voice_line = voice_line or {"takes": [], "review": {"status": "pending"}}
-    current = current_take(line, voice_line)
+    current = current_take(line, voice_line, cast)
     status = voice_line["review"]["status"]
     if status == "approved" and current:
         return "approved"
@@ -236,22 +251,28 @@ def voice_state(line, voice_line):
     if current:
         return "rendered"
     if voice_line["takes"]:
-        return "stale" if any(t["text_hash"] != line["text_hash"] for t in voice_line["takes"]) else "not_rendered"
+        return "stale" if any(not take_matches(line, t, cast) for t in voice_line["takes"]) else "not_rendered"
     return "not_rendered"
 
 
-def timeline_inputs_hash(lines, voice, settings):
+def timeline_inputs_hash(lines, voice, settings, cast=None):
     """Identity of what a timeline was built from: each line's take (or estimate) and text, plus settings."""
     keys = []
     for line in lines:
-        take = current_take(line, voice["lines"].get(line["id"]))
+        take = current_take(line, voice["lines"].get(line["id"]), cast)
         keys.append(f"{line['id']}:{take['take'] if take else 'EST'}:{line['text_hash']}")
+        if take and take.get("redaction_cuts"):
+            keys.append(json.dumps(take["redaction_cuts"]))
+    names = {role: entry["display_name"] for role, entry in (cast or {}).get("roles", {}).items()
+             if entry.get("display_name") and role in {line["role"] for line in lines}}
+    if names:
+        keys.append(json.dumps(names, sort_keys=True))
     return short_hash("|".join(keys) + json.dumps(settings, sort_keys=True))
 
 
-def current_take(line, voice_line):
+def current_take(line, voice_line, cast=None):
     takes = [t for t in (voice_line or {}).get("takes", [])
-             if t["status"] in {"generated", "chosen"} and t["text_hash"] == line["text_hash"]]
+             if t["status"] in {"generated", "chosen"} and take_matches(line, t, cast)]
     chosen = [t for t in takes if t["status"] == "chosen"]
     return (chosen or takes or [None])[-1]
 
@@ -266,6 +287,7 @@ def _count(items, key):
 
 
 def build_index(episode, repo=None):
+    cast_inputs = load(episode, "voice_cast", repo=repo, default={}) or None
     parts = []
     voice_parts = []
     timeline_parts = []
@@ -281,9 +303,9 @@ def build_index(episode, repo=None):
         voice = load(episode, "voice_part", number, repo, default={"lines": {}})
         states, duration = {}, 0.0
         for line in lines:
-            state = voice_state(line, voice["lines"].get(line["id"]))
+            state = voice_state(line, voice["lines"].get(line["id"]), cast_inputs)
             states[state] = states.get(state, 0) + 1
-            take = current_take(line, voice["lines"].get(line["id"]))
+            take = current_take(line, voice["lines"].get(line["id"]), cast_inputs)
             duration += (take or {}).get("duration_s") or 0
         voice_parts.append({"part": script["part"], "states": states, "rendered_duration_s": round(duration, 1)})
         timeline = load(episode, "timeline", number, repo, default={})
@@ -291,7 +313,7 @@ def build_index(episode, repo=None):
             timeline_parts.append({
                 "part": script["part"], "built_at": timeline["built_at"], "provisional": timeline["provisional"],
                 "duration_s": timeline["audio"]["duration_s"], "subtitles": len(timeline["subtitles"]),
-                "stale": timeline["inputs_hash"] != timeline_inputs_hash(lines, voice if "lines" in voice else {"lines": {}}, timeline["settings"])})
+                "stale": timeline["inputs_hash"] != timeline_inputs_hash(lines, voice if "lines" in voice else {"lines": {}}, timeline["settings"], cast_inputs)})
     images = load(episode, "images", repo=repo, default=empty("images", episode))
     sounds = load(episode, "sounds", repo=repo, default=empty("sounds", episode))
     assets = load(episode, "assets", repo=repo, default=empty("assets", episode))
@@ -326,6 +348,8 @@ def validate_episode(episode, repo=None):
             docs[kind] = json.loads(path.read_text(encoding="utf-8"))
             problems += [f"{kind}: {p}" for p in validate(docs[kind], schema(kind))]
     line_ids, scene_ids = set(), set()
+    # Removed lines keep their voice history; a timeline naming one is only stale until rebuilt.
+    history_ids = set()
     for number in script_parts(episode, repo):
         for kind in ("script_part", "voice_part"):
             path = doc_path(episode, kind, number, repo)
@@ -335,13 +359,14 @@ def validate_episode(episode, repo=None):
                 if kind == "script_part":
                     line_ids |= {line["id"] for line in doc["lines"]}
                     scene_ids |= {s["id"] for s in doc["scenes"]}
+                    history_ids |= {line["id"] for line in doc["lines"] + doc.get("removed", [])}
                 else:
-                    problems += [f"voice_part {number}: unknown line {lid}" for lid in doc["lines"] if lid not in line_ids]
+                    problems += [f"voice_part {number}: unknown line {lid}" for lid in doc["lines"] if lid not in history_ids]
         path = doc_path(episode, "timeline", number, repo)
         if path.is_file():
             doc = json.loads(path.read_text(encoding="utf-8"))
             problems += [f"timeline {number}: {p}" for p in validate(doc, schema("timeline"))]
-            problems += [f"timeline {number}: unknown line {l['line_id']}" for l in doc.get("lines", []) if l["line_id"] not in line_ids]
+            problems += [f"timeline {number}: unknown line {l['line_id']}" for l in doc.get("lines", []) if l["line_id"] not in history_ids]
             for key in ("srt", "map"):
                 ref = doc.get("exports", {}).get(key)
                 if ref and not (Path(repo or REPO) / ref).exists():

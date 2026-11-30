@@ -5,7 +5,7 @@ description: Turn an approved SCP review script into voice audio end to end - ex
 
 # SCP Voice Producer
 
-Pipeline: **script approved → sync spine → cast check → dry-run → render
+Pipeline: **existing script → index for casting review → script/cast approved → dry-run → explicitly requested render
 batches → user listens → review verdicts → (script revised → re-sync →
 re-render stale lines)**.
 
@@ -19,7 +19,8 @@ studio reads these files directly, so write them only through the tools:
 | `data/voice/partNN.json` | for each line ID: every take (voice, AAC/WAV, duration, text_match, status, text_hash) and the review (status, chosen take, notes, actor) | `voice_tool.py synth` / `review` |
 | `data/index.json` | derived counts per state and rendered duration | automatic |
 
-A line's voice state is **derived** by comparing take hashes with the spine:
+A line's voice state is **derived** from text hash, approved assigned voice and
+effective spoken text (pronunciation overrides), not the cast revision alone:
 `not_rendered`, `stale`, `rendered`, `needs_retake` or `approved`.
 
 ## 0. Preconditions (check, then say which are missing)
@@ -30,8 +31,11 @@ A line's voice state is **derived** by comparing take hashes with the spine:
    right below each line. Scenes use `## M05 — title`. Non-spoken cues
    (`[REDACTION SFX]`, `[PAUSE…]`, `[AUDIO_SCENE…]`) stay inside brackets.
 3. `data/voice_cast.json` has every role in the part `approved`. If not,
-   run `scp-voice-caster` first. NARRATOR is always `orbit`.
-4. Aryice is ready: `python3 tools/voice/voice_tool.py status`.
+   run `scp-voice-caster` first. NARRATOR defaults to `orbit`; use the approved cast.
+4. Voice gateway and its nodes are ready: `python3 tools/voice/voice_tool.py status`.
+   Connection/key: `VOICE_GATEWAY_URL` (default port 8800) and
+   `VOICE_GATEWAY_API_KEY` in `tools/voice/.env` or the environment.
+   Use the gateway key, never an individual node's key or Aryice app config.
 
 ## 1. Extract (the spine)
 
@@ -58,23 +62,26 @@ Spot-check 3-5 lines in `data/script/partNN.json`:
 python3 tools/voice/voice_tool.py synth --episode SCP-XXXX --part N --dry-run
 ```
 
-State the job count: one line is one Aryice job, run one at a time, about
+State the job count: one line is one gateway request, run one at a time, about
 10-60 s each. Default batch order:
 1. **one dialogue scene**, as a pilot, so the user can judge the cast in context;
 2. the remaining dialogue roles (`--role ROLE_X`);
 3. the narrator.
 
-For a batch over ~40 jobs, tell the user how long it may take. Aryice drives
-the user's ChatGPT account, which can be rate-limited. Never run renders in
-parallel.
+For a batch over ~40 jobs, tell the user how long it may take. Gateway nodes
+drive the user's ChatGPT accounts, which can be rate-limited. Never run client
+renders in parallel; the gateway itself handles parallel long-text chunks.
 
 ## 3. Render
 
 ```sh
-python3 tools/voice/voice_tool.py synth --episode SCP-XXXX --part N [--role ROLE_X | --only IDs]
+python3 tools/voice/voice_tool.py synth --episode SCP-XXXX --part N [--role ROLE_X | --only IDs] --confirm
 ```
 
-The tool renders only approved roles. It renders lines that are
+The tool fails closed if the script part is not approved or **any role in the
+requested scope** is unassigned/unapproved; it does not silently skip those
+roles. Unknown line IDs or empty scopes are rejected. `--confirm` is only for
+an exact batch explicitly requested by the user; dry-run does not require it. It renders lines that are
 `not_rendered`, `stale` or `needs_retake`, and skips ones that already have a
 current take. It retries transient errors. It **stops** on an expired ChatGPT
 session or on rate limiting; the user then signs in or waits, and a re-run
@@ -83,11 +90,18 @@ plus a `.wav` copy, and each take is recorded in the part JSON.
 
 After each batch, run `report` and give the user a Vietnamese listening list:
 - takes with `text_match` < 1;
-- every line with `redactions` > 0, where the clip must be split for the sting;
+- every line with `redactions` > 0 (the take says "redacted"; the build replaces it);
 - the first line of each role;
 - the scene openings.
 
 ## 4. Review verdicts (the user listens; you record)
+
+Studio: **Assets → Voice** có chọn/nghe từng take, ghi chú, xác nhận đã nghe
+và duyệt hoặc đánh dấu cần retake (không tự render). Ghi qua
+`studio.py --json voice-review` → cùng `voice_tool.py cmd_review`, kèm revision
+của voice, script và casting; conflict phải tải lại. Mỗi verdict thêm snapshot vào
+`review_history`. Take render lại thành công về `pending`, không kế thừa
+approval cũ; lịch sử và audio cũ vẫn giữ.
 
 ```sh
 voice_tool.py review --episode SCP-XXXX --part N --line P01-M05-004 --choose 2 --note "nhấn đúng"
@@ -123,6 +137,19 @@ what changed.
 
 ## 6. Timeline, assembled voice and subtitles
 
+**Default step (user, 2026-11-29): build without being asked.** The user may
+not mention the timeline. Run the build as soon as every line of a part has a
+current WAV take:
+- after a `synth` or retake batch, and after recording review verdicts;
+- when the user asks about voice progress, editing or CapCut, or says they
+  finished reviewing in Studio: run `show` first and build if the timeline is
+  missing, provisional or `STALE`.
+
+Studio review alone does not trigger a build. If a build replaces an earlier
+one, say so: stems and SRT were overwritten, so anything already placed in
+CapCut must be checked. If takes are missing, report their IDs and do not
+render them without the usual consent.
+
 Build these once a part's lines have takes. Before that, run with
 `--estimate` to get a provisional time map for planning pictures; it marks the
 durations as estimates and writes no WAV.
@@ -132,13 +159,15 @@ python3 tools/timeline/timeline_tool.py build --episode SCP-XXXX --part N [--est
 python3 tools/timeline/timeline_tool.py show  --episode SCP-XXXX --part N
 ```
 
-The build writes four outputs:
+The build writes:
 - `voice/assembled/partNN.wav`: chosen takes, trimmed, joined with the planned gaps;
+- `voice/assembled/stems/partNN/partNN.<ROLE>.wav`: the same audio split into one full-length track per role, for per-role CapCut effects (use the stems or the assembled WAV, never both);
 - `subtitles/partNN.en.srt`;
 - `subtitles/partNN.map.md`: a time-coded table of lines with their linked images and sounds;
 - `data/timeline/partNN.json`.
 
-The timeline goes stale whenever a take, the text or the settings change.
+The timeline goes stale whenever a take, the text, effective casting/pronunciation,
+subtitle display names or the settings change.
 `show` and `data/index.json` report this. Rebuild after every review session
 that changes takes.
 
@@ -150,7 +179,11 @@ Report to the user:
 Method and limits are in `tools/timeline/README.md`:
 - line start/end is exact;
 - cue splits inside a line are proportional and snapped to real pauses;
-- word-level timing would need whisper.cpp, which the user has not installed (2026-11-28).
+- redactions are spoken as "redacted" and replaced at build time by the fixed
+  noise (`redaction.py`, needs whisper.cpp and the `SFX-REDACTION-CUT` asset).
+  Report every `CHECK BY EAR` warning and ask the user to listen to all
+  redaction points. Studio shows those lines with `█████` and plays the built
+  version (`voice/assembled/lines/`) next to the raw take.
 
 Before building, set subtitle names during casting with
 `voice_tool.py cast --display-name "O5-8"`.
@@ -160,11 +193,14 @@ Before building, set subtitle names during casting with
 The part is ready when every line is `approved`. Hand over:
 - `voice/assembled/partNN.wav`, `subtitles/partNN.en.srt` and `partNN.map.md`,
   built from the final takes (not STALE);
+- `voice/assembled/stems/partNN/` and, for each role with a CapCut preset in
+  `VOICE_LIBRARY.md`, the preset and slider values to apply to its stem;
 - the chosen take per line in the spine's `order`, with its `.wav` path, for line-level fixes;
-- the redaction split points (`text_marked`);
+- the redaction positions (`lines[].redactions` in the timeline) and the
+  `REDACTION` stem;
 - the total duration from `data/index.json` (`studio.py show`).
 
-Placement, pauses and the sting are editing tasks. Do not claim they are done.
+Placement and pauses are editing tasks. Do not claim they are done.
 
 ## Honesty
 
@@ -172,3 +208,15 @@ Placement, pauses and the sting are editing tasks. Do not claim they are done.
 - You cannot hear audio. Report `text_match` and duration, never "sounds good".
 - Rights for monetised use of Aryice/ChatGPT voices are an open user decision
   (`progress/CURRENT_STATE.md`).
+
+## Casting boundary
+
+Do not request changes to the script-writing process to add provider voice IDs.
+An existing draft may be indexed to review casting; this is not narrative
+approval and does not authorize production audio. Shared role → voice mappings
+live only in `voice_cast.json`, not per-line script fields. Studio shows this
+join. Three distinct user acts: approve sample batch, approve casting, approve
+production take. After script/cast approval, dry-run and report exact line/job
+scope, then wait for an explicit production render request. Never infer it
+from approval of a shortlist. Stable catalog includes fable/nova; ridge/reef
+are API-labelled female, not verified audible gender. Listen before claiming.

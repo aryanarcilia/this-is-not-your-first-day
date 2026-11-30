@@ -149,6 +149,12 @@ for human readers.
 | asset | candidate · missing · downloaded · generated · inspected · cleared · rejected | user clears the rights |
 | timeline (derived) | provisional (estimated) · current · stale (`inputs_hash` mismatch) | none (rebuild) |
 
+Voice records may include optional `review_history[]`: append-only snapshots
+of the schema-validated `review` object. The Studio voice review endpoint calls
+`studio.py --json voice-review` (delegates to `voice_tool.py cmd_review`) with
+voice-part `--revision`, `--script-revision` and `--cast-revision`; conflicts reject the
+verdict. Legacy records without history remain valid.
+
 ## 5. Daily commands
 
 ```sh
@@ -217,3 +223,26 @@ re-run push or pull from the Sync page.
 
 Research notes, knowledge library, corpus registers and CURRENT_STATE stay
 Markdown. Ask the user before structuring them.
+
+## Post-script casting additions (2026-11-29)
+
+`voice_cast.json` adds optional `roles.*.candidates[]` (`voice`, `rationale_vi`),
+`history[]` (before snapshots excluding recursive history), and
+`audition_plans[]` (proposed → approved → rendering → completed/failed).
+Legacy documents remain valid. No assignment is copied to script lines.
+
+Studio joins every active script role with cast, candidates, plans and samples;
+roles with no entry/audio remain visible as unassigned. Writes use
+`studio.py --json voice-casting --episode ... --payload '<JSON>'` with cast
+`revision` plus all `script_revisions`. Actions: propose, approve, plan,
+approve-plan, audition-verdict. Casting edits and verdicts append history.
+Approving plans is offline; execution uses the voice CLI only after explicit
+batch permission. Failed/interrupted plans preserve completed samples and are
+not silently retried. Old smoke tests stay history, not approved casting.
+
+Take validity compares text hash + actual voice with approved assignment +
+effective spoken text. Index, Voice UI/API, synth/review and timeline use the
+same rules; notes/profile-only changes do not invalidate audio. A legacy
+reader without a cast document retains old hash-only behavior. Studio verdicts
+carry the cast revision as well, rejecting stale open reviews. Keep narrative,
+sample-batch, role-casting and production-take approvals separate.

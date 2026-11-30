@@ -1,3 +1,119 @@
+# Tiếng nhiễu cho vạch ẩn, 2026-11-30
+
+- User chọn ghép tiếng nhiễu thẳng vào voice thay vì chừa khoảng trống.
+- Cài whisper.cpp v1.9.6 (build từ nguồn, `~/.local/share/scp-tools/whisper/`).
+- `[REDACTION SFX]` nay được đọc là "redacted"; `tools/timeline/redaction.py`
+  thay bằng tiếng nhiễu lúc build, xuất thêm stem `REDACTION`.
+- User chọn tiếng nhiễu: Mixkit C10 "Digital signal interference" do user thêm
+  filter (`SFX-REDACTION-CUT`, 0,49 s, `inspected`). C07 bỏ. License Mixkit chưa
+  được user xác nhận trên trình duyệt.
+- Đã sync, render lại 7 câu có vạch ẩn (match 1.0, user chưa duyệt) và build
+  lại timeline P01: 09:58.76. WAV/stem/SRT cũ đã bị ghi đè.
+- Điểm cắt tự động sai ở M05-012, M08-002, M09-006 (và hơi trễ ở M08-001);
+  đã đặt tay bằng `redaction.py set-cuts`.
+- User nghe bản ghép 7 câu và xác nhận ổn (2026-11-30). Chưa ghi verdict duyệt cho từng take.
+- Studio: thêm "Duyệt nhanh" nhiều câu thường (không gồm câu có vạch ẩn, khớp
+  chữ < 100% hoặc có ghi chú).
+- Dọn dữ liệu thử: xóa mẫu nghe tiếng nhiễu, 3 sample render thử, file `0`,
+  file build trung gian của whisper.cpp.
+- Studio (tab voice): dòng có vạch ẩn hiện/chép `█████` và có thêm bản nghe đã
+  ghép tiếng nhiễu cạnh take gốc.
+
+# Quy tắc thoại hai loại, 2026-11-29
+
+- User phát hiện thoại cuộc họp (M05–M09) bị viết lại so với P1. Nguyên nhân:
+  quy tắc "original English" / "thoại nguyên bản sáng tác" / cho chuyển thể.
+- User chốt: loại 1 (manh mối đáng kể, mâu thuẫn, hoặc giới thiệu bối cảnh) giữ
+  nguyên văn, thái độ, xưng hô; loại 2 được tóm lược theo giọng kênh. Không
+  chắc thì loại 1; outline có bảng phân loại user duyệt; đoạn tách loại vẫn
+  phải mạch lạc. Quy tắc gốc: EDITORIAL_CONTRACT "Source dialogue: two types".
+- Tạo skill `scp-script-writer`, công cụ `check_dialogue.py`; `.claude/skills`
+  liên kết tới `.agents/skills`.
+- SCP-6820 P01: đã áp thoại nguyên văn M05–M09, bỏ M06-005/M08-005 (18/18,
+  exit 0). P01 về `draft`, chờ user duyệt. Chưa sync, chưa render lại; take và
+  timeline hiện tại theo bản cũ. Overlap còn 4 cụm trùng nguồn Reddit.
+
+# PHMD dùng orbit (chung với Narrator), 2026-11-29
+
+- User chọn thử orbit cho PHMD dù trùng Narrator; bật dùng chung giọng cho
+  SCP-6820. Studio cho chọn giọng đang dùng sau hai lần bấm. PHMD ở trạng thái
+  đề xuất, user tự chốt.
+
+# Quyết định giọng narrator, 2026-11-29
+
+- User: narrator **mặc định `orbit` nhưng không khoá**; thử và đổi như vai
+  thường. Thay quy tắc "luôn orbit" ngày 2026-11-28. Vẫn không cho hai vai
+  (kể cả narrator) trùng giọng đã gán, trừ khi user cho phép. Chưa đổi casting.
+- Studio hiện giới tính + mô tả ngắn từng voice (`tools/studio/voice_catalog.json`).
+
+# SCP-6820 — mẫu casting đã tạo, 2026-11-29
+
+- User yêu cầu chạy 9 mẫu: Genevieve (maple/juniper/shimmer), O5-8
+  (fathom/cove), Gears (cove/fable, câu P01-M08-003), PHMD (ember/breeze).
+  Cả 9 đã có audio; user đang nghe/đánh giá trong Studio. Chưa chốt casting,
+  chưa render production take.
+- Lỗi đã sửa: tool audition ghi đè xung đột khi user đánh giá cùng lúc; nay
+  `record_audition` gộp vào bản mới nhất. Mẫu O5-8/cove được đăng ký lại từ
+  file đã tạo, không có text match. 81 test Python qua.
+- Không chạy batch trùng Gears `AP-65344749fed4` và Narrator
+  `AP-242eed27df8f` (vẫn nằm trong danh sách chờ).
+- UI Audition: ba bước (tạo mẫu một nút → nghe/chọn → chốt, cảnh báo nếu
+  chưa nghe).
+
+# Studio — casting/audition sau kịch bản, cập nhật 2026-11-29
+
+- Phạm vi user chốt: quy trình đến `scripts-en` giữ nguyên, không sửa kịch
+  bản; casting bổ sung phía sau.
+- Assets → Voice hiện giọng dự kiến + trạng thái casting trên từng line;
+  Assets → Audition liệt kê mọi vai trong script, ứng viên + lý do, batch
+  mẫu (duyệt riêng, không tự gọi TTS), verdict mẫu, duyệt casting.
+- Catalog 15 voice khớp Aryice docs (thêm `fable`, `nova`; `ridge`, `reef`
+  nhãn female). Synth chặn khi script chưa approved, còn vai chưa duyệt hoặc
+  thiếu `--confirm`; đổi voice/phát âm làm take cũ thành stale.
+- SCP-6820: 4 vai mới ở trạng thái `proposed` (Genevieve maple, Gears cove,
+  O5-8 fathom, PHMD ember), chưa nghe, chưa duyệt. P01 vẫn `draft`. Chưa
+  render audio mới.
+- Kiểm tra: 80 test Python, 30 test server, typecheck/build, validate qua.
+  UI casting đã thử trên repo tạm đến bước duyệt batch audition.
+- Chưa làm trong 3b: duyệt prompt ảnh, chọn SFX.
+- UI/UX làm lại theo feedback user (flow, API, data giữ nguyên): Audition dạng
+  chọn vai bên trái/chi tiết bên phải; Voice dạng danh sách gọn mở từng line;
+  checkbox xác nhận thay bằng bấm hai lần / phải phát audio. Đã thử flow trên
+  repo tạm và chụp desktop + 390 px; chờ user nhận xét.
+
+# Studio — bước 3b voice, cập nhật 2026-11-29
+
+- User xác nhận đã test Google Drive thật và chạy ổn (2026-11-29).
+  Đây là xác nhận của user; không phải một lượt kiểm Drive mới của assistant.
+- Đã thêm duyệt voice tại Assets → Voice: chọn/nghe mọi take, EN/VI,
+  thời lượng/text match, ghi chú, xác nhận đã nghe → duyệt take; cần retake;
+  lưu ghi chú/bỏ duyệt. Audition riêng, không phải production take.
+- API gọi `studio.py --json voice-review` → `voice_tool.py cmd_review`;
+  kiểm revision của voice + script, chặn take cũ/failed, giữ audio và lịch sử
+  verdict `review_history[]`. Không tự render khi yêu cầu retake.
+- Sửa luồng synth: take mới thành công về pending và không bị take chosen
+  cũ che mất hoặc kế thừa approval.
+- Đã kiểm UI trong Chrome bằng project SCP-0000 ở repo tạm: chọn/nghe,
+  duyệt → approved, ghi chú/retake → needs_retake. Không duyệt hoặc render
+  production voice SCP-6820. Phần còn lại 3b: ảnh/SFX/casting.
+- Sidebar thu gọn trên mobile; đã xem layout 390 px và desktop. Các form
+  chưa thao tác tự theo revision mới; form đang sửa không tự rebase verdict.
+- Kiểm tra: 74 test Python, 29 test server qua; typecheck/build qua;
+  `studio.py validate`: SCP-6820 OK. Build có warning bundle >500 KB,
+  không phải lỗi build.
+
+# Voice gateway — cập nhật 2026-11-29
+
+- `tools/voice/voice_tool.py` chuyển sang gateway cổng 8800. Key client đặt
+  trong `tools/voice/.env`: `VOICE_GATEWAY_API_KEY`; URL tuỳ chọn
+  `VOICE_GATEWAY_URL`. Biến môi trường ưu tiên hơn file. Không còn đọc key
+  từ config Aryice hoặc biến `ARYICE_*`.
+- Đã tạo `.env` git-ignored với key trống, quyền 0600; user điền key của
+  gateway, không phải key node. Mẫu: `tools/voice/.env.example`.
+- Đã kiểm read-only với gateway thật: health/status/voices, 2 node healthy.
+  Key chỉ đọc vào bộ nhớ cho lần kiểm, không chép vào `.env`. Không render
+  audio hay sửa production JSON. 69 test Python qua (gồm 6 test gateway mới).
+
 # Studio web app — quyết định 2026-11-28
 
 - Thuật ngữ: **Project** = một SCP (`SCP-6820`), trải trên `research/`,

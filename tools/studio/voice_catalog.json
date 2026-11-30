@@ -1,0 +1,80 @@
+{
+  "source": "Aryice docs/VOICES.md (read 2026-11-29): API gender labels and published/reported traits, not our listening notes.",
+  "voices": [
+    {
+      "id": "breeze",
+      "gender": "female",
+      "description_vi": "sinh động, tha thiết; nghe là nam/nữ chưa thống nhất"
+    },
+    {
+      "id": "juniper",
+      "gender": "female",
+      "description_vi": "cởi mở, tươi vui"
+    },
+    {
+      "id": "maple",
+      "gender": "female",
+      "description_vi": "vui vẻ, thẳng thắn"
+    },
+    {
+      "id": "shimmer",
+      "gender": "female",
+      "description_vi": "rõ, mềm (suy từ tên giọng API)"
+    },
+    {
+      "id": "vale",
+      "gender": "female",
+      "description_vi": "tươi sáng, tò mò; giọng Anh"
+    },
+    {
+      "id": "harp",
+      "gender": "female",
+      "description_vi": "chưa có mô tả"
+    },
+    {
+      "id": "glimmer",
+      "gender": "female",
+      "description_vi": "chưa có mô tả"
+    },
+    {
+      "id": "ridge",
+      "gender": "female",
+      "description_vi": "chưa có mô tả"
+    },
+    {
+      "id": "reef",
+      "gender": "female",
+      "description_vi": "giọng Úc (cộng đồng ghi nhận)"
+    },
+    {
+      "id": "nova",
+      "gender": "female",
+      "description_vi": "chưa có mô tả; giới tính là giả định"
+    },
+    {
+      "id": "cove",
+      "gender": "male",
+      "description_vi": "điềm tĩnh, trực diện"
+    },
+    {
+      "id": "ember",
+      "gender": "male",
+      "description_vi": "tự tin, lạc quan"
+    },
+    {
+      "id": "fathom",
+      "gender": "male",
+      "description_vi": "giọng Anh, trang trọng"
+    },
+    {
+      "id": "orbit",
+      "gender": "male",
+      "description_vi": "chưa có mô tả; mặc định cho narrator"
+    },
+    {
+      "id": "fable",
+      "gender": "male",
+      "description_vi": "chưa có mô tả; giới tính là giả định"
+    }
+  ]
+}

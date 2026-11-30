@@ -1,0 +1,2622 @@
+{
+  "part": "P01",
+  "lines": {
+    "P01-M01-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "159a15a40a9492fd",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M01-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M01-001-t01.wav",
+          "duration_s": 19.669,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:09:48+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:42:55+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:42:55+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M01-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "a3335bd6ae0b3781",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M01-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M01-002-t01.wav",
+          "duration_s": 13.44,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:10:09+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "orbit",
+          "text_hash": "6cee35b72f601a10",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M01-002-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M01-002-t02.wav",
+          "duration_s": 14.293,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:47:07+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M01-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "ef912f73dfffcdca",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M01-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M01-003-t01.wav",
+          "duration_s": 8.277,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:10:34+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M02-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "d398b90a7fb2d415",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M02-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M02-001-t01.wav",
+          "duration_s": 18.304,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:10:55+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M02-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "f88687e11d6e16f4",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M02-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M02-002-t01.wav",
+          "duration_s": 15.317,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:11:29+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M02-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "4a7fdf3f9cae1f4b",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M02-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M02-003-t01.wav",
+          "duration_s": 17.579,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:11:50+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "orbit",
+          "text_hash": "b8ab23fefd19ea9e",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M02-003-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M02-003-t02.wav",
+          "duration_s": 17.92,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:47:45+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M02-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "0cd328b246363a32",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M02-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M02-004-t01.wav",
+          "duration_s": 11.093,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:12:24+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M02-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "e6ac68dec9133438",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M02-005-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M02-005-t01.wav",
+          "duration_s": 25.088,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:12:46+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M03-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "9e4884be7f02e38b",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M03-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M03-001-t01.wav",
+          "duration_s": 15.403,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:13:19+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M03-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "1ae19c3ee31c96bc",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M03-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M03-002-t01.wav",
+          "duration_s": 13.141,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:13:41+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M03-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "f166f1c2f3df23a9",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M03-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M03-003-t01.wav",
+          "duration_s": 15.744,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:14:14+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M03-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "e2151f8360f6c707",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M03-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M03-004-t01.wav",
+          "duration_s": 20.992,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:14:35+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M03-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "d17d7d99ef518951",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M03-005-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M03-005-t01.wav",
+          "duration_s": 14.208,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:15:11+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M03-006": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "81d153cb054745d4",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M03-006-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M03-006-t01.wav",
+          "duration_s": 6.997,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:15:30+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M04-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "1dae2c3d1ff27132",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M04-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M04-001-t01.wav",
+          "duration_s": 16.597,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:16:04+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M04-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "1a1e90b9fe398836",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M04-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M04-002-t01.wav",
+          "duration_s": 18.005,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:16:24+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M04-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "e3042be227d04703",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M04-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M04-003-t01.wav",
+          "duration_s": 13.397,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:16:59+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M04-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "777b4cd9fb8b23aa",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M04-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M04-004-t01.wav",
+          "duration_s": 20.48,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:17:20+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M04-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "1dbe47c836c7ed91",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M04-005-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M04-005-t01.wav",
+          "duration_s": 22.571,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:17:53+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M04-006": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "d0b9fbf57cb9a9a6",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M04-006-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M04-006-t01.wav",
+          "duration_s": 20.608,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:18:13+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M04-007": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "5a2f9cc6fe9a182f",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M04-007-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M04-007-t01.wav",
+          "duration_s": 13.056,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:18:47+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M05-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "abed378f337de110",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M05-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M05-001-t01.wav",
+          "duration_s": 17.707,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:19:07+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M05-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "6d98a158f459de6a",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M05-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M05-002-t01.wav",
+          "duration_s": 16.341,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:19:41+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M05-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "fathom",
+          "text_hash": "18cf5320f2e05aab",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-003-t01.wav",
+          "duration_s": 6.827,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:20:01+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "fathom",
+          "text_hash": "13e5a2c131a4cbae",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-003-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-003-t02.wav",
+          "duration_s": 6.656,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:34:55+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "",
+        "reviewed_at": "2026-11-29T14:49:24+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "",
+          "reviewed_at": "2026-11-29T14:49:24+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M05-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "d2aad20513189637",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-004-t01.wav",
+          "duration_s": 3.072,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:20:32+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "shimmer",
+          "text_hash": "db1ec0a7d5b60e44",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-004-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-004-t02.wav",
+          "duration_s": 4.864,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:35:22+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "",
+        "reviewed_at": "2026-11-29T14:49:32+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "",
+          "reviewed_at": "2026-11-29T14:49:32+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M05-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "cove",
+          "text_hash": "9885669d27c7193b",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GEARS-P01-M05-005-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GEARS-P01-M05-005-t01.wav",
+          "duration_s": 2.133,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:20:52+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "cove",
+          "text_hash": "4f4a46ffa9947810",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GEARS-P01-M05-005-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GEARS-P01-M05-005-t02.wav",
+          "duration_s": 2.475,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:35:42+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "",
+        "reviewed_at": "2026-11-29T14:49:36+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "",
+          "reviewed_at": "2026-11-29T14:49:36+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M05-006": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "fathom",
+          "text_hash": "214e2114af764e61",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-006-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-006-t01.wav",
+          "duration_s": 8.192,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:21:27+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "fathom",
+          "text_hash": "491d3fc6fba35374",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-006-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-006-t02.wav",
+          "duration_s": 5.717,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:36:14+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "",
+        "reviewed_at": "2026-11-29T14:49:47+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "",
+          "reviewed_at": "2026-11-29T14:49:47+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M05-007": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "7f49986f09faf487",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-PHMD-P01-M05-007-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-PHMD-P01-M05-007-t01.wav",
+          "duration_s": 2.645,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:21:47+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "orbit",
+          "text_hash": "8d8cda317ed6edcf",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-PHMD-P01-M05-007-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-PHMD-P01-M05-007-t02.wav",
+          "duration_s": 1.835,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:36:36+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "",
+        "reviewed_at": "2026-11-29T14:49:54+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "",
+          "reviewed_at": "2026-11-29T14:49:54+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M05-008": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "ed372db0e0fa440e",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M05-008-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M05-008-t01.wav",
+          "duration_s": 1.707,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:22:18+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "",
+        "reviewed_at": "2026-11-29T14:50:02+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "",
+          "reviewed_at": "2026-11-29T14:50:02+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M05-009": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "fathom",
+          "text_hash": "c3c7c477705dbe1a",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-009-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-009-t01.wav",
+          "duration_s": 2.219,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:22:37+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "fathom",
+          "text_hash": "8da88f3ae597c81f",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-009-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-009-t02.wav",
+          "duration_s": 1.536,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:37:02+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "",
+        "reviewed_at": "2026-11-29T14:50:14+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "",
+          "reviewed_at": "2026-11-29T14:50:14+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M05-010": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "272e9ef26e76159a",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-010-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-010-t01.wav",
+          "duration_s": 2.048,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:23:10+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "shimmer",
+          "text_hash": "d582f8d2f77fda98",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-010-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-010-t02.wav",
+          "duration_s": 1.792,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:37:23+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "",
+        "reviewed_at": "2026-11-29T14:50:18+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "",
+          "reviewed_at": "2026-11-29T14:50:18+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M05-011": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "ba2e31841a89d39e",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M05-011-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M05-011-t01.wav",
+          "duration_s": 1.707,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:23:30+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "",
+        "reviewed_at": "2026-11-29T14:50:24+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "",
+          "reviewed_at": "2026-11-29T14:50:24+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M05-012": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "248545a7fea82a72",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-012-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-012-t01.wav",
+          "duration_s": 14.635,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:24:04+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "shimmer",
+          "text_hash": "c3ec89c0179183fb",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-012-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-012-t02.wav",
+          "duration_s": 12.8,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:37:49+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 3,
+          "voice": "shimmer",
+          "text_hash": "7354a97d535efac5",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-012-t03.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-012-t03.wav",
+          "duration_s": 13.397,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-30T13:05:04+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "redaction_cuts": [
+            [
+              5.945,
+              7.0
+            ]
+          ]
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 3,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:30:02+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 3,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:30:02+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M05-013": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "e07253a2c3c00985",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M05-013-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M05-013-t01.wav",
+          "duration_s": 0.725,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:24:24+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:31:09+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:31:09+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M06-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "1e02571423a56472",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-001-t01.wav",
+          "duration_s": 17.109,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:24:56+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "shimmer",
+          "text_hash": "88cffdc79ce883c2",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-001-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-001-t02.wav",
+          "duration_s": 18.432,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:38:09+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:31:15+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:31:15+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M06-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "ba0d4473983b9950",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-002-t01.wav",
+          "duration_s": 10.453,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:25:19+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "shimmer",
+          "text_hash": "41053a10a2cd1db7",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-002-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-002-t02.wav",
+          "duration_s": 12.203,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:38:38+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:31:37+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:31:37+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M06-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "22216b576068528c",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M06-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M06-003-t01.wav",
+          "duration_s": 4.309,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:25:50+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:33:27+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:31:44+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:33:27+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M06-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "cc0f2e73486a3bfa",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-004-t01.wav",
+          "duration_s": 11.307,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:26:10+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "shimmer",
+          "text_hash": "111b9c292246f453",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-004-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-004-t02.wav",
+          "duration_s": 10.197,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:38:58+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:33:38+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:33:38+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M06-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "5081a2b507811841",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M06-005-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M06-005-t01.wav",
+          "duration_s": 12.16,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:26:46+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "pending",
+        "chosen_take": null,
+        "notes": "",
+        "reviewed_at": null,
+        "actor": null
+      }
+    },
+    "P01-M07-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "77f9ca7cedc4f636",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M07-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M07-001-t01.wav",
+          "duration_s": 13.611,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:27:09+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "pending",
+        "chosen_take": null,
+        "notes": "",
+        "reviewed_at": null,
+        "actor": null
+      }
+    },
+    "P01-M07-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "cove",
+          "text_hash": "4e28c2ebb34b70c0",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GEARS-P01-M07-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GEARS-P01-M07-002-t01.wav",
+          "duration_s": 2.987,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:27:42+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "pending",
+        "chosen_take": null,
+        "notes": "",
+        "reviewed_at": null,
+        "actor": null
+      }
+    },
+    "P01-M07-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "45705521d8753653",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M07-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M07-003-t01.wav",
+          "duration_s": 0.469,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:28:04+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "pending",
+        "chosen_take": null,
+        "notes": "",
+        "reviewed_at": null,
+        "actor": null
+      }
+    },
+    "P01-M07-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "fathom",
+          "text_hash": "b71fe06c549313bd",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-8-P01-M07-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-8-P01-M07-004-t01.wav",
+          "duration_s": 7.723,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:28:42+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "pending",
+        "chosen_take": null,
+        "notes": "",
+        "reviewed_at": null,
+        "actor": null
+      }
+    },
+    "P01-M07-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "dd77ca2ec3413702",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-PHMD-P01-M07-005-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-PHMD-P01-M07-005-t01.wav",
+          "duration_s": 3.371,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:29:01+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "pending",
+        "chosen_take": null,
+        "notes": "",
+        "reviewed_at": null,
+        "actor": null
+      }
+    },
+    "P01-M07-006": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "9dceca64f32fba5c",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M07-006-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M07-006-t01.wav",
+          "duration_s": 4.352,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:29:34+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:34:32+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:34:32+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M08-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "6d72529e50a36b9b",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-001-t01.wav",
+          "duration_s": 10.837,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:29:53+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "shimmer",
+          "text_hash": "f036582e2c5c2070",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-001-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-001-t02.wav",
+          "duration_s": 9.216,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:41:13+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 3,
+          "voice": "shimmer",
+          "text_hash": "83cf92260b89ba48",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-001-t03.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-001-t03.wav",
+          "duration_s": 11.008,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-30T13:06:21+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "redaction_cuts": [
+            [
+              0.0,
+              0.85
+            ],
+            [
+              2.78,
+              3.41
+            ],
+            [
+              3.645,
+              4.17
+            ]
+          ]
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 3,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:37:17+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 3,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:34:44+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "approved",
+          "chosen_take": 3,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:37:17+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M08-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "8a6a13a3b475bded",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-002-t01.wav",
+          "duration_s": 7.424,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:30:26+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "shimmer",
+          "text_hash": "d78603a181de38b0",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-002-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-002-t02.wav",
+          "duration_s": 7.637,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:41:37+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 3,
+          "voice": "shimmer",
+          "text_hash": "c661c7c2758a41ab",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-002-t03.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-002-t03.wav",
+          "duration_s": 8.235,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-30T13:06:55+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "redaction_cuts": [
+            [
+              1.18,
+              2.18
+            ]
+          ]
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 3,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:37:30+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 3,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:37:26+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "approved",
+          "chosen_take": 3,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:37:30+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M08-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "cove",
+          "text_hash": "45752e18529fa7b6",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GEARS-P01-M08-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GEARS-P01-M08-003-t01.wav",
+          "duration_s": 6.357,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:30:47+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "cove",
+          "text_hash": "df21a21931663d39",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GEARS-P01-M08-003-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GEARS-P01-M08-003-t02.wav",
+          "duration_s": 4.096,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:41:57+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:37:37+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:37:37+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M08-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "af56907da2789556",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-004-t01.wav",
+          "duration_s": 3.029,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:31:19+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "shimmer",
+          "text_hash": "5c141d213922e05a",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-004-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-004-t02.wav",
+          "duration_s": 1.579,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:42:21+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:43:44+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:43:44+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M08-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "a879fa9a927816f1",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M08-005-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M08-005-t01.wav",
+          "duration_s": 13.056,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:31:42+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "pending",
+        "chosen_take": null,
+        "notes": "",
+        "reviewed_at": null,
+        "actor": null
+      }
+    },
+    "P01-M09-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "ce6b6322940dd9ff",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-PHMD-P01-M09-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-PHMD-P01-M09-001-t01.wav",
+          "duration_s": 7.893,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:32:40+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "pending",
+        "chosen_take": null,
+        "notes": "",
+        "reviewed_at": null,
+        "actor": null
+      }
+    },
+    "P01-M09-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "aed7954643d83789",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-002-t01.wav",
+          "duration_s": 11.307,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:33:01+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "pending",
+        "chosen_take": null,
+        "notes": "",
+        "reviewed_at": null,
+        "actor": null
+      }
+    },
+    "P01-M09-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "fathom",
+          "text_hash": "a41cfc9f1dd1bcce",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-8-P01-M09-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-8-P01-M09-003-t01.wav",
+          "duration_s": 2.773,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:33:39+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "pending",
+        "chosen_take": null,
+        "notes": "",
+        "reviewed_at": null,
+        "actor": null
+      }
+    },
+    "P01-M09-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "028e29768098b206",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M09-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M09-004-t01.wav",
+          "duration_s": 5.547,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:33:59+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M09-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "2147749f08b277b1",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-005-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-005-t01.wav",
+          "duration_s": 2.219,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:34:30+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "shimmer",
+          "text_hash": "d6da4bb35a15478b",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-005-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-005-t02.wav",
+          "duration_s": 2.133,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:43:46+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:45:20+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:45:20+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M10-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "88409ea1da3d58e5",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M10-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M10-001-t01.wav",
+          "duration_s": 14.507,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:34:49+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M10-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "7f73247f71a4157d",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M10-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M10-002-t01.wav",
+          "duration_s": 16.341,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T13:35:21+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "Duyệt nhanh theo nhóm",
+        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "Duyệt nhanh theo nhóm",
+          "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M07-007": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "b110dff5f983c2fe",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M07-007-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M07-007-t01.wav",
+          "duration_s": 14.763,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:39:22+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:33:56+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:33:56+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M07-008": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "cove",
+          "text_hash": "e399f72f63cec946",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GEARS-P01-M07-008-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GEARS-P01-M07-008-t01.wav",
+          "duration_s": 4.608,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:39:45+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "cove",
+          "text_hash": "00367c073ac38d60",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GEARS-P01-M07-008-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GEARS-P01-M07-008-t02.wav",
+          "duration_s": 5.077,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-30T13:05:27+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:34:04+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:34:04+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M07-009": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "6c2a73553dde1482",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M07-009-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M07-009-t01.wav",
+          "duration_s": 0.469,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:40:07+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:34:07+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:34:07+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M07-010": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "fathom",
+          "text_hash": "f941e24f8f37dfc5",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-8-P01-M07-010-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-8-P01-M07-010-t01.wav",
+          "duration_s": 8.064,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:40:26+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "fathom",
+          "text_hash": "763efbf9c696653c",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-8-P01-M07-010-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-8-P01-M07-010-t02.wav",
+          "duration_s": 8.96,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-30T13:05:58+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:34:18+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:34:18+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M07-011": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "63970f5f62dc7c15",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-PHMD-P01-M07-011-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-PHMD-P01-M07-011-t01.wav",
+          "duration_s": 3.371,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:40:54+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:34:26+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:34:26+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M09-006": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "d75ee6c8858c3428",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-PHMD-P01-M09-006-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-PHMD-P01-M09-006-t01.wav",
+          "duration_s": 7.893,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:42:40+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "orbit",
+          "text_hash": "d071fac6f08103b1",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-PHMD-P01-M09-006-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-PHMD-P01-M09-006-t02.wav",
+          "duration_s": 8.576,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-30T13:07:16+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "redaction_cuts": [
+            [
+              2.55,
+              3.1
+            ]
+          ]
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:44:52+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:44:52+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M09-007": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "231aa568516f5795",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-007-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-007-t01.wav",
+          "duration_s": 12.544,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:43:04+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "shimmer",
+          "text_hash": "f508329398ebdb56",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-007-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-007-t02.wav",
+          "duration_s": 13.099,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-30T13:07:45+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:45:09+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:45:09+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P01-M09-008": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "fathom",
+          "text_hash": "e6340ef72e090201",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-8-P01-M09-008-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-8-P01-M09-008-t01.wav",
+          "duration_s": 2.901,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-11-29T14:43:24+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "",
+        "reviewed_at": "2026-11-30T13:45:16+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "",
+          "reviewed_at": "2026-11-30T13:45:16+00:00",
+          "actor": "user"
+        }
+      ]
+    }
+  },
+  "schema_version": 1,
+  "episode": "SCP-6820",
+  "updated_at": "2026-11-30T13:45:20+00:00",
+  "revision": 128
+}

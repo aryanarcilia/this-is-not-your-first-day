@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "note": "Bản đồ media ↔ Google Drive. Ghi bởi SCP Studio (trang Đồng bộ). Không sửa tay. Commit file này để máy khác pull được.",
+  "files": {
+    "production/SCP-6820/voice/auditions/ROLE_GEARS/ROLE_GEARS-fathom-20261128-212810.aac": {
+      "size": 20631,
+      "md5": "797bba5b080d6c6242467a7542780cfb",
+      "drive_id": "1rAMtOBoOttObJZZlOG0izFfdwcft4Vx2",
+      "uploaded_at": "2026-11-29T09:53:29.753Z"
+    }
+  }
+}

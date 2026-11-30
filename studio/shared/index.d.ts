@@ -251,14 +251,21 @@ export interface VoiceTakeView {
   duration_s: number | null;
   text_match: number | null;
   current: boolean;
+  matches_text: boolean;
+  matches_cast: boolean;
 }
 
 export interface VoiceLineView {
   id: string;
   scene: string;
   role: string;
+  /** Script line as shown and copied: redactions appear as █████, not as the spoken placeholder. */
   text: string;
   text_vi: string;
+  /** The line with the redaction noise, as built into the part's voice track. */
+  redacted_preview: { file: FileRef; take: number; stale: boolean } | null;
+  planned_voice: string | null;
+  casting_status: 'unassigned' | 'proposed' | 'approved';
   state: VoiceState;
   review: { status: string; chosen_take: number | null; notes: string; actor: string | null };
   takes: VoiceTakeView[];
@@ -266,8 +273,28 @@ export interface VoiceLineView {
 
 export interface VoicePartView {
   part: string;
+  revision: number;
+  script_revision: number;
+  cast_revision: number;
   states: Partial<Record<VoiceState, number>>;
   lines: VoiceLineView[];
+}
+
+export interface VoiceReviewUpdate {
+  revision: number;
+  script_revision: number;
+  cast_revision?: number;
+  status: 'pending' | 'approved' | 'needs_retake';
+  choose?: number;
+  note?: string;
+}
+
+/** Approve the current take of several routine lines in one write (all or nothing). */
+export interface VoiceBulkReview {
+  revision: number;
+  script_revision: number;
+  cast_revision: number;
+  lines: string[];
 }
 
 export interface AuditionView {
@@ -276,6 +303,54 @@ export interface AuditionView {
   text: string;
   created_at: string;
   results: { voice: string; verdict: string | null; notes: string; file: FileRef | null }[];
+}
+
+export interface VoiceInfo {
+  id: string;
+  gender: string;
+  description_vi: string;
+}
+
+export interface CastingRoleView {
+  role: string;
+  voice: string | null;
+  status: 'unassigned' | 'proposed' | 'approved';
+  profile_vi: string;
+  rationale_vi: string;
+  candidates: { voice: string; rationale_vi: string }[];
+  parts: string[];
+  scenes: string[];
+  lines: { id: string; text: string; text_vi: string }[];
+}
+
+export interface AuditionPlanView {
+  id: string;
+  role: string;
+  part: number;
+  line_id: string;
+  text: string;
+  voices: string[];
+  status: 'proposed' | 'approved' | 'rendering' | 'completed' | 'failed';
+}
+
+export interface CastingUpdate {
+  revision: number;
+  script_revisions: Record<string, number>;
+  role: string;
+  action: 'propose' | 'approve' | 'plan' | 'approve-plan' | 'audition-verdict';
+  voice?: string;
+  profile_vi?: string;
+  rationale_vi?: string;
+  candidates?: { voice: string; rationale_vi: string }[];
+  /** With `propose`: the user confirmed using a voice another role already has. */
+  allow_shared?: boolean;
+  line_id?: string;
+  voices?: string[];
+  plan_id?: string;
+  audition_id?: string;
+  verdict?: string | null;
+  listened?: boolean;
+  note?: string;
 }
 
 export interface OutputView {
@@ -287,12 +362,15 @@ export interface OutputView {
 
 export interface AssetLibrary {
   project: string;
-  revisions: { assets: number };
+  revisions: { assets: number; cast: number; scripts: Record<string, number> };
   registered: AssetItem[];
   images: ImageRequestView[];
   sounds: SoundCueView[];
   voice: VoicePartView[];
   auditions: AuditionView[];
+  casting: CastingRoleView[];
+  audition_plans: AuditionPlanView[];
+  voice_catalog: VoiceInfo[];
   outputs: OutputView[];
   documents: FileRef[];
   untracked: FileRef[];

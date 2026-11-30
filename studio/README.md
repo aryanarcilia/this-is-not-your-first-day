@@ -49,6 +49,8 @@ Server chỉ nghe ở `127.0.0.1`.
 | PUT | `/api/projects/:id/parts/:part` | `{status, note_vi?, revision}` |
 | GET | `/api/projects/:id/assets` | thư viện asset: đã đăng ký, ảnh AI, cue âm thanh, voice theo line, audition, timeline/SRT, tài liệu, file media chưa đăng ký |
 | PUT | `/api/projects/:id/assets/:assetId` | `{revision, status?, license_class?, license?, credit?, note?}` qua `studio.py asset --existing` |
+| PUT | `/api/projects/:id/voice/:part/:line/review` | `{revision, script_revision, status, choose?, note?}` qua `studio.py voice-review`; part dạng `P01` |
+| PUT | `/api/projects/:id/casting` | `{action, role, revision, script_revisions, ...}` qua `studio.py voice-casting` |
 | GET | `/api/projects/:id/media?path=` | stream file của project (hỗ trợ Range để tua audio/video); chỉ file nằm trong `production/`, `scripts-en/`, `research/` của project đó |
 | GET | `/api/handbook` | skills, quy tắc, workflow, knowledge, templates, README của tools |
 | GET | `/api/files?path=` | đọc file văn bản trong repo (.md/.json/.txt/.csv/.yml); chặn `.env`, `.git`, `node_modules` và đường dẫn ra ngoài repo |
@@ -111,8 +113,54 @@ sang [server/src/sync/](server/src/sync/).
   Đồng bộ, đăng nhập, rồi bấm **Tải về**. Nên đặt repo ở cùng đường dẫn trên
   mọi máy, vì CapCut link media bằng đường dẫn tuyệt đối.
 
+## Duyệt voice (bước 3b — voice)
+
+Vào **Assets → Voice**, lọc theo trạng thái/vai. Mỗi line là một dòng gọn; bấm
+để mở EN, nghĩa VI, mọi take (kể cả take cũ/bị loại), player, thời lượng, text match.
+
+- Chọn take, bấm nghe (nút duyệt chỉ mở sau khi phát), rồi **Duyệt take**.
+  Take sai text, failed hoặc thiếu cả bản local/Drive không được duyệt trên UI.
+- **Cần thu lại** yêu cầu ghi lý do; chỉ lưu verdict, không gọi gateway.
+  Render lại bằng `voice_tool.py synth` sau đó quay lại nghe/duyệt take mới.
+- **Lưu ghi chú / bỏ duyệt** ghi chú và đưa line về `pending`.
+- Mỗi lần ghi đi qua tool Python, lưu `actor: user` và thêm snapshot vào
+  `review_history`; không xoá takes.
+- UI gửi revision của voice part, script part và casting. Nếu đang nhập/chọn mà
+  dữ liệu đổi, tải bản mới trước khi duyệt; không tự ghi đè. Các line chưa
+  thao tác tự cập nhật theo SSE. Sau khi đổi take, rebuild timeline để cập nhật
+  assembled WAV/SRT.
+
+Audition vẫn là mẫu casting riêng, không phải production take.
+Chưa có nút render hàng loạt hoặc tự phê duyệt.
+
 ## Chưa làm
 
-- Bước 3b: nút duyệt ngay trên UI (prompt ảnh, chọn SFX, nghe duyệt voice).
-  Cần thêm `--json` cho `image_tool.py`, `sfx_tool.py` và `voice_tool.py`.
+- Phần còn lại của bước 3b: duyệt prompt ảnh và chọn SFX. Casting/audition đã có review.
+  Voice đã dùng JSON bridge `studio.py voice-review` gọi chung domain tool.
 - Tách video từ UI. Hiện chỉ làm được bằng `studio.py video`, và chỉ khi user yêu cầu.
+
+## Casting / Audition sau kịch bản
+
+Không đổi nội dung hay quy trình viết script. Assets → Voice hiện giọng dự kiến
+và trạng thái casting trước khi có audio; có link sang vai tại Audition. Giọng
+trên take là giọng thực đã render, không phải assignment dự kiến.
+
+Audition: cột trái là mọi vai trong các part đã index (kể cả chưa gán giọng/chưa
+có mẫu), bên phải làm việc với một vai theo ba bước: **① Tạo mẫu nghe thử** (một
+nút, vừa lập batch vừa cho phép; audio vẫn do trợ lý/CLI tạo) → **② Nghe và chọn
+giọng** (đánh giá mẫu, “Dùng giọng này” chỉ đổi đề xuất) → **③ Chốt giọng** (bấm
+hai lần, cảnh báo nếu chưa nghe thử). Hồ sơ/lý do nằm trong mục “Sửa …” thu gọn.
+Nút đánh giá mẫu chỉ mở sau khi phát mẫu. Narrator mặc định orbit, đổi được. Chọn giọng vai khác đang
+dùng cần bấm hai lần (bật `allow_shared_voices` cho cả tập). Giới tính/mô tả voice lấy từ
+`tools/studio/voice_catalog.json`. API label/trait chưa phải kết quả nghe thực tế.
+
+Có thể lập batch mẫu theo câu/voices cụ thể, rồi xác nhận cho phép batch đó.
+Không nút nào tự gọi TTS; sau duyệt, copy lệnh CLI hiển thị hoặc nhờ trợ lý chạy.
+Mẫu render xong xuất hiện ở card để nghe/ghi verdict. Sample verdict không tự
+chốt casting. Các smoke test cũ vẫn giữ, kể cả voice không hợp lệ cho vai.
+
+API `PUT /api/projects/:id/casting` gọi bridge Python `voice-casting` và gửi
+revision casting + tất cả script part revisions. Form đang sửa không tự rebase;
+conflict 409 yêu cầu tải lại. Take cũ sai giọng/phát âm không được duyệt lại.
+Production synth còn yêu cầu script approved, casting approved và yêu cầu render
+cụ thể; duyệt casting không tự tạo production voice.

@@ -12,7 +12,7 @@ export function formatBytes(n: number | null | undefined): string {
 }
 
 /** Shows a project file: thumbnail / player when it is on this machine, a "missing" badge otherwise. */
-export function MediaPreview({ project, file, size = 'sm' }: { project: string; file: FileRef | null; size?: 'sm' | 'lg' }) {
+export function MediaPreview({ project, file, size = 'sm', onPlay }: { project: string; file: FileRef | null; size?: 'sm' | 'lg'; onPlay?: () => void }) {
   const [open, setOpen] = useState(false);
   if (!file) return <span className="text-xs text-ink-700">không có file</span>;
   if (!file.exists && !file.on_drive) return <Badge tone="blocker">thiếu (không có trên Drive)</Badge>;
@@ -44,7 +44,7 @@ export function MediaPreview({ project, file, size = 'sm' }: { project: string; 
   if (file.media === 'audio')
     return (
       <span className="inline-flex items-center">
-        <audio controls preload="none" src={url} className="h-8 w-64 max-w-full" />
+        <audio controls preload="none" src={url} onPlay={onPlay} className="h-8 w-64 max-w-full" />
         {drive}
       </span>
     );

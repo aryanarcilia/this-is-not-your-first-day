@@ -1,13 +1,13 @@
 # SCP-6820 — Bản review lời kể phần 1
 
-Ngày: 28/11/2026, Asia/Ho_Chi_Minh. **Bản thảo để review nội dung; chưa duyệt, không phải đầu vào Aryice Voice.**
+Ngày: 28/11/2026, Asia/Ho_Chi_Minh. **Bản thảo để review nội dung; chưa duyệt, không phải đầu vào Aryice Voice.** Sửa 29/11/2026: đưa thoại M05–M09 về nguyên văn, bỏ hai câu người dẫn ở M06 và M08; bản trước ở `scripts-en/SCP-6820/archive/part01-review-before-verbatim-2026-11-29.md`.
 
 ## Header — phạm vi, nguồn và craft
 
 - Sản phẩm: retelling chi tiết theo `production/EDITORIAL_CONTRACT.md` và `templates/NARRATIVE_RETELLING.md`, gồm cả Gates before and after drafting. Không video essay, không trần thời lượng.
 - Phạm vi đã viết: câu đầu thân bài sau INTRO → NOTICE → File 1 → toàn bộ Addendum I, kể cả afterword. Tương ứng M01–M10, phần A+B của `scripts-en/SCP-6820/outline.md`. Không viết lại lời dẫn series hoặc INTRO.
 - Ranh phần: outline có các phần A–I và các ranh nghỉ nhưng không chỉ định riêng “part01”. Bản này dùng ranh đầu tiên sau khoảng 10 phút ở 150 từ/phút: hết hội nghị và afterword. Không cắt giữa cuộc họp; Addendum II là đầu phần tiếp theo. Bảng thời lượng được tính sau khi viết, không dùng làm quota.
-- Nguồn khóa P1: `research/SCP-6820/sources/scp-wiki/scp-6820-2026-11-28.txt`, revision 148; metadata snapshot ghi sửa 26/11/2026 16:01, không tự gán múi giờ cho timestamp wiki. Bài ghi credit Placeholder McD, Liryn, syuzhet; CC BY-SA 3.0. Lời dưới đây là chuyển thể bằng tiếng Anh mới, không phải transcript trích nguyên văn.
+- Nguồn khóa P1: `research/SCP-6820/sources/scp-wiki/scp-6820-2026-11-28.txt`, revision 148; metadata snapshot ghi sửa 26/11/2026 16:01, không tự gán múi giờ cho timestamp wiki. Bài ghi credit Placeholder McD, Liryn, syuzhet; CC BY-SA 3.0. Lời người dẫn là chuyển thể bằng tiếng Anh mới; thoại hội nghị Addendum I (M05–M09, loại 1, user xác nhận 2026-11-29) là **nguyên văn P1**.
 - Đã trực tiếp đọc **toàn bộ TXT L1–2023** trong lượt này: cả hai file, I–VI, đủ sáu thử nghiệm, bảy dòng Inside, 13 khổ kết quả VI, tệp cuối/log và license box. HTML chỉ kiểm trực tiếp L202–211, L680–699, L5655–5837 cho chữ ẩn, màu và phần mở; không tuyên bố đã đọc trọn HTML hoặc xem trang render.
 - Đã đọc AGENTS → EDITORIAL_CONTRACT → knowledge/README → STYLE_SYNTHESIS → NARRATOR_MOVES_EN → CORPUS_REGISTER → episodes/ADMONITION; sau đó P1 trọn bài, research, brief, outline, template và workflow. `EPISODE_BRIEF.md` hiện nằm ở `production/SCP-6820/EPISODE_BRIEF.md`, không ở root.
 - Phân biệt hình thức/continuity/version: hồ sơ nhiều lớp có hội thoại diễn vai; ADMONITION, Episode I; snapshot P1 nêu trên. Không hợp nhất các canon khác của SCP-682 vào đây.
@@ -59,8 +59,8 @@ Không dùng B8 lần nữa trong thân bài: B8 thuộc lời dẫn series trư
 **NARRATOR:** These documents arrived from another timeline under Statement three point one of the nineteen eighty-one Multi-Foundation Coalition Agreement, which requires relevant records to be sent automatically to every other signatory as a warning in the event of an irreparable XK-Class Event, or a comparable catastrophe.
 > Các tài liệu này đến từ một dòng thời gian khác theo Điều khoản 3.1 của Thỏa thuận Liên minh Đa Foundation năm 1981; điều khoản yêu cầu các hồ sơ liên quan được tự động gửi đến mọi bên ký kết khác để cảnh báo nếu xảy ra một Sự kiện Cấp-XK không thể cứu vãn, hoặc một thảm họa tương đương.
 
-**NARRATOR:** XK is an end-of-the-world classification. The important part here is the condition attached to it: irreparable. This is an agreement for passing on a warning when the originating Foundation cannot put things right.
-> XK là một phân loại kịch bản tận thế. Điểm quan trọng ở đây là điều kiện đi kèm: không thể cứu vãn. Đây là thỏa thuận để chuyển tiếp lời cảnh báo khi Foundation ở nơi gửi không thể khắc phục tình hình.
+**NARRATOR:** The XK label marks a scenario in which the world ends. The important part here is the condition attached to it: irreparable. This is an agreement for passing on a warning when the originating Foundation cannot put things right.
+> Nhãn XK chỉ một kịch bản trong đó thế giới kết thúc. Điểm quan trọng ở đây là điều kiện đi kèm: không thể cứu vãn. Đây là thỏa thuận để chuyển tiếp lời cảnh báo khi Foundation ở nơi gửi không thể khắc phục tình hình.
 
 **NARRATOR:** We are not given a date for that transmission. What we have are the documents it carried. The first is a file on SCP-6820.
 > Chúng ta không được cho biết ngày diễn ra việc truyền gửi đó. Thứ chúng ta có là những tài liệu được chuyển tới. Tài liệu đầu tiên là hồ sơ về SCP-6820.
@@ -81,8 +81,8 @@ Không dùng B8 lần nữa trong thân bài: B8 thuộc lời dẫn series trư
 **NARRATOR:** Beside it is Drygioni. That means the Overseer Council is officially investigating the item's authenticity. Keep those labels separate: one tells us how the Foundation uses it; the other tells us that the Council still has questions to resolve.
 > Bên cạnh là Drygioni, nghĩa là Hội đồng Giám sát đang chính thức điều tra tính xác thực của đối tượng. Cần tách hai nhãn này: một cho biết Foundation sử dụng nó như thế nào; nhãn kia cho biết Hội đồng vẫn còn những vấn đề phải làm rõ.
 
-**NARRATOR:** Its disruption class is Ekhi. On that scale, known disruption can reach from a large metropolitan area to an entire country, with the potential to spread worldwide. Its risk class is Caution: mild to moderate anomalous effects on an individual, with a mild danger to someone nearby.
-> Phân loại gián đoạn là Ekhi. Theo thang đó, mức gián đoạn đã biết có thể trải từ một đại đô thị đến cả quốc gia, và có khả năng lan ra toàn thế giới. Phân loại rủi ro là Caution: tác động dị thường nhẹ đến vừa lên một cá nhân, với nguy hiểm nhẹ cho người ở gần.
+**NARRATOR:** For disruption, the file assigns Ekhi. On that scale, known disruption can reach from a large metropolitan area to an entire country, with the potential to spread worldwide. For risk, it assigns Caution: mild to moderate anomalous effects on an individual, with a mild danger to someone nearby.
+> Về mức gián đoạn, hồ sơ xếp Ekhi. Theo thang đó, mức gián đoạn đã biết có thể trải từ một đại đô thị đến cả quốc gia, và có khả năng lan ra toàn thế giới. Về rủi ro, hồ sơ xếp Caution: tác động dị thường nhẹ đến vừa lên một cá nhân, với nguy hiểm nhẹ cho người ở gần.
 
 **NARRATOR:** Those are different measurements. Caution is not the probability of the world ending, and Ekhi is not a description of what happens to one person standing next to the machine.
 > Đó là các phép đánh giá khác nhau. Caution không phải xác suất tận thế; Ekhi cũng không mô tả điều xảy ra với một người đứng cạnh cỗ máy.
@@ -165,95 +165,92 @@ Không dùng B8 lần nữa trong thân bài: B8 thuộc lời dẫn series trư
 **NARRATOR:** Four people sit at a black desk in the administrative offices. O5-Eight, the project advisor. Director Gears. The master paratechnician listed as Place H., M.D., Ph.D., or PHMD. And Genevieve, director of Essophysics. The recording opens with Eight already objecting.
 > Bốn người ngồi quanh một bàn đen trong khu văn phòng hành chính: O5-8, cố vấn dự án; Giám đốc Gears; bậc thầy cận kỹ thuật có tên ghi là Place H., M.D., Ph.D., gọi tắt PHMD; và Genevieve, giám đốc Hiện thân học. Khi bản ghi bắt đầu, O5-8 đã đang phản đối.
 
-**ROLE_O5_8:** And nobody thought to tell the scheduling algorithm? You do realize this isn't the only project I supervise.
-> Và không ai nghĩ đến việc báo cho thuật toán xếp lịch sao? Mọi người biết đây không phải dự án duy nhất tôi giám sát chứ.
+**ROLE_O5_8:** — and you didn't think to notify the scheduling algorithm? I'm sure you're aware I have other projects to oversee.
+> — thế mọi người không nghĩ tới việc báo cho thuật toán xếp lịch sao? Chắc mọi người biết tôi còn các dự án khác phải giám sát.
 
-**ROLE_GENEVIEVE:** I'm sorry, Advisor. The idea only came up a few hours ago.
-> Tôi xin lỗi, Cố vấn. Ý tưởng mới được đưa ra cách đây vài giờ.
+**ROLE_GENEVIEVE:** My apologies, Advisor. It was only a few hours ago that the idea was proposed.
+> Xin lỗi, Cố vấn. Ý tưởng mới được đề xuất cách đây vài giờ.
 
-**ROLE_GEARS:** With respect, this project has priority.
-> Với tất cả sự tôn trọng, dự án này phải được ưu tiên.
+**ROLE_GEARS:** Respectfully, this project takes precedence.
+> Xin mạn phép, dự án này được ưu tiên.
 
-**ROLE_O5_8:** The project, yes. Not necessarily this meeting. Unless you've solved the containment crisis that's been with us longer than any other.
-> Dự án thì đúng. Nhưng chưa chắc cuộc họp này cũng thế. Trừ khi mọi người đã giải quyết được cuộc khủng hoảng quản thúc tồn tại lâu nhất của chúng ta.
+**ROLE_O5_8:** Yes, but, this meeting does not, unless you've just solved our longest-standing containment crisis.
+> Phải, nhưng cuộc *họp* này thì không, trừ khi mọi người vừa giải được cuộc khủng hoảng quản thúc kéo dài nhất của chúng ta.
 
-**ROLE_PHMD:** Well. Someone's feeling hopeful today, Eight.
-> Chà. Hôm nay có người đầy hy vọng nhỉ, Eight.
+**ROLE_PHMD:** Whew, Eight's optimistic today.
+> Chà, hôm nay Eight lạc quan ghê.
 
 **NARRATOR:** Eight gestures toward PHMD.
 > O5-8 ra hiệu về phía PHMD.
 
-**ROLE_O5_8:** Is his presence actually necessary?
-> Anh ta thực sự cần có mặt ở đây sao?
+**ROLE_O5_8:** Does he need to be here?
+> Anh ta có cần phải ở đây không?
 
-**ROLE_GENEVIEVE:** Is there a reason we're putting off the meeting?
-> Có lý do gì để chúng ta cứ trì hoãn cuộc họp không?
+**ROLE_GENEVIEVE:** Are we trying to delay this meeting?
+> Chúng ta đang *cố* trì hoãn cuộc họp này à?
 
 **Ghi chú diễn — không đọc:** Giữ khoảng im khoảng 1,5 giây dự kiến ở đây, không dùng redaction/glitch. Không thêm tiếng ghế, tiếng thở dài hay ánh nhìn chưa được log ghi.
 
 **NARRATOR:** The recording falls silent.
 > Bản ghi rơi vào im lặng.
 
-**ROLE_GENEVIEVE:** Then let's begin. Overseer, you've watched tens of thousands of attempts to terminate [REDACTION SFX]. I know how successful those attempts have been. You have every reason to doubt another proposal. All I'm asking is that you give this one a serious hearing.
-> Vậy bắt đầu thôi. Giám sát viên, ngài đã chứng kiến hàng chục nghìn lần cố tiêu diệt [TIẾNG NHIỄU]. Tôi biết mức độ thành công của chúng. Ngài hoàn toàn có lý do để nghi ngờ thêm một đề xuất nữa. Tôi chỉ xin ngài nghe đề xuất này một cách nghiêm túc.
+**ROLE_GENEVIEVE:** I thought not. Now, Overseer, I'm aware you've seen tens of thousands of termination attempts on [REDACTION SFX], and I, of course, know their collective success rate. Your skepticism is warranted, but please hear me in earnest.
+> Tôi cũng nghĩ là không. Giờ thì, thưa Giám sát viên, tôi biết ngài đã chứng kiến hàng chục nghìn lần thử tiêu diệt [TIẾNG NHIỄU], và dĩ nhiên tôi biết tỷ lệ thành công gộp của chúng. Ngài hoài nghi là có lý, nhưng xin hãy nghe tôi một cách nghiêm túc.
 
 **NARRATOR:** Eight nods.
 > O5-8 gật đầu.
 
-**Điểm cần review:** PHMD đang châm sự bi quan, không xác nhận O5-8 thật sự lạc quan. Không đặt narrator joke thứ hai đè lên câu này. Câu về “success” có sắc mỉa trong hoàn cảnh, nhưng chưa dựng montage các lần thử hoặc gọi tên dị thể.
+**Điểm cần review:** PHMD đang châm sự bi quan, không xác nhận O5-8 thật sự lạc quan. Không đặt narrator joke thứ hai đè lên câu này. Câu về “collective success rate” có sắc mỉa trong hoàn cảnh, nhưng chưa dựng montage các lần thử hoặc gọi tên dị thể.
 
 **Production notes:** Bốn nhãn vai trên một nền bàn/phòng họp stock chỉ là minh họa, không giả footage cuộc họp thật. Đổi nhãn sáng theo vai, không cần lip-sync, chân dung AI hay mask. Đặt pause trước câu narrator nêu sự im lặng nếu muốn âm đi trước giải thích; không phát sinh sự kiện mới. Từ đây đến M09 là **một cuộc họp liên tục**, chia cảnh để review chứ không chèn time jump.
 
-**Coverage:** I01, TXT L721–774; đủ ngày/foreword, bàn đen, bốn vai, thuật toán lịch, ý tưởng vài giờ trước, ưu tiên dự án khác ưu tiên họp, châm bi quan, phản ứng O5-8, Genevieve chặn trì hoãn, im lặng, hàng chục nghìn lần thử, hoài nghi có lý, cái gật đầu. Mọi lượt thoại còn, chuyển thể chứ không trích nguyên văn.
+**Coverage:** I01, TXT L721–774; đủ ngày/foreword, bàn đen, bốn vai, thuật toán lịch, ý tưởng vài giờ trước, ưu tiên dự án khác ưu tiên họp, châm bi quan, phản ứng O5-8, Genevieve chặn trì hoãn, im lặng, hàng chục nghìn lần thử, hoài nghi có lý, cái gật đầu. Mọi lượt thoại giữ nguyên văn P1 (loại 1).
 
 ## M06 — Một vật thể mang hình dạng của ý tưởng
 
 **Giải thích cảnh:** Vẫn buổi họp đó, không đổi ngày. Genevieve phải giải essophysics hai lần: lần đầu chuyên môn và ví dụ đỏ, lần sau nghĩa thường vì hai người chưa theo kịp. Không để người dẫn giải xong trước rồi diễn lại đúng ý ấy.
 
-**ROLE_GENEVIEVE:** My department studies essophysics: the way concepts acquire embodiments in reality. An embodiment is a concept made physically present. Take red. Something embodying red would carry all the qualities associated with that color, including anger, desirability, and malevolence.
-> Phòng ban của tôi nghiên cứu hiện thân học: cách khái niệm có được hiện thân trong thực tại. Hiện thân là một khái niệm hiện diện về mặt vật lý. Lấy màu đỏ làm ví dụ. Thứ hiện thân cho đỏ sẽ mang tất cả những thuộc tính gắn với màu ấy, bao gồm giận dữ, hấp dẫn và ác ý.
+**ROLE_GENEVIEVE:** I direct the Essophysics Department, which you all well know is concerned with embodiments — manifestations of concepts within reality. An embodiment of the concept "red" would carry all of the characteristics conceptually associated with that color, such as being angry, or desirable, or malevolent.
+> Tôi điều hành Phòng Hiện thân học, mà mọi người đều biết là nghiên cứu các hiện thân, tức sự biểu hiện của khái niệm trong thực tại. Một hiện thân của khái niệm “đỏ” sẽ mang mọi đặc tính mà ta gắn với màu ấy, như giận dữ, đáng khao khát, hay ác ý.
 
-**ROLE_GENEVIEVE:** That's a simplified example. More precisely, a tangible entity conforms to an ideal pattern of ideas within the Noosphere. It gives a memetic structure a physical form.
-> Đó là ví dụ đã được đơn giản hóa. Chính xác hơn, một thực thể hữu hình tuân theo một khuôn ý niệm lý tưởng trong trí quyển. Nó đem lại hình dạng vật lý cho một cấu trúc mang tính memetic.
+**ROLE_GENEVIEVE:** This is a simplified method of conceptualizing what's actually going on here; a tangible object or entity embodies a memetic structure within the Noösphere by conforming to its idealistic ideatic shape.
+> Đây là cách hình dung đã đơn giản hóa; một vật thể hay thực thể hữu hình hiện thân cho một cấu trúc memetic trong trí quyển bằng cách khớp theo hình dạng ý niệm lý tưởng của nó.
 
 **NARRATOR:** PHMD follows along, nodding. Eight and Gears exchange a confused look.
 > PHMD gật đầu theo phần trình bày. O5-8 và Gears trao nhau một ánh nhìn bối rối.
 
-**ROLE_GENEVIEVE:** Let me put that another way. A physical thing can take its form from an idea. As human intelligence develops, the idea's shape can change. Its physical embodiment can change with it.
-> Để tôi nói cách khác. Một thứ vật lý có thể lấy hình dạng từ một ý tưởng. Khi trí tuệ con người phát triển, hình dạng của ý tưởng có thể đổi. Hiện thân vật lý của nó có thể thay đổi theo.
+**ROLE_GENEVIEVE:** Simply put, an embodiment is a physical item that's shaped like an idea. And, given the progression of human intelligence and development, over time, that shape can change.
+> Nói đơn giản, hiện thân là một vật chất có hình dạng của một ý tưởng. Và theo đà phát triển trí tuệ của con người, hình dạng ấy có thể thay đổi theo thời gian.
 
-**NARRATOR:** Here, a memetic structure means a pattern of ideas, not a computer program. Genevieve is describing a connection between something people can think and something physically present in the world.
-> Ở đây, cấu trúc memetic là một mô thức ý tưởng, không phải chương trình máy tính. Genevieve đang mô tả mối liên hệ giữa điều con người có thể nghĩ tới và một thứ hiện diện vật lý trong thế giới.
-
-**Điểm cần review:** Đỏ là ví dụ chính bài, gồm đủ anger/desirability/malevolence; không khẳng định cái gì đỏ cũng là embodiment. “Memetic” không tự động nghĩa là nguy hiểm, virus, hay thứ phải lây truyền ngay trong cảnh. Bridge narrator chỉ gỡ từ, không thay lời Genevieve.
+**Điểm cần review:** Đỏ là ví dụ chính bài, gồm đủ anger/desirability/malevolence; không khẳng định cái gì đỏ cũng là embodiment. “Memetic” không tự động nghĩa là nguy hiểm, virus, hay thứ phải lây truyền ngay trong cảnh. Không chen narrator giữa lượt nói liền của Genevieve (“Simply put…” nối sang M07).
 
 **Production notes:** Giữ nền họp, có thể thêm một thẻ khái niệm đỏ rồi tắt. Dùng cùng palette đã khóa, không dựng một sinh vật đỏ cụ thể. Những “ánh nhìn” được narrator kể, không cần animation mắt/diễn viên. Không tiếng quái vật hoặc giọng thực thể.
 
-**Coverage:** I02, TXT L776–780, phần phát biểu “Simply put” ở L780 chia sang M07 cho phần suy luận. Giữ cấu trúc memetic/Noosphere/khuôn ý niệm và sự đổi theo nhận thức; HS về lượt nói/hành động, NV về mô hình.
+**Coverage:** I02, TXT L776–780; lượt “Simply put” ở L780 mở trong M06, câu “This means that…” sang M07. Giữ cấu trúc memetic/Noosphere/khuôn ý niệm và sự đổi theo nhận thức; HS về lượt nói/hành động, NV về mô hình.
 
 ## M07 — O5-8 chưa thấy nó giúp được gì
 
 **Giải thích cảnh:** Genevieve nối mô hình sang phương pháp kiểm; Gears hỏi dữ liệu thực tế, O5-8 bác giá trị thực dụng, PHMD bảo vệ lý do gọi họp. Không bỏ phản đối để cả nhóm trông như tin ngay từ đầu.
 
-**ROLE_GENEVIEVE:** If we suspect that an entity is an embodiment, we can compare the changes in that entity with changes in human concepts over time. If the two track each other, that correlation would almost certainly point to a causal relationship.
-> Nếu nghi một thực thể là hiện thân, ta có thể đối chiếu những biến đổi của nó với biến đổi trong khái niệm của con người theo thời gian. Nếu hai phía đi cùng nhau, tương quan ấy gần như chắc chắn sẽ chỉ đến một quan hệ nhân quả.
+**ROLE_GENEVIEVE:** This means that, if the essophysical nature of an entity is not readily apparent, it can be discerned by comparing that entity's change over time to changes in human conception and ideatic space; a correlation almost certainly indicates causation.
+> Nghĩa là nếu bản chất hiện thân của một thực thể không lộ rõ, ta có thể nhận ra nó bằng cách so sự thay đổi của thực thể theo thời gian với thay đổi trong nhận thức con người và không gian ý niệm; tương quan gần như chắc chắn chỉ ra nhân quả.
 
-**ROLE_GEARS:** And your department has found that correlation for [REDACTION SFX]?
-> Và phòng ban của bà đã tìm thấy tương quan ấy trong trường hợp [TIẾNG NHIỄU]?
+**ROLE_GEARS:** So, I'm assuming your Department has observed such a correlation in [REDACTION SFX]'s case.
+> Vậy tôi đoán Phòng của cô đã quan sát được tương quan như thế trong trường hợp [TIẾNG NHIỄU].
 
-**ROLE_GENEVIEVE:** We have.
-> Đúng vậy.
+**ROLE_GENEVIEVE:** Correct.
+> Chính xác.
 
-**ROLE_O5_8:** Other people have suggested this before. Even if [REDACTION SFX] is a conceptual entity, that doesn't get the project any closer to succeeding.
-> Trước đây đã có người đề xuất cách nhìn này. Kể cả [TIẾNG NHIỄU] là thực thể khái niệm, điều đó cũng không đưa dự án tới gần thành công hơn.
+**ROLE_O5_8:** You must know you're not the first to suggest this. Whether or not [REDACTION SFX]'s a conceptual entity has no impact on the success of the Project.
+> Hẳn cô biết mình không phải người đầu tiên gợi ý điều này. [TIẾNG NHIỄU] có phải thực thể khái niệm hay không cũng chẳng ảnh hưởng gì tới thành công của Dự án.
 
-**ROLE_PHMD:** Then what do you think she brought us here to discuss?
-> Vậy ngài nghĩ bà ấy gọi chúng ta tới đây để bàn chuyện gì?
+**ROLE_PHMD:** If that were true, she wouldn't have called a meeting.
+> Nếu đúng thế thì cô ấy đã chẳng gọi họp.
 
 **NARRATOR:** Eight opens their mouth, closes it, then motions for Genevieve to go on.
 > O5-8 mở miệng rồi khép lại, sau đó ra hiệu cho Genevieve nói tiếp.
 
-**Điểm cần review:** “Almost certainly” là mức mạnh **Genevieve đưa ra**; không thêm narrator dạy rằng tương quan ngoài đời luôn chứng minh nhân quả. Gears hỏi liệu đã quan sát, không khẳng định mình đã kiểm dữ liệu. Câu PHMD giữ phản bác “nếu thế thì bà ấy đã không gọi họp”, không bịa thông tin mới.
+**Điểm cần review:** “Almost certainly” là mức mạnh **Genevieve đưa ra**; không thêm narrator dạy rằng tương quan ngoài đời luôn chứng minh nhân quả. Gears nói mình “đoán” Phòng đã quan sát tương quan, không khẳng định đã kiểm dữ liệu. Câu PHMD là phản bác nguyên văn.
 
 **Production notes:** Không thêm quãng im giả giữa các lượt. Có thể cho một nhịp lấy hơi ngắn trước narrator kể động tác thật. Giữ cùng nhãn vai/hình họp, không cần cutaway chart thống kê không tồn tại.
 
@@ -263,22 +260,19 @@ Không dùng B8 lần nữa trong thân bài: B8 thuộc lời dẫn series trư
 
 **Giải thích cảnh:** Genevieve đi vào đặc điểm đối tượng, nhưng nguồn che nhiều từ. Để các cue thật sự che nội dung; không viết người dẫn giải hộ những tính từ đang mất. Gears và Genevieve không có cùng mức chắc về sự an toàn.
 
-**ROLE_GENEVIEVE:** Over time, [REDACTION SFX] has become increasingly [REDACTION SFX] and [REDACTION SFX] in response to our containment and termination efforts. That change corresponds to the growth of humanity's intellectual capacity.
-> Theo thời gian, [TIẾNG NHIỄU] ngày càng trở nên [TIẾNG NHIỄU] và [TIẾNG NHIỄU] trước những nỗ lực quản thúc và tiêu diệt của chúng ta. Biến đổi ấy tương ứng với sự gia tăng năng lực trí tuệ của nhân loại.
+**ROLE_GENEVIEVE:** [REDACTION SFX] has grown increasingly [REDACTION SFX] and [REDACTION SFX] to containment and termination efforts over time, corresponding with the growth of the human intellectual capacity.
+> [TIẾNG NHIỄU] ngày càng [TIẾNG NHIỄU] và [TIẾNG NHIỄU] trước các nỗ lực quản thúc và tiêu diệt theo thời gian, tương ứng với sự tăng trưởng năng lực trí tuệ của con người.
 
-**ROLE_GENEVIEVE:** The concept embodied by [REDACTION SFX] is extraordinarily complex. It is so vast that only part of it intersects with the Noosphere.
-> Khái niệm mà [TIẾNG NHIỄU] hiện thân cực kỳ phức tạp. Nó rộng lớn đến mức chỉ một phần giao với trí quyển.
+**ROLE_GENEVIEVE:** Whatever concept [REDACTION SFX] embodies is extremely complex, and is so large that it can only partially intersect with the Noösphere.
+> Dù [TIẾNG NHIỄU] hiện thân cho khái niệm nào, khái niệm ấy cực kỳ phức tạp, và lớn đến mức chỉ giao được một phần với trí quyển.
 
-**ROLE_GEARS:** Then it isn't native to human thought. We should be able to remove it without putting ourselves at risk.
-> Vậy nó không có nguồn gốc trong tư duy con người. Chúng ta hẳn có thể loại nó ra mà không tự đặt mình vào nguy hiểm.
+**ROLE_GEARS:** And, if it's not native to human thought, it can be removed without risk.
+> Và nếu nó không phải thứ bản địa của tư duy con người thì có thể loại bỏ nó mà không rủi ro.
 
-**ROLE_GENEVIEVE:** Within the limits of what we currently understand, yes.
-> Trong giới hạn hiểu biết hiện tại của chúng ta thì đúng.
+**ROLE_GENEVIEVE:** As far as we understand it.
+> Theo những gì chúng tôi hiểu.
 
-**NARRATOR:** Notice the limit on that answer. Gears proposes that removal would be safe. Genevieve agrees only as far as their present understanding allows. They have an approach to investigate, not a demonstrated result.
-> Chú ý giới hạn trong câu trả lời ấy. Gears cho rằng việc loại ra sẽ an toàn. Genevieve chỉ đồng ý trong phạm vi hiểu biết hiện tại. Họ có một hướng để nghiên cứu, chưa có kết quả đã được chứng minh.
-
-**Điểm cần review:** Chỉ phần quan hệ biến đổi/năng lực trí tuệ và khái niệm quá lớn còn nghe được; các từ cụ thể bị che không được khôi phục thành “adaptive”, “resistant” hoặc tên mục tiêu. Câu narrator không tiên tri thất bại, chỉ phân biệt đề xuất với kết quả.
+**Điểm cần review:** Chỉ phần quan hệ biến đổi/năng lực trí tuệ và khái niệm quá lớn còn nghe được; các từ cụ thể bị che không được khôi phục thành “adaptive”, “resistant” hoặc tên mục tiêu. “If it's not native…” là câu có điều kiện, “As far as we understand it” là giới hạn của Genevieve; hai chỗ phải nghe rõ vì không còn lời người dẫn nhắc lại.
 
 **Production notes:** Bốn cue trong hai lượt Genevieve, cùng sample như M05/M07. Không tăng độ dài cue theo số ô đen; không dùng giọng người làm tiếng nhiễu. Nếu cần hình, dùng hai vùng trừu tượng giao nhau có ghi “minh họa khái niệm” trong tài liệu dựng, không diễn giải thành bản đồ vũ trụ có vị trí thật. Fallback không cần sơ đồ: giữ cảnh họp và chữ khóa.
 
@@ -288,24 +282,24 @@ Không dùng B8 lần nữa trong thân bài: B8 thuộc lời dẫn series trư
 
 **Giải thích cảnh:** PHMD đặt câu hỏi đúng điểm người nghe có thể vướng: nếu ai cũng quên thì giúp gì? Genevieve phân biệt mất trí nhớ với đẩy khái niệm ra khỏi khả năng được hiểu. Giữ lượt O5-8 hỏi, khoảng dừng và cái nhìn trước câu chốt.
 
-**ROLE_PHMD:** Let me check that I've got this. We take [REDACTION SFX] out of human thought, and everyone forgets it. How does forgetting solve our problem?
-> Để tôi kiểm tra xem mình hiểu đúng chưa. Ta đưa [TIẾNG NHIỄU] ra khỏi tư duy con người, và mọi người quên nó. Quên thì giải quyết vấn đề của chúng ta thế nào?
+**ROLE_PHMD:** Just so I understand: we'll remove [REDACTION SFX] from human thought, thereby making everyone forget about it? What good will that accomplish?
+> Để tôi hiểu cho đúng: ta sẽ loại [TIẾNG NHIỄU] khỏi tư duy con người, khiến mọi người quên nó? Làm thế thì được ích gì?
 
-**ROLE_GENEVIEVE:** That's not what I'm proposing. I want to force the [REDACTION SFX] concept out of the Noosphere. If no mind can comprehend a concept, its embodiments break down. They have to obey natural law again.
-> Đó không phải điều tôi đề xuất. Tôi muốn đẩy khái niệm [TIẾNG NHIỄU] ra khỏi trí quyển. Nếu không trí óc nào có thể hiểu một khái niệm, các hiện thân của nó sẽ mất cơ chế ấy. Chúng phải tuân theo quy luật tự nhiên trở lại.
+**ROLE_GENEVIEVE:** You misunderstand. I am suggesting we eject the [REDACTION SFX]-concept from the Noösphere. If there are no minds able to comprehend a given concept, its embodiments are broken — they return to following natural law.
+> Anh hiểu sai rồi. Tôi đề xuất trục xuất *khái niệm* [TIẾNG NHIỄU] khỏi trí quyển. Nếu không còn trí óc nào hiểu được một khái niệm, các hiện thân của nó bị phá vỡ; chúng trở về tuân theo quy luật tự nhiên.
 
 **Ghi chú diễn — không đọc:** O5-8 ngừng rất ngắn trước câu hỏi kế tiếp, khoảng 0,5 giây dự kiến. Đây là brief pause được log ghi, không phải mất dữ liệu.
 
-**ROLE_O5_8:** And that means what? They stop being anomalous?
-> Chính xác thì điều đó có nghĩa gì? Chúng không còn dị thường nữa?
+**ROLE_O5_8:** Meaning what, exactly? They become non-Anomalous?
+> Cụ thể nghĩa là gì? Chúng thành phi dị thường?
 
 **NARRATOR:** PHMD and Genevieve exchange a look. The transcript describes it as apparent realization.
 > PHMD và Genevieve nhìn nhau. Transcript mô tả đó dường như là khoảnh khắc nhận ra.
 
-**ROLE_GENEVIEVE:** Better than that. They can be killed.
-> Còn hơn thế. Chúng có thể bị giết.
+**ROLE_GENEVIEVE:** Better yet — they become killable.
+> Còn hơn thế: chúng trở nên giết được.
 
-**Điểm cần review:** Đây là **điểm bản lề duy nhất của phần 1**: đổi câu hỏi từ thêm một phương pháp tiêu diệt sang thay điều kiện khiến tiêu diệt có thể xảy ra. Không thêm “they believed it was immortal, so it was” — bài không xác nhận cơ chế niềm tin đơn giản đó. “Embodiments break down” không đồng nghĩa thân thể lập tức nổ/tan; vế tiếp theo là quay về luật tự nhiên.
+**Điểm cần review:** Đây là **điểm bản lề duy nhất của phần 1**: đổi câu hỏi từ thêm một phương pháp tiêu diệt sang thay điều kiện khiến tiêu diệt có thể xảy ra. Không thêm “they believed it was immortal, so it was” — bài không xác nhận cơ chế niềm tin đơn giản đó. “Embodiments are broken” không đồng nghĩa thân thể lập tức nổ/tan; vế tiếp theo là quay về luật tự nhiên.
 
 **Production notes:** Câu cuối nói nhỏ, rõ, có sức chắc của người đề xuất, không dark voice hoặc trailer bass. Để khoảng lặng dự kiến 1,2 giây sau câu cuối. Không thêm hình mục tiêu, kết quả giết thành công hoặc nút kích hoạt. Không kéo nhạc INTRO trở lại để giả đây là kết cục.
 
@@ -397,16 +391,16 @@ Phạm vi đọc trang kiểm thuật ngữ: các mục liên quan, **không to�
 | M02 | 212 | 0 | 1:25 | 2:08 |
 | M03 | 226 | 0 | 1:30 | 3:39 |
 | M04 | 313 | 0 | 2:05 | 5:44 |
-| M05 | 219 | 1 | 1:28 | 7:12 |
-| M06 | 138 | 0 | 0:55 | 8:07 |
-| M07 | 95 | 2 | 0:38 | 8:45 |
-| M08 | 105 | 4 | 0:42 | 9:27 |
-| M09 | 84 | 2 | 0:34 | 10:00 |
-| M10 | 77 | 0 | 0:31 | 10:31 |
+| M05 | 207 | 1 | 1:23 | 7:07 |
+| M06 | 115 | 0 | 0:46 | 7:53 |
+| M07 | 102 | 2 | 0:41 | 8:34 |
+| M08 | 60 | 4 | 0:24 | 8:58 |
+| M09 | 79 | 2 | 0:32 | 9:29 |
+| M10 | 77 | 0 | 0:31 | 10:00 |
 
-**Tổng: 1,578 đơn vị từ EN thực đọc, khoảng 10:31 ở 150 từ/phút.** Đếm bằng regex chữ/số/apostrophe như checker nhưng bỏ toàn bộ cue; từ ghép có gạch nối có thể tính thành nhiều đơn vị. Không phải số đếm âm tiết TTS.
+**Tổng: 1.500 đơn vị từ EN thực đọc, khoảng 10:00 ở 150 từ/phút** (55 đoạn đọc, tính lại 29/11/2026 sau khi đưa M05–M09 về nguyên văn). Đếm bằng regex chữ/số/apostrophe, bỏ toàn bộ cue. Không phải số đo TTS.
 
-Pause cụ thể đang đề xuất: M01 0,8 giây; M05 1,5 giây; M09 0,5 + 1,2 giây = tổng 4 giây. Với giả định kế hoạch mỗi cue nhiễu 0,2 giây, 9 cue thêm 1,8 giây: khoảng **10:37** trước các nhịp lấy hơi tự nhiên. Nếu thêm khoảng đen nghỉ phần 2 giây ở M10: khoảng **10:39**. Các số này chưa đo bằng audio; độ dài sample/pause sẽ khóa theo dry voice.
+Pause đề xuất: M01 0,8 giây; M05 1,5 giây; M09 0,5 + 1,2 giây = 4 giây. Giả định mỗi cue nhiễu 0,2 giây, 9 cue thêm 1,8 giây: khoảng **10:06** trước các nhịp lấy hơi; thêm 2 giây đen ở M10: khoảng **10:08**. Chưa đo bằng audio.
 <!-- TIMING_TABLE_END -->
 
 Mốc 0:00 là **câu đầu thân bài**, không bao gồm P00, khoảng đen 2 giây hoặc INTRO. Ước lượng cơ sở 150 từ/phút, chưa phải thời gian đo giọng. Pause/SFX cộng riêng, không lấy thời lượng này ép gọt lời.
@@ -414,15 +408,11 @@ Mốc 0:00 là **câu đầu thân bài**, không bao gồm P00, khoảng đen 2
 ## Gates sau khi soạn — QA và originality
 
 <!-- OVERLAP_RESULT_START -->
-Đã chạy checker hiện có, không sửa mã công cụ. Lệnh:
+Chạy lại 29/11/2026 sau khi sửa M05–M09 và hai đoạn người dẫn M01–M02, công cụ đọc cả nguồn thứ cấp (người viết không mở):
 
-`python3 tools/originality/check_overlap.py scripts-en/SCP-6820/part01-review.md research/SCP-6820/sources/scp-wiki/scp-6820-2026-11-28.txt research/SCP-6820/notes.md knowledge/NARRATOR_MOVES_EN.md`
-
-- Kết quả cuối: **0 secondary-only 5-grams** với `research/SCP-6820/notes.md`; **0** với `knowledge/NARRATOR_MOVES_EN.md`. Exit code 0.
-- Checker báo **1.596** đơn vị từ EN (~10,6 phút), bao gồm cả hai từ trong mỗi tag `[REDACTION SFX]`. Bảng phút ở trên loại 18 từ tag không đọc: **1.578** đơn vị (~10:31). Khác biệt giữa số whitespace theo cảnh và token regex là giới hạn đếm của checker, không lời bị mất.
-- Lượt đầu phát hiện 2 cụm chỉ trùng trong frame cách đọc ngày của `NARRATOR_MOVES_EN.md`; đã đổi cách nói ngày 5/8/2021 và chạy lại, kết quả cuối bằng 0. Không đổi dữ kiện/ngày để né trùng.
-- Hai đối tượng so sánh là ghi chú nghiên cứu và tài liệu craft được phép, **không phải bản declass R1**. Không tuyên bố kết quả 0 cho R1; chưa kiểm trực tiếp vì việc đọc file đó, kể cả bên trong checker, bị cấm.
-- Báo cáo stdout: `scripts-en/SCP-6820/part01-overlap-report.txt`. Đã soát lại EN/VI, vai, chín cue, span hội thoại và trật tự P1 bằng kiểm bổ sung; không coi lexical zero là chứng minh độc lập về ý tưởng.
+- `check_dialogue.py`, TXT L721–806, M05–M09: **18/18 lượt nguyên văn, exit 0**.
+- `check_overlap.py`: exit 1, còn **1 cụm** chỉ trùng với `research/SCP-6820/inbox/01-reddit-18uc3h4.md`: `to following natural law meaning` (M09). Đó là chỗ nối hai lượt thoại nguyên văn P1 mà P1 có `<brief pause>` xen giữa; giữ nguyên theo quy tắc thoại loại 1.
+- Ba cụm ở M01–M02 đã diễn đạt lại và không còn bị báo. Kiểm từ vựng không thay cho rà ý và cấu trúc.
 <!-- OVERLAP_RESULT_END -->
 
 ### Kiểm tay về ý và cấu trúc

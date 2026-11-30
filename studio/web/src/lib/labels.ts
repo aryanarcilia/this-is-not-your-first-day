@@ -96,6 +96,29 @@ export const ASSET_TYPE_LABEL: Record<string, string> = {
   music: 'Nhạc',
 };
 
+export const CASTING_LABEL: Record<string, string> = {
+  unassigned: 'Chưa gán',
+  proposed: 'Chờ chốt',
+  approved: 'Đã chốt',
+};
+
+export const GENDER_LABEL: Record<string, string> = { female: 'Nữ', male: 'Nam' };
+
+export const PLAN_LABEL: Record<string, string> = {
+  proposed: 'Chờ cho phép',
+  approved: 'Chờ tạo audio',
+  rendering: 'Đang tạo',
+  completed: 'Xong',
+  failed: 'Lỗi',
+};
+
+/** ROLE_O5_8 → O5 8, NARRATOR → Narrator. */
+export function roleName(role: string): string {
+  if (role === 'NARRATOR') return 'Narrator';
+  const name = role.replace(/^ROLE_/, '').replace(/^O5_/, 'O5-').replace(/_/g, ' ');
+  return name.startsWith('O5-') || name.length <= 4 ? name : name[0] + name.slice(1).toLowerCase();
+}
+
 export const VOICE_STATE_LABEL: Record<string, string> = {
   not_rendered: 'Chưa render',
   stale: 'Cũ hơn script',

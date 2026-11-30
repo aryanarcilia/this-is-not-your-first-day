@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Voice cast",
-  "description": "data/voice_cast.json. Role -> Aryice voice (scp-voice-caster). Tools also enforce: NARRATOR=orbit, stable voices only, no role uses orbit, no shared voices unless allowed.",
+  "description": "data/voice_cast.json. Role -> Aryice voice (scp-voice-caster). Tools also enforce: stable voices only, no two roles (narrator included, default orbit) share a voice unless allowed.",
   "type": "object",
   "required": [
     "schema_version",
@@ -52,7 +52,9 @@
               "orbit",
               "ridge",
               "reef",
-              "fathom"
+              "fathom",
+              "fable",
+              "nova"
             ]
           },
           "status": {
@@ -82,6 +84,40 @@
           "display_name": {
             "type": "string",
             "description": "Name shown in subtitles on a speaker change (e.g. 'O5-8')"
+          },
+          "candidates": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "voice",
+                "rationale_vi"
+              ],
+              "properties": {
+                "voice": {
+                  "enum": [
+                    "breeze",
+                    "juniper",
+                    "maple",
+                    "shimmer",
+                    "vale",
+                    "harp",
+                    "glimmer",
+                    "cove",
+                    "ember",
+                    "orbit",
+                    "ridge",
+                    "reef",
+                    "fathom",
+                    "fable",
+                    "nova"
+                  ]
+                },
+                "rationale_vi": {
+                  "type": "string"
+                }
+              }
+            }
           }
         }
       }
@@ -185,6 +221,102 @@
       "type": "integer",
       "minimum": 1,
       "description": "Incremented on every save; writers must hold the revision they loaded (optimistic lock)"
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "action",
+          "at",
+          "before"
+        ],
+        "properties": {
+          "action": {
+            "type": "string"
+          },
+          "at": {
+            "type": "string"
+          },
+          "before": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "audition_plans": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "role",
+          "part",
+          "line_id",
+          "text",
+          "voices",
+          "status",
+          "created_at"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "part": {
+            "type": "integer"
+          },
+          "line_id": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "voices": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "breeze",
+                "juniper",
+                "maple",
+                "shimmer",
+                "vale",
+                "harp",
+                "glimmer",
+                "cove",
+                "ember",
+                "orbit",
+                "ridge",
+                "reef",
+                "fathom",
+                "fable",
+                "nova"
+              ]
+            },
+            "minItems": 1
+          },
+          "status": {
+            "enum": [
+              "proposed",
+              "approved",
+              "rendering",
+              "completed",
+              "failed"
+            ]
+          },
+          "created_at": {
+            "type": "string"
+          },
+          "approved_at": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
     }
   },
   "$id": "voice-cast.schema.json"

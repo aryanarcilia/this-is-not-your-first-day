@@ -55,7 +55,7 @@ class ScriptSpineTests(unittest.TestCase):
     def test_first_sync(self):
         doc = self.repo.load("script_part", 1)
         self.assertEqual([l["id"] for l in doc["lines"]], ["P01-M05-001", "P01-M05-002", "P01-M05-003", "P01-M06-001"])
-        self.assertEqual(doc["lines"][1]["text"], "You've watched attempts to terminate. Listen.")
+        self.assertEqual(doc["lines"][1]["text"], "You've watched attempts to terminate — redacted. Listen.")
         self.assertEqual(doc["lines"][1]["text_marked"], "You've watched attempts to terminate [REDACTION]. Listen.")
         self.assertEqual(doc["lines"][1]["text_vi"], "Bà đã chứng kiến [TIẾNG NHIỄU].")
         self.assertEqual(doc["lines"][3]["text"], "Fine.")
@@ -75,8 +75,8 @@ class ScriptSpineTests(unittest.TestCase):
         doc = self.repo.load("script_part", 1)
         by_text = {l["text"]: l for l in doc["lines"]}
         self.assertEqual(by_text["We are going back to June."]["id"], "P01-M05-001")
-        self.assertEqual(by_text["You've watched attempts to terminate. Listen."]["id"], "P01-M05-002")
-        revised_line = by_text["Have you found it for?"]
+        self.assertEqual(by_text["You've watched attempts to terminate — redacted. Listen."]["id"], "P01-M05-002")
+        revised_line = by_text["Have you found it for — redacted?"]
         self.assertEqual(revised_line["id"], "P01-M05-003")
         self.assertIsNotNone(revised_line["text_changed_at"])
         self.assertEqual(by_text["Inserted first."]["id"], "P01-M05-004")   # new ID, never a reused one

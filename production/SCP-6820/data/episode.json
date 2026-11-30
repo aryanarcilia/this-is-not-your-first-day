@@ -13,8 +13,8 @@
     {
       "part": "P01",
       "script_path": "scripts-en/SCP-6820/part01-review.md",
-      "status": "draft",
-      "note_vi": ""
+      "status": "approved",
+      "note_vi": "User yêu cầu sửa 3 cụm trùng ở M01–M02 và render lại, 2026-11-29; user chưa đọc lời mới trước khi render."
     }
   ],
   "stages": {
@@ -66,5 +66,6 @@
   },
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-11-28T14:44:32+00:00"
+  "updated_at": "2026-11-29T14:46:59+00:00",
+  "revision": 4
 }

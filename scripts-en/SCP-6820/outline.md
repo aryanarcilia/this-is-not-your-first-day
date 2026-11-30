@@ -14,12 +14,19 @@ Các phần dưới là đơn vị soạn/review/thu âm, không mặc định c
 
 - `P00`: lời dẫn series trước INTRO; `I00`: INTRO không giọng; `M01–M45`: thân bài.
 - `NARRATOR`: nối nguồn, định hướng ngày, kể hành động được ghi, giải nghĩa vừa đủ, đánh dấu suy đoán. Không nói thay nhân vật ngay trước khi họ diễn đúng ý đó.
-- Hội thoại I, V, log cuối: diễn **từng vai**. Lời có thể chuyển thể bằng tiếng Anh mới nhưng giữ lập luận, thứ tự đáp, phản đối, ngập ngừng, hành động và mức chắc chắn.
+- Thoại nguồn theo hai loại (user chốt 2026-11-29; EDITORIAL_CONTRACT "Source dialogue: two types"). Loại 1 giữ **nguyên văn** P1, diễn từng vai; loại 2 được narrator kể lại đủ thông tin. Phân loại ở bảng dưới.
 - Báo cáo/đề xuất: người dẫn diễn nghĩa chi tiết, không ép thành cảnh đối thoại giả.
 - Báo cáo tự thuật Gears ở III04: phần ngôi tôi có thể do `ROLE_GEARS` diễn như đọc báo cáo, có giới thiệu ranh giới; không biến thành băng ghi cuộc trò chuyện.
 - VI: `ROLE_ENTITY` diễn đủ tiếng nói kết quả, không để người dẫn tóm tắt thay.
 - Vạch ẩn trong thoại: một cue nhiễu ngắn cố định mỗi nhóm, cùng sample mọi Addendum; im/không hiểu không tự thay bằng cue ấy.
 - Dịch nghĩa VI ngay dưới từng đoạn EN là yêu cầu của **script review sau này**. Vòng này chưa viết nên không có đoạn EN để dịch.
+
+### Phân loại thoại
+
+| Đoạn nguồn | Cảnh | Loại | Lý do / ranh giới | Trạng thái |
+|---|---|---|---|---|
+| Addendum I, hội nghị tiền đề xuất (TXT L721–806) | M05–M09 | 1 | Giới thiệu bối cảnh, mâu thuẫn O5-8 với nhóm, manh mối essophysics; không tách | User xác nhận 2026-11-29. Script P01 hiện đã viết lại, **chưa sửa** |
+| Mọi đoạn hội thoại khác (gồm Addendum V, log cuối) | | chưa phân loại | Phải đọc lại nguồn, lập bảng và được user duyệt trước khi viết phần chứa đoạn đó | Chờ |
 
 | ID vai | Cảnh dùng | Chức năng và kiểm soát |
 |---|---|---|

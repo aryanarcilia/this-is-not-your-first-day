@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "episode": "SCP-6820",
+  "updated_at": "2026-11-30T13:04:57+00:00",
+  "assets": [
+    {
+      "created_at": "2026-11-30T12:15:18+00:00",
+      "updated_at": "2026-11-30T13:04:57+00:00",
+      "id": "SFX-REDACTION",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-REDACTION.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-REDACTION.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "SFX-REDACTION"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/static/#sfx-1457",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/1457/1457.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-REDACTION.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 246244,
+        "sha256": "cc9f5435e533b0b40574227f0eca027c5eda444ec82725b5d9566e103c581f86",
+        "width": null,
+        "height": null,
+        "duration_s": 1.0
+      },
+      "status": "rejected",
+      "uses": [
+        {
+          "scene_id": null,
+          "line_ids": [
+            "P01-M05-012",
+            "P01-M07-008",
+            "P01-M07-010",
+            "P01-M08-001",
+            "P01-M08-002",
+            "P01-M09-006",
+            "P01-M09-007"
+          ],
+          "note": "Tiếng nhiễu ngắn cố định thay cho mọi vạch ẩn trong thoại: cùng file, cùng độ dài, cùng chất âm ở mọi Addendum. Không giọng người, không gầm, không nhạc."
+        }
+      ],
+      "notes": "C07: user chọn C10 đã filter thay thế, 2026-11-30"
+    },
+    {
+      "created_at": "2026-11-30T12:16:45+00:00",
+      "updated_at": "2026-11-30T13:04:57+00:00",
+      "id": "SFX-REDACTION-CUT",
+      "type": "sfx",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/sfx/derived/SFX-REDACTION-CUT.wav",
+      "sidecar": null,
+      "parent_id": "SFX-REDACTION-C10",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": null,
+        "credit_text": null
+      },
+      "tech": {
+        "bytes": 27502,
+        "sha256": "50d6b075b597f986b5ae5d376f909862a2cc608741a49335b69f40ce855dabc4"
+      },
+      "status": "inspected",
+      "uses": [],
+      "notes": "C10 do user thêm filter (bản stereo gốc: SFX-REDACTION-C10-psy-source.wav), chuyển mono 24 kHz, giữ nguyên độ dài và âm lượng. User nghe bản ghép và chọn 2026-11-30. License Mixkit chưa được xác nhận trên trình duyệt."
+    },
+    {
+      "created_at": "2026-11-30T13:04:57+00:00",
+      "updated_at": "2026-11-30T13:04:57+00:00",
+      "id": "SFX-REDACTION-C10",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-REDACTION-C10.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-REDACTION-C10.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "SFX-REDACTION"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/static/#sfx-2548",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/2548/2548.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-REDACTION-C10.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 765296,
+        "sha256": "dbe4bcc5b97cc3d00bde610b76b7b8605bfbf3650dc13a5cfa2159be651329f5",
+        "width": null,
+        "height": null,
+        "duration_s": 2.0
+      },
+      "status": "downloaded",
+      "uses": [
+        {
+          "scene_id": null,
+          "line_ids": [
+            "P01-M05-012",
+            "P01-M07-008",
+            "P01-M07-010",
+            "P01-M08-001",
+            "P01-M08-002",
+            "P01-M09-006",
+            "P01-M09-007"
+          ],
+          "note": "Tiếng nhiễu ngắn cố định thay cho mọi vạch ẩn trong thoại: cùng file, cùng độ dài, cùng chất âm ở mọi Addendum. Không giọng người, không gầm, không nhạc."
+        }
+      ],
+      "notes": "license text not machine-read; confirm Sound Effects Free License once in a browser"
+    }
+  ],
+  "revision": 5
+}

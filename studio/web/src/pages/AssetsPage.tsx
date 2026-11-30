@@ -1,11 +1,14 @@
+import { CastingReview } from '../components/CastingReview';
 import type { AssetItem, AssetLibrary, AssetUpdate, FileRef } from '@studio/shared';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { useMemo, useState, type ReactNode } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router';
 import { MediaPreview, formatBytes } from '../components/Media';
+import { VoiceBulkApprove } from '../components/VoiceBulkApprove';
+import { VoiceReview } from '../components/VoiceReview';
 import { Badge, Card, ErrorBox, PathLink, Spinner } from '../components/ui';
 import { ApiError, api, keys, useAssets } from '../lib/api';
-import { ASSET_STATUS_LABEL, ASSET_TONE, ASSET_TYPE_LABEL, LICENSE_LABEL, VOICE_STATE_LABEL } from '../lib/labels';
+import { ASSET_STATUS_LABEL, ASSET_TONE, ASSET_TYPE_LABEL, LICENSE_LABEL, VOICE_STATE_LABEL, roleName } from '../lib/labels';
 
 const S = ({ s, label }: { s: string; label?: string }) => <Badge tone={ASSET_TONE[s] ?? 'info'}>{label ?? s}</Badge>;
 
@@ -259,93 +262,46 @@ function Voice({ project, lib }: { project: string; lib: AssetLibrary }) {
   const [part, setPart] = useState(lib.voice[0]?.part ?? '');
   const [state, setState] = useState('');
   const [role, setRole] = useState('');
+  const [openId, setOpenId] = useState('');
   const vp = lib.voice.find((p) => p.part === part);
   const roles = useMemo(() => [...new Set(vp?.lines.map((l) => l.role) ?? [])].sort(), [vp]);
-  if (!lib.voice.length) return <Empty>Chưa có script part nào (chạy studio.py sync-script).</Empty>;
-  const lines = (vp?.lines ?? []).filter((l) => (!state || l.state === state) && (!role || l.role === role));
+  if (!vp) return <Empty>Chưa có script part nào (chạy studio.py sync-script).</Empty>;
+  const lines = vp.lines.filter((l) => (!state || l.state === state) && (!role || l.role === role));
+  const states = [['', 'Tất cả', vp.lines.length] as const,
+    ...Object.entries(VOICE_STATE_LABEL).map(([k, v]) => [k, v, vp.states[k as keyof typeof vp.states] ?? 0] as const).filter(([k, , n]) => n || k === state)];
   return (
     <>
       <div className="mb-3 flex flex-wrap items-center gap-2">
-        <select className={select} value={part} onChange={(e) => setPart(e.target.value)}>
-          {lib.voice.map((p) => (
-            <option key={p.part} value={p.part}>
-              {p.part}
-            </option>
-          ))}
-        </select>
-        <select className={select} value={state} onChange={(e) => setState(e.target.value)}>
-          <option value="">Mọi trạng thái</option>
-          {Object.entries(VOICE_STATE_LABEL).map(([k, v]) => (
-            <option key={k} value={k}>
-              {v} ({vp?.states[k as keyof typeof vp.states] ?? 0})
-            </option>
-          ))}
-        </select>
-        <select className={select} value={role} onChange={(e) => setRole(e.target.value)}>
+        {lib.voice.length > 1 && (
+          <select aria-label="Part" className={select} value={part} onChange={(e) => setPart(e.target.value)}>
+            {lib.voice.map((p) => <option key={p.part}>{p.part}</option>)}
+          </select>
+        )}
+        {states.map(([k, label, n]) => (
+          <button key={k} aria-pressed={state === k} onClick={() => setState(k)}
+            className={`rounded-full border px-3 py-1 text-xs ${state === k ? 'border-sky-500/60 bg-sky-500/15 text-sky-200' : 'border-ink-700 text-ink-300 hover:bg-ink-850'}`}>
+            {label} <span className="tabular-nums text-ink-500">{n}</span>
+          </button>
+        ))}
+        <select aria-label="Vai" className={`${select} ml-auto`} value={role} onChange={(e) => setRole(e.target.value)}>
           <option value="">Mọi vai</option>
-          {roles.map((r) => (
-            <option key={r}>{r}</option>
-          ))}
+          {roles.map((r) => <option key={r} value={r}>{roleName(r)}</option>)}
         </select>
-        <span className="text-[11px] text-ink-500">
-          {lines.length}/{vp?.lines.length ?? 0} line · duyệt voice bằng voice_tool.py review (nút duyệt trên UI: bước 3b)
-        </span>
       </div>
-      <table className="w-full">
-        <tbody className="divide-y divide-ink-800">
-          {lines.map((l) => {
-            const current = l.takes.find((t) => t.current);
-            return (
-              <tr key={l.id} className="align-top">
-                <td className="w-36 py-2 pr-3">
-                  <div className="font-mono text-[11px] text-ink-500">{l.id}</div>
-                  <div className="text-[11px] font-semibold text-ink-300">{l.role}</div>
-                </td>
-                <td className="py-2 pr-3">
-                  <div className="text-sm">{l.text}</div>
-                  {l.text_vi && <div className="mt-0.5 text-xs text-ink-500">{l.text_vi}</div>}
-                  {l.review.notes && <div className="mt-0.5 text-[11px] text-amber-300">Ghi chú: {l.review.notes}</div>}
-                </td>
-                <td className="w-28 py-2 pr-3">
-                  <S s={l.state} label={VOICE_STATE_LABEL[l.state]} />
-                  {l.takes.length > 0 && <div className="mt-1 text-[10px] text-ink-500">{l.takes.length} take</div>}
-                </td>
-                <td className="w-72 py-2">{current ? <MediaPreview project={project} file={current.file} /> : <span className="text-xs text-ink-700">—</span>}</td>
-              </tr>
-            );
-          })}
-        </tbody>
-      </table>
+      <VoiceBulkApprove project={project} part={vp} lines={lines} />
+      <div className="divide-y divide-ink-800 overflow-hidden rounded-lg border border-ink-800 bg-ink-900">
+        {/* Filtered-out lines stay mounted (hidden) so unsaved notes are kept. */}
+        {vp.lines.map((l) => (
+          <div key={`${part}/${l.id}`} hidden={!lines.includes(l)}>
+            <VoiceReview project={project} part={vp} line={l} open={openId === l.id} onToggle={() => setOpenId(openId === l.id ? '' : l.id)} />
+          </div>
+        ))}
+        {!lines.length && <div className="p-4"><Empty>Không có đoạn nào khớp bộ lọc.</Empty></div>}
+      </div>
     </>
   );
 }
 
-function Auditions({ project, lib }: { project: string; lib: AssetLibrary }) {
-  if (!lib.auditions.length) return <Empty>Chưa có audition giọng nào.</Empty>;
-  return (
-    <div className="space-y-3">
-      {lib.auditions.map((a) => (
-        <div key={a.id} className="rounded-md border border-ink-800 bg-ink-850 p-3">
-          <div className="flex items-center gap-2 text-xs">
-            <span className="font-semibold">{a.role}</span>
-            <span className="font-mono text-[11px] text-ink-500">{a.id}</span>
-          </div>
-          <p className="mt-1 text-sm text-ink-300">“{a.text}”</p>
-          <div className="mt-2 grid gap-2 md:grid-cols-2">
-            {a.results.map((r) => (
-              <div key={r.voice} className="flex items-center gap-3">
-                <span className="w-16 font-mono text-xs">{r.voice}</span>
-                <MediaPreview project={project} file={r.file} />
-                {r.verdict && <S s={r.verdict === 'rejected' ? 'rejected' : 'approved'} label={r.verdict} />}
-              </div>
-            ))}
-          </div>
-          {a.results.some((r) => r.notes) && <div className="mt-1 text-[11px] text-ink-500">{[...new Set(a.results.map((r) => r.notes).filter(Boolean))].join(' · ')}</div>}
-        </div>
-      ))}
-    </div>
-  );
-}
 
 function Outputs({ project, lib }: { project: string; lib: AssetLibrary }) {
   if (!lib.outputs.length) return <Empty>Chưa build timeline nào (tools/timeline/timeline_tool.py build).</Empty>;
@@ -413,8 +369,8 @@ export function AssetsPage() {
     { key: 'registered', label: 'Đã đăng ký', n: lib.registered.length, body: <Registered project={id} lib={lib} /> },
     { key: 'images', label: 'Ảnh AI', n: lib.images.length, body: <Images project={id} lib={lib} /> },
     { key: 'sounds', label: 'Cue âm thanh', n: lib.sounds.length, body: <Sounds lib={lib} /> },
+    { key: 'auditions', label: 'Audition', n: lib.casting.length, body: <CastingReview project={id} lib={lib} /> },
     { key: 'voice', label: 'Voice', n: voiceLines, body: <Voice project={id} lib={lib} /> },
-    { key: 'auditions', label: 'Audition', n: lib.auditions.length, body: <Auditions project={id} lib={lib} /> },
     { key: 'outputs', label: 'Timeline & phụ đề', n: lib.outputs.length, body: <Outputs project={id} lib={lib} /> },
     { key: 'documents', label: 'Script & tài liệu', n: lib.documents.length, body: <Documents lib={lib} /> },
     { key: 'untracked', label: 'Chưa đăng ký', n: lib.untracked.length, body: <Untracked project={id} lib={lib} /> },
@@ -433,16 +389,16 @@ export function AssetsPage() {
           </div>
           <h1 className="mt-1 text-xl font-semibold">Assets của {id}</h1>
         </div>
-        <dl className="flex gap-6 text-right">
+        <dl className="flex flex-wrap gap-x-4 gap-y-1 text-xs">
           {[
             ['File trên máy', String(lib.totals.files)],
             ['Dung lượng', formatBytes(lib.totals.bytes)],
             ['Thiếu file', String(lib.totals.missing)],
             ['Chưa đăng ký', String(lib.totals.untracked)],
           ].map(([k, v]) => (
-            <div key={k}>
-              <dt className="text-[11px] text-ink-500">{k}</dt>
-              <dd className={`text-lg font-semibold tabular-nums ${(k === 'Thiếu file' || k === 'Chưa đăng ký') && v !== '0' ? 'text-amber-300' : ''}`}>{v}</dd>
+            <div key={k} className="flex gap-1">
+              <dt className="text-ink-500">{k}</dt>
+              <dd className={`font-semibold tabular-nums ${(k === 'Thiếu file' || k === 'Chưa đăng ký') && v !== '0' ? 'text-amber-300' : ''}`}>{v}</dd>
             </div>
           ))}
         </dl>
@@ -460,7 +416,7 @@ export function AssetsPage() {
         ))}
       </nav>
 
-      <Card>{active.body}</Card>
+      {active.key === 'voice' || active.key === 'auditions' ? active.body : <Card>{active.body}</Card>}
     </div>
   );
 }

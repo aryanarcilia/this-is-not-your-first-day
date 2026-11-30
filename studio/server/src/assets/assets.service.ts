@@ -9,11 +9,15 @@ import type {
   OutputView,
   SoundCueView,
   VoicePartView,
+  VoiceReviewUpdate,
+  VoiceBulkReview,
+  CastingUpdate,
+  CastingRoleView,
 } from '@studio/shared';
 import { posix } from 'node:path';
 import { PythonService } from '../python/python.service';
 import { PROJECT_RE, RepoService } from '../repo/repo.service';
-import { currentTake, isMedia, mediaKind, mimeOf, voiceState } from './media';
+import { currentTake, isMedia, mediaKind, mimeOf, takeMatches, voiceState } from './media';
 
 /** Folders whose media files must all be accounted for by some data document. */
 const SCANNED = ['assets', 'voice', 'subtitles', 'capcut'];
@@ -62,6 +66,9 @@ export class AssetsService {
     const data = `production/${id}/data`;
     const known = new Set<string>();
     const json = <T>(rel: string) => this.repo.readJson<T>(`${data}/${rel}`);
+    const cast = json<any>('voice_cast.json');
+    const casting = new Map<string, CastingRoleView>();
+    const scriptRevisions: Record<string, number> = {};
     this.onDrive = new Set(Object.keys(this.repo.readJson<any>(`production/${id}/media.lock.json`)?.files ?? {}));
 
     // Registered media (authoritative registry).
@@ -139,19 +146,49 @@ export class AssetsService {
     for (const nn of parts) {
       const script = json<any>(`script/part${nn}.json`);
       if (!script) continue;
-      const vp = json<any>(`voice/part${nn}.json`)?.lines ?? {};
+      const voiceDoc = json<any>(`voice/part${nn}.json`);
+      scriptRevisions[script.part] = script.revision ?? 0;
+      const vp = voiceDoc?.lines ?? {};
+      const tl = json<any>(`timeline/part${nn}.json`);
+      const tlStale = Boolean(json<any>('index.json')?.timeline?.parts?.find((p: any) => p.part === script.part)?.stale);
+      const built = new Map<string, any>((tl?.lines ?? []).map((l: any) => [l.line_id, l]));
       const states: VoicePartView['states'] = {};
       const lines = script.lines.map((l: any) => {
         const v = vp[l.id];
-        const state = voiceState(l.text_hash, v);
+        const entry = cast?.roles?.[l.role];
+        if (!casting.has(l.role)) {
+          const candidates = new Map<string, { voice: string; rationale_vi: string }>();
+          for (const c of entry?.candidates ?? []) candidates.set(c.voice, c);
+          for (const voice of [entry?.voice, ...(entry?.alternates ?? [])].filter(Boolean)) {
+            if (!candidates.has(voice)) candidates.set(voice, { voice, rationale_vi: voice === entry?.voice ? entry?.rationale_vi ?? '' : 'Ứng viên cũ; cần nghe thử' });
+          }
+          casting.set(l.role, { role: l.role, voice: entry?.voice ?? null, status: entry?.status ?? 'unassigned',
+            profile_vi: entry?.profile_vi ?? '', rationale_vi: entry?.rationale_vi ?? '', candidates: [...candidates.values()],
+            parts: [], scenes: [], lines: [] });
+        }
+        const inventory = casting.get(l.role)!;
+        if (!inventory.parts.includes(script.part)) inventory.parts.push(script.part);
+        const scene = `${script.part}/${l.scene}`;
+        if (!inventory.scenes.includes(scene)) inventory.scenes.push(scene);
+        inventory.lines.push({ id: l.id, text: l.text, text_vi: l.text_vi ?? '' });
+        const state = voiceState(l.text_hash, v, l, cast);
         states[state] = (states[state] ?? 0) + 1;
-        const cur = currentTake(l.text_hash, v);
+        const cur = currentTake(l.text_hash, v, l, cast);
+        const mix = built.get(l.id);
+        const preview = mix?.preview ? this.ref(mix.preview, known) : null;
+        // Old if the part must be rebuilt, or this line's take or hand-set cuts differ from the build.
+        const cuts = cur?.redaction_cuts;
+        const outdated = tlStale || !cur || cur.take !== mix?.take ||
+          Boolean(cuts && JSON.stringify(cuts) !== JSON.stringify((mix?.redactions ?? []).map((r: any) => r.take_cut_s)));
         return {
           id: l.id,
           scene: l.scene,
           role: l.role,
-          text: l.text,
+          text: l.redactions ? String(l.text_marked).replaceAll('[REDACTION]', '█████') : l.text,
+          redacted_preview: preview ? { file: preview, take: mix.take, stale: outdated } : null,
           text_vi: l.text_vi ?? '',
+          planned_voice: entry?.voice ?? null,
+          casting_status: entry?.status ?? 'unassigned',
           state,
           review: { status: v?.review?.status ?? 'pending', chosen_take: v?.review?.chosen_take ?? null, notes: v?.review?.notes ?? '', actor: v?.review?.actor ?? null },
           takes: (v?.takes ?? []).map((t: any) => {
@@ -164,13 +201,14 @@ export class AssetsService {
               duration_s: t.duration_s,
               text_match: t.text_match,
               current: cur?.take === t.take,
+              matches_text: t.text_hash === l.text_hash,
+              matches_cast: takeMatches(l.text_hash, t, l, cast),
             };
           }),
         };
       });
-      voice.push({ part: script.part, states, lines });
+      voice.push({ part: script.part, revision: voiceDoc?.revision ?? 0, script_revision: script.revision ?? 0, cast_revision: cast?.revision ?? 0, states, lines });
 
-      const tl = json<any>(`timeline/part${nn}.json`);
       if (tl) {
         const audio = this.ref(tl.audio?.file, known);
         if (audio) outputs.push({ label_vi: 'Voice ghép (assembled)', part: script.part, file: audio, note: tl.provisional ? 'tạm tính' : undefined });
@@ -220,12 +258,15 @@ export class AssetsService {
 
     return {
       project: id,
-      revisions: { assets: assetsDoc?.revision ?? 0 },
+      revisions: { assets: assetsDoc?.revision ?? 0, cast: cast?.revision ?? 0, scripts: scriptRevisions },
       registered,
       images,
       sounds,
       voice,
       auditions,
+      casting: [...casting.values()].sort((a, b) => a.role.localeCompare(b.role)),
+      audition_plans: cast?.audition_plans ?? [],
+      voice_catalog: this.repo.readJson<any>('tools/studio/voice_catalog.json')?.voices ?? [],
       outputs,
       documents,
       untracked,
@@ -237,6 +278,18 @@ export class AssetsService {
       },
       vocab: { asset_statuses: props.status.enum, license_classes: props.license.properties.class.enum },
     };
+  }
+
+  async updateCasting(id: string, body: CastingUpdate): Promise<AssetLibrary> {
+    this.check(id);
+    if (!body || !Number.isSafeInteger(body.revision) || body.revision < 0 ||
+        !body.script_revisions || typeof body.script_revisions !== 'object' ||
+        typeof body.role !== 'string' || !/^(NARRATOR|ROLE_[A-Z0-9_]+)$/.test(body.role) ||
+        !['propose', 'approve', 'plan', 'approve-plan', 'audition-verdict'].includes(body.action)) {
+      throw new BadRequestException('Thiếu action/role/revision casting/script hợp lệ');
+    }
+    await this.python.write(['voice-casting', '--episode', id, '--payload', JSON.stringify(body)]);
+    return this.library(id);
   }
 
   /** Edit one registered asset through studio.py asset (validated, locked). */
@@ -260,6 +313,49 @@ export class AssetsService {
     if (body.note !== undefined) args.push('--note', String(body.note));
     if (args.length === base) throw new BadRequestException('Không có thay đổi nào');
     await this.python.write(args);
+    return this.library(id);
+  }
+
+  /** Record a human verdict through the shared Python voice tool, never write JSON here. */
+  async reviewVoice(id: string, part: string, line: string, body: VoiceReviewUpdate): Promise<AssetLibrary> {
+    this.check(id);
+    if (!/^P\d{2,}$/.test(part) || !/^P\d{2,}-[A-Z]+\d*[A-Za-z]?-\d{3}$/.test(line) || !line.startsWith(`${part}-`)) {
+      throw new BadRequestException('Part/line voice không hợp lệ');
+    }
+    if (!Number.isSafeInteger(body?.revision) || body.revision < 0 ||
+        !Number.isSafeInteger(body?.script_revision) || body.script_revision < 0 ||
+        !Number.isSafeInteger(body?.cast_revision) || body.cast_revision! < 0) {
+      throw new BadRequestException('Thiếu revision voice/script/casting hợp lệ');
+    }
+    if (!['pending', 'approved', 'needs_retake'].includes(body.status) ||
+        (body.choose !== undefined && (!Number.isSafeInteger(body.choose) || body.choose < 1)) ||
+        (body.note !== undefined && (typeof body.note !== 'string' || body.note.length > 10000))) {
+      throw new BadRequestException('Verdict, take hoặc ghi chú không hợp lệ');
+    }
+    const args = ['voice-review', '--episode', id, '--part', String(Number(part.slice(1))),
+      '--line', line, '--status', body.status, '--revision', String(body.revision),
+      '--script-revision', String(body.script_revision)];
+    if (body.choose !== undefined) args.push('--choose', String(body.choose));
+    if (body.cast_revision !== undefined) {
+      if (!Number.isSafeInteger(body.cast_revision) || body.cast_revision < 0) throw new BadRequestException('cast_revision không hợp lệ');
+      args.push('--cast-revision', String(body.cast_revision));
+    }
+    if (body.note !== undefined) args.push(`--note=${body.note}`);
+    await this.python.write(args);
+    return this.library(id);
+  }
+
+  async bulkReviewVoice(id: string, part: string, body: VoiceBulkReview): Promise<AssetLibrary> {
+    this.check(id);
+    const revisions = [body?.revision, body?.script_revision, body?.cast_revision];
+    if (!/^P\d{2,}$/.test(part) || !revisions.every((r) => Number.isSafeInteger(r) && r >= 0) ||
+        !Array.isArray(body.lines) || !body.lines.length || body.lines.length > 500 ||
+        !body.lines.every((l) => typeof l === 'string' && /^P\d{2,}-[A-Z]+\d*[A-Za-z]?-\d{3}$/.test(l) && l.startsWith(`${part}-`))) {
+      throw new BadRequestException('Part, revision hoặc danh sách đoạn không hợp lệ');
+    }
+    await this.python.write(['voice-bulk-review', '--episode', id, '--part', String(Number(part.slice(1))),
+      '--revision', String(body.revision), '--script-revision', String(body.script_revision),
+      '--cast-revision', String(body.cast_revision), '--lines', ...body.lines]);
     return this.library(id);
   }
 

@@ -1,37 +1,23 @@
-SCP-6820 part01 review - final permitted-source lexical check
-Date: 2026-11-28 (Asia/Ho_Chi_Minh)
-Command: python3 tools/originality/check_overlap.py scripts-en/SCP-6820/part01-review.md research/SCP-6820/sources/scp-wiki/scp-6820-2026-11-28.txt research/SCP-6820/notes.md knowledge/NARRATOR_MOVES_EN.md
-Draft SHA-256: 92507aa122ba7860d5e50a70ccfd5c0257b0bb7add1155e8cac04214ff07e364
-Exit code: 0
+SCP-6820 part01 review - lexical check after narrator fix M01-M02
+Date: 2026-11-29 (Asia/Ho_Chi_Minh)
+Command: check_overlap.py part01-review.md <primary txt> notes.md NARRATOR_MOVES_EN.md inbox/*.md sources/reddit/*.md
+Exit code: 1 (one hit: verbatim primary dialogue across a removed <brief pause>)
 
-extracted English words: 1596  (~10.6 min at 150 wpm)
-     102 words | cum   0.7 min | M01 — Một thông báo từ dòng thời gian khác
-     210 words | cum   2.1 min | M02 — Bốn nhãn, không phải một thang sức mạnh
+extracted English words: 1522  (~10.1 min at 150 wpm)
+     108 words | cum   0.7 min | M01 — Một thông báo từ dòng thời gian khác
+     211 words | cum   2.1 min | M02 — Bốn nhãn, không phải một thang sức mạnh
      222 words | cum   3.6 min | M03 — Năm câu hỏi Foundation đặt ra cho chính mình
      301 words | cum   5.6 min | M04 — Vũ khí đã làm gì, và thứ còn ở lại
-     218 words | cum   7.0 min | M05 — Ngày 6/6/2006: một cuộc họp không có trong l
-     138 words | cum   7.9 min | M06 — Một vật thể mang hình dạng của ý tưởng
-      99 words | cum   8.6 min | M07 — O5-8 chưa thấy nó giúp được gì
-     113 words | cum   9.4 min | M08 — Chỉ một phần khái niệm chạm vào trí quyển
-      88 words | cum   9.9 min | M09 — Không phải quên nó, mà làm cho nó có thể bị 
-      76 words | cum  10.4 min | M10 — Từ buổi họp sang đề xuất
+     206 words | cum   7.0 min | M05 — Ngày 6/6/2006: một cuộc họp không có trong l
+     115 words | cum   7.8 min | M06 — Một vật thể mang hình dạng của ý tưởng
+     104 words | cum   8.4 min | M07 — O5-8 chưa thấy nó giúp được gì
+      67 words | cum   8.9 min | M08 — Chỉ một phần khái niệm chạm vào trí quyển
+      82 words | cum   9.4 min | M09 — Không phải quên nó, mà làm cho nó có thể bị 
+      76 words | cum   9.9 min | M10 — Từ buổi họp sang đề xuất
 research/SCP-6820/notes.md: 0 secondary-only 5-grams
 knowledge/NARRATOR_MOVES_EN.md: 0 secondary-only 5-grams
+research/SCP-6820/inbox/01-reddit-18uc3h4.md: 1 secondary-only 5-grams
+    to following natural law meaning
+research/SCP-6820/sources/reddit/18uc3h4-retrieval-log.md: 0 secondary-only 5-grams
+research/SCP-6820/sources/reddit/R1-notes.md: 0 secondary-only 5-grams
 NOTE: lexical check only; ideas/structure need a separate review.
-
-Scope limitation: NO direct Reddit/declass comparison. Prohibited inbox and Reddit files were not read or passed to the tool.
-Initial pass: two date-pronunciation frame matches against NARRATOR_MOVES_EN; rewritten and checked again.
-
-Independent spoken count (same regex; all redaction tags excluded):
-M01: 109 words; 0 redaction cue(s); cumulative 109 words / 0:44
-M02: 212 words; 0 redaction cue(s); cumulative 321 words / 2:08
-M03: 226 words; 0 redaction cue(s); cumulative 547 words / 3:39
-M04: 313 words; 0 redaction cue(s); cumulative 860 words / 5:44
-M05: 219 words; 1 redaction cue(s); cumulative 1079 words / 7:12
-M06: 138 words; 0 redaction cue(s); cumulative 1217 words / 8:07
-M07: 95 words; 2 redaction cue(s); cumulative 1312 words / 8:45
-M08: 105 words; 4 redaction cue(s); cumulative 1417 words / 9:27
-M09: 84 words; 2 redaction cue(s); cumulative 1501 words / 10:00
-M10: 77 words; 0 redaction cue(s); cumulative 1578 words / 10:31
-Total: 1578 words; 9 cues; 57 English paragraphs with immediate Vietnamese glosses.
-Roles and paragraph counts: {'NARRATOR': 33, 'ROLE_O5_8': 5, 'ROLE_GENEVIEVE': 13, 'ROLE_GEARS': 3, 'ROLE_PHMD': 3}

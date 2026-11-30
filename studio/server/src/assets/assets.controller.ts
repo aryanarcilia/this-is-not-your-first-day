@@ -1,5 +1,5 @@
 import { Body, Controller, Get, NotFoundException, Param, Put, Query, Req, Res } from '@nestjs/common';
-import type { AssetUpdate } from '@studio/shared';
+import type { AssetUpdate, VoiceReviewUpdate, VoiceBulkReview, CastingUpdate } from '@studio/shared';
 import type { Request, Response } from 'express';
 import fs from 'node:fs';
 import { AuthService } from '../sync/auth.service';
@@ -25,6 +25,21 @@ export class AssetsController {
   @Put('assets/:assetId')
   update(@Param('id') id: string, @Param('assetId') assetId: string, @Body() body: AssetUpdate) {
     return this.assets.update(id, assetId, body);
+  }
+
+  @Put('voice/:part/:line/review')
+  review(@Param('id') id: string, @Param('part') part: string, @Param('line') line: string, @Body() body: VoiceReviewUpdate) {
+    return this.assets.reviewVoice(id, part, line, body);
+  }
+
+  @Put('voice/:part/bulk-review')
+  bulkReview(@Param('id') id: string, @Param('part') part: string, @Body() body: VoiceBulkReview) {
+    return this.assets.bulkReviewVoice(id, part, body);
+  }
+
+  @Put('casting')
+  casting(@Param('id') id: string, @Body() body: CastingUpdate) {
+    return this.assets.updateCasting(id, body);
   }
 
   /**

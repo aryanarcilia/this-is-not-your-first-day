@@ -6,7 +6,12 @@ Data contract: .agents/skills/scp-studio-data/SKILL.md. Reads the script spine
 names, and the image/sound/asset links. Writes:
 
   data/timeline/partNN.json                     line timings, gaps, subtitle cues, settings
+  production/SCP-XXXX/voice/assembled/lines/partNN/<LINE>.wav
+                                                  each redacted line as it sounds in the part (for review)
   production/SCP-XXXX/voice/assembled/partNN.wav  chosen takes + planned gaps (not in --estimate)
+  production/SCP-XXXX/voice/assembled/stems/partNN/partNN.<ROLE>.wav
+                                                  one full-length track per role (not in --estimate),
+                                                  plus partNN.REDACTION.wav (the noise, see redaction.py)
   production/SCP-XXXX/subtitles/partNN.en.srt   English subtitles
   production/SCP-XXXX/subtitles/partNN.map.md   time-coded scene/line/asset map for picture editing
 
@@ -29,6 +34,8 @@ import wave
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "studio"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import redaction  # noqa: E402
 import studio_store as store  # noqa: E402
 
 DEFAULTS = {
@@ -51,6 +58,55 @@ def read_wav(path):
     if params.sampwidth != 2 or params.nchannels != 1:
         raise ValueError(f"{path}: expected 16-bit mono WAV, got {params.sampwidth * 8}-bit {params.nchannels} ch")
     return params.framerate, frames
+
+
+def write_wav(path, rate, pcm):
+    with wave.open(str(path), "wb") as out:
+        out.setnchannels(1)
+        out.setsampwidth(2)
+        out.setframerate(rate)
+        out.writeframes(bytes(pcm))
+
+
+def write_stems(folder, number, rate, pcm, segments, noise_spans=()):
+    """One WAV per role, as long as the assembled track and silent outside that role's lines.
+    Stacked at 00:00 they reproduce the assembled WAV exactly, so the SRT still matches."""
+    folder.mkdir(parents=True, exist_ok=True)
+    out = []
+    dry, tracks = bytearray(pcm), dict(segments)
+    for start, end in noise_spans:      # the noise gets its own stem, so voice effects never touch it
+        dry[start:end] = bytes(end - start)
+    if noise_spans:
+        tracks["REDACTION"] = list(noise_spans)
+    for role, spans in tracks.items():
+        source = pcm if role == "REDACTION" else dry
+        track = bytearray(len(pcm))
+        for start, end in spans:
+            track[start:end] = source[start:end]
+        path = folder / f"part{number:02d}.{role}.wav"
+        write_wav(path, rate, track)
+        out.append({"role": role, "file": store.rel(path), "sha256": store.file_sha256(path)})
+    # Drop stems of roles that no longer speak in this part (tool-owned file names only).
+    current = {Path(stem["file"]).name for stem in out}
+    for old in folder.glob(f"part{number:02d}.*.wav"):
+        if old.name not in current:
+            old.unlink()
+    return out
+
+
+def write_previews(folder, rate, pcm, previews, lines_out):
+    """One WAV per redacted line, cut from the assembled track, so review can hear the final audio."""
+    if previews:
+        folder.mkdir(parents=True, exist_ok=True)
+    for line in lines_out:
+        if line["line_id"] in previews:
+            start, end = previews[line["line_id"]]
+            path = folder / f"{line['line_id']}.wav"
+            write_wav(path, rate, pcm[start:end])
+            line["preview"] = store.rel(path)
+    for old in folder.glob("*.wav"):        # tool-owned folder
+        if old.stem not in previews:
+            old.unlink()
 
 
 def pauses(frames, rate, window_s=0.02, min_len_s=0.12, rel_db=-32.0):
@@ -216,7 +272,7 @@ def time_cues(cues, start, end, silences, snap):
 # ------------------------------------------------------------------ build
 
 def speaker_name(role, cast):
-    entry = (cast.get("roles") or {}).get(role, {})
+    entry = ((cast or {}).get("roles") or {}).get(role, {})
     return entry.get("display_name") or role.removeprefix("ROLE_").replace("_", "-")
 
 
@@ -243,12 +299,12 @@ def cmd_build(args):
         settings["aligner"] = "proportional"
     script = store.load(episode, "script_part", number)
     voice = store.load(episode, "voice_part", number, default={"lines": {}})
-    cast = store.load(episode, "voice_cast", default=store.empty("voice_cast", episode))
+    cast = store.load(episode, "voice_cast", default={}) or None
     ep_dir = store.episode_dir(episode)
 
     chosen, missing = {}, []
     for line in script["lines"]:
-        take = store.current_take(line, voice["lines"].get(line["id"]))
+        take = store.current_take(line, voice["lines"].get(line["id"]), cast)
         if take and take.get("wav") and (store.REPO / take["wav"]).is_file():
             chosen[line["id"]] = take
         else:
@@ -268,6 +324,9 @@ def cmd_build(args):
     rate, pcm = None, bytearray()
     t, prev = 0.0, None
     lines_out, gaps, subs, warnings = [], [], [], []
+    segments = {}   # role -> [(byte_start, byte_end)] inside the assembled PCM
+    noise_spans = []
+    previews = {}   # line_id -> (byte_start, byte_end) of lines that carry the noise
     for line in script["lines"]:
         # Gap before this line.
         if prev is not None:
@@ -292,7 +351,7 @@ def cmd_build(args):
                              "end_s": round(t + length, 3), "before_line_id": line["id"]})
                 t, pcm = advance(t, length, pcm, rate)
         take = chosen.get(line["id"])
-        silences = []
+        silences, hidden = [], []
         if take:
             take_rate, frames = read_wav(store.REPO / take["wav"])
             if rate is None:
@@ -300,6 +359,8 @@ def cmd_build(args):
                 pcm = bytearray(b"\x00\x00" * int(round(t * rate)))
             if take_rate != rate:
                 sys.exit(f"{take['wav']}: sample rate {take_rate} differs from {rate}; re-render or convert first")
+            if line.get("redactions"):
+                frames, hidden = replace_redactions(episode, line, take, frames, rate, warnings)
             raw_duration = len(frames) / 2 / rate
             raw_silences = pauses(frames, rate)
             r0, r1 = speech_span(raw_duration, raw_silences)
@@ -311,6 +372,14 @@ def cmd_build(args):
             duration = len(frames) / 2 / rate
             silences = [(max(0.0, a - cut0), min(duration, b - cut0)) for a, b in raw_silences if b > cut0 and a < cut1]
             s0, s1 = r0 - cut0, r1 - cut0
+            segments.setdefault(line["role"], []).append((len(pcm), len(pcm) + len(frames)))
+            if hidden:
+                previews[line["id"]] = (len(pcm), len(pcm) + len(frames))
+            trimmed = int(cut0 * rate)
+            for item in hidden:
+                a, b = (max(0, min(x - trimmed, len(frames) // 2)) for x in item.pop("samples"))
+                noise_spans.append((len(pcm) + a * 2, len(pcm) + b * 2))
+                item.update(start_s=round(t + a / rate, 3), end_s=round(t + b / rate, 3))
             pcm.extend(frames)
             estimated = False
         else:
@@ -321,7 +390,8 @@ def cmd_build(args):
         lines_out.append({"line_id": line["id"], "scene": line["scene"], "role": line["role"],
                           "take": take["take"] if take else None, "estimated": estimated,
                           "start_s": round(start, 3), "end_s": round(end, 3),
-                          "speech_start_s": round(start + s0, 3), "speech_end_s": round(start + s1, 3)})
+                          "speech_start_s": round(start + s0, 3), "speech_end_s": round(start + s1, 3),
+                          **({"redactions": hidden} if hidden else {})})
         # Subtitles for the line.
         text = display_text(line, settings)
         # Slack so every cue can be wrapped into lines of max_line_chars at a real space.
@@ -339,6 +409,8 @@ def cmd_build(args):
         prev = line
 
     finalize_cues(subs, settings, warnings)
+    if any(line.get("redactions") for line in script["lines"]) and chosen:
+        settings["redaction_noise_sha256"] = store.file_sha256(redaction.noise_asset(episode))
     sub_dir = ep_dir / "subtitles"
     sub_dir.mkdir(parents=True, exist_ok=True)
     srt_path = sub_dir / f"part{number:02d}.en.srt"
@@ -348,19 +420,18 @@ def cmd_build(args):
     if not provisional and rate:
         wav_path = ep_dir / "voice" / "assembled" / f"part{number:02d}.wav"
         wav_path.parent.mkdir(parents=True, exist_ok=True)
-        with wave.open(str(wav_path), "wb") as out:
-            out.setnchannels(1)
-            out.setsampwidth(2)
-            out.setframerate(rate)
-            out.writeframes(bytes(pcm))
-        audio.update(file=store.rel(wav_path), sha256=store.file_sha256(wav_path))
+        write_wav(wav_path, rate, pcm)
+        audio.update(file=store.rel(wav_path), sha256=store.file_sha256(wav_path),
+                     stems=write_stems(wav_path.parent / "stems" / f"part{number:02d}", number, rate, pcm, segments,
+                                        noise_spans))
+        write_previews(wav_path.parent / "lines" / f"part{number:02d}", rate, pcm, previews, lines_out)
     if provisional:
         warnings.insert(0, f"PROVISIONAL: {len(missing)} of {len(script['lines'])} lines estimated at {settings['estimate_cps']} chars/s; no WAV assembled")
 
     map_path = sub_dir / f"part{number:02d}.map.md"
     map_path.write_text(visual_map(episode, script, lines_out, gaps, provisional), encoding="utf-8")
     doc = {"part": script["part"], "built_at": store.now(), "provisional": provisional,
-           "inputs_hash": store.timeline_inputs_hash(script["lines"], voice, settings), "settings": settings,
+           "inputs_hash": store.timeline_inputs_hash(script["lines"], voice, settings, cast), "settings": settings,
            "audio": audio, "lines": lines_out, "gaps": gaps, "subtitles": subs,
            "exports": {"srt": store.rel(srt_path), "map": store.rel(map_path)}, "warnings": warnings}
     store.save(episode, "timeline", doc, part=number)
@@ -368,12 +439,43 @@ def cmd_build(args):
           f"({'PROVISIONAL - estimated durations' if provisional else 'from rendered takes'})")
     if audio["file"]:
         print(f"  audio    {audio['file']}")
+        for stem in audio["stems"]:
+            print(f"  stem     {stem['file']}")
     print(f"  srt      {store.rel(srt_path)}")
     print(f"  map      {store.rel(map_path)}")
     for warning in warnings[:15]:
         print("  WARNING " + warning)
     if len(warnings) > 15:
         print(f"  ... {len(warnings) - 15} more warnings in the timeline JSON")
+
+
+def replace_redactions(episode, line, take, frames, rate, warnings):
+    """Splice the fixed noise over each spoken placeholder. Returns (frames, noise positions)."""
+    spoken = take.get("spoken_text") or line["text"]
+    markers = re.findall(r"\[REDACTION\]|redacted", line["text_marked"], re.I)
+    wanted = [m == "[REDACTION]" for m in markers]
+    if len(re.findall("redacted", spoken, re.I)) != len(wanted) or wanted.count(True) != line["redactions"]:
+        sys.exit(f"{line['id']}: the take does not speak the redaction placeholder; "
+                 "run studio.py sync-script and re-render this line")
+    samples = array.array("h", frames)
+    if sys.byteorder == "big":
+        samples.byteswap()
+    try:
+        cuts = (redaction.manual_cuts(take, line["redactions"])
+                or redaction.find_cuts(store.REPO / take["wav"], samples, rate, wanted))
+        out, spans = redaction.splice(samples, rate, cuts, redaction.load_noise(episode, rate))
+    except redaction.RedactionError as exc:
+        sys.exit(f"ERROR: {line['id']}: {exc}")
+    if sys.byteorder == "big":
+        out.byteswap()
+    hidden = []
+    for cut, span in zip(cuts, spans):
+        hidden.append({"samples": span, "take_cut_s": [cut["start_s"], cut["end_s"]], "confident": cut["confident"]})
+        if not cut["confident"]:
+            kind = "hand-set" if take.get("redaction_cuts") else "uncertain"
+            warnings.append(f"CHECK BY EAR: {line['id']} {kind} redaction cut "
+                            f"{cut['start_s']:.2f}-{cut['end_s']:.2f} s of the take")
+    return out.tobytes(), hidden
 
 
 def advance(t, seconds, pcm, rate):
@@ -446,13 +548,22 @@ def cmd_show(args):
     doc = store.load(args.episode, "timeline", args.part)
     script = store.load(args.episode, "script_part", args.part)
     voice = store.load(args.episode, "voice_part", args.part, default={"lines": {}})
-    stale = doc["inputs_hash"] != store.timeline_inputs_hash(script["lines"], voice, doc["settings"])
+    cast = store.load(args.episode, "voice_cast", default={}) or None
+    stale = doc["inputs_hash"] != store.timeline_inputs_hash(script["lines"], voice, doc["settings"], cast)
+    if doc["settings"].get("redaction_noise_sha256"):
+        try:
+            noise = store.file_sha256(redaction.noise_asset(args.episode))
+        except redaction.RedactionError:
+            noise = None
+        stale = stale or noise != doc["settings"]["redaction_noise_sha256"]
     print(f"{doc['part']}: {clock(doc['audio']['duration_s'])}, {len(doc['subtitles'])} cues, "
           f"{'PROVISIONAL' if doc['provisional'] else 'final'}{', STALE - rebuild' if stale else ''}")
     for key, value in doc["exports"].items():
         print(f"  {key}: {value}")
     if doc["audio"]["file"]:
         print(f"  audio: {doc['audio']['file']}")
+    for stem in doc["audio"].get("stems", []):
+        print(f"  stem {stem['role']}: {stem['file']}")
 
 
 def main():

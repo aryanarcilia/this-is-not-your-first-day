@@ -27,15 +27,21 @@ Community explanation can help interpretation but never replaces primary text.
 Use `templates/NARRATIVE_RETELLING.md`. Plan each material event, exchange,
 experiment and consequence; no fixed beat count or sample-of-tests limit.
 Explain flashbacks, term introductions, revised knowledge and spoiler boundaries.
+Classify every source dialogue (type 1 / type 2, reason, split boundary); the
+user approves that table before drafting (editorial contract).
 Use the INTRO director skill for two topic-specific atmospheric proposals.
 Keep INTRO approval separate from story completeness; neither implies the other.
 Review the narrative plan with the user, not a compulsory thesis or runtime.
 
 ## 3. Write and review the full English script
 
+Use `.agents/skills/scp-script-writer/SKILL.md`.
+
 Write all narration and dialogue in readable continuous prose, with clear
 Vietnamese scene explanations and review notes outside the spoken text.
-Follow `production/DIALOGUE_HANDLING.md`; paraphrase in detail when appropriate.
+Follow `production/DIALOGUE_HANDLING.md`: type 1 dialogue verbatim, type 2 may
+be retold in detail. Compare every type 1 line against the primary text before
+review.
 Mark planned sound-led gaps now; they cannot erase important causal information.
 Map every material source unit to scenes; log duplication/omissions explicitly.
 No runtime or word cap. Estimate duration only after the complete draft.
@@ -45,8 +51,17 @@ After narrative approval: `studio.py part --status approved`, then
 
 ## 4. Produce and check dry voice in Aryice Voice
 
+Post-script addition only: existing scripts can be indexed for casting review
+without revising or approving their narrative. In Studio Assets → Voice, inspect
+planned voice per line; Assets → Audition lists every script role, character
+profile, proposed voice/candidates and optional audition batch. Sample-batch
+approval, casting approval and production-take approval are separate. No TTS
+on opening/saving/approving a Studio card. Production requires the script part
+and every role in the requested scope approved, then an explicit render request.
+The research → outline/INTRO → script-writing process is unchanged.
+
 Follow `production/VOICE_WORKFLOW.md` and `.agents/skills/scp-voice-caster/SKILL.md`:
-narrator `orbit`; other roles cast from stable voices, user-approved, then
+narrator defaults to `orbit` (recastable); all roles cast from stable voices, user-approved, then
 `.agents/skills/scp-voice-producer/SKILL.md` (spine → synth → review, takes in
 `data/voice/partNN.json`); the user listens to every take.
 Keep dry takes, role assignments, pronunciation and retake records.

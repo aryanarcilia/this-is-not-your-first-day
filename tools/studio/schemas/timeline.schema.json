@@ -141,6 +141,29 @@
             "string",
             "null"
           ]
+        },
+        "stems": {
+          "type": "array",
+          "description": "One full-length WAV per speaking role, same timebase as file. Absent in provisional builds.",
+          "items": {
+            "type": "object",
+            "required": [
+              "role",
+              "file",
+              "sha256"
+            ],
+            "properties": {
+              "role": {
+                "type": "string"
+              },
+              "file": {
+                "type": "string"
+              },
+              "sha256": {
+                "type": "string"
+              }
+            }
+          }
         }
       }
     },
@@ -194,6 +217,24 @@
           "speech_end_s": {
             "type": "number",
             "minimum": 0
+          },
+          "preview": {
+            "type": "string",
+            "description": "WAV of this redacted line as it sounds in the assembled track (noise included)."
+          },
+          "redactions": {
+            "type": "array",
+            "description": "Where the redaction noise sits on the part timeline, and the range of the raw take it replaced.",
+            "items": {
+              "type": "object",
+              "required": ["start_s", "end_s", "take_cut_s", "confident"],
+              "properties": {
+                "start_s": {"type": "number", "minimum": 0},
+                "end_s": {"type": "number", "minimum": 0},
+                "take_cut_s": {"type": "array", "items": {"type": "number", "minimum": 0}},
+                "confident": {"type": "boolean"}
+              }
+            }
           }
         }
       }

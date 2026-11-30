@@ -1,0 +1,20 @@
+{
+  "asset_id": "SFX-REDACTION-C10",
+  "cue_id": "SFX-REDACTION",
+  "candidate_id": "C10",
+  "title": "Digital signal interference",
+  "source": "mixkit",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/static/#sfx-2548",
+  "source_audio_url": "https://assets.mixkit.co/active_storage/sfx/2548/2548.wav",
+  "original_url": "https://assets.mixkit.co/active_storage/sfx/2548/2548.wav",
+  "conversion_note": "",
+  "license": "Mixkit Sound Effects Free License",
+  "license_class": "ok",
+  "creator": "Mixkit",
+  "credit_text": null,
+  "content_type": "audio/wav",
+  "size_bytes": 765296,
+  "downloaded_at_utc": "2026-11-30T13:04:57+00:00",
+  "rights_status": "license text not machine-read; confirm Sound Effects Free License once in a browser",
+  "music": false
+}

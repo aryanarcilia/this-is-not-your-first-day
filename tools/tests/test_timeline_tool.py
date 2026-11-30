@@ -1,9 +1,11 @@
 """Offline checks for timeline_tool.py with synthetic WAV takes (tone = speech, zeros = pause)."""
 
+import array
 import math
 import struct
 import unittest
 import wave
+from unittest.mock import patch
 
 from studio_fixture import TempRepo, load_tool, run, store
 
@@ -30,6 +32,13 @@ class TimelineTests(unittest.TestCase):
     def setUp(self):
         self.repo = TempRepo()
         self.script = self.repo.load("script_part", 1)
+        # Redaction splicing has its own tests (test_redaction.py); here it cuts nothing.
+        noise = self.repo.root / "noise.wav"
+        tone_wav(noise, [("tone", 0.1)])
+        for name, value in (("find_cuts", []), ("load_noise", array.array("h")), ("noise_asset", noise)):
+            patcher = patch.object(tl.redaction, name, return_value=value)
+            patcher.start()
+            self.addCleanup(patcher.stop)
 
     def tearDown(self):
         self.repo.close()
@@ -88,6 +97,32 @@ class TimelineTests(unittest.TestCase):
             self.assertAlmostEqual(assembled.getnframes() / RATE, doc["audio"]["duration_s"], delta=0.01)
         self.assertEqual(store.validate_episode("SCP-0000"), [])
 
+    def test_stems_are_full_length_and_sum_to_mix(self):
+        self.render_all()
+        out, code = self.build()
+        self.assertEqual(code, 0, out)
+        doc = self.repo.load("timeline", 1)
+
+        def samples(rel):
+            _, frames = tl.read_wav(self.repo.root / rel)
+            return struct.unpack(f"<{len(frames) // 2}h", frames)
+
+        mix = samples(doc["audio"]["file"])
+        stems = {s["role"]: samples(s["file"]) for s in doc["audio"]["stems"]}
+        self.assertEqual(set(stems), {l["role"] for l in self.script["lines"]})
+        self.assertTrue(all(len(s) == len(mix) for s in stems.values()))
+        # Roles never overlap, so the sample-wise sum is the assembled track.
+        self.assertEqual(tuple(map(sum, zip(*stems.values()))), mix)
+        first = doc["lines"][0]
+        middle = int((first["start_s"] + 0.5) * RATE)
+        for role, data in stems.items():
+            self.assertEqual(any(data[middle:middle + 200]), role == first["role"])
+        # A stem left over from a removed role is dropped on rebuild.
+        stale = (self.repo.root / doc["audio"]["stems"][0]["file"]).with_name("part01.ROLE_GONE.wav")
+        stale.write_bytes(b"")
+        self.build()
+        self.assertFalse(stale.exists())
+
     def test_subtitles_labels_redaction_and_snap(self):
         line_id = self.script["lines"][1]["id"]     # GENEVIEVE: two sentences, one redaction
         self.render_all({line_id: [("tone", 1.6), ("gap", 0.5), ("tone", 0.6), ("gap", 0.8)]})
@@ -120,6 +155,18 @@ class TimelineTests(unittest.TestCase):
         self.assertIn("STALE", out)
         doc = self.repo.load("timeline", 1)
         self.assertIn("ACT-01", (self.repo.root / doc["exports"]["map"]).read_text())
+
+    def test_removed_line_keeps_history_without_validation_errors(self):
+        self.render_all()
+        self.build()
+        script = store.load("SCP-0000", "script_part", 1)
+        script["removed"].append({**script["lines"].pop(), "removed_at": store.now()})
+        store.save("SCP-0000", "script_part", script, part=1)
+        self.assertEqual(store.validate_episode("SCP-0000"), [])
+        self.assertTrue(self.repo.load("index")["timeline"]["parts"][0]["stale"])
+        script["removed"] = []
+        store.save("SCP-0000", "script_part", script, part=1)
+        self.assertTrue(any("unknown line" in p for p in store.validate_episode("SCP-0000")))
 
     def test_boundary_snaps_to_pause(self):
         cues = ["A first sentence that is fairly long.", "Short end."]

@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import { Link } from 'react-router';
 import { useMeta } from '../lib/api';
 import { TONE } from '../lib/labels';
@@ -8,6 +8,28 @@ export function Badge({ tone, children }: { tone: string; children: ReactNode })
     <span className={`inline-flex items-center rounded px-1.5 py-0.5 text-[11px] font-medium ring-1 ring-inset ${TONE[tone] ?? TONE.info}`}>
       {children}
     </span>
+  );
+}
+
+export const field = 'rounded border border-ink-700 bg-ink-900 px-2.5 py-1.5 text-xs';
+export const button = 'rounded border border-ink-700 px-3 py-1.5 text-xs hover:bg-ink-800 disabled:cursor-not-allowed disabled:opacity-40';
+export const primaryButton =
+  'rounded border border-emerald-600 bg-emerald-600/20 px-3 py-1.5 text-xs font-medium text-emerald-200 hover:bg-emerald-600/30 disabled:cursor-not-allowed disabled:opacity-40';
+
+/** A button that asks for a second click when `confirm` is given; leaving it cancels. */
+export function ConfirmButton({ confirm, onConfirm, className, disabled, children }: {
+  confirm?: string; onConfirm: () => void; className?: string; disabled?: boolean; children: ReactNode;
+}) {
+  const [armed, setArmed] = useState(false);
+  return (
+    <button type="button" className={`${className ?? button} ${armed ? 'ring-2 ring-amber-400' : ''}`} disabled={disabled}
+      onBlur={() => setArmed(false)}
+      onClick={(e) => {
+        if (confirm && !armed) { e.currentTarget.focus(); setArmed(true); return; }
+        setArmed(false); onConfirm();
+      }}>
+      {armed ? confirm : children}
+    </button>
   );
 }
 

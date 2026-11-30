@@ -13,11 +13,15 @@ Chuẩn bị trước:
 ```
 QUYẾT ĐỊNH ĐÃ CÓ CHO SCP-XXXX (áp dụng, không hỏi lại):
 Mặc định của kênh
-- Kể lại chi tiết theo production/EDITORIAL_CONTRACT.md; lời kể/thoại tiếng Anh gốc; bản review có
-  bản dịch nghĩa tiếng Việt NGAY DƯỚI mỗi đoạn tiếng Anh.
+- Kể lại chi tiết theo production/EDITORIAL_CONTRACT.md; nội dung đọc bằng tiếng Anh, lời kể viết
+  mới theo giọng kênh; bản review có bản dịch nghĩa tiếng Việt NGAY DƯỚI mỗi đoạn tiếng Anh.
 - Người dựng làm một mình bằng CapCut, không chuyên: tài sản có sẵn, cắt theo âm, preset.
-- Thoại: diễn từng vai (ID vai cho tới khi chọn giọng). Vạch đen ███ trong thoại: một tiếng nhiễu
-  cố định. (Đổi nếu tập này khác.)
+- Thoại theo mục "Source dialogue: two types" của EDITORIAL_CONTRACT:
+  loại 1 (manh mối đáng kể, mâu thuẫn, hoặc giới thiệu bối cảnh) giữ NGUYÊN VĂN bài gốc, giữ thái độ
+  và cách xưng hô, diễn từng vai (ID vai cho tới khi chọn giọng); loại 2 (hội thoại chỉ là hình thức
+  đưa thông tin) được narrator kể lại, đủ thông tin. Không chắc thì loại 1. Đoạn lẫn hai loại được
+  tách nhưng kịch bản vẫn phải mạch lạc. Vạch đen ███ trong thoại: một tiếng nhiễu cố định.
+  (Đổi nếu tập này khác.)
 - File theo quy ước AGENTS.md: research/SCP-XXXX/notes.md, production/SCP-XXXX/, scripts-en/SCP-XXXX/.
 - Dữ liệu có cấu trúc: production/SCP-XXXX/data/ theo .agents/skills/scp-studio-data/SKILL.md.
   Phiên 1 chạy `python3 tools/studio/studio.py init --episode SCP-XXXX`. Phiên 3, sau mỗi part:
@@ -51,7 +55,9 @@ hướng dẫn của wiki.
    không chép câu chữ, ví dụ, biệt danh hay thứ tự đi bài của họ.
 2. production/SCP-XXXX/EPISODE_BRIEF.md: khối quyết định + spoiler ceiling cho INTRO + reveal plan +
    danh sách manh mối cần gieo và nơi trả.
-3. scripts-en/SCP-XXXX/outline.md: phần/cảnh theo nguồn, chỗ dừng tự nhiên, chế độ thoại; chưa có lời kể.
+3. scripts-en/SCP-XXXX/outline.md: phần/cảnh theo nguồn, chỗ dừng tự nhiên, BẢNG PHÂN LOẠI THOẠI
+   (mọi đoạn hội thoại: vị trí nguồn, loại 1/2, lý do, ranh giới nếu tách); chưa có lời kể.
+   Trình bảng này cho user duyệt; chưa duyệt thì chưa sang phiên 3.
 Trả lời user bằng tiếng Việt.
 ```
 
@@ -78,17 +84,9 @@ Trả lời user bằng tiếng Việt.
 ## Phiên 3: kịch bản phần NN, KHÔNG mở nguồn thứ cấp
 
 ```
-Viết bản review lời kể phần NN của SCP-XXXX theo templates/NARRATIVE_RETELLING.md (cả mục Gates).
+Viết kịch bản review phần NN của SCP-XXXX bằng skill scp-script-writer
+(.agents/skills/scp-script-writer/SKILL.md), đi đúng từng bước.
 [dán khối QUYẾT ĐỊNH]
 
-Trước khi viết: AGENTS.md → EDITORIAL_CONTRACT → knowledge/README → STYLE_SYNTHESIS →
-NARRATOR_MOVES_EN.md → CORPUS_REGISTER → dossier liên quan; đọc TRỌN bài gốc; đọc research/SCP-XXXX/notes.md,
-production/SCP-XXXX/EPISODE_BRIEF.md, scripts-en/SCP-XXXX/outline.md; đọc các đoạn kịch bản cũ cùng
-chức năng và ghi số P trong header.
-CẤM mở: research/SCP-XXXX/inbox/, mọi declass/giải thích cộng đồng.
-
-Phạm vi: theo outline (phần NN). Đầu ra: scripts-en/SCP-XXXX/partNN-review.md; chạy
-python3 tools/originality/check_overlap.py scripts-en/SCP-XXXX/partNN-review.md <bài gốc .txt>
-<từng file trong research/SCP-XXXX/inbox/> và lưu vào scripts-en/SCP-XXXX/partNN-overlap-report.txt.
-Các file nguồn thứ cấp PHẢI có trong lệnh: công cụ đọc thay bạn; lệnh cấm chỉ áp dụng cho việc bạn đọc. Trả lời user bằng tiếng Việt.
+CẤM mở: research/SCP-XXXX/inbox/, mọi declass/giải thích cộng đồng. Trả lời user bằng tiếng Việt.
 ```
