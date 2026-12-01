@@ -45,8 +45,15 @@ and sample scripts do not override it.
   (future web app). Read it before building or changing any tool. Run
   `python3 tools/studio/studio.py validate` after data changes.
 - AI images fill visual gaps only after search: use
-  `.agents/skills/scp-image-prompter/SKILL.md`; user approves each prompt batch
-  before any gateway call. Generated images are illustrations, not evidence.
+  `.agents/skills/scp-image-prompter/SKILL.md`; user approves each new prompt
+  batch before any gateway call. A revision that only fixes defects of a
+  rejected image (same job, subject and scene) is regenerated without prompt
+  approval; the user reviews the image (user, 2026-11-30).
+  Generated images are illustrations, not evidence.
+  Named characters and SCPs: search their existing look first (dossier, canon
+  pages, the channel's earlier episodes) and record it in
+  `knowledge/CHARACTER_VISUALS.md`. Use a licensed image if it fits;
+  otherwise generate from that reference (skill §1b; user, 2026-11-30).
 - Voice: cast with `.agents/skills/scp-voice-caster/SKILL.md`, produce with
   `.agents/skills/scp-voice-producer/SKILL.md` (JSON per part). NARRATOR defaults to `orbit`
   but is not locked (user, 2026-11-29): it can be auditioned and recast like any

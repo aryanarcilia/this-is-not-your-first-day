@@ -25,7 +25,7 @@ Các phần dưới là đơn vị soạn/review/thu âm, không mặc định c
 
 | Đoạn nguồn | Cảnh | Loại | Lý do / ranh giới | Trạng thái |
 |---|---|---|---|---|
-| Addendum I, hội nghị tiền đề xuất (TXT L721–806) | M05–M09 | 1 | Giới thiệu bối cảnh, mâu thuẫn O5-8 với nhóm, manh mối essophysics; không tách | User xác nhận 2026-11-29. Script P01 hiện đã viết lại, **chưa sửa** |
+| Addendum I, hội nghị tiền đề xuất (TXT L721–806) | M05–M09 | 1 | Giới thiệu bối cảnh, mâu thuẫn O5-8 với nhóm, manh mối essophysics; không tách | User xác nhận 2026-11-29. P01 đã áp nguyên văn và được duyệt (2026-11-30) |
 | Mọi đoạn hội thoại khác (gồm Addendum V, log cuối) | | chưa phân loại | Phải đọc lại nguồn, lập bảng và được user duyệt trước khi viết phần chứa đoạn đó | Chờ |
 
 | ID vai | Cảnh dùng | Chức năng và kiểm soát |

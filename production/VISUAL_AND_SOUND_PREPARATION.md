@@ -92,6 +92,40 @@ prompt or acquisition brief is not an acquired asset. If blocked, provide
 the user a concrete brief, destination filename and a practical substitute.
 No purchases, new subscriptions or uploads are implied.
 
+## Three effect layers (user-approved 2026-11-30)
+
+Evidence: `knowledge/VISUAL_SOUND_CORPUS.md` (8 old CapCut drafts, 9 exports).
+Every picture moves, but not every picture gets an effect.
+
+| Layer | Applies to | Rule |
+|---|---|---|
+| L1 Motion | Every still | Preset animation stretched over the whole clip (old drafts: Zoom Out, Zoom 1, Zoom 2, Fade In / Zoom In, Spooky Zoom, Pan Left/Right). Alternate direction; no keyframes needed |
+| L2 Episode look | Whole episode | One look: a grade or overlay effect, plus optionally a fixed frame device. Test 2–3 candidates on a real 30 s sample before choosing |
+| L3 Accents | Story events only | From the VFX cue sheet with a stated reason (redaction/intrusion → brief glitch; reality edit → Chromatic; impact → one Shake). Set a per-part budget; never on every image |
+
+Frame device (a fixed scene that shows the content inside it, like the
+SCP-6488 computer desk): use it only when it fits the SCP's concept (6488 is
+about an AI, so a computer). It is decided per episode in the brief, and the
+default is no.
+
+Release format (one FULL video, or parts then a Full) is decided per episode
+at the start. It changes whether each part needs its own ending, thumbnail and
+music arc.
+
+## Timing of visual and music work (user-approved 2026-11-30)
+
+- Once per episode, before the first part's pictures: `VISUAL_BIBLE.md`
+  (style, episode look, hero anchors, forbidden list), the motif map across
+  all scenes, and a music brief (theme, 2–3 moods, candidate climaxes).
+- Per part, after that part's voice and timeline exist: scene/asset map by
+  line ID, search or generate, VFX cues, exact music entry/exit points and
+  track choice. Part 1 is the pilot that calibrates effort and look.
+- At CapCut assembly and whole-episode QA: place music, duck it under voice,
+  even out levels across parts.
+- Music default: a very quiet ambience bed with no melody; actual music only
+  at a few marked climaxes. No continuous melodic bed under the whole body
+  (the old channel's earlier habit; it reused the same tracks across episodes).
+
 ## Effects are a separate design task
 
 Create a scene-linked VFX cue sheet: purpose, input assets, operation,

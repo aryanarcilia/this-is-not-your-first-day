@@ -35,6 +35,10 @@ Riêng tập này
 - [Hướng hình, màu, cảm giác âm thanh user muốn cho INTRO]
 - [Những gì INTRO không được lộ]
 - [Quyết định riêng về tiết lộ trong thân bài]
+- [Phát hành: một video FULL, hay đăng từng part rồi ghép Full? Quyết từ đầu, theo kịch bản;
+  nếu đăng từng part thì mỗi part cần hook kết, thumbnail và mạch nhạc riêng]
+- [Khung hình cố định cho cả tập (như bàn máy tính của SCP-6488)? Chỉ dùng khi hợp concept
+  của SCP; mặc định là không]
 ```
 
 ## Phiên 1: research và kế hoạch (được đọc nguồn thứ cấp, KHÔNG viết lời kể)

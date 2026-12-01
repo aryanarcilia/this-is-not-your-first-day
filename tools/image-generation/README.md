@@ -28,10 +28,30 @@ Configured state (2026-11-28):
 - The project-root `.env` (chmod 600, git-ignored) holds `IMAGE_GEN_API_KEY`,
   copied at the user's request from the philosophy project. `.env.example`
   lists the keys.
-- Gateway: 9router at `localhost:20128`; default model `ag/gemini-3.1-flash-image`.
+- Gateway: 9router at `localhost:20128`; default model was `ag/gemini-3.1-flash-image` (replaced 2026-11-30, see below).
 - One live smoke test succeeded. It returned a 1376×768 JPEG for 16:9 and was
   saved to the session scratchpad, not to the project.
 - The image model is not listed by `/v1/models`, but it works on `/v1/images/generations`.
+
+Provider change (2026-11-30):
+- `ag/gemini-3.1-flash-image` stopped working. One upstream account returned
+  HTTP 403 ("disabled ... for violation of Terms of Service"), the next HTTP 429
+  (quota).
+- Default is now **`cx/gpt-image-2.6-sunburst`** on the same 9router endpoint;
+  `cx/gpt-6-sol-image` also works. Override with `IMAGE_GEN_MODEL` or `--model`.
+- Smoke tests (1 mug image per call, scratchpad only):
+  - plain JSON with `data[0].b64_json` PNG; no streaming needed; about 20–26 s;
+  - with the tool's `aspect_ratio` field, 16:9 returns **1672×941**; with only
+    `size`, the model falls back to 1536×1024 (3:2), whatever size is asked.
+- `MODEL_PROFILES` in `generate_image.py` accepts those fallback shapes for
+  `cx/`: the image is saved, and the sidecar says to fill-crop in the editor.
+- Output embeds C2PA content credentials naming OpenAI gpt-image /
+  `trainedAlgorithmicMedia`, so prompts reach OpenAI upstream. YouTube may read
+  this metadata.
+- `watermark` and `prompt_extend` are now **off by default** (`--watermark`,
+  `--prompt-extend` to enable). Earlier Gemini calls had sent both as `true`.
+  Prompt extension would rewrite the verbatim hero anchors.
+- `approve` also re-queues a `failed` request (same approved prompt).
 
 Offline tests: `python3 -m unittest discover -s tools/tests -p 'test_image*.py'`.
 

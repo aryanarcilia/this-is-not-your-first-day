@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "episode": "SCP-6820",
+  "updated_at": "2026-12-01T00:16:34+00:00",
+  "visual_bible": null,
+  "requests": [
+    {
+      "id": "IMG-M04-01",
+      "scene_id": "M04",
+      "line_ids": [
+        "P01-M04-001",
+        "P01-M04-006"
+      ],
+      "purpose_vi": "Establishing buồng ngầm AKF-A (hero H1 v1): quy mô hang đào khổng lồ dưới Site-01, lõi chìm trong sương, chỉ có ánh đỏ. Dùng lại ở M04-006 (cắt khác, thêm khe đỏ), INTRO, các part sau",
+      "search_note": "Wiki: ảnh duy nhất là lõi admo-6820-ballnew.jpg (để dành cho M16; M04 chỉ cắt cận). Chưa tìm stock cụ thể; lý do tạo: cần một môi trường hero nhất quán dùng lại qua nhiều part, stock không giữ được (skill điều kiện 2)",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal extreme wide shot. A colossal man-made cylindrical cavern excavated deep underground, walls of raw dark rock reinforced with grey concrete ribs and steel bracing, tiers of narrow metal catwalks and service ladders circling the walls, thick bundles of cables and pipes running down into darkness, cold grey-white work lights in sparse rows, the far side lost in haze. The centre of the cavern is hidden in dense fog; no machine shape is visible, only a faint deep red glow (#C72E33) seeping through the haze far below. Camera at eye level from a wall catwalk, 24 mm lens, a steel handrail in the left foreground for human scale, the cavern dropping away to the right; the lower quarter of the frame stays dark and uncluttered. No people, no creatures, no liquids, no webs. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal extreme wide shot. A colossal man-made cylindrical cavern excavated deep underground, walls of raw dark rock reinforced with grey concrete ribs and steel bracing, tiers of narrow metal catwalks and service ladders circling the walls, thick bundles of cables and pipes running down into darkness, cold grey-white work lights in sparse rows, the far side lost in haze. The centre of the cavern is hidden in dense fog; no machine shape is visible, only a faint deep red glow (#C72E33) seeping through the haze far below. Camera at eye level from a wall catwalk, 24 mm lens, a steel handrail in the left foreground for human scale, the cavern dropping away to the right; the lower quarter of the frame stays dark and uncluttered. No people, no creatures, no liquids, no webs. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "ag/gemini-3.1-flash-image",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M04-01-a01.jpg",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M04-01-a01.md",
+          "width": 1376,
+          "height": 768,
+          "sha256": "8df56412360d23754e2a1b5e2b6bc37da5c855f434bc7bcae38ee1c9bd6cb8bf",
+          "created_at": "2026-11-30T14:37:43+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ 2026-11-30. Giếng trụ, lối đi vòng, thang/cáp, đáy sương đỏ, không thấy hình máy; không người/chữ. 1376x768: chỉ zoom nhẹ."
+        }
+      ],
+      "asset_id": "IMG-M04-01",
+      "notes": "Bible v1 H1 anchor verbatim + style tail A. Sau khi giữ: viết anchor H1 v2 theo ảnh thật.",
+      "created_at": "2026-11-30T14:34:46+00:00",
+      "updated_at": "2026-11-30T14:37:43+00:00"
+    },
+    {
+      "id": "IMG-M05-01",
+      "scene_id": "M05",
+      "line_ids": [
+        "P01-M05-001",
+        "P01-M05-002"
+      ],
+      "purpose_vi": "Establishing phòng họp Site-19, bàn đen (hero H5 v1): bốn người ngồi, mặt chìm trong tối (D3). Dùng lại ở S16, S21 với góc cắt khác; nền cho các ảnh cận đợt 2",
+      "search_note": "Wiki office.jpg (Dan Debold, CC BY 2.0) đã xem 2026-11-30: toàn cảnh bảo tàng máy tính, khổ 1023x241, không phải phòng họp. Cần một phòng nhất quán cắt ra nhiều góc cho M05-M10 (skill điều kiện 2)",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal overhead shot, camera directly above the table looking straight down. A windowless executive meeting room in a secure administrative building, a long rectangular desk with a glossy black surface, four heavy black leather chairs, dark wood-panelled walls, a single low hanging lamp casting a pool of cold white light on the desk, closed folders and a carafe of water on the table, edges of the room falling into shadow. The desk top is solid glossy black lacquer, not wood, reflecting the lamp. The lamp is just above the camera, out of frame and not visible; the desk runs horizontally across the frame and fills most of it. Four people are seated, seen only from above: tops of heads, hair, shoulders, arms and hands; nobody looks up, so no face is visible. Near side left: a woman in her forties, light-brown wavy hair falling to her shoulders, wearing a beige blazer over a pale blouse, seen from directly behind, her head facing straight ahead toward the far side of the desk so only the back of her head and hair are visible, no profile; an open folder of blank white pages and a pen in front of her. Near side right: a man with short salt-and-pepper hair in a dark suit, seen from directly behind, his head facing straight ahead so only the back of his head is visible, no profile, both hands resting flat on the desk. Far side: a man in a white shirt with rolled sleeves and no jacket, a glass of water by his hand; the top edge of the frame cuts across his chest, so his head and face are outside the frame. No face, profile, eye, nose or cheek of any person is visible anywhere in the frame. At the left end of the desk, a fourth person sits mostly outside the frame: only two forearms in long dark suit sleeves with white shirt cuffs and one hand resting at the desk's edge are visible; no bare skin above the wrists. Everyone is lit the same way by the same white lamp. The room has no red light source of any kind. Mid-2000s: no laptops, no phones, no screens. Papers are blank. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal wide shot. A windowless executive meeting room in a secure administrative building, a long rectangular desk with a glossy black surface, four heavy black leather chairs, dark wood-panelled walls, a single low hanging lamp casting a pool of cold white light on the desk, closed folders and a carafe of water on the table, edges of the room falling into shadow. Four people in dark formal clothes sit around the desk, two on each side; their heads and faces are above the lamp's pool of light and lost in darkness, only shoulders, sleeves and hands on the desk are lit, and every person is lit the same way. Mid-2000s setting: no laptops, no phones, no screens. Camera slightly high from a back corner of the room, 35 mm lens, the desk running diagonally away from the camera; the lower quarter of the frame stays dark. No visible faces, no red light on any person. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "ag/gemini-3.1-flash-image",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a01.jpg",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a01.md",
+          "width": 1376,
+          "height": 768,
+          "sha256": "8541c6968288c2c93808aa7175937de731a0f2c2c91112e729019229e91ca116",
+          "created_at": "2026-11-30T14:38:05+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "Đầu người bị nhoè (trông như AI làm mờ mặt); biển EXIT đỏ có chữ; ánh đỏ hắt tường/trần phía phải và đèn đỏ nhỏ trên tường. Bố cục, bàn, đèn, carafe, 4 người chiếu sáng như nhau: tốt, giữ."
+        },
+        {
+          "n": 2,
+          "prompt": "Cinematic photoreal wide shot. A windowless executive meeting room in a secure administrative building, a long rectangular desk with a glossy black surface, four heavy black leather chairs, dark wood-panelled walls, a single low hanging lamp casting a pool of cold white light on the desk, closed folders and a carafe of water on the table, edges of the room falling into shadow. Four people in dark formal suits sit around the desk, two on each side. The lamp hangs low, so its light reaches only the desk, their hands and their sleeves; everything above chest height is in deep shadow, and their heads are solid black silhouettes against the dark wall, sharp-edged, with no visible features and no blur. Every person is lit the same way. The room has no red light source of any kind: no exit sign, no emergency light, no indicator lamps; the only light is the cold white lamp. Mid-2000s setting: no laptops, no phones, no screens. Camera slightly high from a back corner of the room, 35 mm lens, the desk running diagonally away from the camera; the lower quarter of the frame stays dark. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "ag/gemini-3.1-flash-image",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a02.jpg",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a02.md",
+          "width": 1376,
+          "height": 768,
+          "sha256": "51208bb6c8a5c8059a88f5647eb5734a1ef4903dc72ad0f82e5e349418ede5f9",
+          "created_at": "2026-11-30T14:40:40+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "User loại 2026-11-30: bốn người đàn ông sai nguồn (Genevieve nữ; Gears, PHMD nam; O5-8 không rõ giới tính); đầu bóng đen vẫn không vừa ý. Đổi cách giấu mặt: dùng góc máy/khung hình/vật che, không dùng bóng đen."
+        },
+        {
+          "n": 3,
+          "prompt": "Cinematic photoreal overhead shot, camera directly above the table looking straight down. A windowless executive meeting room in a secure administrative building, a long rectangular desk with a glossy black surface, four heavy black leather chairs, dark wood-panelled walls, a single low hanging lamp casting a pool of cold white light on the desk, closed folders and a carafe of water on the table, edges of the room falling into shadow. The lamp is just above the camera, out of frame; the desk runs horizontally across the frame. Four people are seated, seen only from above: tops of heads, hair, shoulders, arms and hands; nobody looks up, so no face is visible. Near side left: a woman with dark hair in a low bun and a charcoal blazer, an open folder of blank white pages and a pen in front of her. Near side right: a man with short salt-and-pepper hair in a dark suit, both hands resting flat on the desk. Far side: a man with short dark hair in a white shirt with rolled sleeves and no jacket, a glass of water by his hand. At the left end of the desk, a fourth person sits mostly outside the frame: only two forearms in plain dark sleeves and one hand resting at the desk's edge are visible. Everyone is lit the same way by the same white lamp. The room has no red light source of any kind. Mid-2000s: no laptops, no phones, no screens. Papers are blank. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "ag/gemini-3.1-flash-image",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a03.jpg",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a03.md",
+          "width": 1376,
+          "height": 768,
+          "sha256": "2c74f16ade1531d39b248a6bf212e85e6a84b6e3f17924ca5725e85bd5c58cdb",
+          "created_at": "2026-11-30T14:46:47+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "Lỗi: góc cao chếch, không thẳng xuống; người phía bên kia (PHMD) lộ rõ mặt, vi phạm D3. Phần khác đạt: Genevieve búi tóc và Gears quay lưng, O5-8 chỉ cẳng tay, giấy trắng, không đỏ. Tự sửa theo quy tắc sửa lỗi cùng nội dung."
+        },
+        {
+          "n": 4,
+          "prompt": "Cinematic photoreal overhead shot, camera directly above the table looking straight down. A windowless executive meeting room in a secure administrative building, a long rectangular desk with a glossy black surface, four heavy black leather chairs, dark wood-panelled walls, a single low hanging lamp casting a pool of cold white light on the desk, closed folders and a carafe of water on the table, edges of the room falling into shadow. The lamp is just above the camera, out of frame and not visible; the desk runs horizontally across the frame and fills most of it. Four people are seated, seen only from above: tops of heads, hair, shoulders, arms and hands; nobody looks up, so no face is visible. Near side left: a woman with dark hair in a low bun and a charcoal blazer, an open folder of blank white pages and a pen in front of her. Near side right: a man with short salt-and-pepper hair in a dark suit, both hands resting flat on the desk. Far side: a man in a white shirt with rolled sleeves and no jacket, a glass of water by his hand; the top edge of the frame cuts across his chest, so his head and face are outside the frame. No face of any person is visible anywhere in the frame. At the left end of the desk, a fourth person sits mostly outside the frame: only two forearms in plain dark sleeves and one hand resting at the desk's edge are visible. Everyone is lit the same way by the same white lamp. The room has no red light source of any kind. Mid-2000s: no laptops, no phones, no screens. Papers are blank. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "ag/gemini-3.1-flash-image",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a04.jpg",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a04.md",
+          "width": 1376,
+          "height": 768,
+          "sha256": "a229427660e7a5366bd1102571a74f34f26fb0323bcfddadabe24ab1a3f03a5a",
+          "created_at": "2026-11-30T14:47:23+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "a04 bị loại: Genevieve sai hình mẫu (tóc tối búi, blazer xám) so với hình kênh đã dùng ở SCP-6183 (tóc nâu sáng gợn sóng ngang vai, blazer be). Phần khác đạt."
+        },
+        {
+          "n": 5,
+          "prompt": "Cinematic photoreal overhead shot, camera directly above the table looking straight down. A windowless executive meeting room in a secure administrative building, a long rectangular desk with a glossy black surface, four heavy black leather chairs, dark wood-panelled walls, a single low hanging lamp casting a pool of cold white light on the desk, closed folders and a carafe of water on the table, edges of the room falling into shadow. The lamp is just above the camera, out of frame and not visible; the desk runs horizontally across the frame and fills most of it. Four people are seated, seen only from above: tops of heads, hair, shoulders, arms and hands; nobody looks up, so no face is visible. Near side left: a woman in her forties, light-brown wavy hair falling to her shoulders, wearing a beige blazer over a pale blouse, seen from behind and above; an open folder of blank white pages and a pen in front of her. Near side right: a man with short salt-and-pepper hair in a dark suit, both hands resting flat on the desk. Far side: a man in a white shirt with rolled sleeves and no jacket, a glass of water by his hand; the top edge of the frame cuts across his chest, so his head and face are outside the frame. No face of any person is visible anywhere in the frame. At the left end of the desk, a fourth person sits mostly outside the frame: only two forearms in plain dark sleeves and one hand resting at the desk's edge are visible. Everyone is lit the same way by the same white lamp. The room has no red light source of any kind. Mid-2000s: no laptops, no phones, no screens. Papers are blank. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "ag/gemini-3.1-flash-image",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a05.jpg",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a05.md",
+          "width": 1376,
+          "height": 768,
+          "sha256": "43076f30ceb098ada19c7024c00b05c0bd3d2881c39a282dd4a8a70a419cf221",
+          "created_at": "2026-11-30T14:58:50+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "Genevieve đúng hình mẫu 6183, nhưng quay nghiêng lộ nửa mặt (mắt, mũi); Gears lộ má. Vi phạm D3. Tự sửa (lỗi cùng nội dung, auto-retry 1)."
+        },
+        {
+          "n": 6,
+          "prompt": "Cinematic photoreal overhead shot, camera directly above the table looking straight down. A windowless executive meeting room in a secure administrative building, a long rectangular desk with a glossy black surface, four heavy black leather chairs, dark wood-panelled walls, a single low hanging lamp casting a pool of cold white light on the desk, closed folders and a carafe of water on the table, edges of the room falling into shadow. The lamp is just above the camera, out of frame and not visible; the desk runs horizontally across the frame and fills most of it. Four people are seated, seen only from above: tops of heads, hair, shoulders, arms and hands; nobody looks up, so no face is visible. Near side left: a woman in her forties, light-brown wavy hair falling to her shoulders, wearing a beige blazer over a pale blouse, seen from directly behind, her head facing straight ahead toward the far side of the desk so only the back of her head and hair are visible, no profile; an open folder of blank white pages and a pen in front of her. Near side right: a man with short salt-and-pepper hair in a dark suit, seen from directly behind, his head facing straight ahead so only the back of his head is visible, no profile, both hands resting flat on the desk. Far side: a man in a white shirt with rolled sleeves and no jacket, a glass of water by his hand; the top edge of the frame cuts across his chest, so his head and face are outside the frame. No face, profile, eye, nose or cheek of any person is visible anywhere in the frame. At the left end of the desk, a fourth person sits mostly outside the frame: only two forearms in plain dark sleeves and one hand resting at the desk's edge are visible. Everyone is lit the same way by the same white lamp. The room has no red light source of any kind. Mid-2000s: no laptops, no phones, no screens. Papers are blank. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "ag/gemini-3.1-flash-image",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a06.jpg",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a06.md",
+          "width": 1376,
+          "height": 768,
+          "sha256": "92057e4c7d06b96044b7585d1b5469ae540963b28ae978c9767c79c7b4fce9c3",
+          "created_at": "2026-11-30T14:59:23+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "Không lộ mặt: đạt. Lỗi: bàn gỗ nâu đỏ (nguồn L754: black desk); O5-8 áo cộc tay, tay trần có lông (dấu hiệu giới tính, sai trang phục). Auto-retry 2."
+        },
+        {
+          "n": 7,
+          "prompt": "Cinematic photoreal overhead shot, camera directly above the table looking straight down. A windowless executive meeting room in a secure administrative building, a long rectangular desk with a glossy black surface, four heavy black leather chairs, dark wood-panelled walls, a single low hanging lamp casting a pool of cold white light on the desk, closed folders and a carafe of water on the table, edges of the room falling into shadow. The desk top is solid glossy black lacquer, not wood, reflecting the lamp. The lamp is just above the camera, out of frame and not visible; the desk runs horizontally across the frame and fills most of it. Four people are seated, seen only from above: tops of heads, hair, shoulders, arms and hands; nobody looks up, so no face is visible. Near side left: a woman in her forties, light-brown wavy hair falling to her shoulders, wearing a beige blazer over a pale blouse, seen from directly behind, her head facing straight ahead toward the far side of the desk so only the back of her head and hair are visible, no profile; an open folder of blank white pages and a pen in front of her. Near side right: a man with short salt-and-pepper hair in a dark suit, seen from directly behind, his head facing straight ahead so only the back of his head is visible, no profile, both hands resting flat on the desk. Far side: a man in a white shirt with rolled sleeves and no jacket, a glass of water by his hand; the top edge of the frame cuts across his chest, so his head and face are outside the frame. No face, profile, eye, nose or cheek of any person is visible anywhere in the frame. At the left end of the desk, a fourth person sits mostly outside the frame: only two forearms in long dark suit sleeves with white shirt cuffs and one hand resting at the desk's edge are visible; no bare skin above the wrists. Everyone is lit the same way by the same white lamp. The room has no red light source of any kind. Mid-2000s: no laptops, no phones, no screens. Papers are blank. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "ag/gemini-3.1-flash-image",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a07.jpg",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a07.md",
+          "width": 1376,
+          "height": 768,
+          "sha256": "8b23be7b3388cbf3203280de9c7c4d4e885d22599086b8b9f663156c91090b09",
+          "created_at": "2026-11-30T14:59:57+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ a07 2026-11-30. Góc từ trên cao, bàn đen bóng, không lộ mặt; Genevieve theo hình mẫu 6183. Ánh đỏ nhạt phản chiếu: giảm bão hoà clip trong CapCut."
+        }
+      ],
+      "asset_id": "IMG-M05-01",
+      "notes": "Prompt v7: sửa lỗi a06 (bàn phải đen bóng; O5-8 tay áo vest dài). Cùng nội dung v5.",
+      "created_at": "2026-11-30T14:34:47+00:00",
+      "updated_at": "2026-11-30T14:59:57+00:00"
+    },
+    {
+      "id": "IMG-M05-02",
+      "scene_id": "M05",
+      "line_ids": [
+        "P01-M05-011",
+        "P01-M05-012",
+        "P01-M05-013"
+      ],
+      "purpose_vi": "Cận Genevieve (S17): tay cầm bút trên hồ sơ mở, tóc nâu sáng và blazer be ở tiền cảnh mờ; không lộ mặt. Biến thể sau: hồ sơ đóng (S23)",
+      "search_note": "Phải khớp phòng IMG-M05-01 và hình mẫu Genevieve (CHARACTER_VISUALS); stock không giữ được nhất quán",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal close-up detail from this room: An executive meeting room seen from high above: a long rectangular desk with a solid glossy black lacquer top reflecting a round black pendant lamp shade, dark wood-panelled walls, black leather swivel chairs, manila folders of blank white pages, a glass carafe and water glasses on the desk, cold white light pooled on the desk, edges of the room in shadow. Over-the-shoulder view from behind a woman seated at the desk: in the soft-focus foreground, the back of her light-brown wavy shoulder-length hair and the shoulder of her beige blazer; in sharp focus, her hand in a beige sleeve holding a pen above an open manila folder of blank white pages on the black desk, the lamp light falling on the pages. Her head is bowed toward the folder and turned fully away from the camera; her hair covers the side of her face, so not even the edge of a cheek or nose shows. The meeting is in progress: across the desk, in soft focus, another participant's hands in white shirt sleeves rest beside a glass of water; no empty chairs are visible. No telephone, no devices, nothing with a display. 85 mm lens, shallow depth of field, the lower quarter of the frame dark. The desk top is solid glossy black lacquer, not wood. The room has no red light source of any kind. Mid-2000s: no laptops, no phones, no screens. No face, profile, eye, nose or cheek of any person is visible. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal close-up detail from this room: An executive meeting room seen from high above: a long rectangular desk with a solid glossy black lacquer top reflecting a round black pendant lamp shade, dark wood-panelled walls, black leather swivel chairs, manila folders of blank white pages, a glass carafe and water glasses on the desk, cold white light pooled on the desk, edges of the room in shadow. Over-the-shoulder view from behind a woman seated at the desk: in the soft-focus foreground, the back of her light-brown wavy shoulder-length hair and the shoulder of her beige blazer; in sharp focus, her hand in a beige sleeve holding a pen above an open manila folder of blank white pages on the black desk, the lamp light falling on the pages. Her head faces straight down at the folder, away from the camera. 85 mm lens, shallow depth of field, the lower quarter of the frame dark. The desk top is solid glossy black lacquer, not wood. The room has no red light source of any kind. Mid-2000s: no laptops, no phones, no screens. No face, profile, eye, nose or cheek of any person is visible. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "ag/gemini-3.1-flash-image",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M05-02-a01.jpg",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M05-02-a01.md",
+          "width": 1376,
+          "height": 768,
+          "sha256": "99c41c97e45b16c639245440dff2a7873487f50edc6df75ef9e9d0c784c5067e",
+          "created_at": "2026-11-30T15:03:21+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "Ghế quanh bàn trống (giữa cuộc họp 4 người); điện thoại bàn màn hình đỏ; lộ mép má, chóp mũi. Tự sửa (lỗi cùng nội dung)."
+        },
+        {
+          "n": 2,
+          "prompt": "Cinematic photoreal close-up detail from this room: An executive meeting room seen from high above: a long rectangular desk with a solid glossy black lacquer top reflecting a round black pendant lamp shade, dark wood-panelled walls, black leather swivel chairs, manila folders of blank white pages, a glass carafe and water glasses on the desk, cold white light pooled on the desk, edges of the room in shadow. Over-the-shoulder view from behind a woman seated at the desk: in the soft-focus foreground, the back of her light-brown wavy shoulder-length hair and the shoulder of her beige blazer; in sharp focus, her hand in a beige sleeve holding a pen above an open manila folder of blank white pages on the black desk, the lamp light falling on the pages. Her head is bowed toward the folder and turned fully away from the camera; her hair covers the side of her face, so not even the edge of a cheek or nose shows. The meeting is in progress: across the desk, in soft focus, another participant's hands in white shirt sleeves rest beside a glass of water; no empty chairs are visible. No telephone, no devices, nothing with a display. 85 mm lens, shallow depth of field, the lower quarter of the frame dark. The desk top is solid glossy black lacquer, not wood. The room has no red light source of any kind. Mid-2000s: no laptops, no phones, no screens. No face, profile, eye, nose or cheek of any person is visible. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M05-02-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M05-02-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "a297bedbb6b6344fc20523955e4b740c7a6fa71bfa1a27f2efdb4da90bada615",
+          "created_at": "2026-11-30T15:22:09+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ a02 2026-11-30 (cx/gpt-image-2.6-sunburst). Genevieve qua vai, đúng hình mẫu 6183, không lộ mặt."
+        }
+      ],
+      "asset_id": "IMG-M05-02",
+      "notes": "v2: sửa lỗi a01 (ghế trống, điện thoại đỏ, mép má). Model mới cx/gpt-image-2.6-sunburst.",
+      "created_at": "2026-11-30T15:03:09+00:00",
+      "updated_at": "2026-11-30T15:22:09+00:00"
+    },
+    {
+      "id": "IMG-M05-03",
+      "scene_id": "M05",
+      "line_ids": [
+        "P01-M05-003",
+        "P01-M05-006",
+        "P01-M05-009"
+      ],
+      "purpose_vi": "Cận O5-8 (S16): cẳng tay tay áo vest tối, ngón tay gõ cạnh bàn đen; không dấu hiệu giới tính, ánh sáng như người khác",
+      "search_note": "Phải khớp phòng IMG-M05-01 và chỗ ngồi O5-8; stock không giữ được nhất quán",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal close-up detail from this room: An executive meeting room seen from high above: a long rectangular desk with a solid glossy black lacquer top reflecting a round black pendant lamp shade, dark wood-panelled walls, black leather swivel chairs, manila folders of blank white pages, a glass carafe and water glasses on the desk, cold white light pooled on the desk, edges of the room in shadow. Detail of the left end of the desk: one forearm in a long dark suit sleeve with a white shirt cuff rests on the glossy black edge of the desk, the fingers of that hand lightly tapping the surface; the hand is of medium size with slim fingers, smooth skin, no visible veins or knuckle hair, short neat unpolished nails, no rings and no watch; it reads as neither a man's nor a woman's hand. Only the fingertips touch the desk, mid-tap. The person's body is outside the frame; only the sleeve and hand enter from the left edge. The rest of the desk recedes into shadow, a manila folder at the far edge of the light. Low angle at desk level, 85 mm lens, shallow depth of field. Lit by the same cold white lamp as everyone else. The desk top is solid glossy black lacquer, not wood. The room has no red light source of any kind. Mid-2000s: no laptops, no phones, no screens. No face, profile, eye, nose or cheek of any person is visible. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal close-up detail from this room: An executive meeting room seen from high above: a long rectangular desk with a solid glossy black lacquer top reflecting a round black pendant lamp shade, dark wood-panelled walls, black leather swivel chairs, manila folders of blank white pages, a glass carafe and water glasses on the desk, cold white light pooled on the desk, edges of the room in shadow. Detail of the left end of the desk: one forearm in a long dark suit sleeve with a white shirt cuff rests on the glossy black edge of the desk, the fingers of that hand lightly tapping the surface; the hand is plain, with no rings, no watch and no nail polish, and gives no clue of gender. The person's body is outside the frame; only the sleeve and hand enter from the left edge. The rest of the desk recedes into shadow, a manila folder at the far edge of the light. Low angle at desk level, 85 mm lens, shallow depth of field. Lit by the same cold white lamp as everyone else. The desk top is solid glossy black lacquer, not wood. The room has no red light source of any kind. Mid-2000s: no laptops, no phones, no screens. No face, profile, eye, nose or cheek of any person is visible. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "ag/gemini-3.1-flash-image",
+          "file": null,
+          "sidecar": null,
+          "width": null,
+          "height": null,
+          "sha256": null,
+          "created_at": "2026-11-30T15:03:22+00:00",
+          "status": "failed",
+          "error": "Image API returned HTTP 403: {\"error\":{\"message\":\"[antigravity/gemini-3.1-flash-image] [403]: {\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"This service has been disabled in this account for violation of Terms of Service. Please submit an appeal to continue using this product.\\\",\\n    \\\"",
+          "notes": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Cinematic photoreal close-up detail from this room: An executive meeting room seen from high above: a long rectangular desk with a solid glossy black lacquer top reflecting a round black pendant lamp shade, dark wood-panelled walls, black leather swivel chairs, manila folders of blank white pages, a glass carafe and water glasses on the desk, cold white light pooled on the desk, edges of the room in shadow. Detail of the left end of the desk: one forearm in a long dark suit sleeve with a white shirt cuff rests on the glossy black edge of the desk, the fingers of that hand lightly tapping the surface; the hand is plain, with no rings, no watch and no nail polish, and gives no clue of gender. The person's body is outside the frame; only the sleeve and hand enter from the left edge. The rest of the desk recedes into shadow, a manila folder at the far edge of the light. Low angle at desk level, 85 mm lens, shallow depth of field. Lit by the same cold white lamp as everyone else. The desk top is solid glossy black lacquer, not wood. The room has no red light source of any kind. Mid-2000s: no laptops, no phones, no screens. No face, profile, eye, nose or cheek of any person is visible. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M05-03-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M05-03-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "99714a5f907f15cc9bf536b788236e89da20204024975041190fa94dfb521f7f",
+          "created_at": "2026-11-30T15:22:28+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "Bàn tay to, nổi gân, giống tay nam: vi phạm quy tắc O5-8 không dấu hiệu giới tính. Tự sửa (lỗi cùng nội dung)."
+        },
+        {
+          "n": 3,
+          "prompt": "Cinematic photoreal close-up detail from this room: An executive meeting room seen from high above: a long rectangular desk with a solid glossy black lacquer top reflecting a round black pendant lamp shade, dark wood-panelled walls, black leather swivel chairs, manila folders of blank white pages, a glass carafe and water glasses on the desk, cold white light pooled on the desk, edges of the room in shadow. Detail of the left end of the desk: one forearm in a long dark suit sleeve with a white shirt cuff rests on the glossy black edge of the desk, the fingers of that hand lightly tapping the surface; the hand is of medium size with slim fingers, smooth skin, no visible veins or knuckle hair, short neat unpolished nails, no rings and no watch; it reads as neither a man's nor a woman's hand. Only the fingertips touch the desk, mid-tap. The person's body is outside the frame; only the sleeve and hand enter from the left edge. The rest of the desk recedes into shadow, a manila folder at the far edge of the light. Low angle at desk level, 85 mm lens, shallow depth of field. Lit by the same cold white lamp as everyone else. The desk top is solid glossy black lacquer, not wood. The room has no red light source of any kind. Mid-2000s: no laptops, no phones, no screens. No face, profile, eye, nose or cheek of any person is visible. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M05-03-a03.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M05-03-a03.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "ebd707ab2ed37d8cc2b65e11df26cab11bede03abc1e24b6adf55d9aecd92a97",
+          "created_at": "2026-11-30T15:26:55+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ a03 2026-11-30. Bàn tay trung tính, đúng quy tắc O5-8. Lỗi còn lại user ghi nhận: phía sau có 2 ghế trống (nền mờ). Khi dựng: zoom/cắt về phía bàn tay để giảm ghế trống."
+        }
+      ],
+      "asset_id": "IMG-M05-03",
+      "notes": "v2: sửa lỗi a02 (bàn tay mang dấu hiệu nam). Cùng nội dung.",
+      "created_at": "2026-11-30T15:03:09+00:00",
+      "updated_at": "2026-11-30T15:26:55+00:00"
+    },
+    {
+      "id": "IMG-M07-01",
+      "scene_id": "M07",
+      "line_ids": [
+        "P01-M07-011",
+        "P01-M05-007"
+      ],
+      "purpose_vi": "Cận PHMD (S19): tay đeo đồng hồ cầm ly nước, sơ mi trắng xắn tay; khung cắt ngang ngực",
+      "search_note": "Phải khớp phòng IMG-M05-01 và hình PHMD trong a07; stock không giữ được nhất quán",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal close-up detail from this room: An executive meeting room seen from high above: a long rectangular desk with a solid glossy black lacquer top reflecting a round black pendant lamp shade, dark wood-panelled walls, black leather swivel chairs, manila folders of blank white pages, a glass carafe and water glasses on the desk, cold white light pooled on the desk, edges of the room in shadow. Detail on the far side of the desk: a man's hand in a white shirt with the sleeve rolled to the forearm, wearing a simple wristwatch, holding a glass of water resting on the glossy black desk, the glass and the carafe beside it catching the lamp light. Only the hand, forearm and the front of the white shirt at chest height are in frame; the top edge of the frame cuts across his chest. 85 mm lens, shallow depth of field, slightly high angle. The desk top is solid glossy black lacquer, not wood. The room has no red light source of any kind. Mid-2000s: no laptops, no phones, no screens. No face, profile, eye, nose or cheek of any person is visible. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal close-up detail from this room: An executive meeting room seen from high above: a long rectangular desk with a solid glossy black lacquer top reflecting a round black pendant lamp shade, dark wood-panelled walls, black leather swivel chairs, manila folders of blank white pages, a glass carafe and water glasses on the desk, cold white light pooled on the desk, edges of the room in shadow. Detail on the far side of the desk: a man's hand in a white shirt with the sleeve rolled to the forearm, wearing a simple wristwatch, holding a glass of water resting on the glossy black desk, the glass and the carafe beside it catching the lamp light. Only the hand, forearm and the front of the white shirt at chest height are in frame; the top edge of the frame cuts across his chest. 85 mm lens, shallow depth of field, slightly high angle. The desk top is solid glossy black lacquer, not wood. The room has no red light source of any kind. Mid-2000s: no laptops, no phones, no screens. No face, profile, eye, nose or cheek of any person is visible. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "ag/gemini-3.1-flash-image",
+          "file": null,
+          "sidecar": null,
+          "width": null,
+          "height": null,
+          "sha256": null,
+          "created_at": "2026-11-30T15:03:22+00:00",
+          "status": "failed",
+          "error": "Image API returned HTTP 429: {\"error\":{\"message\":\"[antigravity/gemini-3.1-flash-image] [429]: {\\n  \\\"error\\\": {\\n    \\\"code\\\": 429,\\n    \\\"message\\\": \\\"You have exhausted your capacity on this model. Your quota will reset after 4h34m9s.\\\",\\n    \\\"status\\\": \\\"RESOURCE_EXHAUSTED\\\",\\n    \\\"details\\\": [",
+          "notes": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Cinematic photoreal close-up detail from this room: An executive meeting room seen from high above: a long rectangular desk with a solid glossy black lacquer top reflecting a round black pendant lamp shade, dark wood-panelled walls, black leather swivel chairs, manila folders of blank white pages, a glass carafe and water glasses on the desk, cold white light pooled on the desk, edges of the room in shadow. Detail on the far side of the desk: a man's hand in a white shirt with the sleeve rolled to the forearm, wearing a simple wristwatch, holding a glass of water resting on the glossy black desk, the glass and the carafe beside it catching the lamp light. Only the hand, forearm and the front of the white shirt at chest height are in frame; the top edge of the frame cuts across his chest. 85 mm lens, shallow depth of field, slightly high angle. The desk top is solid glossy black lacquer, not wood. The room has no red light source of any kind. Mid-2000s: no laptops, no phones, no screens. No face, profile, eye, nose or cheek of any person is visible. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M07-01-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M07-01-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "cd6e7fa539150618a8e93b31220a0e8d4394976e4896cd34eae407042efac36c",
+          "created_at": "2026-11-30T15:22:48+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ a02 2026-11-30. PHMD: sơ mi trắng xắn tay, đồng hồ, ly nước; khung cắt ngang ngực."
+        }
+      ],
+      "asset_id": "IMG-M07-01",
+      "notes": "Anchor H5 v2 + PHMD theo a07.",
+      "created_at": "2026-11-30T15:03:10+00:00",
+      "updated_at": "2026-11-30T15:22:48+00:00"
+    },
+    {
+      "id": "IMG-M10-01",
+      "scene_id": "M10",
+      "line_ids": [
+        "P01-M10-001",
+        "P01-M10-002"
+      ],
+      "purpose_vi": "S23 kết P01: cuộc họp đã xong, một tập hồ sơ đóng nằm giữa bàn trống dưới đèn, bút đặt trên bìa, ghế đã trống. Cầu nối sang bản đề xuất ở P02",
+      "search_note": "Phải khớp phòng IMG-M05-01/02 (H5 v2); stock không giữ được nhất quán",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal detail from this room after the meeting has ended: An executive meeting room seen from high above: a long rectangular desk with a solid glossy black lacquer top reflecting a round black pendant lamp shade, dark wood-panelled walls, black leather swivel chairs, manila folders of blank white pages, a glass carafe and water glasses on the desk, cold white light pooled on the desk, edges of the room in shadow. High-angle view over the cleared desk: a single closed manila folder lies squarely in the centre of the black lacquer top directly under the pendant lamp, a black fountain pen laid diagonally across its closed cover, the lamp light pooled on the folder. Around it the desk has been left as the people walked out: two water glasses half-empty beside the glass carafe, the black leather chairs pushed back from the desk, empty and turned slightly away. No people anywhere in the frame, no hands, no clothing. The folder cover is plain: no label, no tab text, no stamp. 50 mm lens, the folder in sharp focus, the far end of the desk and the chairs falling into shadow, the lower quarter of the frame dark. The desk top is solid glossy black lacquer, not wood. The room has no red light source of any kind. Mid-2000s: no laptops, no phones, no screens. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal detail from this room after the meeting has ended: An executive meeting room seen from high above: a long rectangular desk with a solid glossy black lacquer top reflecting a round black pendant lamp shade, dark wood-panelled walls, black leather swivel chairs, manila folders of blank white pages, a glass carafe and water glasses on the desk, cold white light pooled on the desk, edges of the room in shadow. High-angle view over the cleared desk: a single closed manila folder lies squarely in the centre of the black lacquer top directly under the pendant lamp, a black fountain pen laid diagonally across its closed cover, the lamp light pooled on the folder. Around it the desk has been left as the people walked out: two water glasses half-empty beside the glass carafe, the black leather chairs pushed back from the desk, empty and turned slightly away. No people anywhere in the frame, no hands, no clothing. The folder cover is plain: no label, no tab text, no stamp. 50 mm lens, the folder in sharp focus, the far end of the desk and the chairs falling into shadow, the lower quarter of the frame dark. The desk top is solid glossy black lacquer, not wood. The room has no red light source of any kind. Mid-2000s: no laptops, no phones, no screens. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M10-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M10-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "3ae737b9801fad2b46e4c1ac0187c1c6b727b1d57e24d878cf0243bbf86b2df5",
+          "created_at": "2026-12-01T00:14:41+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ 2026-12-01. Hồ sơ đóng, bút, ghế trống; vệt phản chiếu đèn dưới hồ sơ chấp nhận; ghế có bánh xe hơi khác M05-01."
+        }
+      ],
+      "asset_id": "IMG-M10-01",
+      "notes": "Ghế trống ở đây là đúng (họp đã xong), khác M05. Không người, không tay.",
+      "created_at": "2026-12-01T00:13:37+00:00",
+      "updated_at": "2026-12-01T00:14:41+00:00"
+    }
+  ],
+  "revision": 55
+}

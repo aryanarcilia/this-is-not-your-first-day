@@ -29,6 +29,10 @@ Use these evidence labels:
 - USER-SUPPLIED SEARCH CANDIDATE: preserved from the user's reference list;
   useful for discovery but not independently verified in the app or website.
 - MANUAL OPERATION: editable construction, not a preset name.
+- SEEN IN USER DRAFT: the name appears in one of the user's own old CapCut
+  drafts (list in `knowledge/VISUAL_SOUND_CORPUS.md`). Stronger than a search
+  candidate: the user has applied it before. Free/Pro status and presence in
+  the current app version are still unverified.
 
 Do not present marketing examples or guessed translations as verified UI.
 Once an effect is found, update its exact displayed name and availability.

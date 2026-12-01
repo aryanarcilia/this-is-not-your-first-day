@@ -1,6 +1,6 @@
 # Prompt anatomy for SCP episode images
 
-Applies to `ag/gemini-3.1-flash-image` through the local 9router gateway.
+Applies to the local 9router gateway: `ag/gemini-3.1-flash-image` until 2026-11-30, then `cx/gpt-image-2.6-sunburst` (OpenAI gpt-image upstream per embedded C2PA; 16:9 → 1672×941).
 Observations below come from one smoke test on 2026-11-28; extend this file
 when more batches are reviewed (record what failed, not only what worked).
 
@@ -62,6 +62,8 @@ consistency comes from text discipline:
 | 2026-11-28 | Requested `.png`, returned JPEG; tool renamed to `.jpg`. |
 | 2026-11-28 | 16:9 returned 1376×768 (below 1920×1080): plan holds/light zoom, not deep crops. |
 | 2026-11-28 | Industrial machine + catwalk + hex red prompt honoured palette, scale cue and "no people/no text". |
+| 2026-11-30 | SCP-6820 IMG-M04-01: "centre hidden in dense fog, no machine shape, faint red glow far below" was honoured; a wall-catwalk 24 mm framing produced a vertical-shaft view. Kept. |
+| 2026-11-30 | SCP-6820 IMG-M05-01: "faces lost in darkness / no visible faces" made the model **blur the heads** (reads as a censoring artifact). The style-tail phrase "red light only from in-scene sources" invited an unrequested red EXIT sign (text) and a red indicator lamp. Fix: ask for solid black head silhouettes, sharp, not blurred; light that stops at chest height; and explicitly "no red light source of any kind, no exit sign, no indicator lamps" when a scene must have no red. |
 
 ## Worked example (SCP-6820 smoke test, not an approved episode asset)
 

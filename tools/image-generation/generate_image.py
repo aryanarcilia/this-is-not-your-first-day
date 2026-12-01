@@ -18,8 +18,29 @@ from pathlib import Path
 
 
 DEFAULT_ENDPOINT = "http://localhost:20128/v1/images/generations"
-DEFAULT_MODEL = "ag/gemini-3.1-flash-image"
+DEFAULT_MODEL = "cx/gpt-image-2.6-sunburst"
 MAX_IMAGE_BYTES = 40 * 1024 * 1024
+
+# Per-model behaviour observed on the 9router gateway (2026-11-30).
+# cx/ models honour the "aspect_ratio" field (16:9 -> 1672x941). Sent with only
+# "size", they fall back to 1536x1024. "fallback_ratios" are accepted and saved,
+# with a fill-crop note in the sidecar; the prompt is not changed.
+MODEL_PROFILES = {
+    "cx/": {"fallback_ratios": ["3:2", "2:3", "1:1"]},
+}
+
+
+def model_profile(model):
+    for prefix, profile in MODEL_PROFILES.items():
+        if model.startswith(prefix):
+            return profile
+    return {}
+
+
+def ratio_value(ratio):
+    numerator, denominator = map(int, ratio.split(":"))
+    return numerator / denominator
+
 
 def load_local_env():
     """Load simple KEY=VALUE entries from the repository's ignored .env file."""
@@ -56,6 +77,12 @@ def parse_args():
     )
     parser.add_argument("--quality", default="auto")
     parser.add_argument("--image-detail", default="high")
+    parser.add_argument("--watermark", action="store_true",
+                        help="ask the provider for a visible watermark (off by default)")
+    parser.add_argument("--prompt-extend", action="store_true",
+                        help="let the provider rewrite/extend the prompt (off by default: keeps verbatim anchors)")
+    parser.add_argument("--accept-ratio", action="append", default=[],
+                        help="also accept this returned ratio (added to the model profile's fallback ratios)")
     parser.add_argument("--overwrite", action="store_true")
     parser.add_argument("--no-sidecar", action="store_true")
     return parser.parse_args()
@@ -102,7 +129,7 @@ def image_extension(data):
     raise ValueError("Response is not a supported PNG, JPEG, or WebP image.")
 
 
-def inspect_aspect_ratio(data, requested_ratio):
+def inspect_aspect_ratio(data, requested_ratio, accepted_ratios=()):
     try:
         from PIL import Image
         import io
@@ -113,15 +140,15 @@ def inspect_aspect_ratio(data, requested_ratio):
     except Exception as exc:
         raise ValueError(f"Could not inspect generated image dimensions: {exc}") from exc
 
-    numerator, denominator = map(int, requested_ratio.split(":"))
-    expected = numerator / denominator
     actual = width / height
-    if abs(actual - expected) / expected > 0.02:
-        raise ValueError(
-            f"Requested {requested_ratio}, but endpoint returned {width}x{height} "
-            f"({actual:.3f}:1). Image was not saved; endpoint may not support aspect_ratio."
-        )
-    return width, height
+    for ratio in [requested_ratio, *accepted_ratios]:
+        expected = ratio_value(ratio)
+        if abs(actual - expected) / expected <= 0.02:
+            return width, height
+    raise ValueError(
+        f"Requested {requested_ratio}, but endpoint returned {width}x{height} "
+        f"({actual:.3f}:1). Image was not saved; endpoint may not support aspect_ratio."
+    )
 
 
 def main():
@@ -142,6 +169,8 @@ def main():
     if output.exists() and not args.overwrite:
         sys.exit(f"Refusing to overwrite existing file: {output}")
 
+    fallback = list(model_profile(args.model).get("fallback_ratios", []))
+    accepted = fallback + [r for r in args.accept_ratio if r not in fallback]
     prompt = args.prompt
     if args.aspect_ratio not in prompt:
         prompt += f"\nCompose the image for a {args.aspect_ratio} aspect-ratio frame."
@@ -155,8 +184,8 @@ def main():
         "background": "auto",
         "image_detail": args.image_detail,
         "output_format": output.suffix.lower().lstrip(".").replace("jpg", "jpeg"),
-        "watermark": True,
-        "prompt_extend": True,
+        "watermark": args.watermark,
+        "prompt_extend": args.prompt_extend,
     }
     request = urllib.request.Request(
         endpoint,
@@ -184,7 +213,7 @@ def main():
     try:
         data, _source_url = image_payload(payload)
         actual_ext = image_extension(data)
-        width, height = inspect_aspect_ratio(data, args.aspect_ratio)
+        width, height = inspect_aspect_ratio(data, args.aspect_ratio, accepted)
     except ValueError as exc:
         sys.exit(str(exc))
     if len(data) > MAX_IMAGE_BYTES:
@@ -212,6 +241,11 @@ def main():
             f"- Endpoint: `{endpoint}`",
             f"- Requested aspect ratio: `{args.aspect_ratio}`",
             f"- Returned dimensions: `{width}x{height}`",
+            *( [f"- Framing: returned shape differs from `{args.aspect_ratio}`; fill-crop to "
+                f"`{args.aspect_ratio}` in the editor."]
+               if abs(width / height - ratio_value(args.aspect_ratio)) / ratio_value(args.aspect_ratio) > 0.02 else [] ),
+            f"- Watermark requested: `{args.watermark}`; prompt extension: `{args.prompt_extend}`",
+            f"- Embedded C2PA/content credentials: `{'yes' if b'c2pa' in data.lower() else 'not detected'}`",
             "- Provenance: AI-generated through the configured image-generation service.",
             f"- SHA-256: `{digest}`",
             f"- Prompt: {clean_prompt}",

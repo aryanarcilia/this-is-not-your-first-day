@@ -1,3 +1,113 @@
+# BÀN GIAO — đọc mục này trước, 2026-11-30 tối
+
+User tạm dừng để tiếp tục ở chat khác.
+
+## SCP-6820 đang ở đâu
+
+- **P01** (Addendum I, M01–M10): script `approved`; voice 55/55 take user đã
+  duyệt (25 câu qua duyệt nhanh); timeline bản chính thức 09:58.76, 192 phụ đề,
+  không STALE; `studio.py validate` OK.
+- File dựng: `production/SCP-6820/voice/assembled/part01.wav` hoặc toàn bộ
+  `voice/assembled/stems/part01/` (chỉ dùng một trong hai),
+  `subtitles/part01.en.srt`, `subtitles/part01.map.md`.
+- **P02 trở đi:** chưa viết. Outline `scripts-en/SCP-6820/outline.md`; mới phân
+  loại thoại cho Addendum I, đoạn sau phải phân loại và user duyệt trước khi
+  viết (skill `scp-script-writer`).
+- **INTRO:** `INTRO_v1.md` là đề xuất, chưa thấy ghi nhận duyệt.
+- **Hình, VFX, SFX khác, dựng CapCut:** chưa làm. Chỉ có tiếng nhiễu vạch ẩn.
+
+## Quyết định hình ảnh, 2026-11-30
+
+- Đã đo hình, hiệu ứng và nhạc của thân bài kênh cũ: `knowledge/VISUAL_SOUND_CORPUS.md`.
+- User duyệt: hiệu ứng 3 lớp (`production/VISUAL_AND_SOUND_PREPARATION.md`).
+- Định dạng phát hành và khung cố định quyết riêng cho từng tập, khi bắt đầu
+  (`templates/NEW_SCP_SESSION_PROMPTS.md`). SCP-6820: FULL, không khung cố định.
+- User duyệt (2026-11-30, cùng ngày):
+  - Visual Bible và motif làm một lần cho cả tập; lấy hình theo từng part sau
+    voice, P01 làm bản thử.
+  - Nhạc: nền ambience nhỏ; nhạc chỉ ở 4–6 cao trào (ứng viên M21, M26–M30,
+    M31–M36, M38–M40, M41–M45). Music brief cả tập trước; chọn bài sau voice
+    từng part; đặt và cân âm lượng khi dựng và QA.
+- `production/SCP-6820/VISUAL_BIBLE.md` v1 đã duyệt: phong cách A (ảnh điện
+  ảnh thật); lõi = ảnh wiki `admo-6820-ballnew.jpg` (chờ kiểm quyền); nhân vật
+  không lộ mặt; tên vai trên màn hình khi nói lần đầu; M11–M14 dùng sơ đồ wiki
+  `AKF-A.svg` (đã tải, che khu C tới M17). Chưa gọi gateway ảnh.
+- `production/SCP-6820/SCENE_ASSET_MAP.md`: bản đồ hình P01 v1 **đã duyệt**.
+  Gồm 23 slot: 8 CARD, 1–2 WIKI, 4 search-brief STOCK, 5 request AI.
+  - User chấp nhận ảnh lõi wiki và bộ icon phân loại về quyền.
+  - Đợt 1 AI, đã gọi gateway 2 lần (2026-11-30):
+    - IMG-M04-01 (buồng ngầm) **đã giữ** và đăng ký trong `assets.json`;
+      anchor H1 đã lên v2 theo ảnh thật.
+    - IMG-M05-01: **đã giữ a07** (sau 7 lần thử); anchor H5 lên v2.
+  - Đợt 2 (2026-11-30, khoảng 22h):
+    - IMG-M05-02 tạo được a01, chờ user quyết; đề xuất làm lại vì ghế
+      trống, điện thoại bàn có màn hình đỏ, lộ chút má.
+    - IMG-M05-03 thất bại: HTTP 403, upstream `antigravity/gemini-3.1-flash-image`
+      báo "This service has been disabled in this account for violation of
+      Terms of Service".
+    - IMG-M07-01 thất bại: HTTP 429, hết quota, "reset after 4h34m".
+    - Đã dừng gọi gateway Gemini.
+- Đổi model (user cung cấp, 2026-11-30): `cx/gpt-image-2.6-sunburst`, mặc
+  định mới; `cx/gpt-6-sol-image` cũng chạy được.
+  - Cùng endpoint 9router, trả JSON b64 PNG, 16:9 → 1672×941.
+  - Ảnh nhúng C2PA ghi OpenAI gpt-image.
+  - Tool sửa: `watermark`/`prompt_extend` mặc định tắt; nhận ảnh lệch tỉ lệ
+    theo profile model; `approve` chạy lại được request `failed`.
+  - 107 test đạt. 3 lần thử nhanh (ảnh cái cốc) chỉ để trong scratchpad.
+  - Đợt 2 đã giữ: IMG-M05-02 a02, IMG-M07-01 a02, IMG-M05-03 a03 (còn 2 ghế
+    trống ở nền mờ; khi dựng zoom về bàn tay).
+- **P01: đủ 5/5 ảnh AI đã giữ** (IMG-M04-01, IMG-M05-01, -02, -03,
+  IMG-M07-01).
+- **P01: đủ 4 ảnh stock** (Pexels License, đã tải, `inspected`; bằng chứng ở
+  `assets/license-evidence/`):
+  - IMG-M02-01: toà nhà về đêm (Mathias Reding);
+  - IMG-M03-01: ngăn kéo lưu trữ (Tima Miroshnichenko); ảnh sáng, làm tối khi
+    dựng;
+  - IMG-M04-02: hạt bụi trên nền đen (cottonbro studio);
+  - IMG-M06-01: mực đỏ trong nước (cottonbro studio).
+- **P01: đủ file wiki** (2026-12-01, CC BY-SA 3.0, `sharealike`, `inspected`;
+  bằng chứng và credit ở `assets/license-evidence/`):
+  - IMG-M04-03: ảnh lõi (syuzhet), trùng byte với bản research. Cắt cận S11
+    làm trong CapCut. Tên file ballnew/ball.png vẫn chưa đối chiếu; user đã
+    chấp nhận.
+  - IMG-M02-02…05: icon Thaumiel (trang SCP-5382), Drygioni (HarryBlank),
+    Ekhi, Caution (component ACS, Woedenaz tổng hợp). Thaumiel, Ekhi, Caution
+    không có hàng license riêng, nên áp mặc định CC BY-SA 3.0 của wiki.
+  - Bản dẫn xuất trong `visuals/derived/`: `-PNG` (1024², nền trong suốt) và
+    `-LIGHT` (đảo màu cho thẻ tối; Thaumiel giữ nguyên vì có nền xanh).
+- Còn lại cho P01:
+  - **hướng dẫn dựng CapCut xong** (2026-12-01): `production/SCP-6820/P01_CAPCUT_EDIT.md`
+    (thứ tự hình, thời gian, L1/L3, chữ và mốc của thẻ C1–C9, checklist).
+    Chờ user dựng.
+  - P01-TEST bỏ qua (user, 2026-12-01): chọn L2 khi dựng, user báo lại tên
+    hiệu ứng để ghi vào VISUAL_BIBLE §2.
+  - S23: IMG-M10-01 (hồ sơ đã đóng) tạo và giữ 2026-12-01. P01 có 6 ảnh AI đã giữ.
+- Quy tắc mới (user, 2026-11-30):
+  - Sửa lỗi ảnh mà cùng nội dung thì tạo lại ngay, không duyệt prompt.
+  - Nhân vật/SCP có tên: tìm hình đã có trước (bài, trang canon, tập cũ của
+    kênh); ghi vào `knowledge/CHARACTER_VISUALS.md`.
+  - Phát hiện: Genevieve đã được dựng ở 6183 (tóc nâu sáng, blazer be), khác
+    a04 (tóc tối búi, blazer xám), nên a04 cần tạo lại cho đúng hình mẫu.
+    Gears, PHMD, O5-8 chưa có hình mẫu.
+
+## Chờ user quyết
+
+- Viết P02 trước hay chuẩn bị hình/âm thanh cho P01 (đã hỏi, chưa trả lời).
+  `production/WORKFLOW.md` đặt chuẩn bị hình/SFX cho cả tập trước khi dựng.
+- Preset CapCut Voice changer theo vai (chưa gửi; ghi vào `VOICE_LIBRARY.md`).
+- Xác nhận "Sound Effects Free License" của Mixkit trên trình duyệt trước khi đăng.
+
+## Lưu ý kỹ thuật
+
+- Vạch ẩn ở part sau: cắt tự động từng sai 3/9 chỗ trên take mới. Sau khi
+  build, kiểm và nghe mọi chỗ; sửa bằng `tools/timeline/redaction.py set-cuts`
+  (xem `tools/timeline/README.md`). whisper.cpp ở `~/.local/share/scp-tools/whisper/`.
+- Studio: http://127.0.0.1:4810, đang chạy nền (không gắn terminal). Nếu tắt:
+  `npm start` trong `studio/`. Sửa web/server thì `npm run build` rồi khởi động lại.
+- Kiểm tra lần cuối: 103 test Python, 31 test Studio đạt.
+- Git: user đã commit và push (`69ed26e`, 20:46). Các cập nhật bàn giao sau đó
+  chưa commit.
+
 # Tiếng nhiễu cho vạch ẩn, 2026-11-30
 
 - User chọn ghép tiếng nhiễu thẳng vào voice thay vì chừa khoảng trống.
@@ -7,11 +117,11 @@
 - User chọn tiếng nhiễu: Mixkit C10 "Digital signal interference" do user thêm
   filter (`SFX-REDACTION-CUT`, 0,49 s, `inspected`). C07 bỏ. License Mixkit chưa
   được user xác nhận trên trình duyệt.
-- Đã sync, render lại 7 câu có vạch ẩn (match 1.0, user chưa duyệt) và build
+- Đã sync, render lại 7 câu có vạch ẩn (match 1.0, lúc đó chưa duyệt) và build
   lại timeline P01: 09:58.76. WAV/stem/SRT cũ đã bị ghi đè.
 - Điểm cắt tự động sai ở M05-012, M08-002, M09-006 (và hơi trễ ở M08-001);
   đã đặt tay bằng `redaction.py set-cuts`.
-- User nghe bản ghép 7 câu và xác nhận ổn (2026-11-30). Chưa ghi verdict duyệt cho từng take.
+- User nghe bản ghép 7 câu và xác nhận ổn (2026-11-30). Sau đó user duyệt toàn bộ take trong Studio.
 - Studio: thêm "Duyệt nhanh" nhiều câu thường (không gồm câu có vạch ẩn, khớp
   chữ < 100% hoặc có ghi chú).
 - Dọn dữ liệu thử: xóa mẫu nghe tiếng nhiễu, 3 sample render thử, file `0`,
@@ -29,6 +139,7 @@
   phải mạch lạc. Quy tắc gốc: EDITORIAL_CONTRACT "Source dialogue: two types".
 - Tạo skill `scp-script-writer`, công cụ `check_dialogue.py`; `.claude/skills`
   liên kết tới `.agents/skills`.
+- (Trạng thái lúc đó, đã được thay bằng mục 2026-11-30 ở đầu file.)
 - SCP-6820 P01: đã áp thoại nguyên văn M05–M09, bỏ M06-005/M08-005 (18/18,
   exit 0). P01 về `draft`, chờ user duyệt. Chưa sync, chưa render lại; take và
   timeline hiện tại theo bản cũ. Overlap còn 4 cụm trùng nguồn Reddit.

@@ -46,6 +46,9 @@ Tiến trình cảnh: `scripts-en/SCP-6820/outline.md`.
 - Mixkit Restricted không dùng cho YouTube. Pexels/Pixabay/Mixkit Free kiểm từng file: URL, chủ thể quyền, loại giấy phép, ngày, credit, thay đổi, hạn chế. Không gọi kho là giấy phép.
 - Khối cầu: syuzhet, CC BY-SA 3.0 theo box; box `admo-6820-ball.png` khác embedded `admo-6820-ballnew.jpg`: **chưa xác minh**, không được dùng như đã cleared.
 - Cả hai MP4 được box ghi syuzhet/CC BY-SA 3.0 nhưng chưa phát/đối chiếu file. Rage-state là body-only.
+- User quyết 2026-11-30: phát hành **một video FULL**, không đăng từng part. **Không dùng khung
+  hình cố định.** Hiệu ứng theo 3 lớp của `production/VISUAL_AND_SOUND_PREPARATION.md`: mọi ảnh
+  có chuyển động; một lớp nhìn cho cả tập; glitch và điểm nhấn chỉ ở sự kiện có lý do.
 - Asset map/VFX/SFX toàn tập sau dry Aryice Voice, rồi mới CapCut. Bản brief này không chứng minh tài sản đã mua/tải cho sản xuất hoặc media đã làm.
 
 ## 2. Kế hoạch INTRO — đề xuất trong các giới hạn đã khóa

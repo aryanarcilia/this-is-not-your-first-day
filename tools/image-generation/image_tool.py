@@ -6,7 +6,8 @@ Data: production/SCP-XXXX/data/images.json (requests, attempts, review) and
       with the generator's .md provenance sidecar.
 
   request   add or revise a request (revising the prompt sets status back to draft)
-  approve   mark draft requests approved - ONLY on the user's explicit approval
+  approve   mark draft requests approved - ONLY on the user's explicit approval;
+            also re-queues a failed request (same approved prompt, gateway error)
   generate  generate every approved request (one attempt each) through generate_image.py
   review    keep (registers the asset) or reject the latest attempt; or drop the request
   list      show requests and states
@@ -26,7 +27,8 @@ import studio_store as store  # noqa: E402
 
 GENERATOR = HERE / "generate_image.py"
 ID = re.compile(r"^IMG-[A-Z0-9]+(-[A-Z0-9]+)*$")
-DEFAULT_MODEL = "ag/gemini-3.1-flash-image"
+import os  # noqa: E402
+DEFAULT_MODEL = os.getenv("IMAGE_GEN_MODEL", "cx/gpt-image-2.6-sunburst")
 
 
 def load(episode):
@@ -79,8 +81,10 @@ def cmd_approve(args):
     doc = load(args.episode)
     for request_id in args.ids:
         req = find(doc, request_id)
-        if req["status"] != "draft":
-            sys.exit(f"{request_id} is {req['status']}, not draft")
+        # "failed" = the approved prompt never produced an image (gateway/API error);
+        # retrying it is the same approved prompt, so it may go back to approved.
+        if req["status"] not in ("draft", "failed"):
+            sys.exit(f"{request_id} is {req['status']}, not draft or failed")
         req["status"], req["updated_at"] = "approved", store.now()
     store.save(args.episode, "images", doc)
     print(f"approved: {', '.join(args.ids)}")

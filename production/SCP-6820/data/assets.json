@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-11-30T13:04:57+00:00",
+  "updated_at": "2026-12-01T00:16:34+00:00",
   "assets": [
     {
       "created_at": "2026-11-30T12:15:18+00:00",
@@ -134,7 +134,915 @@
         }
       ],
       "notes": "license text not machine-read; confirm Sound Effects Free License once in a browser"
+    },
+    {
+      "created_at": "2026-11-30T14:39:13+00:00",
+      "updated_at": "2026-11-30T14:39:13+00:00",
+      "id": "IMG-M04-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M04-01-a01.jpg",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M04-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M04-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "ag/gemini-3.1-flash-image"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M04-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "8df56412360d23754e2a1b5e2b6bc37da5c855f434bc7bcae38ee1c9bd6cb8bf",
+        "width": 1376,
+        "height": 768,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M04",
+          "line_ids": [
+            "P01-M04-001",
+            "P01-M04-006"
+          ],
+          "note": "Establishing buồng ngầm AKF-A (hero H1 v1): quy mô hang đào khổng lồ dưới Site-01, lõi chìm trong sương, chỉ có ánh đỏ. Dùng lại ở M04-006 (cắt khác, thêm khe đỏ), INTRO, các part sau"
+        }
+      ],
+      "notes": "User giữ 2026-11-30. Giếng trụ, lối đi vòng, thang/cáp, đáy sương đỏ, không thấy hình máy; không người/chữ. 1376x768: chỉ zoom nhẹ."
+    },
+    {
+      "created_at": "2026-11-30T15:02:46+00:00",
+      "updated_at": "2026-11-30T15:02:46+00:00",
+      "id": "IMG-M05-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a07.jpg",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a07.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M05-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "ag/gemini-3.1-flash-image"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a07.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "8b23be7b3388cbf3203280de9c7c4d4e885d22599086b8b9f663156c91090b09",
+        "width": 1376,
+        "height": 768,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M05",
+          "line_ids": [
+            "P01-M05-001",
+            "P01-M05-002"
+          ],
+          "note": "Establishing phòng họp Site-19, bàn đen (hero H5 v1): bốn người ngồi, mặt chìm trong tối (D3). Dùng lại ở S16, S21 với góc cắt khác; nền cho các ảnh cận đợt 2"
+        }
+      ],
+      "notes": "User giữ a07 2026-11-30. Góc từ trên cao, bàn đen bóng, không lộ mặt; Genevieve theo hình mẫu 6183. Ánh đỏ nhạt phản chiếu: giảm bão hoà clip trong CapCut."
+    },
+    {
+      "created_at": "2026-11-30T15:26:32+00:00",
+      "updated_at": "2026-11-30T15:26:32+00:00",
+      "id": "IMG-M05-02",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M05-02-a02.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M05-02-a02.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M05-02"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M05-02-a02.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "a297bedbb6b6344fc20523955e4b740c7a6fa71bfa1a27f2efdb4da90bada615",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M05",
+          "line_ids": [
+            "P01-M05-011",
+            "P01-M05-012",
+            "P01-M05-013"
+          ],
+          "note": "Cận Genevieve (S17): tay cầm bút trên hồ sơ mở, tóc nâu sáng và blazer be ở tiền cảnh mờ; không lộ mặt. Biến thể sau: hồ sơ đóng (S23)"
+        }
+      ],
+      "notes": "User giữ a02 2026-11-30 (cx/gpt-image-2.6-sunburst). Genevieve qua vai, đúng hình mẫu 6183, không lộ mặt."
+    },
+    {
+      "created_at": "2026-11-30T15:26:32+00:00",
+      "updated_at": "2026-11-30T15:26:32+00:00",
+      "id": "IMG-M07-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M07-01-a02.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M07-01-a02.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M07-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M07-01-a02.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "cd6e7fa539150618a8e93b31220a0e8d4394976e4896cd34eae407042efac36c",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M07",
+          "line_ids": [
+            "P01-M07-011",
+            "P01-M05-007"
+          ],
+          "note": "Cận PHMD (S19): tay đeo đồng hồ cầm ly nước, sơ mi trắng xắn tay; khung cắt ngang ngực"
+        }
+      ],
+      "notes": "User giữ a02 2026-11-30. PHMD: sơ mi trắng xắn tay, đồng hồ, ly nước; khung cắt ngang ngực."
+    },
+    {
+      "created_at": "2026-11-30T15:29:40+00:00",
+      "updated_at": "2026-11-30T15:29:40+00:00",
+      "id": "IMG-M05-03",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M05-03-a03.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M05-03-a03.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M05-03"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M05-03-a03.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "ebd707ab2ed37d8cc2b65e11df26cab11bede03abc1e24b6adf55d9aecd92a97",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M05",
+          "line_ids": [
+            "P01-M05-003",
+            "P01-M05-006",
+            "P01-M05-009"
+          ],
+          "note": "Cận O5-8 (S16): cẳng tay tay áo vest tối, ngón tay gõ cạnh bàn đen; không dấu hiệu giới tính, ánh sáng như người khác"
+        }
+      ],
+      "notes": "User giữ a03 2026-11-30. Bàn tay trung tính, đúng quy tắc O5-8. Lỗi còn lại user ghi nhận: phía sau có 2 ghế trống (nền mờ). Khi dựng: zoom/cắt về phía bàn tay để giảm ghế trống."
+    },
+    {
+      "created_at": "2026-11-30T15:36:48+00:00",
+      "updated_at": "2026-11-30T15:37:42+00:00",
+      "id": "IMG-M02-01",
+      "type": "image",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/IMG-M02-01.jpg",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/windows-of-a-building-during-night-time-10410074/",
+        "file_url": null,
+        "creator": "Mathias Reding"
+      },
+      "license": {
+        "name": "Pexels License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-01.md",
+        "credit_text": "Photo: Mathias Reding / Pexels"
+      },
+      "tech": {
+        "bytes": 2171418,
+        "sha256": "06f0ce8078b620a4fa7a85a842fb4a1faf458fd0ead9cc01d09f19634cd18e96"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M02",
+          "line_ids": [
+            "P01-M02-005"
+          ],
+          "note": "S04 toà hành chính về đêm + CARD phòng ban"
+        }
+      ],
+      "notes": "Đã xem bản gốc 2026-11-30: không chữ đọc được, không logo, không người nhận diện được."
+    },
+    {
+      "created_at": "2026-11-30T15:36:48+00:00",
+      "updated_at": "2026-11-30T15:37:42+00:00",
+      "id": "IMG-M03-01",
+      "type": "image",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/IMG-M03-01.jpg",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/brown-wooden-wall-mounted-rack-6550462/",
+        "file_url": null,
+        "creator": "Tima Miroshnichenko"
+      },
+      "license": {
+        "name": "Pexels License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M03-01.md",
+        "credit_text": "Photo: Tima Miroshnichenko / Pexels"
+      },
+      "tech": {
+        "bytes": 2823090,
+        "sha256": "17f83a2c886c8f60a305b318647b5f61f226a0d95e42ce6a1d398b24dfd07d04"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M03",
+          "line_ids": [
+            "P01-M03-001"
+          ],
+          "note": "S05 phòng lưu trữ; ảnh sáng, làm tối mạnh trong CapCut; nền mờ cho CARD năm câu hỏi (S06)"
+        }
+      ],
+      "notes": "Đã xem bản gốc 2026-11-30: không chữ đọc được, không logo, không người nhận diện được."
+    },
+    {
+      "created_at": "2026-11-30T15:36:48+00:00",
+      "updated_at": "2026-11-30T15:37:42+00:00",
+      "id": "IMG-M04-02",
+      "type": "image",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/IMG-M04-02.jpg",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/white-dust-particles-on-black-background-9665215/",
+        "file_url": null,
+        "creator": "cottonbro studio"
+      },
+      "license": {
+        "name": "Pexels License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M04-02.md",
+        "credit_text": "Photo: cottonbro studio / Pexels"
+      },
+      "tech": {
+        "bytes": 2541473,
+        "sha256": "b17ad3a9ba4610cddaa4d2a565d48cf02e0bf74152abe28740a4851d7c6e6323"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M04",
+          "line_ids": [
+            "P01-M04-005"
+          ],
+          "note": "S12 trí quyển; dùng lại S20 (M08) với khối tối"
+        }
+      ],
+      "notes": "Đã xem bản gốc 2026-11-30: không chữ đọc được, không logo, không người nhận diện được."
+    },
+    {
+      "created_at": "2026-11-30T15:36:49+00:00",
+      "updated_at": "2026-11-30T15:37:43+00:00",
+      "id": "IMG-M06-01",
+      "type": "image",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/IMG-M06-01.jpg",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/photo/high-speed-photography-of-red-ink-diffusion-in-water-9668745/",
+        "file_url": null,
+        "creator": "cottonbro studio"
+      },
+      "license": {
+        "name": "Pexels License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M06-01.md",
+        "credit_text": "Photo: cottonbro studio / Pexels"
+      },
+      "tech": {
+        "bytes": 692861,
+        "sha256": "5a0d8f3bf0f3fd8a9e0577e941f67c11daffdf627545fba8c5df67c2f2087386"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M06",
+          "line_ids": [
+            "P01-M06-001"
+          ],
+          "note": "S18 ví dụ hiện thân khái niệm đỏ"
+        }
+      ],
+      "notes": "Đã xem bản gốc 2026-11-30: không chữ đọc được, không logo, không người nhận diện được."
+    },
+    {
+      "created_at": "2026-11-30T23:54:18+00:00",
+      "updated_at": "2026-11-30T23:54:18+00:00",
+      "id": "IMG-M04-03",
+      "type": "image",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/IMG-M04-03.jpg",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "SCP Wiki",
+        "page_url": "https://scp-wiki.wikidot.com/scp-6820",
+        "file_url": null,
+        "creator": "syuzhet"
+      },
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M04-03.md",
+        "credit_text": "SCP-6820 core image by syuzhet (scp-wiki.wikidot.com/scp-6820), CC BY-SA 3.0; cropped and colour-graded"
+      },
+      "tech": {
+        "bytes": 1526651,
+        "sha256": "f531f1d26f9fbcd9957e012fe883fbdbd29693550bf57e57c4f2a69d9796eb6c"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M04",
+          "line_ids": [
+            "P01-M04-004"
+          ],
+          "note": "S11 cắt cận nửa trên + vòng treo, trong bóng (cắt trong CapCut); toàn thân lõi để tới M16"
+        }
+      ],
+      "notes": "Trùng byte với bản research. License box ghi admo-6820-ball.png; user chấp nhận 2026-11-30, chưa đối chiếu tên file."
+    },
+    {
+      "created_at": "2026-11-30T23:54:18+00:00",
+      "updated_at": "2026-11-30T23:54:18+00:00",
+      "id": "IMG-M02-02",
+      "type": "image",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/IMG-M02-02.svg",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "SCP Wiki",
+        "page_url": "https://scp-wiki.wikidot.com/scp-5382",
+        "file_url": null,
+        "creator": "SCP Wiki (file on SCP-5382)"
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (site default)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-02.md",
+        "credit_text": "Thaumiel icon, SCP Wiki (scp-wiki.wikidot.com/scp-5382), CC BY-SA 3.0"
+      },
+      "tech": {
+        "bytes": 19943,
+        "sha256": "777db6bbd51918458c12a4c2528f28ab760e6e954ff3296c97a558a6b170c6db"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M02",
+          "line_ids": [
+            "P01-M02-001",
+            "P01-M02-002",
+            "P01-M02-003"
+          ],
+          "note": "S02 thanh phân loại: icon Thaumiel"
+        }
+      ],
+      "notes": "SVG gốc, không script/link ngoài. User xác nhận dùng được 2026-11-30."
+    },
+    {
+      "created_at": "2026-11-30T23:54:18+00:00",
+      "updated_at": "2026-11-30T23:54:18+00:00",
+      "id": "IMG-M02-02-PNG",
+      "type": "image",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/visuals/derived/IMG-M02-02-PNG.png",
+      "sidecar": null,
+      "parent_id": "IMG-M02-02",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (site default)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-02.md",
+        "credit_text": "Thaumiel icon, SCP Wiki (scp-wiki.wikidot.com/scp-5382), CC BY-SA 3.0; rasterised"
+      },
+      "tech": {
+        "bytes": 74904,
+        "sha256": "b1eb2137cca23d5fb9ff5de333555719f82bbfec1746a3aae988210e6643299c"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M02",
+          "line_ids": [
+            "P01-M02-001",
+            "P01-M02-002",
+            "P01-M02-003"
+          ],
+          "note": "S02, bản PNG 1024² nền trong suốt cho CapCut"
+        }
+      ],
+      "notes": "Raster từ SVG bằng AppKit, màu giữ nguyên."
+    },
+    {
+      "created_at": "2026-11-30T23:54:18+00:00",
+      "updated_at": "2026-11-30T23:54:18+00:00",
+      "id": "IMG-M02-03",
+      "type": "image",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/IMG-M02-03.svg",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "SCP Wiki",
+        "page_url": "https://scp-wiki.wikidot.com/scp-6820",
+        "file_url": null,
+        "creator": "HarryBlank"
+      },
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-03.md",
+        "credit_text": "Drygioni icon by HarryBlank, from SCP-6820, CC BY-SA 3.0"
+      },
+      "tech": {
+        "bytes": 5595,
+        "sha256": "af8114647fbefb4fe9b151f9f566bf52445739bac25e1807830f9195bcf8a839"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M02",
+          "line_ids": [
+            "P01-M02-001",
+            "P01-M02-002",
+            "P01-M02-003"
+          ],
+          "note": "S02 thanh phân loại: icon Drygioni"
+        }
+      ],
+      "notes": "SVG gốc, không script/link ngoài. User xác nhận dùng được 2026-11-30."
+    },
+    {
+      "created_at": "2026-11-30T23:54:19+00:00",
+      "updated_at": "2026-11-30T23:54:19+00:00",
+      "id": "IMG-M02-03-PNG",
+      "type": "image",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/visuals/derived/IMG-M02-03-PNG.png",
+      "sidecar": null,
+      "parent_id": "IMG-M02-03",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-03.md",
+        "credit_text": "Drygioni icon by HarryBlank, from SCP-6820, CC BY-SA 3.0; rasterised"
+      },
+      "tech": {
+        "bytes": 55542,
+        "sha256": "29a5d3b1a7bed27bdae5f0445482bf78253f633f0bae81fa3b047563113ca891"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M02",
+          "line_ids": [
+            "P01-M02-001",
+            "P01-M02-002",
+            "P01-M02-003"
+          ],
+          "note": "S02, bản PNG 1024² nền trong suốt cho CapCut"
+        }
+      ],
+      "notes": "Raster từ SVG bằng AppKit, màu giữ nguyên."
+    },
+    {
+      "created_at": "2026-11-30T23:54:19+00:00",
+      "updated_at": "2026-11-30T23:54:19+00:00",
+      "id": "IMG-M02-03-LIGHT",
+      "type": "image",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/visuals/derived/IMG-M02-03-LIGHT.png",
+      "sidecar": null,
+      "parent_id": "IMG-M02-03",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-03.md",
+        "credit_text": "Drygioni icon by HarryBlank, from SCP-6820, CC BY-SA 3.0; rasterised and colour-inverted"
+      },
+      "tech": {
+        "bytes": 38171,
+        "sha256": "8f689c84ad307e8aa387ff91e348f55d2476e9309aef5c31918d2e806366b733"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M02",
+          "line_ids": [
+            "P01-M02-001",
+            "P01-M02-002",
+            "P01-M02-003"
+          ],
+          "note": "S02 trên nền thẻ tối (mặc định)"
+        }
+      ],
+      "notes": "Đảo màu đen↔trắng từ -PNG, giữ alpha; bản đen gần như mất trên nền #180204."
+    },
+    {
+      "created_at": "2026-11-30T23:54:19+00:00",
+      "updated_at": "2026-11-30T23:54:19+00:00",
+      "id": "IMG-M02-04",
+      "type": "image",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/IMG-M02-04.svg",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "SCP Wiki",
+        "page_url": "https://scp-wiki.wikidot.com/component:anomaly-class-bar",
+        "file_url": null,
+        "creator": "Woedenaz et al. (ACS component)"
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (site default)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-04.md",
+        "credit_text": "Ekhi icon, Anomaly Classification System (Woedenaz et al.), SCP Wiki, CC BY-SA 3.0"
+      },
+      "tech": {
+        "bytes": 3726,
+        "sha256": "da18d49d11f7acda8d04d1c9937e76544fd1acf08c56cb58887d1aa0ef08a67d"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M02",
+          "line_ids": [
+            "P01-M02-001",
+            "P01-M02-002",
+            "P01-M02-003"
+          ],
+          "note": "S02 thanh phân loại: icon Ekhi"
+        }
+      ],
+      "notes": "SVG gốc, không script/link ngoài. User xác nhận dùng được 2026-11-30."
+    },
+    {
+      "created_at": "2026-11-30T23:54:19+00:00",
+      "updated_at": "2026-11-30T23:54:19+00:00",
+      "id": "IMG-M02-04-PNG",
+      "type": "image",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/visuals/derived/IMG-M02-04-PNG.png",
+      "sidecar": null,
+      "parent_id": "IMG-M02-04",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (site default)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-04.md",
+        "credit_text": "Ekhi icon, Anomaly Classification System (Woedenaz et al.), SCP Wiki, CC BY-SA 3.0; rasterised"
+      },
+      "tech": {
+        "bytes": 74136,
+        "sha256": "f4fe7b4539f17cf0931ff438f736b640157ea484dab654c795368f184fce8689"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M02",
+          "line_ids": [
+            "P01-M02-001",
+            "P01-M02-002",
+            "P01-M02-003"
+          ],
+          "note": "S02, bản PNG 1024² nền trong suốt cho CapCut"
+        }
+      ],
+      "notes": "Raster từ SVG bằng AppKit, màu giữ nguyên."
+    },
+    {
+      "created_at": "2026-11-30T23:54:19+00:00",
+      "updated_at": "2026-11-30T23:54:19+00:00",
+      "id": "IMG-M02-04-LIGHT",
+      "type": "image",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/visuals/derived/IMG-M02-04-LIGHT.png",
+      "sidecar": null,
+      "parent_id": "IMG-M02-04",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (site default)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-04.md",
+        "credit_text": "Ekhi icon, Anomaly Classification System (Woedenaz et al.), SCP Wiki, CC BY-SA 3.0; rasterised and colour-inverted"
+      },
+      "tech": {
+        "bytes": 63091,
+        "sha256": "006351449c30333bd69a43ca6cc960a1260a5c5704cd821e8ccb7eb25893ebcb"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M02",
+          "line_ids": [
+            "P01-M02-001",
+            "P01-M02-002",
+            "P01-M02-003"
+          ],
+          "note": "S02 trên nền thẻ tối (mặc định)"
+        }
+      ],
+      "notes": "Đảo màu đen↔trắng từ -PNG, giữ alpha; bản đen gần như mất trên nền #180204."
+    },
+    {
+      "created_at": "2026-11-30T23:54:19+00:00",
+      "updated_at": "2026-11-30T23:54:19+00:00",
+      "id": "IMG-M02-05",
+      "type": "image",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/IMG-M02-05.svg",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "SCP Wiki",
+        "page_url": "https://scp-wiki.wikidot.com/component:anomaly-class-bar",
+        "file_url": null,
+        "creator": "Woedenaz et al. (ACS component)"
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (site default)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-05.md",
+        "credit_text": "Caution icon, Anomaly Classification System (Woedenaz et al.), SCP Wiki, CC BY-SA 3.0"
+      },
+      "tech": {
+        "bytes": 1617,
+        "sha256": "e850c3b222ab5524e4806b16c0f96ae8a5f2950401ab1b5114eac0268be99055"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M02",
+          "line_ids": [
+            "P01-M02-001",
+            "P01-M02-002",
+            "P01-M02-003"
+          ],
+          "note": "S02 thanh phân loại: icon Caution"
+        }
+      ],
+      "notes": "SVG gốc, không script/link ngoài. User xác nhận dùng được 2026-11-30."
+    },
+    {
+      "created_at": "2026-11-30T23:54:19+00:00",
+      "updated_at": "2026-11-30T23:54:19+00:00",
+      "id": "IMG-M02-05-PNG",
+      "type": "image",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/visuals/derived/IMG-M02-05-PNG.png",
+      "sidecar": null,
+      "parent_id": "IMG-M02-05",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (site default)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-05.md",
+        "credit_text": "Caution icon, Anomaly Classification System (Woedenaz et al.), SCP Wiki, CC BY-SA 3.0; rasterised"
+      },
+      "tech": {
+        "bytes": 65465,
+        "sha256": "a221c88c33c64dba55b18850212c5fc0de8210a21cfa134ee13973c36c792802"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M02",
+          "line_ids": [
+            "P01-M02-001",
+            "P01-M02-002",
+            "P01-M02-003"
+          ],
+          "note": "S02, bản PNG 1024² nền trong suốt cho CapCut"
+        }
+      ],
+      "notes": "Raster từ SVG bằng AppKit, màu giữ nguyên."
+    },
+    {
+      "created_at": "2026-11-30T23:54:20+00:00",
+      "updated_at": "2026-11-30T23:54:20+00:00",
+      "id": "IMG-M02-05-LIGHT",
+      "type": "image",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/visuals/derived/IMG-M02-05-LIGHT.png",
+      "sidecar": null,
+      "parent_id": "IMG-M02-05",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (site default)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-05.md",
+        "credit_text": "Caution icon, Anomaly Classification System (Woedenaz et al.), SCP Wiki, CC BY-SA 3.0; rasterised and colour-inverted"
+      },
+      "tech": {
+        "bytes": 53753,
+        "sha256": "0da9078748d6554d87fe187cf1cea0f7cef019fa5ccd122e56e673e3ee054fda"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M02",
+          "line_ids": [
+            "P01-M02-001",
+            "P01-M02-002",
+            "P01-M02-003"
+          ],
+          "note": "S02 trên nền thẻ tối (mặc định)"
+        }
+      ],
+      "notes": "Đảo màu đen↔trắng từ -PNG, giữ alpha; bản đen gần như mất trên nền #180204."
+    },
+    {
+      "created_at": "2026-12-01T00:16:34+00:00",
+      "updated_at": "2026-12-01T00:16:34+00:00",
+      "id": "IMG-M10-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M10-01-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M10-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M10-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M10-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "3ae737b9801fad2b46e4c1ac0187c1c6b727b1d57e24d878cf0243bbf86b2df5",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M10",
+          "line_ids": [
+            "P01-M10-001",
+            "P01-M10-002"
+          ],
+          "note": "S23 kết P01: cuộc họp đã xong, một tập hồ sơ đóng nằm giữa bàn trống dưới đèn, bút đặt trên bìa, ghế đã trống. Cầu nối sang bản đề xuất ở P02"
+        }
+      ],
+      "notes": "User giữ 2026-12-01. Hồ sơ đóng, bút, ghế trống; vệt phản chiếu đèn dưới hồ sơ chấp nhận; ghế có bánh xe hơi khác M05-01."
     }
   ],
-  "revision": 5
+  "revision": 31
 }

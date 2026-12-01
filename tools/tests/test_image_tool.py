@@ -65,6 +65,16 @@ class ImageToolTests(unittest.TestCase):
             self.i("generate", "--episode", "SCP-0000")
             sub.assert_not_called()
 
+    def test_failed_request_can_be_requeued(self):
+        self.add()
+        self.i("approve", "--episode", "SCP-0000", "IMG-M05-01")
+        failed = type("R", (), {"returncode": 1, "stdout": "", "stderr": "Image API returned HTTP 429: quota"})()
+        with patch.object(it.subprocess, "run", return_value=failed):
+            self.i("generate", "--episode", "SCP-0000")
+        self.assertEqual(self.repo.load("images")["requests"][0]["status"], "failed")
+        self.i("approve", "--episode", "SCP-0000", "IMG-M05-01")
+        self.assertEqual(self.repo.load("images")["requests"][0]["status"], "approved")
+
     def test_unknown_scene_reference_flagged(self):
         self.i("request", "--episode", "SCP-0000", "--id", "IMG-X-01", "--scene-id", "M99",
                "--purpose-vi", "x", "--prompt", "y")

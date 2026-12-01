@@ -11,7 +11,8 @@ past searching for real, rights-checked media.
 
 Pipeline: **search → gap list → Visual Bible → prompts (draft) → user
 approves the batch → generate → inspect → record**. Do not call the API
-before the user has approved the batch (user decision, 2026-11-28).
+before the user has approved a new batch (user decision, 2026-11-28).
+Defect-fix revisions of a rejected image are the exception (§6).
 
 ## Read before writing prompts
 
@@ -46,15 +47,52 @@ Do **not** generate:
 - text, documents, redaction bars, title cards, UI or maps → build in CapCut
   or as an original diagram (models garble lettering);
 - real people, real organisations, real places presented as real;
-- recreations of existing SCP wiki artwork or a named artist's style
-  (e.g. do not imitate an article's own illustration; use the real file once
-  cleared, or design something visibly different);
+- a copy of one specific artwork, or a named artist's style. Use the real
+  file once cleared instead. Characters and SCPs that already have a look
+  follow §1b: keep their identifying traits, never trace one picture;
 - anything the episode brief forbids (spoilers, identity hints, other SCPs
   the brief chose not to show) - re-check the brief's "không/không dùng" lines;
 - a picture whose job a found image already does adequately.
 
 If generation would only add decoration, say so and leave the gap to a hold,
 black frame or sound-led beat as the visual plan prefers.
+
+## 1b. Named characters and SCPs: reference first (user rule, 2026-11-30)
+
+Applies to every named character, and to every SCP or object that appears in
+a dossier: this episode's subject, other SCPs it mentions, recurring staff.
+Pictures must stay close to the look already used for them.
+
+1. **Search before drafting any prompt.** Record each place checked and what
+   it gave in `knowledge/CHARACTER_VISUALS.md` (one entry per character or
+   SCP, shared by all episodes):
+   - the dossier's own images;
+   - the character's or SCP's canon pages: personnel file, SCP article, hub,
+     author page;
+   - the channel's earlier episodes: old `Image/` folders and CapCut drafts,
+     to keep the channel consistent;
+   - licensed community art, as reference only unless cleared.
+2. **A suitable, licensed image exists → use it.** Credit it per file; a
+   recolour or crop is a recorded change. Exception: the channel's own earlier
+   AI depictions are **appearance references only**. Re-generate the
+   character in the current episode's style; do not reuse the old file (user,
+   2026-11-30).
+3. **Otherwise generate from the reference:**
+   - write the anchor from the canon text traits plus the established look
+     (hair, age, build, clothing, signature objects);
+   - cite each trait's source in the entry;
+   - if one specific CC BY-SA picture is the main reference, treat the result
+     as an adaptation and credit that artist;
+   - never invent a look that contradicts an established one.
+4. **Check facts the text fixes:** gender and pronouns, rank, era, injuries,
+   prostheses. Never default unnamed or unknown people to one gender;
+   "they" in the source means no gender cues.
+5. **Episode decisions still apply on top** (for example, no visible faces in
+   SCP-6820). Then match everything except the face: hair, clothing, objects.
+6. **When the established look conflicts with the episode style** (sticker
+   art vs. photoreal), keep the identifying traits, not the drawing style.
+7. **No reference found:** say so in the entry. The first kept image becomes
+   the anchor for later episodes.
 
 ## 2. Visual Bible (once per episode, user approves)
 
@@ -94,8 +132,9 @@ captions] + [lighting + palette hex] + [atmosphere/texture] + [constraints] +
   later-revealed state early (chronology vs. reveal order per AGENTS.md).
 - Plan variants from the same hero (wide/detail/POV/changed state) rather
   than new subjects, consistent with the repetition rules.
-- Prefer framings that tolerate cropping: the gateway returned ~1376×768 for
-  16:9 in testing, below 1080p. Avoid planning deep zooms/crops on these.
+- Prefer framings that tolerate cropping: Gemini returned ~1376×768 for 16:9;
+  cx/gpt-image returns 1672×941 for 16:9, still below 1080p. Avoid deep
+  zooms/crops.
 
 ## 4. Record drafts and get approval
 
@@ -142,7 +181,7 @@ never overwrites, and records each attempt (model, size, sha256) in `images.json
 
 Gateway details:
 - local 9router at `localhost:20128`;
-- default model `ag/gemini-3.1-flash-image`;
+- default model `cx/gpt-image-2.6-sunburst` (since 2026-11-30; 16:9 returns 1672×941; Gemini disabled upstream);
 - key from the ignored project `.env`.
 
 Do not switch to another paid or external service without asking. A local URL
@@ -166,10 +205,27 @@ image_tool.py review --episode SCP-XXXX --id IMG-M05-01 --reject --revise --note
 image_tool.py review --episode SCP-XXXX --id IMG-M05-01 --drop --note "dùng ảnh wiki thay"
 ```
 
-After `--revise`, rewrite the prompt with `request`, which puts it back to draft,
-and get approval again. The only exception is a batch where the user approved
-retries in advance. Earlier attempts stay in the history and their files are
-never overwritten.
+After `--revise`, rewrite the prompt with `request`, which puts it back to draft.
+
+**Defect-fix revisions need no prompt approval** (user decision, 2026-11-30:
+the user cannot judge a prompt, only the picture). When the user rejects an
+image and the new prompt only fixes its defects, run `approve` yourself and
+regenerate, then show the image for review. Defects include artifacts, blur,
+pseudo-text, a forbidden element, wrong light or palette, and composition
+drift. The note on `approve` must cite this standing rule.
+
+The rule applies only while all of these stay the same:
+- the image's job (`purpose_vi`), scene and line IDs;
+- the subject and hero anchor;
+- the narrative state.
+
+Ask first, and show only a short Vietnamese description of what will change,
+not the prompt, when:
+- the content changes (new subject, different scene/state, a new anchor);
+- the request is new;
+- two consecutive auto-retries of the same request were rejected (cost guard).
+
+Earlier attempts stay in the history and their files are never overwritten.
 
 Crops, upscales and motion versions are derived assets. Put them in
 `assets/visuals/derived/` and register them with

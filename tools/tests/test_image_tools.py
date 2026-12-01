@@ -91,6 +91,47 @@ class ImageToolTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             generate.inspect_aspect_ratio(data.getvalue(), "16:9")
 
+    @unittest.skipIf(Image is None, "Pillow is not installed")
+    def test_native_ratio_accepted_only_when_listed(self):
+        data = io.BytesIO()
+        Image.new("RGB", (150, 100)).save(data, format="PNG")
+        with self.assertRaises(ValueError):
+            generate.inspect_aspect_ratio(data.getvalue(), "16:9")
+        self.assertEqual(generate.inspect_aspect_ratio(data.getvalue(), "16:9", ["3:2"]), (150, 100))
+
+    def test_cx_profile_lists_fallback_ratios(self):
+        self.assertIn("3:2", generate.model_profile("cx/gpt-6-sol-image")["fallback_ratios"])
+        self.assertEqual(generate.model_profile("ag/gemini-3.1-flash-image"), {})
+
+    @unittest.skipIf(Image is None, "Pillow is not installed")
+    def test_request_body_watermark_and_extend_off_by_default(self):
+        data = io.BytesIO()
+        Image.new("RGB", (150, 100)).save(data, format="PNG")
+        encoded = base64.b64encode(data.getvalue()).decode("ascii")
+        response = json.dumps({"data": [{"b64_json": encoded}]}).encode()
+        sent = {}
+
+        def fake_urlopen(request, timeout=0):
+            sent.update(json.loads(request.data))
+            return io.BytesIO(response)
+
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "room.png"
+            with patch.dict(os.environ, {"IMAGE_GEN_API_KEY": "offline-test-only"}), \
+                    patch.object(generate, "load_local_env"), \
+                    patch.object(sys, "argv", ["generate_image.py", "--prompt", "test", "--output", str(output),
+                                              "--model", "cx/gpt-image-2.6-sunburst", "--aspect-ratio", "16:9"]), \
+                    patch.object(generate.urllib.request, "urlopen", side_effect=fake_urlopen), \
+                    patch("sys.stdout", new_callable=io.StringIO):
+                generate.main()
+            self.assertFalse(sent["watermark"])
+            self.assertFalse(sent["prompt_extend"])
+            self.assertEqual(sent["aspect_ratio"], "16:9")
+            self.assertNotIn("cropped", sent["prompt"])
+            note = output.with_suffix(".md").read_text()
+            self.assertIn("fill-crop", note)
+            self.assertIn("150x100", note)
+
     def test_motion_missing_ffmpeg_reports_dependency(self):
         with patch.object(sys, "argv", ["still_to_motion.py", "input.png",
                                       "output.mp4", "--duration", "6"]), \

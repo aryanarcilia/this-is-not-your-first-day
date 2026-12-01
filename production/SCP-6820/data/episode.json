@@ -29,19 +29,19 @@
       "updated_at": null
     },
     "intro": {
-      "status": "unknown",
-      "note_vi": "",
-      "updated_at": null
+      "status": "review",
+      "note_vi": "INTRO_v1.md là đề xuất, chưa thấy ghi nhận user duyệt.",
+      "updated_at": "2026-11-30T13:49:39+00:00"
     },
     "script": {
-      "status": "unknown",
-      "note_vi": "",
-      "updated_at": null
+      "status": "in_progress",
+      "note_vi": "P01 (Addendum I, M01–M10) đã viết và duyệt; các Addendum sau chưa viết.",
+      "updated_at": "2026-11-30T13:49:38+00:00"
     },
     "voice": {
-      "status": "unknown",
-      "note_vi": "",
-      "updated_at": null
+      "status": "in_progress",
+      "note_vi": "P01 xong 2026-11-30: 55/55 take user duyệt, timeline 09:58.76. Part sau chưa có script.",
+      "updated_at": "2026-11-30T13:49:39+00:00"
     },
     "visuals": {
       "status": "unknown",
@@ -49,9 +49,9 @@
       "updated_at": null
     },
     "sound": {
-      "status": "unknown",
-      "note_vi": "",
-      "updated_at": null
+      "status": "in_progress",
+      "note_vi": "Mới xong tiếng nhiễu vạch ẩn (Mixkit C10 đã filter); các cue khác chưa tìm; license chưa xác nhận.",
+      "updated_at": "2026-11-30T13:49:39+00:00"
     },
     "edit": {
       "status": "unknown",
@@ -66,6 +66,6 @@
   },
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-11-29T14:46:59+00:00",
-  "revision": 4
+  "updated_at": "2026-11-30T13:49:39+00:00",
+  "revision": 8
 }
