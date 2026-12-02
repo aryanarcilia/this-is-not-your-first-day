@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-01T00:16:34+00:00",
+  "updated_at": "2026-12-02T12:27:39+00:00",
   "assets": [
     {
       "created_at": "2026-11-30T12:15:18+00:00",
@@ -86,7 +86,7 @@
     },
     {
       "created_at": "2026-11-30T13:04:57+00:00",
-      "updated_at": "2026-11-30T13:04:57+00:00",
+      "updated_at": "2026-12-02T12:27:39+00:00",
       "id": "SFX-REDACTION-C10",
       "type": "sfx",
       "origin": "found",
@@ -117,7 +117,7 @@
         "height": null,
         "duration_s": 2.0
       },
-      "status": "downloaded",
+      "status": "inspected",
       "uses": [
         {
           "scene_id": null,
@@ -133,7 +133,7 @@
           "note": "Tiếng nhiễu ngắn cố định thay cho mọi vạch ẩn trong thoại: cùng file, cùng độ dài, cùng chất âm ở mọi Addendum. Không giọng người, không gầm, không nhạc."
         }
       ],
-      "notes": "license text not machine-read; confirm Sound Effects Free License once in a browser"
+      "notes": "Nguồn của SFX-REDACTION-CUT (tiếng nhiễu redaction đang dùng)"
     },
     {
       "created_at": "2026-11-30T14:39:13+00:00",
@@ -1042,7 +1042,877 @@
         }
       ],
       "notes": "User giữ 2026-12-01. Hồ sơ đóng, bút, ghế trống; vệt phản chiếu đèn dưới hồ sơ chấp nhận; ghế có bánh xe hơi khác M05-01."
+    },
+    {
+      "created_at": "2026-12-01T14:17:05+00:00",
+      "updated_at": "2026-12-02T06:39:54+00:00",
+      "id": "SFX-REC-BEEP",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-REC-BEEP.mp3",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-REC-BEEP.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "REC-BEEP"
+      },
+      "source": {
+        "site": "tiengdong",
+        "page_url": "https://tiengdong.com/tieng-bip-khi-nhan-nut-1-tieng",
+        "file_url": "https://tiengdong.com/wp-content/uploads/Tieng-bip-khi-nhan-nut-1-tieng-www_tiengdong_com.mp3",
+        "creator": "TiengDong.com"
+      },
+      "license": {
+        "name": "TiengDong.com terms (no explicit license; credit requested)",
+        "class": "unverified",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-REC-BEEP.source.json",
+        "credit_text": "Download hiệu ứng âm thanh miễn phí: https://TiengDong.com"
+      },
+      "tech": {
+        "mime": "audio/mpeg",
+        "bytes": 72110,
+        "sha256": "2d2aa17636b28ea237ef49eece7e67aab616971b3ebe0ad81bdac15d78441f27",
+        "width": null,
+        "height": null,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M05",
+          "line_ids": [
+            "P01-M05-003"
+          ],
+          "note": "Một tiếng bíp ngắn báo bắt đầu bản ghi cuộc họp 06.06.2006, ngay trước câu đầu của O5-8. Có 1 s lặng trước và sau. Cảm giác máy ghi âm/hệ thống ghi chép tự động bật lên; gần, khô, không nhạc, không giọng."
+        }
+      ],
+      "notes": "user nghe và duyệt 2026-12-02 (beep đầu và cuối bản ghi 06.06.2006)"
+    },
+    {
+      "created_at": "2026-12-02T03:45:20+00:00",
+      "updated_at": "2026-12-02T03:53:06+00:00",
+      "id": "SFX-INTRO-IDENT",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-INTRO-IDENT.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-INTRO-IDENT.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "INTRO-IDENT"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/trailer/#sfx-488",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/488/488.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-INTRO-IDENT.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 2145716,
+        "sha256": "bc8be2aba38bef3b2d79a2d249a16b2a77d8d9fe95837067e311cd0a56816424",
+        "width": null,
+        "height": null,
+        "duration_s": 8.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "INTRO",
+          "line_ids": [],
+          "note": "Sting mở series ADMONITION kiểu logo hãng phim: tiếng dâng trầm, cú nện nặng, đuôi kim loại/reverb lớn; không giọng"
+        }
+      ],
+      "notes": "user nghe và duyệt 2026-12-02 (INTRO v2)"
+    },
+    {
+      "created_at": "2026-12-02T03:45:21+00:00",
+      "updated_at": "2026-12-02T12:27:39+00:00",
+      "id": "SFX-INTRO-HB-A",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-INTRO-HB-A.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-INTRO-HB-A.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "INTRO-HB-A"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/metal-impact/#sfx-2775",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/2775/2775.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-INTRO-HB-A.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 195048,
+        "sha256": "88830c26757d01ce9ce6bfd2efc81c1dc4280436dfed8539640de0538e4e179d",
+        "width": null,
+        "height": null,
+        "duration_s": 1.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "INTRO",
+          "line_ids": [],
+          "note": "Va công nghiệp trầm của nhịp tim máy, có thân âm, không nổ"
+        }
+      ],
+      "notes": "Nguồn của SFX-INTRO-HEARTBEAT (bản B2, user duyệt)"
+    },
+    {
+      "created_at": "2026-12-02T03:45:23+00:00",
+      "updated_at": "2026-12-02T03:53:14+00:00",
+      "id": "SFX-INTRO-HB-B",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-INTRO-HB-B.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-INTRO-HB-B.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "INTRO-HB-B"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/metal/#sfx-201",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/201/201.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-INTRO-HB-B.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 318430,
+        "sha256": "f63aff66e9fec5fdbbc47415712f15f34eefa0ddf4295c6f12ff8d59b8006dc7",
+        "width": null,
+        "height": null,
+        "duration_s": 1.0
+      },
+      "status": "rejected",
+      "uses": [
+        {
+          "scene_id": "INTRO",
+          "line_ids": [],
+          "note": "Tiếng kim loại rỗng ngân đáp lại sau va trầm 0,2 s"
+        }
+      ],
+      "notes": "user 2026-12-02: thiếu lực/vang (Mixkit 201)"
+    },
+    {
+      "created_at": "2026-12-02T03:45:24+00:00",
+      "updated_at": "2026-12-02T03:53:06+00:00",
+      "id": "SFX-INTRO-WHOOSH",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-INTRO-WHOOSH.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-INTRO-WHOOSH.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "INTRO-WHOOSH"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/whoosh/#sfx-1492",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/1492/1492.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-INTRO-WHOOSH.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 235384,
+        "sha256": "02b8cd40b3761288d54f4d6706983a2f8c110182b669ae2cdf9aab02935a4e7a",
+        "width": null,
+        "height": null,
+        "duration_s": 1.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "INTRO",
+          "line_ids": [],
+          "note": "Vút ngược hút vào title SCP-6820, không chói"
+        }
+      ],
+      "notes": "user nghe và duyệt 2026-12-02 (INTRO v2)"
+    },
+    {
+      "created_at": "2026-12-02T03:45:26+00:00",
+      "updated_at": "2026-12-02T05:58:52+00:00",
+      "id": "SFX-INTRO-TITLE-HIT",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-HIT.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-HIT.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "INTRO-TITLE-HIT"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/cinematic-hit/#sfx-1306",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/1306/1306.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-HIT.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 709338,
+        "sha256": "741e80269231c49305ed4f2af0787e1d72e0ab4b94ab6b1070d026ca1edebd4a",
+        "width": null,
+        "height": null,
+        "duration_s": 4.0
+      },
+      "status": "rejected",
+      "uses": [
+        {
+          "scene_id": "INTRO",
+          "line_ids": [],
+          "note": "Cú nện điện ảnh trầm có đuôi kim loại khi title SCP-6820 hiện; không tiếng nổ vũ khí"
+        }
+      ],
+      "notes": "user 2026-12-02: khi đặt vào INTRO không hợp"
+    },
+    {
+      "created_at": "2026-12-02T03:45:28+00:00",
+      "updated_at": "2026-12-02T12:27:39+00:00",
+      "id": "SFX-INTRO-TITLE-RISE",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-RISE.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-RISE.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "INTRO-TITLE-RISE"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/trailer-riser/#sfx-790",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/790/790.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-RISE.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 454958,
+        "sha256": "66e155c95ef65f6fa34d3d4b238a505d5f4872c4599333178b1b6015af93e384",
+        "width": null,
+        "height": null,
+        "duration_s": 2.0
+      },
+      "status": "rejected",
+      "uses": [
+        {
+          "scene_id": "INTRO",
+          "line_ids": [],
+          "note": "User 2026-12-02: riser ngắt đột ngột khi title SCP-6820 đang hiện (mixkit 790 Cinematic trailer riser), sau đó nghỉ rồi TITLE-HIT tắt chữ"
+        }
+      ],
+      "notes": "Thay bằng #561 (SFX-INTRO-TITLE-RISE2) từ V01-r4; tắt cụt ở đỉnh (user 2026-12-02)"
+    },
+    {
+      "created_at": "2026-12-02T03:53:15+00:00",
+      "updated_at": "2026-12-02T12:27:39+00:00",
+      "id": "SFX-INTRO-HB-B-C02",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-INTRO-HB-B-C02.mp3",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-INTRO-HB-B-C02.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "INTRO-HB-B"
+      },
+      "source": {
+        "site": "tiengdong",
+        "page_url": "https://tiengdong.com/tieng-kim-loai-nang-va-cham-keu",
+        "file_url": "https://tiengdong.com/wp-content/uploads/Tieng-kim-loai-nang-va-cham-keu-www_tiengdong_com.mp3",
+        "creator": "TiengDong.com"
+      },
+      "license": {
+        "name": "TiengDong.com terms (no explicit license; credit requested)",
+        "class": "unverified",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-INTRO-HB-B-C02.source.json",
+        "credit_text": "Download hiệu ứng âm thanh miễn phí: https://TiengDong.com"
+      },
+      "tech": {
+        "mime": "audio/mpeg",
+        "bytes": 211934,
+        "sha256": "9c98bc5741463dffdfc1db9f54d354a81332718610b1c752b122778f81bd0b05",
+        "width": null,
+        "height": null,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "INTRO",
+          "line_ids": [],
+          "note": "Tiếng kim loại rỗng ngân đáp lại sau va trầm 0,2 s"
+        }
+      ],
+      "notes": "Nguồn tiếng kim loại của SFX-INTRO-HEARTBEAT (bản B2, user duyệt)"
+    },
+    {
+      "created_at": "2026-12-02T04:05:36+00:00",
+      "updated_at": "2026-12-02T04:05:36+00:00",
+      "id": "SFX-INTRO-HEARTBEAT",
+      "type": "sfx",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/sfx/derived/SFX-INTRO-HEARTBEAT.wav",
+      "sidecar": null,
+      "parent_id": "SFX-INTRO-HB-A",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "derived from Mixkit 2775 (Mixkit SFX Free License) + TiếngĐộng 'Kim loại nặng va chạm kêu' (license unverified)",
+        "class": "unverified",
+        "evidence": null,
+        "credit_text": "Mixkit; TiengDong.com"
+      },
+      "tech": {
+        "bytes": 6499278,
+        "sha256": "853e7c28a33c096f6e92b47d16c497b33fe240adf3e81dc7e327b789958bc676"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "INTRO",
+          "line_ids": [],
+          "note": ""
+        }
+      ],
+      "notes": "User duyệt 2026-12-02 (bản B2): 16 nhịp dồn dập INTRO 5,0→28,4 + nhịp lớn 31,0; câm 28,8–31; fade 33,0–33,85. Parents: SFX-INTRO-HB-A (pitch 0.75, +attack, +sub 45 Hz, comp), SFX-INTRO-HB-B-C02 (pitch 0.75, tail 2,2 s), hall echo. Recipe: SFX-INTRO-HEARTBEAT.recipe/"
+    },
+    {
+      "created_at": "2026-12-02T04:19:46+00:00",
+      "updated_at": "2026-12-02T12:27:39+00:00",
+      "id": "MUS-INTRO",
+      "type": "music",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/music/found/MUS-INTRO.mp3",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "YouTube Audio Library",
+        "page_url": null,
+        "file_url": null,
+        "creator": "Myuu"
+      },
+      "license": {
+        "name": "YouTube Audio Library License: không cần ghi công (No attribution required); không được phân phối riêng tệp nhạc",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/license-evidence/MUS-INTRO-ytal-license.png",
+        "credit_text": null
+      },
+      "tech": {
+        "bytes": 4302926,
+        "sha256": "6d7365de551208ff56960f255d520812c268e63c8c9eac922146ce90938e50bb"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "INTRO",
+          "line_ids": [],
+          "note": ""
+        }
+      ],
+      "notes": "User tự tải (YouTube Audio Library), nguồn của MUS-INTRO-EDIT"
+    },
+    {
+      "created_at": "2026-12-02T04:19:47+00:00",
+      "updated_at": "2026-12-02T04:20:51+00:00",
+      "id": "MUS-INTRO-EDIT",
+      "type": "music",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/music/derived/MUS-INTRO-EDIT.wav",
+      "sidecar": null,
+      "parent_id": "MUS-INTRO",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "như MUS-INTRO",
+        "class": "ok",
+        "evidence": null,
+        "credit_text": null
+      },
+      "tech": {
+        "bytes": 7872078,
+        "sha256": "ad8179a930bb8a5665d9bf3c2b43b57d83c178121ecb237b5dca312705733557"
+      },
+      "status": "generated",
+      "uses": [
+        {
+          "scene_id": "INTRO",
+          "line_ids": [],
+          "note": ""
+        }
+      ],
+      "notes": "Build ramp nâng +3 dB (−8.3 → −2.3 dB) sau đo test 2 (−19 LUFS, peak +0.1 ở nhịp 31 s)"
+    },
+    {
+      "created_at": "2026-12-02T04:53:28+00:00",
+      "updated_at": "2026-12-02T04:53:28+00:00",
+      "id": "IMG-P00-SCP-LOGO",
+      "type": "image",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/IMG-P00-SCP-LOGO.svg",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "Wikimedia Commons",
+        "page_url": "https://commons.wikimedia.org/wiki/File:SCP_Foundation_(emblem).svg",
+        "file_url": null,
+        "creator": "SCP Foundation logo (Commons: designed by far2)"
+      },
+      "license": {
+        "name": "Commons ghi Public domain; SCP Wiki licensing guide ghi logo SCP là CC BY-SA 3.0 — credit như CC BY-SA 3.0 cho an toàn",
+        "class": "sharealike",
+        "evidence": null,
+        "credit_text": "SCP Foundation logo, SCP Wiki, CC BY-SA 3.0"
+      },
+      "tech": {
+        "bytes": 810,
+        "sha256": "345207fc14b21c9237b0abc0ca1a5ea0481c02098c0645cbaf6313341f2d9122"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "S00",
+          "line_ids": [],
+          "note": ""
+        }
+      ],
+      "notes": "SVG đã kiểm: không script, không link ngoài. Tải 2026-12-02."
+    },
+    {
+      "created_at": "2026-12-02T04:53:29+00:00",
+      "updated_at": "2026-12-02T04:56:41+00:00",
+      "id": "IMG-P00-SCP-LOGO-LIGHT",
+      "type": "image",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/visuals/derived/IMG-P00-SCP-LOGO-LIGHT.png",
+      "sidecar": null,
+      "parent_id": "IMG-P00-SCP-LOGO",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "như IMG-P00-SCP-LOGO",
+        "class": "sharealike",
+        "evidence": null,
+        "credit_text": null
+      },
+      "tech": {
+        "bytes": 139104,
+        "sha256": "d05ff6370c5117ba7393468f3de1d70843302d42827e8ae3adacc8aeba27ae61"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "S00",
+          "line_ids": [],
+          "note": ""
+        }
+      ],
+      "notes": "Sửa 2026-12-02: SVG gốc dùng <use> lồng 2 lớp cho mũi tên thứ 3, AppKit bỏ qua → mất 1 mũi tên. Đã viết thẳng 3 path xoay 0/120/240 trước khi raster."
+    },
+    {
+      "created_at": "2026-12-02T05:58:54+00:00",
+      "updated_at": "2026-12-02T06:23:16+00:00",
+      "id": "SFX-INTRO-TITLE-HIT2",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-HIT2.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-HIT2.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "INTRO-TITLE-HIT"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/cinematic-hit/#sfx-498",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/498/498.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-HIT2.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 612052,
+        "sha256": "6097c4b9350beb3f6af7cc078bc81c0dd28ba381315eca066063a1cf85507db2",
+        "width": null,
+        "height": null,
+        "duration_s": 3.0
+      },
+      "status": "rejected",
+      "uses": [
+        {
+          "scene_id": "INTRO",
+          "line_ids": [],
+          "note": "Cú nện điện ảnh trầm có đuôi kim loại khi title SCP-6820 hiện; không tiếng nổ vũ khí"
+        }
+      ],
+      "notes": "user 2026-12-02: Deep heartbeat impact vẫn không vừa ý"
+    },
+    {
+      "created_at": "2026-12-02T06:23:17+00:00",
+      "updated_at": "2026-12-02T12:27:39+00:00",
+      "id": "SFX-INTRO-TITLE-ROAR",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-ROAR.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-ROAR.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "INTRO-TITLE-HIT"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/roar/#sfx-1737",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/1737/1737.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-ROAR.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 1509008,
+        "sha256": "8d6cdcd0fe4fd2fe8a6450cf35ad581bb713b484e147db48586d6be8130a0ec0",
+        "width": null,
+        "height": null,
+        "duration_s": 8.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "INTRO",
+          "line_ids": [],
+          "note": "Cú nện điện ảnh trầm có đuôi kim loại khi title SCP-6820 hiện; không tiếng nổ vũ khí"
+        }
+      ],
+      "notes": "User nghe, dùng làm cú tắt title (easter egg) từ V01-r2"
+    },
+    {
+      "created_at": "2026-12-02T10:58:45+00:00",
+      "updated_at": "2026-12-02T10:58:45+00:00",
+      "id": "IMG-INTRO-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-01-a02.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-01-a02.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-INTRO-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-01-a02.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "01f857d91e65fb3603037b9665230fcd5fe053b9b098fca6bb458843a764f240",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "INTRO",
+          "line_ids": [],
+          "note": "Khu H: thang máy hàng xuống sâu, cửa thép tối; dùng cho slot H toàn, H crop gần, và crop tối cửa ngay trước khoảng câm"
+        }
+      ],
+      "notes": "User giữ 2026-12-02; viền đen có sẵn trong ảnh, crop phải nằm trong vùng có hình"
+    },
+    {
+      "created_at": "2026-12-02T10:58:45+00:00",
+      "updated_at": "2026-12-02T10:58:45+00:00",
+      "id": "IMG-INTRO-02",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-02-a02.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-02-a02.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-INTRO-02"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-02-a02.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "52ffdedb697cde213ca26f9e1dbc0489cf7ca82c45beaf780cf1bbd607da1e9e",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "INTRO",
+          "line_ids": [],
+          "note": "Khu G (và D bằng crop): sảnh dữ liệu ngầm, dãy tủ máy chủ có đèn trạng thái; dùng cho G, D, G2"
+        }
+      ],
+      "notes": "User giữ 2026-12-02; viền đen có sẵn trong ảnh, crop phải nằm trong vùng có hình"
+    },
+    {
+      "created_at": "2026-12-02T10:58:45+00:00",
+      "updated_at": "2026-12-02T10:58:45+00:00",
+      "id": "IMG-INTRO-03",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-03-a02.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-03-a02.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-INTRO-03"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-03-a02.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "e081173135c0501bcd74900fd5a55e8437d5eb14df82849bd12947c804026610",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "INTRO",
+          "line_ids": [],
+          "note": "Khu E: hai lò phản ứng thấp trong khoang chắn, khe đỏ, hơi nước; dùng cho E và E2"
+        }
+      ],
+      "notes": "User giữ 2026-12-02; viền đen có sẵn trong ảnh, crop phải nằm trong vùng có hình"
+    },
+    {
+      "created_at": "2026-12-02T10:58:45+00:00",
+      "updated_at": "2026-12-02T10:58:45+00:00",
+      "id": "IMG-INTRO-04",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-04-a02.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-04-a02.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-INTRO-04"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-04-a02.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "46f9b83facbfe419fada3b8e01ff2a3ed904190f5e9e0afa07aceade5433dbd0",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "INTRO",
+          "line_ids": [],
+          "note": "Khu F: nhìn ngược lên các tháp hiệu chuẩn mảnh có buồng quan sát; dùng cho F và F2"
+        }
+      ],
+      "notes": "User giữ 2026-12-02; viền đen có sẵn trong ảnh, crop phải nằm trong vùng có hình"
+    },
+    {
+      "created_at": "2026-12-02T10:58:45+00:00",
+      "updated_at": "2026-12-02T10:58:45+00:00",
+      "id": "IMG-INTRO-05",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-05-a02.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-05-a02.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-INTRO-05"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-05-a02.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "c2d96da4734c655d4011572847953425d2d8aa8bac40e4edd56ccadd51726023",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "INTRO",
+          "line_ids": [],
+          "note": "Khu B: cột sink PH-GOS cao 4 tầng, cuộn đồng, ống kính quan sát (không phải mắt), dãy cột phía sau; dùng cho B, B2, B3"
+        }
+      ],
+      "notes": "User giữ 2026-12-02; viền đen có sẵn trong ảnh, crop phải nằm trong vùng có hình"
+    },
+    {
+      "created_at": "2026-12-02T11:25:10+00:00",
+      "updated_at": "2026-12-02T11:31:02+00:00",
+      "id": "SFX-INTRO-TITLE-RISE2",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-RISE2.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-RISE2.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "INTRO-TITLE-RISE"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/trailer/#sfx-561",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/561/561.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-RISE2.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 1670842,
+        "sha256": "df099710a2d946e4f8d1907922aaecb9afca496a4c6930ab46947bb5e9883495",
+        "width": null,
+        "height": null,
+        "duration_s": 8.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "INTRO",
+          "line_ids": [],
+          "note": "Chọn lại 2026-12-02 (user): riser dưới title SCP-6820 (INTRO 35,0 s, dài ~2–5 s), căng dần rồi kết thúc tự nhiên (có đỉnh/đuôi), dẫn vào tiếng rống. Bản cũ Mixkit 790 tắt cụt ở đỉnh. Tránh giọng người, nhạc có giai điệu."
+        }
+      ],
+      "notes": "User nghe bản thử, chọn A2 (cả file, đập cùng title) 2026-12-02"
     }
   ],
-  "revision": 31
+  "revision": 67
 }

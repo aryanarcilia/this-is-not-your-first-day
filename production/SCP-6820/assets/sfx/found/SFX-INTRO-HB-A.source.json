@@ -1,0 +1,20 @@
+{
+  "asset_id": "SFX-INTRO-HB-A",
+  "cue_id": "INTRO-HB-A",
+  "candidate_id": "C11",
+  "title": "Hitting metal armor",
+  "source": "mixkit",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/metal-impact/#sfx-2775",
+  "source_audio_url": "https://assets.mixkit.co/active_storage/sfx/2775/2775.wav",
+  "original_url": "https://assets.mixkit.co/active_storage/sfx/2775/2775.wav",
+  "conversion_note": "",
+  "license": "Mixkit Sound Effects Free License",
+  "license_class": "ok",
+  "creator": "Mixkit",
+  "credit_text": null,
+  "content_type": "audio/wav",
+  "size_bytes": 195048,
+  "downloaded_at_utc": "2026-12-02T03:45:21+00:00",
+  "rights_status": "license text not machine-read; confirm Sound Effects Free License once in a browser",
+  "music": false
+}

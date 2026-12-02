@@ -73,7 +73,8 @@ Quy tắc vạch ẩn (đề xuất cho P01):
     (H5 phòng họp). Sau khi giữ ảnh, viết lại anchor theo ảnh thật (v2).
   - **Đợt 2** (3 lần gọi): IMG-M05-02 (hồ sơ và bút), IMG-M05-03 (ghế đầu
     bàn, bàn tay gõ), IMG-M07-01 (ly nước). Viết theo anchor v2 của H5.
-- **L3: 7 điểm nhấn** (1 chữ đỏ, 1 Chromatic, 4 Glitch, 1 hard cut sang đen).
+- **L3: 12 điểm nhấn** (1 chữ đỏ, 1 Chromatic, 9 Glitch, 1 hard cut sang đen).
+  Glitch ở mọi vạch ẩn (user, 2026-12-01), thay quy tắc 4 lần ở trên.
 
 ### P01-TEST: chọn lớp nhìn L2
 

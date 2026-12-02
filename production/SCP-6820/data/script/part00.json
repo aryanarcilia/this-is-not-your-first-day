@@ -1,0 +1,149 @@
+{
+  "part": "P00",
+  "source": {
+    "path": "scripts-en/SCP-6820/part00-review.md",
+    "sha256": "aaf229a5eea55c7a10615de61beb9302954c8acb9e0598db34f37e46f9c1a4b0",
+    "synced_at": "2026-12-02T05:38:20+00:00"
+  },
+  "scenes": [
+    {
+      "id": "S00",
+      "order": 1,
+      "title": "Lời dẫn series ADMONITION",
+      "notes_vi": "Mở video sau thẻ ADMONITION. Nền là logo SCP với hiệu ứng chuyển động chậm. Người dẫn nói gần gũi, giải thích nghĩa của tên series, series là gì, rồi giới thiệu tập đầu tiên. Không nói trước kết cục của SCP-6820.",
+      "coverage": "",
+      "source_line": 5,
+      "cues": []
+    },
+    {
+      "id": "S01",
+      "order": 2,
+      "title": "Tên tài liệu",
+      "notes_vi": "User 2026-12-02: tách tên tài liệu khỏi câu trước, có một khoảng ngắt (khoảng ngắt cảnh 1,0 s trên timeline) để nhấn mạnh. Đọc rõ, chậm, không nhấn như đã biết kết quả.",
+      "coverage": "",
+      "source_line": 24,
+      "cues": []
+    }
+  ],
+  "lines": [
+    {
+      "id": "P00-S00-001",
+      "order": 1,
+      "scene": "S00",
+      "role": "NARRATOR",
+      "text": "Admonition. It means a warning. The firm kind, given before a mistake, or after one.",
+      "text_marked": "Admonition. It means a warning. The firm kind, given before a mistake, or after one.",
+      "text_vi": "Admonition. Nó nghĩa là lời cảnh báo. Loại nghiêm khắc, nói trước một sai lầm, hoặc sau khi nó đã xảy ra.",
+      "source_text": "Admonition. It means a warning. The firm kind, given before a mistake, or after one.",
+      "text_hash": "4643377d74bc8893",
+      "redactions": 0,
+      "chars": 84,
+      "source_line": 9,
+      "first_synced_at": "2026-12-02T04:52:00+00:00",
+      "text_changed_at": "2026-12-02T05:15:26+00:00"
+    },
+    {
+      "id": "P00-S00-002",
+      "order": 2,
+      "scene": "S00",
+      "role": "NARRATOR",
+      "text": "It's also the name of a series of SCP files. Its Foundation is the one we know: talented, confident, able to contain almost anything. But here, containing the impossible is no longer enough. It wants to decide what the impossible is allowed to do.",
+      "text_marked": "It's also the name of a series of SCP files. Its Foundation is the one we know: talented, confident, able to contain almost anything. But here, containing the impossible is no longer enough. It wants to decide what the impossible is allowed to do.",
+      "text_vi": "Nó cũng là tên một series hồ sơ SCP. Tổ Chức trong đó là Tổ Chức ta vẫn biết: tài năng, tự tin, quản thúc được gần như mọi thứ. Nhưng ở đây, quản thúc điều bất khả thi không còn là đủ. Nó muốn quyết định điều bất khả thi được phép làm gì.",
+      "source_text": "It's also the name of a series of SCP files. Its Foundation is the one we know: talented, confident, able to contain almost anything. But here, containing the impossible is no longer enough. It wants to decide what the impossible is allowed to do.",
+      "text_hash": "2137bd4ea55b0ecf",
+      "redactions": 0,
+      "chars": 247,
+      "source_line": 12,
+      "first_synced_at": "2026-12-02T04:52:00+00:00",
+      "text_changed_at": "2026-12-02T05:15:26+00:00"
+    },
+    {
+      "id": "P00-S00-003",
+      "order": 3,
+      "scene": "S00",
+      "role": "NARRATOR",
+      "text": "Each file tells its own story, and each begins the same way. The Foundation meets a problem it cannot contain. And instead of stepping back, it builds something more powerful.",
+      "text_marked": "Each file tells its own story, and each begins the same way. The Foundation meets a problem it cannot contain. And instead of stepping back, it builds something more powerful.",
+      "text_vi": "Mỗi hồ sơ kể một câu chuyện riêng, và mỗi câu chuyện bắt đầu giống nhau. Tổ Chức gặp một vấn đề nó không thể quản thúc. Và thay vì lùi lại, nó xây một thứ mạnh hơn.",
+      "source_text": "Each file tells its own story, and each begins the same way. The Foundation meets a problem it cannot contain. And instead of stepping back, it builds something more powerful.",
+      "text_hash": "edb82f5afdc9aca7",
+      "redactions": 0,
+      "chars": 175,
+      "source_line": 15,
+      "first_synced_at": "2026-12-02T04:52:00+00:00",
+      "text_changed_at": "2026-12-02T05:15:26+00:00"
+    },
+    {
+      "id": "P00-S00-004",
+      "order": 4,
+      "scene": "S00",
+      "role": "NARRATOR",
+      "text": "Keep the name in mind. In this first story, it's meant literally.",
+      "text_marked": "Keep the name in mind. In this first story, it's meant literally.",
+      "text_vi": "Hãy nhớ cái tên này. Trong câu chuyện đầu tiên, nó mang nghĩa đen.",
+      "source_text": "Keep the name in mind. In this first story, it's meant literally.",
+      "text_hash": "66e432c218080454",
+      "redactions": 0,
+      "chars": 65,
+      "source_line": 18,
+      "first_synced_at": "2026-12-02T04:52:00+00:00",
+      "text_changed_at": "2026-12-02T05:15:26+00:00"
+    },
+    {
+      "id": "P00-S00-005",
+      "order": 5,
+      "scene": "S00",
+      "role": "NARRATOR",
+      "text": "ADMONITION, Episode One.",
+      "text_marked": "ADMONITION, Episode One.",
+      "text_vi": "ADMONITION, Tập Một.",
+      "source_text": "ADMONITION, Episode One.",
+      "text_hash": "1bc336ef2ff71900",
+      "redactions": 0,
+      "chars": 24,
+      "source_line": 21,
+      "first_synced_at": "2026-12-02T04:52:00+00:00",
+      "text_changed_at": "2026-12-02T05:38:20+00:00"
+    },
+    {
+      "id": "P00-S01-001",
+      "order": 6,
+      "scene": "S01",
+      "role": "NARRATOR",
+      "text": "SCP-6820: Termination Attempt.",
+      "text_marked": "SCP-6820: Termination Attempt.",
+      "text_vi": "SCP-6820: Nỗ lực tiêu diệt.",
+      "source_text": "SCP-6820: Termination Attempt.",
+      "text_hash": "c919752b0f076a4d",
+      "redactions": 0,
+      "chars": 30,
+      "source_line": 28,
+      "first_synced_at": "2026-12-02T05:38:20+00:00",
+      "text_changed_at": null
+    }
+  ],
+  "removed": [
+    {
+      "id": "P00-S00-006",
+      "order": 6,
+      "scene": "S00",
+      "role": "NARRATOR",
+      "text": "Today, we start at the beginning. ADMONITION, Episode One. SCP-6820: Termination Attempt.",
+      "text_marked": "Today, we start at the beginning. ADMONITION, Episode One. SCP-6820: Termination Attempt.",
+      "text_vi": "Hôm nay, chúng ta bắt đầu từ điểm khởi đầu. ADMONITION, Tập Một. SCP-6820: Nỗ lực tiêu diệt.",
+      "source_text": "Today, we start at the beginning. ADMONITION, Episode One. SCP-6820: Termination Attempt.",
+      "text_hash": "9631b9de1913b04c",
+      "redactions": 0,
+      "chars": 89,
+      "source_line": 24,
+      "first_synced_at": "2026-12-02T04:52:00+00:00",
+      "text_changed_at": null,
+      "removed_at": "2026-12-02T05:15:26+00:00"
+    }
+  ],
+  "schema_version": 1,
+  "episode": "SCP-6820",
+  "updated_at": "2026-12-02T05:38:20+00:00",
+  "revision": 3
+}

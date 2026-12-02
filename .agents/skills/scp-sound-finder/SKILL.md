@@ -112,6 +112,9 @@ Rights reminders. Report these; never resolve them silently:
   browser once. Record the date in `progress/CURRENT_STATE.md`.
 - Commons: use the credit text in `assets.json`. BY-SA needs a user decision
   before use.
+- Credits: when a file is downloaded for use (and when music is registered), add
+  it to `production/SCP-XXXX/CREDITS.md` in the same turn: the description block
+  and the licence-check table (`.agents/skills/scp-capcut-builder/SKILL.md` §7).
 
 ## 5. Gaps and music
 

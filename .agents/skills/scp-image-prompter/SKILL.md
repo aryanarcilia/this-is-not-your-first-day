@@ -207,6 +207,11 @@ image_tool.py review --episode SCP-XXXX --id IMG-M05-01 --drop --note "dùng ả
 
 After `--revise`, rewrite the prompt with `request`, which puts it back to draft.
 
+After `--keep` (and for every found/wiki/stock image put into use), add the image to
+`production/SCP-XXXX/CREDITS.md`: wiki files by per-file author, stock by
+photographer, and the "Some illustrations are AI-generated" line for generated
+images (`.agents/skills/scp-capcut-builder/SKILL.md` §7).
+
 **Defect-fix revisions need no prompt approval** (user decision, 2026-11-30:
 the user cannot judge a prompt, only the picture). When the user rejects an
 image and the new prompt only fixes its defects, run `approve` yourself and

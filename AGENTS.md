@@ -64,6 +64,10 @@ and sample scripts do not override it.
   character are recorded in `production/VOICE_LIBRARY.md` (caster skill).
 - SFX/ambience for INTRO or body: `.agents/skills/scp-sound-finder/SKILL.md`;
   user selects candidates before download. Music is manual (brief only).
+- CapCut build and full-video assembly: `.agents/skills/scp-capcut-builder/SKILL.md`
+  (one draft per video, parts appended; subtitles = separate SRT for YouTube, not
+  burned in; `production/SCP-XXXX/CREDITS.md` updated whenever an asset is used,
+  user 2026-12-02).
 - Active workflow: `production/WORKFLOW.md`. Aryice Voice, then whole-episode
   visual/VFX/SFX preparation, then CapCut. Never imply media has been made.
 - `progress/CURRENT_STATE.md` records decisions and actual completion.

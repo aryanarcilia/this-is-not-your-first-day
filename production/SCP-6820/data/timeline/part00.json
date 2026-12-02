@@ -1,0 +1,225 @@
+{
+  "part": "P00",
+  "built_at": "2026-12-02T05:46:29+00:00",
+  "provisional": false,
+  "inputs_hash": "2d3bb718c9c6b38e",
+  "settings": {
+    "gap_same_speaker_s": 0.5,
+    "gap_speaker_change_s": 0.45,
+    "gap_scene_s": 1.0,
+    "aligner": "proportional+pauses",
+    "max_line_chars": 42,
+    "max_lines": 2,
+    "min_cue_s": 0.8,
+    "max_cue_s": 7.0,
+    "redaction_text": "█████",
+    "speaker_labels": true,
+    "estimate_cps": 15.0,
+    "trim_head_pad_s": 0.05,
+    "trim_tail_pad_s": 0.12
+  },
+  "audio": {
+    "file": "production/SCP-6820/voice/assembled/part00.wav",
+    "sample_rate": 24000,
+    "duration_s": 40.83,
+    "sha256": "894e13c3d60d292fe37060b8cbea0f885fa6b4b52fed6d73c628e09b6ca0186f",
+    "stems": [
+      {
+        "role": "NARRATOR",
+        "file": "production/SCP-6820/voice/assembled/stems/part00/part00.NARRATOR.wav",
+        "sha256": "894e13c3d60d292fe37060b8cbea0f885fa6b4b52fed6d73c628e09b6ca0186f"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "line_id": "P00-S00-001",
+      "scene": "S00",
+      "role": "NARRATOR",
+      "take": 2,
+      "estimated": false,
+      "start_s": 0.0,
+      "end_s": 4.76,
+      "speech_start_s": 0.0,
+      "speech_end_s": 4.64
+    },
+    {
+      "line_id": "P00-S00-002",
+      "scene": "S00",
+      "role": "NARRATOR",
+      "take": 2,
+      "estimated": false,
+      "start_s": 5.26,
+      "end_s": 20.17,
+      "speech_start_s": 5.31,
+      "speech_end_s": 20.05
+    },
+    {
+      "line_id": "P00-S00-003",
+      "scene": "S00",
+      "role": "NARRATOR",
+      "take": 2,
+      "estimated": false,
+      "start_s": 20.67,
+      "end_s": 31.17,
+      "speech_start_s": 20.67,
+      "speech_end_s": 31.05
+    },
+    {
+      "line_id": "P00-S00-004",
+      "scene": "S00",
+      "role": "NARRATOR",
+      "take": 2,
+      "estimated": false,
+      "start_s": 31.67,
+      "end_s": 35.51,
+      "speech_start_s": 31.67,
+      "speech_end_s": 35.39
+    },
+    {
+      "line_id": "P00-S00-005",
+      "scene": "S00",
+      "role": "NARRATOR",
+      "take": 3,
+      "estimated": false,
+      "start_s": 36.01,
+      "end_s": 37.33,
+      "speech_start_s": 36.01,
+      "speech_end_s": 37.21
+    },
+    {
+      "line_id": "P00-S01-001",
+      "scene": "S01",
+      "role": "NARRATOR",
+      "take": 4,
+      "estimated": false,
+      "start_s": 38.33,
+      "end_s": 40.83,
+      "speech_start_s": 38.33,
+      "speech_end_s": 40.71
+    }
+  ],
+  "gaps": [
+    {
+      "kind": "scene_break",
+      "label": "S00→S01",
+      "start_s": 37.33,
+      "end_s": 38.33
+    }
+  ],
+  "subtitles": [
+    {
+      "line_id": "P00-S00-001",
+      "start_s": 0.0,
+      "end_s": 1.82,
+      "text": "Admonition. It means a warning.",
+      "cps": 17.0,
+      "n": 1
+    },
+    {
+      "line_id": "P00-S00-001",
+      "start_s": 1.9,
+      "end_s": 4.64,
+      "text": "The firm kind, given before a mistake,\nor after one.",
+      "cps": 19.0,
+      "n": 2
+    },
+    {
+      "line_id": "P00-S00-002",
+      "start_s": 5.31,
+      "end_s": 7.88,
+      "text": "It's also the name\nof a series of SCP files.",
+      "cps": 17.1,
+      "n": 3
+    },
+    {
+      "line_id": "P00-S00-002",
+      "start_s": 7.96,
+      "end_s": 10.09,
+      "text": "Its Foundation is the one we know:\ntalented,",
+      "cps": 20.7,
+      "n": 4
+    },
+    {
+      "line_id": "P00-S00-002",
+      "start_s": 10.17,
+      "end_s": 13.65,
+      "text": "confident,\nable to contain almost anything.",
+      "cps": 12.4,
+      "n": 5
+    },
+    {
+      "line_id": "P00-S00-002",
+      "start_s": 13.73,
+      "end_s": 17.2,
+      "text": "But here, containing\nthe impossible is no longer enough.",
+      "cps": 16.1,
+      "n": 6
+    },
+    {
+      "line_id": "P00-S00-002",
+      "start_s": 17.28,
+      "end_s": 20.05,
+      "text": "It wants to decide what\nthe impossible is allowed to do.",
+      "cps": 20.2,
+      "n": 7
+    },
+    {
+      "line_id": "P00-S00-003",
+      "start_s": 20.67,
+      "end_s": 24.65,
+      "text": "Each file tells its own story,\nand each begins the same way.",
+      "cps": 15.1,
+      "n": 8
+    },
+    {
+      "line_id": "P00-S00-003",
+      "start_s": 24.73,
+      "end_s": 27.53,
+      "text": "The Foundation meets\na problem it cannot contain.",
+      "cps": 17.5,
+      "n": 9
+    },
+    {
+      "line_id": "P00-S00-003",
+      "start_s": 27.61,
+      "end_s": 31.05,
+      "text": "And instead of stepping back,\nit builds something more powerful.",
+      "cps": 18.6,
+      "n": 10
+    },
+    {
+      "line_id": "P00-S00-004",
+      "start_s": 31.67,
+      "end_s": 35.39,
+      "text": "Keep the name in mind.\nIn this first story, it's meant literally.",
+      "cps": 17.5,
+      "n": 11
+    },
+    {
+      "line_id": "P00-S00-005",
+      "start_s": 36.01,
+      "end_s": 37.21,
+      "text": "ADMONITION, Episode One.",
+      "cps": 20.0,
+      "n": 12
+    },
+    {
+      "line_id": "P00-S01-001",
+      "start_s": 38.33,
+      "end_s": 40.71,
+      "text": "SCP-6820: Termination Attempt.",
+      "cps": 12.6,
+      "n": 13
+    }
+  ],
+  "exports": {
+    "srt": "production/SCP-6820/subtitles/part00.en.srt",
+    "map": "production/SCP-6820/subtitles/part00.map.md"
+  },
+  "warnings": [],
+  "schema_version": 1,
+  "episode": "SCP-6820",
+  "updated_at": "2026-12-02T05:46:29+00:00",
+  "revision": 4
+}

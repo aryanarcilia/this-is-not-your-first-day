@@ -85,6 +85,10 @@ Commons; user auditions and selects before download). Music: manual, brief only.
 
 ## 6. Assemble in CapCut
 
+Automatic build: `.agents/skills/scp-capcut-builder/SKILL.md`. One builder per
+part, all parts appended into ONE full-video CapCut draft (`tools/capcut/scpXXXX_v01.py`),
+subtitles as a separate SRT for YouTube (never burned in), `CREDITS.md` kept current.
+
 Follow actual voice and designed sound timing, not an old sample timeline.
 Keep speech, atmosphere, SFX and music separable. Check audio-only comprehension.
 Do not claim app testing, playback, generated assets or rendering without doing it.
@@ -93,6 +97,7 @@ Do not claim app testing, playback, generated assets or rendering without doing 
 
 Check complete source coverage, chronology/reveals, dialogue fidelity,
 pronunciation, readable review text, audiovisual continuity and credits.
+Credits and licence checks: `production/SCP-XXXX/CREDITS.md` (description block + table).
 Verify real asset/voice permissions and rendered output before release claims.
 No implicit purchase, upload or publication authorization.
 Track unresolved checks and actual production effort; older throughput estimates

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-01T00:16:34+00:00",
+  "updated_at": "2026-12-02T10:58:45+00:00",
   "visual_bible": null,
   "requests": [
     {
@@ -343,7 +343,227 @@
       "notes": "Ghế trống ở đây là đúng (họp đã xong), khác M05. Không người, không tay.",
       "created_at": "2026-12-01T00:13:37+00:00",
       "updated_at": "2026-12-01T00:14:41+00:00"
+    },
+    {
+      "id": "IMG-INTRO-01",
+      "scene_id": "INTRO",
+      "line_ids": [],
+      "purpose_vi": "Khu H: thang máy hàng xuống sâu, cửa thép tối; dùng cho slot H toàn, H crop gần, và crop tối cửa ngay trước khoảng câm",
+      "search_note": "INTRO_v1 §8: Mixkit video Restricted/sai khung, Pexels trả 403; stock không có thang máy/kho/lò/tháp/trạm PH-GOS cùng chất với ảnh P01 (IMG-M04-01, AI). Các khu mang cấu tạo riêng của bài, cần đồng chất với buồng ngầm đã giữ.",
+      "aspect_ratio": "16:9",
+      "prompt": "Photoreal cinematic film still. A large industrial freight elevator carriage descending through a concrete shaft, steel mesh walls, a single caged ceiling lamp, dark shaft walls sliding past outside the mesh, a heavy floor plate scuffed with use. Seen from inside the empty carriage looking out through the closed mesh gate toward the dark shaft wall; a heavy steel landing door with thick riveted frame passes on the far side, half in shadow. Wide shot, eye level, 24 mm lens. Cold grey-white light from the caged lamp, faint red glow (#C72E33) from a small indicator lamp on the gate frame. Dust in the air, worn steel, oil stains. Keep the main structure in the central band of the frame; the top and bottom sixths will be covered by black cinema bars, and the lower third must stay darker and uncluttered for a large overlaid caption. Sharp detail across the frame so tighter crops still read. No people, no faces, no creatures, no reptilian shapes, no eyes, no text, no letters, no numbers, no logos, no signage, no watermark. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Photoreal cinematic film still. A large industrial freight elevator carriage descending through a concrete shaft, steel mesh walls, a single caged ceiling lamp, dark shaft walls sliding past outside the mesh, a heavy floor plate scuffed with use. Seen from inside the empty carriage looking out through the closed mesh gate toward the dark shaft wall; a heavy steel landing door with thick riveted frame passes on the far side, half in shadow. Wide shot, eye level, 24 mm lens. Cold grey-white light from the caged lamp, faint red glow (#C72E33) from a small indicator lamp on the gate frame. Dust in the air, worn steel, oil stains. Keep the main structure in the central band of the frame; the top and bottom sixths will be covered by black cinema bars, and the lower third must stay darker and uncluttered for a large overlaid caption. Sharp detail across the frame so tighter crops still read. No people, no faces, no creatures, no reptilian shapes, no eyes, no text, no letters, no numbers, no logos, no signage, no watermark. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": null,
+          "sidecar": null,
+          "width": null,
+          "height": null,
+          "sha256": null,
+          "created_at": "2026-12-02T09:58:12+00:00",
+          "status": "failed",
+          "error": "Pillow is required to verify generated image dimensions.",
+          "notes": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Photoreal cinematic film still. A large industrial freight elevator carriage descending through a concrete shaft, steel mesh walls, a single caged ceiling lamp, dark shaft walls sliding past outside the mesh, a heavy floor plate scuffed with use. Seen from inside the empty carriage looking out through the closed mesh gate toward the dark shaft wall; a heavy steel landing door with thick riveted frame passes on the far side, half in shadow. Wide shot, eye level, 24 mm lens. Cold grey-white light from the caged lamp, faint red glow (#C72E33) from a small indicator lamp on the gate frame. Dust in the air, worn steel, oil stains. Keep the main structure in the central band of the frame; the top and bottom sixths will be covered by black cinema bars, and the lower third must stay darker and uncluttered for a large overlaid caption. Sharp detail across the frame so tighter crops still read. No people, no faces, no creatures, no reptilian shapes, no eyes, no text, no letters, no numbers, no logos, no signage, no watermark. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-01-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-01-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "01f857d91e65fb3603037b9665230fcd5fe053b9b098fca6bb458843a764f240",
+          "created_at": "2026-12-02T10:01:33+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ 2026-12-02; viền đen có sẵn trong ảnh, crop phải nằm trong vùng có hình"
+        }
+      ],
+      "asset_id": "IMG-INTRO-01",
+      "notes": "Anchor H6 v1 nguyên văn",
+      "created_at": "2026-12-02T06:42:13+00:00",
+      "updated_at": "2026-12-02T10:01:33+00:00"
+    },
+    {
+      "id": "IMG-INTRO-02",
+      "scene_id": "INTRO",
+      "line_ids": [],
+      "purpose_vi": "Khu G (và D bằng crop): sảnh dữ liệu ngầm, dãy tủ máy chủ có đèn trạng thái; dùng cho G, D, G2",
+      "search_note": "INTRO_v1 §8: Mixkit video Restricted/sai khung, Pexels trả 403; stock không có thang máy/kho/lò/tháp/trạm PH-GOS cùng chất với ảnh P01 (IMG-M04-01, AI). Các khu mang cấu tạo riêng của bài, cần đồng chất với buồng ngầm đã giữ.",
+      "aspect_ratio": "16:9",
+      "prompt": "Photoreal cinematic film still. A long underground data hall carved into raw concrete: two dense rows of tall black server cabinets with perforated doors and thousands of tiny white and green status lights, thick cable trays overhead, a narrow raised-floor aisle running between them into haze, an empty railed walkway at human height for scale, built around 2006. Wide shot, slightly low angle, 24 mm lens, vanishing point slightly off centre. Cold grey-white overhead strip lights, one red (#C72E33) warning lamp far down the aisle. Light haze, dust, fine film grain. Keep the main structure in the central band of the frame; the top and bottom sixths will be covered by black cinema bars, and the lower third must stay darker and uncluttered for a large overlaid caption. Sharp detail across the frame so tighter crops still read. No people, no faces, no creatures, no reptilian shapes, no eyes, no text, no letters, no numbers, no logos, no signage, no watermark. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Photoreal cinematic film still. A long underground data hall carved into raw concrete: two dense rows of tall black server cabinets with perforated doors and thousands of tiny white and green status lights, thick cable trays overhead, a narrow raised-floor aisle running between them into haze, an empty railed walkway at human height for scale, built around 2006. Wide shot, slightly low angle, 24 mm lens, vanishing point slightly off centre. Cold grey-white overhead strip lights, one red (#C72E33) warning lamp far down the aisle. Light haze, dust, fine film grain. Keep the main structure in the central band of the frame; the top and bottom sixths will be covered by black cinema bars, and the lower third must stay darker and uncluttered for a large overlaid caption. Sharp detail across the frame so tighter crops still read. No people, no faces, no creatures, no reptilian shapes, no eyes, no text, no letters, no numbers, no logos, no signage, no watermark. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": null,
+          "sidecar": null,
+          "width": null,
+          "height": null,
+          "sha256": null,
+          "created_at": "2026-12-02T09:58:52+00:00",
+          "status": "failed",
+          "error": "Pillow is required to verify generated image dimensions.",
+          "notes": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Photoreal cinematic film still. A long underground data hall carved into raw concrete: two dense rows of tall black server cabinets with perforated doors and thousands of tiny white and green status lights, thick cable trays overhead, a narrow raised-floor aisle running between them into haze, an empty railed walkway at human height for scale, built around 2006. Wide shot, slightly low angle, 24 mm lens, vanishing point slightly off centre. Cold grey-white overhead strip lights, one red (#C72E33) warning lamp far down the aisle. Light haze, dust, fine film grain. Keep the main structure in the central band of the frame; the top and bottom sixths will be covered by black cinema bars, and the lower third must stay darker and uncluttered for a large overlaid caption. Sharp detail across the frame so tighter crops still read. No people, no faces, no creatures, no reptilian shapes, no eyes, no text, no letters, no numbers, no logos, no signage, no watermark. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-02-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-02-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "52ffdedb697cde213ca26f9e1dbc0489cf7ca82c45beaf780cf1bbd607da1e9e",
+          "created_at": "2026-12-02T10:02:04+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ 2026-12-02; viền đen có sẵn trong ảnh, crop phải nằm trong vùng có hình"
+        }
+      ],
+      "asset_id": "IMG-INTRO-02",
+      "notes": "Không có anchor; ảnh một lần dùng trong INTRO",
+      "created_at": "2026-12-02T06:42:14+00:00",
+      "updated_at": "2026-12-02T10:02:04+00:00"
+    },
+    {
+      "id": "IMG-INTRO-03",
+      "scene_id": "INTRO",
+      "line_ids": [],
+      "purpose_vi": "Khu E: hai lò phản ứng thấp trong khoang chắn, khe đỏ, hơi nước; dùng cho E và E2",
+      "search_note": "INTRO_v1 §8: Mixkit video Restricted/sai khung, Pexels trả 403; stock không có thang máy/kho/lò/tháp/trạm PH-GOS cùng chất với ảnh P01 (IMG-M04-01, AI). Các khu mang cấu tạo riêng của bài, cần đồng chất với buồng ngầm đã giữ.",
+      "aspect_ratio": "16:9",
+      "prompt": "Photoreal cinematic film still. Two squat cylindrical reactor vessels side by side inside a shielded bay, thick concrete housings ringed with steel bands, pipes looping between them, a narrow inspection gantry above; beyond them, slender steel calibration towers with enclosed observation cabins and dark glass windows. Framing favours the two reactor vessels in the foreground and middle ground; the towers are only faint shapes in the far haze. Wide shot, eye level, 24 mm lens, an empty railed gantry at human height for scale. Cold grey-white work lights from above, deep red (#C72E33) light leaking from inspection ports on the vessels, steam venting. Keep the main structure in the central band of the frame; the top and bottom sixths will be covered by black cinema bars, and the lower third must stay darker and uncluttered for a large overlaid caption. Sharp detail across the frame so tighter crops still read. No people, no faces, no creatures, no reptilian shapes, no eyes, no text, no letters, no numbers, no logos, no signage, no watermark. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Photoreal cinematic film still. Two squat cylindrical reactor vessels side by side inside a shielded bay, thick concrete housings ringed with steel bands, pipes looping between them, a narrow inspection gantry above; beyond them, slender steel calibration towers with enclosed observation cabins and dark glass windows. Framing favours the two reactor vessels in the foreground and middle ground; the towers are only faint shapes in the far haze. Wide shot, eye level, 24 mm lens, an empty railed gantry at human height for scale. Cold grey-white work lights from above, deep red (#C72E33) light leaking from inspection ports on the vessels, steam venting. Keep the main structure in the central band of the frame; the top and bottom sixths will be covered by black cinema bars, and the lower third must stay darker and uncluttered for a large overlaid caption. Sharp detail across the frame so tighter crops still read. No people, no faces, no creatures, no reptilian shapes, no eyes, no text, no letters, no numbers, no logos, no signage, no watermark. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": null,
+          "sidecar": null,
+          "width": null,
+          "height": null,
+          "sha256": null,
+          "created_at": "2026-12-02T09:59:17+00:00",
+          "status": "failed",
+          "error": "Pillow is required to verify generated image dimensions.",
+          "notes": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Photoreal cinematic film still. Two squat cylindrical reactor vessels side by side inside a shielded bay, thick concrete housings ringed with steel bands, pipes looping between them, a narrow inspection gantry above; beyond them, slender steel calibration towers with enclosed observation cabins and dark glass windows. Framing favours the two reactor vessels in the foreground and middle ground; the towers are only faint shapes in the far haze. Wide shot, eye level, 24 mm lens, an empty railed gantry at human height for scale. Cold grey-white work lights from above, deep red (#C72E33) light leaking from inspection ports on the vessels, steam venting. Keep the main structure in the central band of the frame; the top and bottom sixths will be covered by black cinema bars, and the lower third must stay darker and uncluttered for a large overlaid caption. Sharp detail across the frame so tighter crops still read. No people, no faces, no creatures, no reptilian shapes, no eyes, no text, no letters, no numbers, no logos, no signage, no watermark. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-03-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-03-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "e081173135c0501bcd74900fd5a55e8437d5eb14df82849bd12947c804026610",
+          "created_at": "2026-12-02T10:02:29+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ 2026-12-02; viền đen có sẵn trong ảnh, crop phải nằm trong vùng có hình"
+        }
+      ],
+      "asset_id": "IMG-INTRO-03",
+      "notes": "Anchor H4 v1 nguyên văn, khung nghiêng về lò",
+      "created_at": "2026-12-02T06:42:14+00:00",
+      "updated_at": "2026-12-02T10:02:29+00:00"
+    },
+    {
+      "id": "IMG-INTRO-04",
+      "scene_id": "INTRO",
+      "line_ids": [],
+      "purpose_vi": "Khu F: nhìn ngược lên các tháp hiệu chuẩn mảnh có buồng quan sát; dùng cho F và F2",
+      "search_note": "INTRO_v1 §8: Mixkit video Restricted/sai khung, Pexels trả 403; stock không có thang máy/kho/lò/tháp/trạm PH-GOS cùng chất với ảnh P01 (IMG-M04-01, AI). Các khu mang cấu tạo riêng của bài, cần đồng chất với buồng ngầm đã giữ.",
+      "aspect_ratio": "16:9",
+      "prompt": "Photoreal cinematic film still. Two squat cylindrical reactor vessels side by side inside a shielded bay, thick concrete housings ringed with steel bands, pipes looping between them, a narrow inspection gantry above; beyond them, slender steel calibration towers with enclosed observation cabins and dark glass windows. Framing favours the calibration towers: looking up from the bay floor at three slender steel towers rising into darkness, their enclosed cabins high above, the reactor housings only as dark curved edges in the lower corners. Wide shot, low angle, 24 mm lens, an empty ladder and railing for scale. Cold grey-white lamps inside the cabins, small red (#C72E33) aircraft-style beacons on the tower tops. Keep the main structure in the central band of the frame; the top and bottom sixths will be covered by black cinema bars, and the lower third must stay darker and uncluttered for a large overlaid caption. Sharp detail across the frame so tighter crops still read. No people, no faces, no creatures, no reptilian shapes, no eyes, no text, no letters, no numbers, no logos, no signage, no watermark. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Photoreal cinematic film still. Two squat cylindrical reactor vessels side by side inside a shielded bay, thick concrete housings ringed with steel bands, pipes looping between them, a narrow inspection gantry above; beyond them, slender steel calibration towers with enclosed observation cabins and dark glass windows. Framing favours the calibration towers: looking up from the bay floor at three slender steel towers rising into darkness, their enclosed cabins high above, the reactor housings only as dark curved edges in the lower corners. Wide shot, low angle, 24 mm lens, an empty ladder and railing for scale. Cold grey-white lamps inside the cabins, small red (#C72E33) aircraft-style beacons on the tower tops. Keep the main structure in the central band of the frame; the top and bottom sixths will be covered by black cinema bars, and the lower third must stay darker and uncluttered for a large overlaid caption. Sharp detail across the frame so tighter crops still read. No people, no faces, no creatures, no reptilian shapes, no eyes, no text, no letters, no numbers, no logos, no signage, no watermark. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": null,
+          "sidecar": null,
+          "width": null,
+          "height": null,
+          "sha256": null,
+          "created_at": "2026-12-02T09:59:42+00:00",
+          "status": "failed",
+          "error": "Pillow is required to verify generated image dimensions.",
+          "notes": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Photoreal cinematic film still. Two squat cylindrical reactor vessels side by side inside a shielded bay, thick concrete housings ringed with steel bands, pipes looping between them, a narrow inspection gantry above; beyond them, slender steel calibration towers with enclosed observation cabins and dark glass windows. Framing favours the calibration towers: looking up from the bay floor at three slender steel towers rising into darkness, their enclosed cabins high above, the reactor housings only as dark curved edges in the lower corners. Wide shot, low angle, 24 mm lens, an empty ladder and railing for scale. Cold grey-white lamps inside the cabins, small red (#C72E33) aircraft-style beacons on the tower tops. Keep the main structure in the central band of the frame; the top and bottom sixths will be covered by black cinema bars, and the lower third must stay darker and uncluttered for a large overlaid caption. Sharp detail across the frame so tighter crops still read. No people, no faces, no creatures, no reptilian shapes, no eyes, no text, no letters, no numbers, no logos, no signage, no watermark. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-04-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-04-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "46f9b83facbfe419fada3b8e01ff2a3ed904190f5e9e0afa07aceade5433dbd0",
+          "created_at": "2026-12-02T10:02:56+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ 2026-12-02; viền đen có sẵn trong ảnh, crop phải nằm trong vùng có hình"
+        }
+      ],
+      "asset_id": "IMG-INTRO-04",
+      "notes": "Anchor H4 v1 nguyên văn, khung nghiêng về tháp",
+      "created_at": "2026-12-02T06:42:14+00:00",
+      "updated_at": "2026-12-02T10:02:56+00:00"
+    },
+    {
+      "id": "IMG-INTRO-05",
+      "scene_id": "INTRO",
+      "line_ids": [],
+      "purpose_vi": "Khu B: cột sink PH-GOS cao 4 tầng, cuộn đồng, ống kính quan sát (không phải mắt), dãy cột phía sau; dùng cho B, B2, B3",
+      "search_note": "INTRO_v1 §8: Mixkit video Restricted/sai khung, Pexels trả 403; stock không có thang máy/kho/lò/tháp/trạm PH-GOS cùng chất với ảnh P01 (IMG-M04-01, AI). Các khu mang cấu tạo riêng của bài, cần đồng chất với buồng ngầm đã giữ.",
+      "aspect_ratio": "16:9",
+      "prompt": "Photoreal cinematic film still. A tall industrial reality-anchor column, about four storeys high, a cylindrical steel core wrapped in stacked copper coil rings, braced by four angled support legs bolted to a concrete pad, a single large round observation lens set in its upper housing, cable trunks connecting it to the chamber wall, small red status lamps along its base. A row of identical columns recedes behind it across a vast dark chamber floor. The lens is a plain glass camera lens, not an eye. Wide shot, eye level, 24 mm lens, the nearest column off centre, an empty railed catwalk at its base for scale. Cold grey-white work lights from above, the red (#C72E33) base lamps as the only colour. Keep the main structure in the central band of the frame; the top and bottom sixths will be covered by black cinema bars, and the lower third must stay darker and uncluttered for a large overlaid caption. Sharp detail across the frame so tighter crops still read. No people, no faces, no creatures, no reptilian shapes, no eyes, no text, no letters, no numbers, no logos, no signage, no watermark. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Photoreal cinematic film still. A tall industrial reality-anchor column, about four storeys high, a cylindrical steel core wrapped in stacked copper coil rings, braced by four angled support legs bolted to a concrete pad, a single large round observation lens set in its upper housing, cable trunks connecting it to the chamber wall, small red status lamps along its base. A row of identical columns recedes behind it across a vast dark chamber floor. The lens is a plain glass camera lens, not an eye. Wide shot, eye level, 24 mm lens, the nearest column off centre, an empty railed catwalk at its base for scale. Cold grey-white work lights from above, the red (#C72E33) base lamps as the only colour. Keep the main structure in the central band of the frame; the top and bottom sixths will be covered by black cinema bars, and the lower third must stay darker and uncluttered for a large overlaid caption. Sharp detail across the frame so tighter crops still read. No people, no faces, no creatures, no reptilian shapes, no eyes, no text, no letters, no numbers, no logos, no signage, no watermark. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": null,
+          "sidecar": null,
+          "width": null,
+          "height": null,
+          "sha256": null,
+          "created_at": "2026-12-02T10:00:06+00:00",
+          "status": "failed",
+          "error": "Pillow is required to verify generated image dimensions.",
+          "notes": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Photoreal cinematic film still. A tall industrial reality-anchor column, about four storeys high, a cylindrical steel core wrapped in stacked copper coil rings, braced by four angled support legs bolted to a concrete pad, a single large round observation lens set in its upper housing, cable trunks connecting it to the chamber wall, small red status lamps along its base. A row of identical columns recedes behind it across a vast dark chamber floor. The lens is a plain glass camera lens, not an eye. Wide shot, eye level, 24 mm lens, the nearest column off centre, an empty railed catwalk at its base for scale. Cold grey-white work lights from above, the red (#C72E33) base lamps as the only colour. Keep the main structure in the central band of the frame; the top and bottom sixths will be covered by black cinema bars, and the lower third must stay darker and uncluttered for a large overlaid caption. Sharp detail across the frame so tighter crops still read. No people, no faces, no creatures, no reptilian shapes, no eyes, no text, no letters, no numbers, no logos, no signage, no watermark. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-05-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-INTRO-05-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "c2d96da4734c655d4011572847953425d2d8aa8bac40e4edd56ccadd51726023",
+          "created_at": "2026-12-02T10:03:18+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ 2026-12-02; viền đen có sẵn trong ảnh, crop phải nằm trong vùng có hình"
+        }
+      ],
+      "asset_id": "IMG-INTRO-05",
+      "notes": "Anchor H3 v1 nguyên văn",
+      "created_at": "2026-12-02T06:42:14+00:00",
+      "updated_at": "2026-12-02T10:03:18+00:00"
     }
   ],
-  "revision": 55
+  "revision": 77
 }

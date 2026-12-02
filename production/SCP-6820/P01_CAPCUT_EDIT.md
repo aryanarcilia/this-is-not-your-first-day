@@ -20,9 +20,13 @@ các thẻ chữ, mục D là danh sách kiểm tra trước khi xuất.
 2. **Âm thanh:** kéo `voice/assembled/part01.wav` vào track audio, đặt ở
    **00:00.0**. File này đã có đủ mọi giọng và tiếng nhiễu vạch ẩn. Không thêm
    tiếng nhiễu nào khác.
-3. **Phụ đề:** Text → Import / Local captions → `subtitles/part01.en.srt`.
-   - Đặt trong 1/4 dưới khung. Font sans, trắng.
-   - Phụ đề đã có tên người nói ("O5-8: …") và `█████` ở chỗ vạch ẩn: giữ nguyên.
+3. **Phụ đề (đổi 2026-12-02, user):** **không dựng phụ đề vào hình.** Phụ đề là file
+   SRT riêng cho cả video, upload lên YouTube (Subtitles → Add language → Upload file),
+   để sau này thêm nhiều ngôn ngữ. File: `subtitles/V01.en.srt`, xuất bởi
+   `tools/capcut/scp6820_v01.py` với đúng độ lệch của draft gộp `SCP-6820-V01`
+   (P00 +8,7 s; P01 sau INTRO, cộng 2 chỗ nới beep). Không upload `part01.en.srt` thô.
+   - Phụ đề vẫn có tên người nói ("O5-8: …") và `█████` ở chỗ vạch ẩn: giữ nguyên.
+   - Vẫn chừa 1/4 dưới khung cho phụ đề YouTube.
 4. **Nhạc:** P01 không có nhạc trong kế hoạch. Không thêm.
 5. **Lớp nhìn L2:** chọn khi dựng (user, 2026-12-01).
    - Cách làm: dựng xong vài slot đầu (đến S13), thêm **một** track Effects
@@ -98,7 +102,8 @@ Ghi chú:
   Đoạn ngắn 2–3 s là cố ý theo nhịp đối thoại. Nếu thấy quá nhanh, gộp S16d–S16f
   vào một clip IMG-M05-01.
 - **S23:** ảnh riêng IMG-M10-01 (tạo và user giữ 2026-12-01).
-- **Glitch:** dùng Glitch Censor hoặc Glitch, đặt ≤0,3 s trên track Effects,
+- **Glitch:** Misaligned Glitch 0,6 s ở **mọi** vạch ẩn (9 chỗ ở P01; user,
+  2026-12-01, áp cho cả SCP-6820; thay quy tắc 4 chỗ bên dưới) trên track Effects,
   bắt đầu đúng mốc. Các ███ khác chỉ có tiếng nhiễu và phụ đề, **không** glitch.
   Mốc vạch ẩn do tool đặt, chưa chắc tuyệt đối: nghe lại và dời glitch khớp
   tiếng nhiễu.
@@ -216,7 +221,7 @@ Tên vai chỉ hiện ở S15. Khi họ nói, phụ đề đã ghi tên.
 - [ ] Mọi ảnh có chuyển động L1, kéo hết clip. Hai ảnh liền nhau không cùng
       hướng.
 - [ ] L2 phủ từ 00:00 tới hết part. Đã ghi tên và cường độ để báo agent.
-- [ ] 4 glitch (06:53.7, 08:08.2, 08:27.7, 08:56.1) khớp tiếng nhiễu; 1
+- [ ] 9 glitch (mọi vạch ẩn; user 2026-12-01) khớp tiếng nhiễu; 1
       Chromatic ở 04:42.6. Không có glitch nào khác.
 - [ ] S11 không lộ toàn thân lõi. Không cảnh nào có mặt người rõ.
 - [ ] Không có chữ trong thẻ bị phụ đề che.

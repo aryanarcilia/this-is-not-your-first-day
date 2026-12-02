@@ -1,0 +1,71 @@
+{
+  "about": "Cross-episode voice identity per character: Aryice voice + CapCut voice changer + context filters. Read by tools/capcut builders so a returning character sounds the same in every SCP. Human-readable mirror: production/VOICE_LIBRARY.md. Record only what the user chose or reported.",
+  "version": 2,
+  "filters": {
+    "rec-room-E": {
+      "label_vi": "Máy ghi âm đặt trong phòng họp (mẫu E)",
+      "use_when": "Lời nhân vật nằm trong một bản ghi/transcript (cuộc họp, phỏng vấn, log). Narrator không bao giờ qua filter này.",
+      "ffmpeg_chain": "highpass=f=150,lowpass=f=7000,aecho=0.8:0.6:28|47|71:0.25|0.18|0.12,acompressor=threshold=0.12:ratio=2.5",
+      "target_lufs": -13.5,
+      "order": "after any voice changer (voice changer -> filter -> loudness)",
+      "room_tone": "anoisesrc=c=pink:a=0.0015:r=24000,highpass=f=200,lowpass=f=3000 (+9.5 dB at target -13.5), under role lines of the recording",
+      "approved": "user 2026-12-01, SCP-6820 P01 (picked from 7 audition variants A-G)",
+      "origin": "Made in this project with ffmpeg (tools/capcut builder), NOT a CapCut effect: it cannot be picked inside CapCut. It is baked into the audio file before the draft is written.",
+      "status": "superseded as default by capcut-lofi-50 (user 2026-12-02); kept as an option"
+    },
+    "capcut-lofi-50": {
+      "label_vi": "CapCut Lo-Fi, strength 50 (thay rec-room-E cho thoại trong bản ghi)",
+      "kind": "capcut_voice_filter",
+      "use_when": "Lời nhân vật nằm trong một bản ghi/transcript. Narrator không bao giờ qua filter này.",
+      "capcut": {
+        "name": "Lo-Fi",
+        "group": "Voice filters",
+        "resource_id": "7025484400313766402",
+        "template": "tools/capcut/templates.json -> voice_filters.Lo-Fi",
+        "params": {
+          "change_voice_param_strength": 0.5
+        }
+      },
+      "input": "plain role stem at role_lufs (-13.5), no ffmpeg filter",
+      "clip_gain_db": 0.0,
+      "order": "after a voice character (CapCut stacks: David [Voice characters] + Lo-Fi [Voice filters] on one clip)",
+      "loudness_note": "CapCut applies it at playback: the mix with it cannot be measured before export. Gain by ear: +10 (v9) -> +6 (v11, Lo-Fi was not running then) -> 0 dB final with Lo-Fi audible (user 2026-12-02).",
+      "approved": "user 2026-12-02, SCP-6820 P01 v9 (all role clips)"
+    }
+  },
+  "loudness": {
+    "delivery_lufs": -14.0,
+    "true_peak_dbtp": -1.5,
+    "narrator_lufs": -14.0,
+    "role_lufs": -13.5,
+    "note": "user 2026-12-01: -24 LUFS too quiet; YouTube reference ~-14 LUFS. All stems stereo, measured in stereo."
+  },
+  "characters": {
+    "PHMD": {
+      "canon_name": "Place H., M.D., Ph.D. (PHMD)",
+      "role_ids": {
+        "SCP-6820": "ROLE_PHMD"
+      },
+      "aryice_voice": "orbit",
+      "capcut_voice_changer": {
+        "name": "David",
+        "group": "Voice characters",
+        "resource_id": "7413438951576571142",
+        "third_resource_id": "7360987855176339984",
+        "speaker_id": "en_male_british_narrator",
+        "sliders": null,
+        "note": "AI re-synthesis (cloud). Apply to speech-only clips: on long clips with silence it invents noise (user heard it at 07:39, v7)."
+      },
+      "reason": "PHMD shares the narrator voice 'orbit'; David separates them.",
+      "approved": "user 2026-12-01, SCP-6820 P01",
+      "reminder_vi": "PHMD = orbit + David (Voice characters) + Lo-Fi 50 (Voice filters), hai hiệu ứng chồng được trên cùng clip. Builder tự gắn cả hai, volume clip +8 dB. CapCut tự render David khi mở draft (đã thấy ở v9). Chỉ gắn lên clip theo câu, không lên clip dài có im lặng.",
+      "clip_gain_db": {
+        "capcut-lofi-50": 8.0
+      },
+      "clip_gain_note": "David makes the voice quieter: PHMD +8 dB over other roles (user 2026-12-02, final P01; history +14.6/+10 while Lo-Fi was not running, then +4)."
+    }
+  },
+  "context_defaults": {
+    "recorded_dialogue": "capcut-lofi-50"
+  }
+}

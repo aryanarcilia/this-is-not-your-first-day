@@ -1,20 +1,151 @@
-# BÀN GIAO — đọc mục này trước, 2026-11-30 tối
+# BÀN GIAO — đọc mục này trước, 2026-12-02 (cập nhật tối)
 
-User tạm dừng để tiếp tục ở chat khác.
+User tạm dừng để tiếp tục ở chat mới. Mục dưới là trạng thái thật; chi tiết
+từng bước ở "Nhật ký INTRO v2 + V01" ngay sau, và các mục cũ hơn bên dưới.
 
 ## SCP-6820 đang ở đâu
 
-- **P01** (Addendum I, M01–M10): script `approved`; voice 55/55 take user đã
-  duyệt (25 câu qua duyệt nhanh); timeline bản chính thức 09:58.76, 192 phụ đề,
-  không STALE; `studio.py validate` OK.
-- File dựng: `production/SCP-6820/voice/assembled/part01.wav` hoặc toàn bộ
-  `voice/assembled/stems/part01/` (chỉ dùng một trong hai),
-  `subtitles/part01.en.srt`, `subtitles/part01.map.md`.
-- **P02 trở đi:** chưa viết. Outline `scripts-en/SCP-6820/outline.md`; mới phân
-  loại thoại cho Addendum I, đoạn sau phải phân loại và user duyệt trước khi
-  viết (skill `scp-script-writer`).
-- **INTRO:** `INTRO_v1.md` là đề xuất, chưa thấy ghi nhận duyệt.
-- **Hình, VFX, SFX khác, dựng CapCut:** chưa làm. Chỉ có tiếng nhiễu vạch ẩn.
+- **Video V01 (một draft CapCut cho cả video):** `SCP-6820-V01-r5` (hiện hành, chưa user xem trong
+  CapCut), dài 11:42,9. r5 = r4 + đầu P01 (user 2026-12-02): thẻ NOTICE hiện (fade 0,8 s) 1,2 s trước
+  giọng (`p01.LEAD`, hình từ 1:38,93, giọng P01 từ 1:40,13); narrator fade in 0,6 s; dòng "Received from
+  another timeline" hiện ở P01 1,3 s (trước 3,0), dòng "Multi-Foundation…" ở 2,6 s (trước 8,0) cho khớp lời.
+  r4: dài 11:41,7; P01 bắt đầu 1:38,93. r4 = r3 + title kiểu A2: nhạc tắt ở INTRO 35,0 s đúng lúc
+  title hiện, Mixkit #561 *Cinematic horror trailer long sweep* (`SFX-INTRO-TITLE-RISE2`, cả file 8,59 s,
+  −4 dB) đập cùng title rồi tắt dần, tiếng rống ở 41,0 s; INTRO 44 → 47,4 s. #790 bỏ (tắt cụt ở đỉnh,
+  user thấy bị cắt). r2/r3 vẫn còn, chờ user cho vào Thùng rác. Mix −13,6 LUFS.
+  Bản nghe thử riser: `production/SCP-6820/assets/sfx/derived/preview/` (xoá khi xong).
+  Thứ tự: thẻ ADMONITION + sting (0–8,2 s) → P00 lời dẫn series trên logo SCP
+  (8,7–49,2 s) → 2 s im → INTRO 47,4 s (51,5–98,9 s) → thẻ NOTICE 1,2 s → P01 (giọng từ 1:40,13). User: ok.
+  Dựng bằng `tools/capcut/scp6820_v01.py` (gọi `scp6820_intro.py` + `scp6820_p01.py`).
+  Mix đo −13,6 LUFS; peak cao chỉ ở 3 câu PHMD +8 dB (David làm nhỏ trong CapCut).
+- **Phụ đề:** không dựng vào hình. `production/SCP-6820/subtitles/V01.en.srt`
+  (205 câu, khớp draft r2) để upload YouTube. Chỉ tiếng Anh lúc này.
+- **P00:** `scripts-en/SCP-6820/part00-review.md` (bản 3 ngắn + tên tài liệu tách câu,
+  ngắt 1 s), 6 take orbit user duyệt; timeline part 0 build với
+  `--gap-same-speaker 0.5 --gap-scene 1.0`. Pronunciation riêng cho cụm
+  "SCP-6820: Termination Attempt." (TTS từng bỏ số).
+- **P01:** giữ nguyên như hiện tại (user): không L2, không Blur S06, Chromatic để tạm
+  Color Glitch 2. Voice 55/55 duyệt. Thoại vai: Lo-Fi 50 (0 dB), PHMD David + Lo-Fi +8 dB
+  (`production/character_voice_fx.json`).
+- **INTRO:** kế hoạch `production/SCP-6820/INTRO_v2.md` (§11 là thay đổi khi gộp). Âm:
+  IDENT Mixkit 488, nhịp tim B2 (`assets/sfx/derived/SFX-INTRO-HEARTBEAT.wav`), whoosh
+  Mixkit 1492, riser Mixkit 790, **tiếng rống Mixkit 1737 làm easter egg** (ngoại lệ ghi
+  trong EPISODE_BRIEF), nhạc *Final Boss* (Myuu, YouTube Audio Library) bản cắt
+  `assets/music/derived/MUS-INTRO-EDIT.wav`. Hình: lớp màu điện ảnh đỏ nướng vào ảnh,
+  khung đen 2.39:1, CapCut Noise, Red Alarm Flash trên ảnh cỗ máy, nhãn SECTION đập +
+  rung (keyframe). **5 ảnh khu H/G/E/F/B = `IMG-INTRO-01…05`** (AI, user giữ 2026-12-02; viền đen có sẵn
+  trong ảnh nên crop trong `CROPS` chỉ nằm ở dải 0,09–0,89 chiều cao). X1/X2 vẫn là crop ảnh P01.
+- **Credit:** `production/SCP-6820/CREDITS.md` (khối description tiếng Anh + bảng kiểm
+  license). Cập nhật mỗi khi dùng asset mới.
+- **P02 trở đi:** chưa viết. Outline `scripts-en/SCP-6820/outline.md`; phân loại thoại
+  đoạn tiếp theo và user duyệt trước khi viết (skill `scp-script-writer`).
+
+## Dọn dẹp + đồng bộ, 2026-12-02 tối (user duyệt r5)
+
+- Đã xoá `assets/sfx/derived/preview/`. Trạng thái asset đã sửa (RISE #790 → rejected; ROAR, HB-A,
+  HB-B-C02, REDACTION-C10, MUS-INTRO → inspected).
+- **Chưa xong:** chuyển draft `SCP-6820-V01-r2/r3/r4` vào Thùng rác. `root_meta_info.json` đã bỏ 3 mục (backup
+  `draft-backups/root_meta_info.before-trash-V01-r2-r4.*.json`) nhưng CapCut đang mở lúc đó → khi CapCut đã
+  thoát: ghi lại 3 mục bỏ ra và chuyển 3 thư mục draft vào Thùng rác.
+- Builder CapCut dừng khi timeline STALE/PROVISIONAL (`tools/capcut/timeline_guard.py`); từ P02 đặt giờ theo
+  line ID/câu phụ đề (`tools/capcut/timeline_times.py`; skill scp-capcut-builder §2).
+- Google Drive (studio trang Đồng bộ): mới upload 1/313 file media (~348 MB chỉ có trên máy). Xem phân tích
+  trong chat 2026-12-02; cần upload rồi commit `media.lock.json` + `studio/media-sync.json`.
+
+## Việc tiếp theo (theo thứ tự)
+
+1. ~~Batch 5 ảnh khu INTRO~~ xong 2026-12-02: duyệt → tạo (10 lần gọi gateway: lần đầu mất
+   5 vì máy thiếu Pillow, đã cài `pip --user`) → giữ cả 5 → `CROPS` mới → `SCP-6820-V01-r3` →
+   CREDITS.md. Còn: user mở r3 trong CapCut xem INTRO.
+2. **Viết P02** (skill `scp-script-writer`): phân loại thoại → user duyệt → viết → review.
+3. Khi có P02: voice → timeline → asset → `scp6820_p02.py` → thêm vào `scp6820_v01.py`
+   (skill `scp-capcut-builder` §3).
+4. **Commit:** từ 2026-12-01 chưa commit gì (công cụ `tools/capcut/`, skill mới
+   `scp-capcut-builder`, config giọng, asset âm thanh/nhạc, INTRO_v2, P00, CREDITS…). Chỉ
+   commit khi user yêu cầu; không commit `.env`.
+
+## User còn phải tự làm
+
+- ~~Xác nhận license Mixkit~~: user đọc Sound Effects Free License 2026-12-02 → dùng YouTube/thương mại
+  được, không bắt buộc ghi công; cấm đăng ký item vào dịch vụ quản lý bản quyền (Content ID). Ghi trong CREDITS.md.
+- Khi upload: dán khối credit, upload `V01.en.srt`, xem kết quả kiểm bản quyền (2 tiếng
+  TiếngĐộng không có license rõ), tự quyết mục "altered or synthetic content".
+- Dọn `~/.Trash/CapCut-SCP-6820-old-drafts-2026-12-02/` khi chắc không cần.
+
+## Quy tắc mới trong phiên 2026-12-01/02
+
+- Dựng CapCut và nối video: skill `.agents/skills/scp-capcut-builder/SKILL.md` (một draft
+  cho cả video; phụ đề SRT riêng; CREDITS.md; công cụ tự thoát CapCut kiểu Cmd+Q; bản cũ
+  chỉ vào Thùng rác khi user yêu cầu; chỉnh tay trong CapCut mất khi dựng lại).
+- Giọng theo nhân vật dùng chung mọi SCP: `production/character_voice_fx.json` +
+  `production/VOICE_LIBRARY.md`.
+- ffmpeg hệ thống đã có (`/usr/local/bin/ffmpeg` 9.1, user cài 2026-12-02); Pillow đã cài cho
+  `python3` (user site). ffmpeg chỉ xử lý âm (cân LUFS giọng, stem bản ghi, đo mix), video vẫn dựng trong CapCut. Stage ảnh/giọng trong
+  scratchpad cũng mất, công cụ tự tạo lại (lâu hơn vài phút). Đo mix:
+  `python3 tools/capcut/mix_measure.py <draft> [--out mix.wav]`.
+
+---
+
+# Nhật ký INTRO v2 + V01, 2026-12-02 (lịch sử, đã thay bằng mục trên)
+
+- **INTRO v2 (2026-12-02):** user chọn A-lite, làm P00 ngay, mở video bằng thẻ
+  ADMONITION có sting điện ảnh, hero = ảnh wiki `admo-6820-ballnew.jpg` (user
+  quyết; tên chưa khớp license box `ball.png`, credit syuzhet CC BY-SA 3.0), INTRO có
+  nhạc (manual) và SFX khi title hiện. Đề xuất: `production/SCP-6820/INTRO_v2.md`
+  (chưa duyệt). Cue `INTRO-IDENT/HB-A/HB-B/WHOOSH/TITLE-HIT` đã shortlist trong
+  `data/sounds.json`, chờ user nghe chọn; `INTRO-MUSIC` manual, chờ user tìm nhạc.
+  User chọn: IDENT Mixkit 488 + WHOOSH Mixkit 1492 (duyệt), title = riser Mixkit 790
+  ngắt đột ngột → nghỉ → hit Mixkit 1306; nhịp tim = bản B2 (16 nhịp dồn dập + nhịp 31 s
+  lớn), lưu `assets/sfx/derived/SFX-INTRO-HEARTBEAT.wav` (từ HB-A Mixkit 2775 + HB-B
+  TiếngĐộng C02). Draft test `SCP-6820-INTRO-TEST` (2026-12-02, `tools/capcut/scp6820_intro.py`):
+  chưa có P00, chưa có nhạc, ảnh khu là ảnh tạm từ P01.
+  Nhạc: user tải YouTube Audio Library *Final Boss* (Myuu, 92 BPM, không cần ghi công) →
+  `assets/music/found/MUS-INTRO.mp3` + ảnh license. Bản cắt `music/derived/MUS-INTRO-EDIT.wav`:
+  build src 2,5–27,9 ở INTRO 3,4–28,8 (ramp), câm 28,8–31, cao trào src 28,0 ở INTRO 31,0 →
+  cắt cứng 36,97. Draft hiện hành `SCP-6820-INTRO-TEST3` (mix đo −18,1 LUFS, peak −1,3);
+  TEST/TEST2 đã chuyển vào Thùng rác.
+  P00 bản 2 (user chọn P00.4-B): `scripts-en/SCP-6820/part00-review.md` → spine P00, part
+  approved; 6 take orbit render 2026-12-02 (chưa user nghe duyệt). Nền P00 = logo SCP
+  (Commons, PD; credit như CC BY-SA 3.0) + zoom chậm + CapCut "Noise". Draft hiện hành
+  `SCP-6820-INTRO-TEST4` (P00 69,9 s, INTRO bắt đầu 80,6 s, tổng 121,6 s; mix −15,3 LUFS,
+  peak −1,3); TEST3 vào Thùng rác. TEST5: sửa logo thiếu 1 mũi tên (SVG `<use>` lồng);
+  TEST4 vào Thùng rác. 
+  TEST7 (2026-12-02, góp ý user): phụ đề P00 kiểu P01 (timeline tool part 0, size 5,
+  y 930, viền đen); grade điện ảnh nướng vào ảnh (giảm màu, tăng tương phản, đỏ bóng tối
+  theo cụm, vignette) + CapCut Noise + khung đen 2.39:1; ảnh đẩy chậm scale 1.08↔1.14 bằng
+  keyframe; nhãn SECTION to 128 px, giật scale 1.55→1 + rung hình (keyframe vị trí) ở mỗi
+  nhãn và ở cỗ máy 31 s. Draft hiện hành `SCP-6820-INTRO-TEST7`; TEST5/6 vào Thùng rác.
+  User duyệt P00 bản 3 ngắn (108 từ): resync (5 dòng, bỏ 1), render take t02 orbit
+  (chưa nghe duyệt), timeline part 0: 39,8 s, 12 phụ đề. Draft hiện hành
+  `SCP-6820-INTRO-TEST8` (INTRO bắt đầu 50,5 s, tổng 1:31,5; mix −15,7 LUFS, peak −1,3);
+  TEST7 vào Thùng rác.
+  User: giữ "file" (không đổi sang article/document). Tách "SCP-6820: Termination Attempt."
+  thành câu riêng ở cảnh S01, ngắt 1,0 s (`--gap-scene 1.0`) để nhấn tên tài liệu; render
+  P00-S00-005 t03 + P00-S01-001 t01; P00 = 40,45 s. Draft hiện hành `SCP-6820-INTRO-TEST9`;
+  TEST8 vào Thùng rác.
+  Lỗi: TTS bỏ "6820" trong câu ngắn "SCP-6820: Termination Attempt." (t01–t03, user nghe
+  t01). Thêm pronunciation riêng cho đúng cụm này (`voice_cast.json` → "SCP sixty-eight
+  twenty. Termination Attempt."; P01 không đổi trạng thái). t04: đoạn trước ngắt 1,34 s
+  (t01: 0,83 s) → có đọc số; **user nghe xác nhận, take 4 chosen/approved**. Draft hiện hành `SCP-6820-INTRO-TEST10`; TEST9
+  vào Thùng rác.
+  **V01 (2026-12-02, user):** gộp INTRO + P01 thành một draft `SCP-6820-V01`
+  (`tools/capcut/scp6820_v01.py`, P01 bắt đầu 1:32,53, tổng 11:35,3). **Phụ đề không dựng vào
+  hình** (mọi part từ nay): `subtitles/V01.en.srt` 205 câu cho YouTube; đã đối chiếu với giọng
+  ở đầu P01, sau beep đầu và sau beep cuối bản ghi. Chỉ làm tiếng Anh lúc này. Title to hơn, bỏ
+  dòng series; hit title = Mixkit 498; Red Alarm Flash trên ảnh cỗ máy; đỏ INTRO đậm hơn. Mix đo
+  −13,6 LUFS; peak +6 dBFS chỉ ở 3 câu PHMD +8 dB (công cụ đo không mô phỏng David làm nhỏ
+  giọng; trong CapCut user chỉnh theo tai). `P01-FINAL` và `INTRO-TEST10` vẫn còn, chờ user cho xoá.
+  **V01-r2 (2026-12-02):** cú tắt title = tiếng rống Mixkit *Wild beast roar echo* (C79,
+  `SFX-INTRO-TITLE-ROAR`, easter egg cho người biết SCP; ngoại lệ ghi trong EPISODE_BRIEF);
+  INTRO 41 → 44 s để vang tắt; P01 bắt đầu 1:35,53; SRT `V01.en.srt` xuất lại (205 câu).
+  Hit Mixkit 498 bị loại. Draft hiện hành **`SCP-6820-V01-r2`** (user: ok). V01, P01-FINAL, INTRO-TEST10 đã chuyển vào
+  `~/.Trash/CapCut-SCP-6820-old-drafts-2026-12-02/` theo yêu cầu user.
+  User 2026-12-02: **P01 giữ nguyên như hiện tại** (không thêm L2, Chromatic để tạm Color
+  Glitch 2, không Blur S06). Duyệt 6 take P00 và `SFX-REC-BEEP`. Credit + kiểm license:
+  `production/SCP-6820/CREDITS.md` (khối description tiếng Anh). Còn: user tự xác nhận
+  license SFX Mixkit trên trình duyệt (công cụ đọc web không đọc được trang); TiếngĐộng không
+  có license rõ (xem kết quả kiểm bản quyền khi upload). Export: một video full từ draft gộp.
+
 
 ## Quyết định hình ảnh, 2026-11-30
 
@@ -79,6 +210,70 @@ User tạm dừng để tiếp tục ở chat khác.
   - **hướng dẫn dựng CapCut xong** (2026-12-01): `production/SCP-6820/P01_CAPCUT_EDIT.md`
     (thứ tự hình, thời gian, L1/L3, chữ và mốc của thẻ C1–C9, checklist).
     Chờ user dựng.
+  - **Project CapCut dựng tự động** (2026-12-01): `tools/capcut/` (experimental:
+    `capcut_draft.py` ghi draft mới + đăng ký, `cards.py` vẽ chữ thẻ thành PNG,
+    `scp6820_p01.py` bản dựng P01). Draft `SCP-6820-P01-v3` là bản hiện hành;
+    v1 (chữ CapCut tràn khung) và v2 giữ làm lịch sử, user tự xoá.
+    - Quyết định user: chữ thẻ là lớp PNG (bố cục chính xác); phụ đề CapCut cỡ 5.
+    - Trước bản ghi 06.06.2006: 1 s lặng, `SFX-REC-BEEP` (TiếngĐộng C01, 0,87 s,
+      unverified, cần credit), 1 s lặng. Chỉ trong CapCut: mọi mốc từ 06:15.9 dời
+      +2,42 s; WAV/SRT gốc không đổi.
+    - Thoại nhân vật qua filter "E: máy ghi âm trong phòng" (user chọn từ 7 mẫu);
+      narrator sạch; room tone nhẹ suốt bản ghi.
+    - **Âm lượng giao hàng (user, 2026-12-01: v3 ở ~−24 LUFS quá nhỏ):** mix
+      −14 LUFS integrated, true peak ≤ −1,5 dBTP (mức phát của YouTube; YouTube
+      hạ bản to nhưng thường không nâng bản nhỏ). Narrator −14, vai −13,5, beep
+      −17. Đo file: mix −14,1 LUFS, peak −1,4 dBFS, LRA 2,9. v4 sai: mẫu clip
+      audio (nhạc nền SCP-6747) mang volume −15,7 dB và fade; v5 đặt mọi clip
+      audio volume 0 dB, bỏ fade.
+    - Glitch (user chọn từ `SCP-6820-GLITCH-TEST`, 2026-12-01): **Misaligned
+      Glitch, 0,6 s** ở **mọi** vạch ẩn (9 ở P01), áp cho cả SCP-6820; mốc lấy từ
+      stem REDACTION.
+    - v7: mọi file audio là stereo, chuẩn hoá đo trên stereo (CapCut đặt mono vào
+      timeline stereo không rõ mức). Mix v7 đo: −13,9 LUFS, peak −1,9 dBTP,
+      LRA 3,3. Đối chiếu: video YouTube user nghe thấy vừa có "cont. −14.0dB".
+      Draft hiện hành: `SCP-6820-P01-v7` (v1–v6, PROBE, GLITCH-TEST là lịch sử/thử).
+    - PHMD = orbit + CapCut **David** (user giữ, 2026-12-01). David trên clip dài
+      sinh tiếng lạ ở chỗ im lặng (07:39 v7), nên thoại vai giờ là clip ngắn theo
+      câu. David làm mất E nếu E áp trước, nên thứ tự: David → E → loudness.
+      Quy trình 2 lượt: v8 gắn David lên PHMD gốc; CapCut render vào
+      `Resources/audioAlg/`; v9 (`VC_FROM_DRAFT=SCP-6820-P01-v8`) lấy bản render,
+      áp E + −13,5 LUFS, bỏ voice changer.
+    - Cấu hình giọng theo nhân vật cho mọi SCP: `production/character_voice_fx.json`
+      (bản đọc: `VOICE_LIBRARY.md`).
+    - v8 (2026-12-02): thoại vai theo câu (O5-8 6, Genevieve 12, Gears 3, PHMD 3);
+      3 clip PHMD tự gắn David (giọng sạch, chưa E). Mix đo −13,9 LUFS, peak −1,9.
+      Draft hiện hành: `SCP-6820-P01-v8`, chờ user mở cho CapCut render David → v9.
+      rec-room-E là chuỗi ffmpeg của dự án, không phải hiệu ứng CapCut; nhắc
+      quy trình ghi trong `character_voice_fx.json` (`reminder_vi`) và VOICE_LIBRARY.
+    - v9 (2026-12-02, user yêu cầu): như v8 nhưng mọi vai dùng giọng gốc, chưa
+      rec-room-E (`PLAIN_ROLES=1`), PHMD vẫn gắn David; user tự gắn hiệu ứng CapCut
+      và sẽ báo tên để ghi vào cấu hình. Mix đo −13,9 LUFS, peak −1,6.
+      User gắn CapCut **Lo-Fi** (Voice filters, strength 50) lên mọi clip vai, volume
+      +10 dB; PHMD +14.6 dB. David + Lo-Fi chồng được trên một clip; CapCut tự render
+      David khi mở draft. Lo-Fi thành mặc định cho thoại trong bản ghi
+      (`character_voice_fx.json` → `context_defaults`, `filters.capcut-lofi-50`);
+      rec-room-E giữ làm tuỳ chọn.
+    - v10 (2026-12-02): builder tự gắn David + Lo-Fi + volume như v9 user chỉnh; khớp
+      v9 (chỉ lệch làm tròn), 3 clip PHMD đều +14.6 dB. Âm lượng tổng có Lo-Fi chưa đo
+      được (CapCut xử lý khi phát).
+    - v11 (2026-12-02): user hạ volume clip vai +10 → +6 dB, PHMD +14.6 → +10 dB
+      (ghi vào cấu hình). User: âm lượng ok.
+    - v12 (2026-12-02): kết thúc bản ghi đối xứng với lúc bắt đầu (user duyệt): Genevieve
+      xong 09:29.70 → 1 s room tone → cùng file beep 09:30.70–09:31.57 (room tone tắt
+      theo) → 1 s im → narrator 09:32.57. Mọi thứ sau 09:27.9 gốc lùi thêm 1,54 s
+      (`SHIFT2`).
+    - Lỗi v10–v12: Lo-Fi hiện trong panel nhưng không nghe thấy (user phát hiện ở v12,
+      chọn lại thì chạy). Nguyên nhân: audio material cần `check_flag` = 3 khi clip có
+      hiệu ứng giọng (draft gắn tay: 3; builder ghi 1). Builder đã sửa; builder cũng tự
+      thoát CapCut kiểu Cmd+Q trước khi ghi (user đồng ý 2026-12-02).
+    - v13 (2026-12-02): như v12 + check_flag 3 trên mọi clip vai. Chờ user nghe xác nhận
+      Lo-Fi chạy. User: v13 hết lỗi.
+    - **FINAL (2026-12-02):** `SCP-6820-P01-FINAL` = v13 với volume clip Lo-Fi 0 dB,
+      PHMD +4 → **+8 dB** (user, sửa thẳng trong FINAL; ghi vào cấu hình). User yêu cầu giữ 1 bản: v1–v13, PROBE, GLITCH-TEST
+      đã chuyển vào `~/.Trash/CapCut-SCP-6820-old-drafts-2026-12-02/` và gỡ khỏi
+      `root_meta_info.json` (backup `draft-backups/root_meta_info.before-cleanup-6820.*`).
+    - Còn tay: L2, Chromatic ở 04:42.6 (đang tạm Color Glitch 2), Blur S06.
   - P01-TEST bỏ qua (user, 2026-12-01): chọn L2 khi dựng, user báo lại tên
     hiệu ứng để ghi vào VISUAL_BIBLE §2.
   - S23: IMG-M10-01 (hồ sơ đã đóng) tạo và giữ 2026-12-01. P01 có 6 ảnh AI đã giữ.
@@ -95,6 +290,8 @@ User tạm dừng để tiếp tục ở chat khác.
 - Viết P02 trước hay chuẩn bị hình/âm thanh cho P01 (đã hỏi, chưa trả lời).
   `production/WORKFLOW.md` đặt chuẩn bị hình/SFX cho cả tập trước khi dựng.
 - Preset CapCut Voice changer theo vai (chưa gửi; ghi vào `VOICE_LIBRARY.md`).
+  P01 thoại đã có filter E nướng sẵn; preset thêm chỉ khi user muốn.
+- User nghe `SFX-REC-BEEP` (đã tải, chưa nghe/duyệt) và review v3.
 - Xác nhận "Sound Effects Free License" của Mixkit trên trình duyệt trước khi đăng.
 
 ## Lưu ý kỹ thuật

@@ -346,9 +346,9 @@ là **thẻ chữ**, không phải ảnh.
   sau. Không dùng monospace sớm cho thứ khác, để giữ tín hiệu.
 - **Vạch ẩn ███:**
   - mọi lần: thanh đen đặc trong phụ đề/thẻ, cùng tiếng nhiễu cố định đã có;
-  - Glitch Censor hoặc Glitch ≤0,3 s trên hình **chỉ ở vạch ẩn đầu tiên của
-    mỗi cảnh** (L3). Glitch mọi lần sẽ quá dày, mất tác dụng (P01 có khoảng
-    10 chỗ ███ trong 3 phút).
+  - **Misaligned Glitch 0,6 s ở MỌI vạch ẩn, cả tập SCP-6820** (user,
+    2026-12-01). Thay quy tắc cũ "chỉ vạch ẩn đầu tiên mỗi cảnh" (Glitch Censor
+    ≤0,3 s). Mốc lấy tự động từ stem REDACTION nên luôn khớp tiếng nhiễu.
 - **Thẻ thời gian** khi nhảy mốc (1968, 6/6/2006, 02/08/2006, 2021…): chữ lớn
   trên đen, Black Fade vào/ra. Giúp người xem theo dòng thời gian, đúng yêu cầu
   AGENTS.md.

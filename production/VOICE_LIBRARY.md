@@ -24,12 +24,36 @@ made as a tool test and have not been listened to yet.)
 ## CapCut voice presets
 
 Rules: `scp-voice-caster` skill, "CapCut voice presets". Only what the user
-reports. Applied by hand in CapCut to the role's stem
-(`voice/assembled/stems/partNN/`). No preset = the voice is used as rendered.
+reports. No preset = the voice is used as rendered.
+
+Machine-readable copy: `production/character_voice_fx.json` (resource ids,
+context filters, loudness). `tools/capcut` builders read it, so a returning
+character gets the same preset automatically. Keep both in sync.
+
+Order when a character has a preset and a context filter: **voice changer →
+filter (e.g. rec-room-E) → loudness**. A voice character re-synthesises the
+voice, so a filter applied before it is lost (user, 2026-12-01). Put voice
+changers only on speech-only clips; on long silent stretches David invents noise.
+
+**Superseded 2026-12-02 by Lo-Fi (CapCut), which stacks with David in one pass; kept for rec-room-E only.** **Reminder: PHMD (David + rec-room-E).** rec-room-E is **not a CapCut effect**: it is an
+ffmpeg chain made in this project and baked into the audio file. It cannot be added
+inside CapCut, so the order is:
+1. David on each PHMD clip (CapCut: Voice changer → Voice characters → David); the
+   builder attaches it automatically in pass 1.
+2. Play the PHMD lines once so CapCut renders David; quit CapCut (⌘Q).
+3. Ask Claude for pass 2 (`VC_FROM_DRAFT=<draft name>`): harvest the David render, apply
+   rec-room-E and −13.5 LUFS. PHMD then carries no voice changer in the new draft.
 
 | Character (continuity) | Role ID | Episode | Aryice voice | CapCut preset (group) | Slider values | Sample / line | Date | Verdict and user note |
 |---|---|---|---|---|---|---|---|---|
-| | | | | | | | | |
+| PHMD (Place H., M.D., Ph.D.) | ROLE_PHMD | SCP-6820 | orbit (same as narrator) | David (Voice characters) + Lo-Fi (Voice filters) in recordings | David: none reported; Lo-Fi strength 50; clip volume +8 dB | P01 PHMD lines (M05-007, M07-011, M09-006) | 2026-12-01 | Kept by user to separate PHMD from narrator. Combine with rec-room-E in recorded scenes |
+
+## Context filters
+
+| ID | Use when | Chain / level | Approved |
+|---|---|---|---|
+| capcut-lofi-50 (**default** for recordings, user 2026-12-02) | Character lines inside a recording/transcript. Never on narrator | CapCut Voice filters → **Lo-Fi**, strength 50, resource 7025484400313766402; plain stem −13.5 LUFS + clip volume 0 dB (PHMD +8), user 2026-12-02 final P01. Stacks with David on the same clip | user 2026-12-02, SCP-6820 P01 v9 |
+| rec-room-E | Character lines inside a recording/transcript. Never on narrator | `character_voice_fx.json` → `filters.rec-room-E`; roles −13.5 LUFS, narrator −14 | user 2026-12-01, SCP-6820 P01 (picked from samples A–G) |
 
 ## Recurring characters registry
 
@@ -38,4 +62,4 @@ differs. Record changes with a reason.
 
 | Character (continuity) | Role ID used | Voice | Episode approved | Notes |
 |---|---|---|---|---|
-| | | | | |
+| PHMD (Place H., M.D., Ph.D.) | ROLE_PHMD | orbit + CapCut David | SCP-6820 (2026-12-01) | Shares narrator voice; David keeps him distinct |

@@ -1,0 +1,20 @@
+{
+  "asset_id": "SFX-REC-BEEP",
+  "cue_id": "REC-BEEP",
+  "candidate_id": "C01",
+  "title": "Tiếng Bíp khi Nhấn nút (1 tiếng)",
+  "source": "tiengdong",
+  "source_page": "https://tiengdong.com/tieng-bip-khi-nhan-nut-1-tieng",
+  "source_audio_url": "https://tiengdong.com/wp-content/uploads/Tieng-bip-khi-nhan-nut-1-tieng-www_tiengdong_com.mp3",
+  "original_url": "https://tiengdong.com/wp-content/uploads/Tieng-bip-khi-nhan-nut-1-tieng-www_tiengdong_com.mp3",
+  "conversion_note": "",
+  "license": "TiengDong.com terms (no explicit license; credit requested)",
+  "license_class": "unverified",
+  "creator": "TiengDong.com",
+  "credit_text": "Download hiệu ứng âm thanh miễn phí: https://TiengDong.com",
+  "content_type": "audio/mpeg",
+  "size_bytes": 72110,
+  "downloaded_at_utc": "2026-12-01T14:17:05+00:00",
+  "rights_status": "unverified: site has no explicit license; check YouTube copyright checks at upload",
+  "music": false
+}

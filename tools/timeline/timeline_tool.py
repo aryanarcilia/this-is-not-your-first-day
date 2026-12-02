@@ -544,18 +544,25 @@ def visual_map(episode, script, lines, gaps, provisional):
     return "\n".join(rows) + "\n"
 
 
-def cmd_show(args):
-    doc = store.load(args.episode, "timeline", args.part)
-    script = store.load(args.episode, "script_part", args.part)
-    voice = store.load(args.episode, "voice_part", args.part, default={"lines": {}})
-    cast = store.load(args.episode, "voice_cast", default={}) or None
+def timeline_state(episode, part):
+    """(timeline doc, stale): stale = script, takes, cast, settings or redaction noise changed
+    since the last build. Used by `show` and by the CapCut builders (refuse stale input)."""
+    doc = store.load(episode, "timeline", part)
+    script = store.load(episode, "script_part", part)
+    voice = store.load(episode, "voice_part", part, default={"lines": {}})
+    cast = store.load(episode, "voice_cast", default={}) or None
     stale = doc["inputs_hash"] != store.timeline_inputs_hash(script["lines"], voice, doc["settings"], cast)
     if doc["settings"].get("redaction_noise_sha256"):
         try:
-            noise = store.file_sha256(redaction.noise_asset(args.episode))
+            noise = store.file_sha256(redaction.noise_asset(episode))
         except redaction.RedactionError:
             noise = None
         stale = stale or noise != doc["settings"]["redaction_noise_sha256"]
+    return doc, stale
+
+
+def cmd_show(args):
+    doc, stale = timeline_state(args.episode, args.part)
     print(f"{doc['part']}: {clock(doc['audio']['duration_s'])}, {len(doc['subtitles'])} cues, "
           f"{'PROVISIONAL' if doc['provisional'] else 'final'}{', STALE - rebuild' if stale else ''}")
     for key, value in doc["exports"].items():

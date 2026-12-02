@@ -1,0 +1,394 @@
+{
+  "part": "P00",
+  "lines": {
+    "P00-S00-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "6371d5d1d4dcb0e1",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-001-t01.wav",
+          "duration_s": 11.307,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T04:52:17+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "orbit",
+          "text_hash": "4643377d74bc8893",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-001-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-001-t02.wav",
+          "duration_s": 5.035,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T05:15:32+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "user duyệt P00 2026-12-02",
+        "reviewed_at": "2026-12-02T06:39:52+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "user duyệt P00 2026-12-02",
+          "reviewed_at": "2026-12-02T06:39:52+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P00-S00-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "d29e3c2607128893",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-002-t01.wav",
+          "duration_s": 13.312,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T04:53:07+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "orbit",
+          "text_hash": "2137bd4ea55b0ecf",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-002-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-002-t02.wav",
+          "duration_s": 15.232,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T05:15:59+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "user duyệt P00 2026-12-02",
+        "reviewed_at": "2026-12-02T06:39:53+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "user duyệt P00 2026-12-02",
+          "reviewed_at": "2026-12-02T06:39:53+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P00-S00-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "2fbde4b38b64edb6",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-003-t01.wav",
+          "duration_s": 18.944,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T04:53:28+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "orbit",
+          "text_hash": "edb82f5afdc9aca7",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-003-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-003-t02.wav",
+          "duration_s": 10.795,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T05:16:20+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "user duyệt P00 2026-12-02",
+        "reviewed_at": "2026-12-02T06:39:53+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "user duyệt P00 2026-12-02",
+          "reviewed_at": "2026-12-02T06:39:53+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P00-S00-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "b877d73e442626bd",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-004-t01.wav",
+          "duration_s": 13.227,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T04:53:52+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "orbit",
+          "text_hash": "66e432c218080454",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-004-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-004-t02.wav",
+          "duration_s": 4.053,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T05:16:46+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "user duyệt P00 2026-12-02",
+        "reviewed_at": "2026-12-02T06:39:53+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "user duyệt P00 2026-12-02",
+          "reviewed_at": "2026-12-02T06:39:53+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P00-S00-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "e2b515a0e9e99094",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-005-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-005-t01.wav",
+          "duration_s": 4.565,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T04:54:14+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "orbit",
+          "text_hash": "3eb38b187d62aaaa",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-005-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-005-t02.wav",
+          "duration_s": 4.011,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T05:17:05+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 3,
+          "voice": "orbit",
+          "text_hash": "1bc336ef2ff71900",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-005-t03.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-005-t03.wav",
+          "duration_s": 1.408,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T05:38:28+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 3,
+        "notes": "user duyệt P00 2026-12-02",
+        "reviewed_at": "2026-12-02T06:39:54+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 3,
+          "notes": "user duyệt P00 2026-12-02",
+          "reviewed_at": "2026-12-02T06:39:54+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P00-S00-006": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "9631b9de1913b04c",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-006-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P00-S00-006-t01.wav",
+          "duration_s": 6.059,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T04:54:38+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "pending",
+        "chosen_take": null,
+        "notes": "",
+        "reviewed_at": null,
+        "actor": null
+      }
+    },
+    "P00-S01-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "c919752b0f076a4d",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P00-S01-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P00-S01-001-t01.wav",
+          "duration_s": 2.56,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T05:38:48+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 2,
+          "voice": "orbit",
+          "text_hash": "c919752b0f076a4d",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P00-S01-001-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P00-S01-001-t02.wav",
+          "duration_s": 2.56,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T05:44:41+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 3,
+          "voice": "orbit",
+          "text_hash": "c919752b0f076a4d",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P00-S01-001-t03.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P00-S01-001-t03.wav",
+          "duration_s": 2.603,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T05:44:57+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": ""
+        },
+        {
+          "take": 4,
+          "voice": "orbit",
+          "text_hash": "c919752b0f076a4d",
+          "spoken_text": "SCP sixty-eight twenty. Termination Attempt.",
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P00-S01-001-t04.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P00-S01-001-t04.wav",
+          "duration_s": 2.603,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T05:45:47+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": ""
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 4,
+        "notes": "user duyệt P00 2026-12-02",
+        "reviewed_at": "2026-12-02T06:39:54+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "needs_retake",
+          "chosen_take": null,
+          "notes": "user 2026-12-02: take 1 mất '6820', chỉ nghe 'SCP – Termination Attempt'",
+          "reviewed_at": "2026-12-02T05:44:40+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "approved",
+          "chosen_take": 4,
+          "notes": "user 2026-12-02: t04 có đọc 6820",
+          "reviewed_at": "2026-12-02T05:47:50+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "approved",
+          "chosen_take": 4,
+          "notes": "user duyệt P00 2026-12-02",
+          "reviewed_at": "2026-12-02T06:39:54+00:00",
+          "actor": "user"
+        }
+      ]
+    }
+  },
+  "schema_version": 1,
+  "episode": "SCP-6820",
+  "updated_at": "2026-12-02T06:39:54+00:00",
+  "revision": 24
+}

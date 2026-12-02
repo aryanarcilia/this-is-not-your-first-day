@@ -27,6 +27,7 @@ Tiến trình cảnh: `scripts-en/SCP-6820/outline.md`.
 - Dừng trước kết quả kích hoạt; không cho thấy xoá mục tiêu, máy vẫn chạy sau xoá hoặc cuộc giải cứu thất bại.
 - Hướng xuống qua các khu mang chữ được ưu tiên; không ép thành chỉ hai clip. Trật tự khu trong montage là lựa chọn dựng, không tuyên bố bản đồ độ sâu thật.
 - Chú thích ẩn đỏ để thân bài; không gợi danh tính -A bằng silhouette bò sát, acid, mã số liên quan, nhện hay giọng thực thể.
+  - **Ngoại lệ (user, 2026-12-02):** tiếng rống quái vật kết INTRO (cú tắt title SCP-6820) được dùng như **easter egg** cho người đã biết SCP: user đánh giá người xem SCP đều đoán được mục tiêu, nên không tính là tiết lộ. Chỉ là âm thanh; hình và lời vẫn không gợi danh tính -A. Thay quyết định "INTRO không tiếng gầm" cho riêng cú này.
 
 ### Thân bài
 

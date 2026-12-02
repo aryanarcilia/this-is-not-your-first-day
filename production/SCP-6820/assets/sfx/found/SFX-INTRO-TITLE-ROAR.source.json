@@ -1,0 +1,20 @@
+{
+  "asset_id": "SFX-INTRO-TITLE-ROAR",
+  "cue_id": "INTRO-TITLE-HIT",
+  "candidate_id": "C79",
+  "title": "Wild beast roar echo",
+  "source": "mixkit",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/roar/#sfx-1737",
+  "source_audio_url": "https://assets.mixkit.co/active_storage/sfx/1737/1737.wav",
+  "original_url": "https://assets.mixkit.co/active_storage/sfx/1737/1737.wav",
+  "conversion_note": "",
+  "license": "Mixkit Sound Effects Free License",
+  "license_class": "ok",
+  "creator": "Mixkit",
+  "credit_text": null,
+  "content_type": "audio/wav",
+  "size_bytes": 1509008,
+  "downloaded_at_utc": "2026-12-02T06:23:17+00:00",
+  "rights_status": "license text not machine-read; confirm Sound Effects Free License once in a browser",
+  "music": false
+}
