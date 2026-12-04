@@ -73,7 +73,9 @@ English SRT and a time-coded line/asset map for picture planning.
 ## 5. Prepare whole-episode visuals, VFX and sound
 
 Follow `production/VISUAL_AND_SOUND_PREPARATION.md` for BOTH INTRO and main body.
-Map each scene to actual assets or explicit acquisition placeholders.
+Map each beat to the images/video and all audio and VFX layers. Acquisition
+placeholders belong to preparation only; resolve them or get a concrete
+alternative approved before the production build.
 Use economical coherent scene kits without reducing narrative coverage.
 Prepare music/ambience/SFX and sound-led sequences against dry voice.
 Use `production/CAPCUT_EFFECTS_GUIDE.md` and label unverified effect names.
@@ -81,13 +83,20 @@ Record acquisition, reuse, source/license evidence and unresolved rights.
 Where search finds no suitable image, use `.agents/skills/scp-image-prompter/SKILL.md`:
 draft prompts → user approves the batch → generate via local 9router → inspect.
 SFX/ambience: `.agents/skills/scp-sound-finder/SKILL.md` (TiếngĐộng → Mixkit →
-Commons; user auditions and selects before download). Music: manual, brief only.
+Commons; user auditions and selects before download). Music: manual acquisition;
+write a brief, then use the actual approved file (or an approved decision to
+omit music) before building. No automatic music download.
 
 ## 6. Assemble in CapCut
 
 Automatic build: `.agents/skills/scp-capcut-builder/SKILL.md`. One builder per
 part, all parts appended into ONE full-video CapCut draft (`tools/capcut/scpXXXX_v01.py`),
 subtitles as a separate SRT for YouTube (never burned in), `CREDITS.md` kept current.
+
+Enter this stage only with the approved per-part CapCut handoff. Check actual
+draft placements against that handoff before saving a production draft.
+Don't use a rough assembly with missing tracks or stand-ins as the production
+handoff. See `templates/CAPCUT_EDIT_TEMPLATE.md`.
 
 Follow actual voice and designed sound timing, not an old sample timeline.
 Keep speech, atmosphere, SFX and music separable. Check audio-only comprehension.

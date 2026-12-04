@@ -205,7 +205,7 @@ Create these under `production/SCP-XXXX/` when producing an episode:
 | `VISUAL_BIBLE.md` | Only if images are generated: the episode's style, palette and hero anchors (user-approved) |
 | `VFX_CUE_SHEET.md` | Effects per scene, operations/layers, purpose, timing, fallback and test status |
 | `SOUND_CUE_SHEET.md` | Ambience/Foley/SFX IDs, narration gaps, relative timing, perspective, music interaction and source status |
-| `CAPCUT_HANDOFF.md` | Assembly order, editable layers, transitions, audio resume points and unresolved checks |
+| `P0N_CAPCUT_EDIT.md` | Per-part approval and placement table for every beat: visual (image/video/intentional card), voice, SFX/ambience, music, VFX and why. Use `templates/CAPCUT_EDIT_TEMPLATE.md`. |
 | `assets/visuals/`, `assets/sfx/`, `assets/ambience/`, `assets/music/`, `assets/license-evidence/`, `voice/` | Actual files only, each type split into `found/`, `generated/`, `derived/`; IDs and names per `production/ASSET_LAYOUT.md` |
 
 Keep production instructions out of clean TTS text. In the master script,
@@ -214,7 +214,10 @@ linked to the cue sheet. Generated audio, purchased media, subtitle timecodes,
 project files and final renders are separate outputs, not automatically
 delivered by this planning stage.
 
-Gate to editing: every scene has usable media or a declared substitute;
-major rights gaps are visible; sound-led beats have intelligible cause/effect;
-the whole episode, not just the INTRO, has planned coverage. A preview or
-audio assembly must be actually played before being called reviewed.
+Gate to editing: each beat has the actual approved files, effects and timing
+for its planned layers, or an explicit, approved alternative. A declared
+placeholder alone does not pass. Intentional silence, a still instead of
+footage, and text cards need a reason; don't add layers just to fill columns.
+Sound-led beats retain intelligible cause/effect. Apply the gate to every
+part being built, not just the INTRO. A preview or audio assembly must be
+actually played before being called reviewed.

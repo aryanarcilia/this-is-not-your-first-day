@@ -88,6 +88,18 @@ export class SyncOpsService {
     for (const row of rows) {
       if (signal?.aborted) throw stopped();
       emit({ type: 'start', path: row.path, size: row.size, action: 'push' });
+      const scope = this.state.scopeOf(row.path);
+      if (scope && this.state.exportSuspects(scope).has(row.path)) {
+        // finished export (whole video / complete segment): never to Drive until moved or released
+        emit({ type: 'skip', path: row.path, reason: 'nghi là video export, chuyển vào exports/ hoặc đổi tên trước' });
+        continue;
+      }
+      const ex = this.state.excludedBy(row.path);
+      if (ex) {
+        // pattern added after the job was queued (resume): never send/fetch it
+        emit({ type: 'skip', path: row.path, reason: `loại trừ bởi mẫu ${ex}` });
+        continue;
+      }
       try {
         if (!this.state.cachedMd5(row.path)) emit({ type: 'phase', path: row.path, phase: 'md5' });
         const md5 = await this.state.ensureMd5(row.path);
@@ -154,6 +166,12 @@ export class SyncOpsService {
     for (const row of rows) {
       if (signal?.aborted) throw stopped();
       emit({ type: 'start', path: row.path, size: row.size, action: 'pull' });
+      const ex = this.state.excludedBy(row.path);
+      if (ex) {
+        // pattern added after the job was queued (resume): never send/fetch it
+        emit({ type: 'skip', path: row.path, reason: `loại trừ bởi mẫu ${ex}` });
+        continue;
+      }
       try {
         const entry = this.state.lockEntry(row.path);
         if (!entry?.drive_id) throw new SyncError('Không có trong media.lock.json.');

@@ -108,3 +108,38 @@ Bản đồ hình P01 v1: user duyệt.
     `-PNG`.
 - Còn thiếu: dựng trong CapCut theo `P01_CAPCUT_EDIT.md` (thẻ chữ C1–C9 có
   sẵn chữ và mốc thời gian).
+
+## P02 — Chuẩn bị hình và âm thanh
+
+**Bản dựng V01-r9, 03/12/2026:** M12–M14 dùng các thẻ chức năng
+theo thứ tự lời kể, không dùng SVG gốc hay hình học Khu C. M16 dùng ảnh AI
+đã duyệt; M17 dùng C06 và nhịp nghỉ đã duyệt. Xem mốc chính xác theo line ID
+trong `tools/capcut/scp6820_p02.py`; bảng mốc phút:giây dưới đây là bản chuẩn bị.
+
+Voice đã duyệt đủ 73 câu. Các mốc dưới đây lấy từ timeline voice P02
+14:36.10, làm tròn đến giây, chưa tính khoảng lặng hoặc chuyển cảnh lúc dựng.
+Hình có sẵn chỉ là đề xuất dùng lại; chưa gắn asset mới vào registry hay CapCut.
+
+| Cảnh | Mốc P02 | Hình / VFX | Âm thanh |
+|---|---|---|---|
+| M11 | 00:00–01:13 | Nối từ tập hồ sơ `IMG-M10-01` sang thẻ đề xuất 02/08/2006, `#13225`; không minh họa ba mã thử nghiệm. | Cue che đã có trong bản voice tại 00:21.67. |
+| M12 | 01:14–02:16 | Chuyển từ hồ sơ sang sơ đồ dưới Site-01. SVG `AKF-A.svg` đã có trong nguồn nhưng chưa kiểm bản render để dùng; không suy ra chiều sâu từ sơ đồ. | Nền trầm nhẹ; không cần giả âm công trường. |
+| M13 | 02:17–05:02 | Dùng bản vẽ nét cho A → D → B. `IMG-INTRO-02` và `IMG-INTRO-05` là tham chiếu D và B, không thay bằng cảnh máy thật đang chạy. | Tách hai nhịp nhận dạng và xóa bằng nhịp dựng; không cần tiếng kích hoạt. |
+| M14 | 05:03–06:30 | Bản vẽ nét E/F/G/H dùng `IMG-INTRO-03/04/02/01` làm tham chiếu. Khu C chỉ là một vùng đen và chữ “Self-explanatory”; không vẽ lối vào. | Cue che đã có tại 06:01.98; không chèn trùng. |
+| M15 | 06:31–07:20 | Thẻ cập nhật 04/08/2021, rồi mốc kích hoạt 05/08. Không dựng nút bấm hay đếm ngược. | Thử khoảng lặng sau “All systems are operational.” |
+| M16 | Theo line ID (câu tỷ lệ bắt đầu khoảng 09:03,65) | Thẻ Drygioni 12/08/2021; hai bộ đếm 177 và 22.406. Từ bản vẽ chuyển sang ảnh lõi `IMG-M04-03`; tới `P02-M16-011` cắt sang ảnh minh họa lưới chấm `IMG-M16-01` đã duyệt, với `1/32,768` trên lớp chữ riêng. Không dùng ảnh trình tự gốc. | Chừa khoảng trống trước “Reptiles.” Take sửa tỷ lệ đã duyệt. |
+| M17 | Theo line ID | Cho tên Khu C biến mất khỏi sơ đồ; chỉ nhắc lối vào dưới dạng giả thuyết. | User chọn B: tiếng ngắt C06 (`SFX-P02-M17-RUPTURE`), đoạn thử 0,38 giây tại lúc tên Khu C biến mất. Giữ nhịp nghỉ thêm 0,72 giây trước `P02-M17-002`; không dùng tiếng gầm. |
+| M18 | 10:00–11:31 | Cho từng mục báo cáo xuất hiện theo lời; giữ “INCONCLUSIVE” đứng riêng. | Hạ nền ở kết luận, để câu đọc rõ. |
+| M19 | 11:32–14:36 | Giữ bố cục hồ sơ khi Gears đọc phần ghi chú; không lộ mặt. Tách dòng kiến nghị cuối bằng thẻ chữ; chưa hiện File 2/2. | Giữ lời Gears ở trước nền; nghe thử khoảng lặng sau kiến nghị. |
+
+### Kiểm nguồn và shortlist ngày 03/12/2026
+
+- Sơ đồ `AKF-A.svg` đã render và xem trên nền tối. Có hai hình chiếu, và đường nét khu C gợi lối nối ngay trên cả hai. Nếu dùng cho M12–M14, che toàn bộ hình dạng của C ở cả hai hình chiếu, không chỉ che chữ C. Snapshot HTML dòng 6420 ghi credit EstrellaYoshte và HarryBlank, CC BY-SA 3.0; chưa đăng ký bản render vào registry.
+- Đã xem ảnh trình tự dạng lưới chấm; đó không phải `Erasure.jpg` của hồ sơ cuối. Chú thích ở snapshot HTML dòng 5935 ghi `1/2<sup>15</sup>th`: bằng 1/32.768, không phải 1/215 như bản TXT bị mất định dạng. Chưa thấy credit riêng cho ảnh trình tự trong bảng credit đã đối chiếu; chưa dùng. Lời sửa đề xuất cho `P02-M16-011`: “The report shows just one part in thirty-two thousand seven hundred and sixty-eight of SCP-6820-A’s genetic sequence.” Chờ chốt lời rồi mới render; timeline hiện tại vẫn giữ bản cũ.
+- Cue M17 `P02-M17-RUPTURE` đã lưu trong Studio → Assets → Cue âm thanh; shortlist C06, C07 (Mixkit) và C01 (TiếngĐộng, quyền chưa xác minh). Điểm thử khoảng 09:17.47, giữa `P02-M17-001` và `P02-M17-002`; không lấn lời. Chờ người dùng nghe và chọn; chưa tải SFX.
+
+**Bản thử M17:** `capcut/P02_M17_C06_AB.preview.mp4` là đoạn duyệt A/B, không phải
+CapCut draft hay bản phát hành. Cùng giọng và thẻ hồ sơ; A không SFX, B dùng
+0,38 giây từ preview C06 giữa hai câu (timeline mới: khoảng 09:19.60).
+Không có nhạc/nền hoặc SFX khác. Cập nhật 03/12/2026: user chọn B ở vòng v2;
+WAV gốc đã tải, chưa áp vào CapCut.

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-02T12:27:39+00:00",
+  "updated_at": "2026-12-03T12:19:22+00:00",
   "assets": [
     {
       "created_at": "2026-11-30T12:15:18+00:00",
@@ -56,7 +56,7 @@
     },
     {
       "created_at": "2026-11-30T12:16:45+00:00",
-      "updated_at": "2026-11-30T13:04:57+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "SFX-REDACTION-CUT",
       "type": "sfx",
       "origin": "derived",
@@ -80,13 +80,13 @@
         "bytes": 27502,
         "sha256": "50d6b075b597f986b5ae5d376f909862a2cc608741a49335b69f40ce855dabc4"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [],
       "notes": "C10 do user thêm filter (bản stereo gốc: SFX-REDACTION-C10-psy-source.wav), chuyển mono 24 kHz, giữ nguyên độ dài và âm lượng. User nghe bản ghép và chọn 2026-11-30. License Mixkit chưa được xác nhận trên trình duyệt."
     },
     {
       "created_at": "2026-11-30T13:04:57+00:00",
-      "updated_at": "2026-12-02T12:27:39+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "SFX-REDACTION-C10",
       "type": "sfx",
       "origin": "found",
@@ -117,7 +117,7 @@
         "height": null,
         "duration_s": 2.0
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": null,
@@ -137,7 +137,7 @@
     },
     {
       "created_at": "2026-11-30T14:39:13+00:00",
-      "updated_at": "2026-11-30T14:39:13+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M04-01",
       "type": "image",
       "origin": "generated",
@@ -156,7 +156,7 @@
       },
       "license": {
         "name": "AI-generated; provider terms not verified",
-        "class": "generated",
+        "class": "ok",
         "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M04-01-a01.md",
         "credit_text": null
       },
@@ -168,7 +168,7 @@
         "height": 768,
         "duration_s": null
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M04",
@@ -183,7 +183,7 @@
     },
     {
       "created_at": "2026-11-30T15:02:46+00:00",
-      "updated_at": "2026-11-30T15:02:46+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M05-01",
       "type": "image",
       "origin": "generated",
@@ -202,7 +202,7 @@
       },
       "license": {
         "name": "AI-generated; provider terms not verified",
-        "class": "generated",
+        "class": "ok",
         "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a07.md",
         "credit_text": null
       },
@@ -214,7 +214,7 @@
         "height": 768,
         "duration_s": null
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M05",
@@ -229,7 +229,7 @@
     },
     {
       "created_at": "2026-11-30T15:26:32+00:00",
-      "updated_at": "2026-11-30T15:26:32+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M05-02",
       "type": "image",
       "origin": "generated",
@@ -248,7 +248,7 @@
       },
       "license": {
         "name": "AI-generated; provider terms not verified",
-        "class": "generated",
+        "class": "ok",
         "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M05-02-a02.md",
         "credit_text": null
       },
@@ -260,7 +260,7 @@
         "height": 941,
         "duration_s": null
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M05",
@@ -276,7 +276,7 @@
     },
     {
       "created_at": "2026-11-30T15:26:32+00:00",
-      "updated_at": "2026-11-30T15:26:32+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M07-01",
       "type": "image",
       "origin": "generated",
@@ -295,7 +295,7 @@
       },
       "license": {
         "name": "AI-generated; provider terms not verified",
-        "class": "generated",
+        "class": "ok",
         "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M07-01-a02.md",
         "credit_text": null
       },
@@ -307,7 +307,7 @@
         "height": 941,
         "duration_s": null
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M07",
@@ -322,7 +322,7 @@
     },
     {
       "created_at": "2026-11-30T15:29:40+00:00",
-      "updated_at": "2026-11-30T15:29:40+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M05-03",
       "type": "image",
       "origin": "generated",
@@ -353,7 +353,7 @@
         "height": 941,
         "duration_s": null
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M05",
@@ -369,7 +369,7 @@
     },
     {
       "created_at": "2026-11-30T15:36:48+00:00",
-      "updated_at": "2026-11-30T15:37:42+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M02-01",
       "type": "image",
       "origin": "found",
@@ -393,7 +393,7 @@
         "bytes": 2171418,
         "sha256": "06f0ce8078b620a4fa7a85a842fb4a1faf458fd0ead9cc01d09f19634cd18e96"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M02",
@@ -407,7 +407,7 @@
     },
     {
       "created_at": "2026-11-30T15:36:48+00:00",
-      "updated_at": "2026-11-30T15:37:42+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M03-01",
       "type": "image",
       "origin": "found",
@@ -431,7 +431,7 @@
         "bytes": 2823090,
         "sha256": "17f83a2c886c8f60a305b318647b5f61f226a0d95e42ce6a1d398b24dfd07d04"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M03",
@@ -445,7 +445,7 @@
     },
     {
       "created_at": "2026-11-30T15:36:48+00:00",
-      "updated_at": "2026-11-30T15:37:42+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M04-02",
       "type": "image",
       "origin": "found",
@@ -469,7 +469,7 @@
         "bytes": 2541473,
         "sha256": "b17ad3a9ba4610cddaa4d2a565d48cf02e0bf74152abe28740a4851d7c6e6323"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M04",
@@ -483,7 +483,7 @@
     },
     {
       "created_at": "2026-11-30T15:36:49+00:00",
-      "updated_at": "2026-11-30T15:37:43+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M06-01",
       "type": "image",
       "origin": "found",
@@ -507,7 +507,7 @@
         "bytes": 692861,
         "sha256": "5a0d8f3bf0f3fd8a9e0577e941f67c11daffdf627545fba8c5df67c2f2087386"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M06",
@@ -521,7 +521,7 @@
     },
     {
       "created_at": "2026-11-30T23:54:18+00:00",
-      "updated_at": "2026-11-30T23:54:18+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M04-03",
       "type": "image",
       "origin": "found",
@@ -545,7 +545,7 @@
         "bytes": 1526651,
         "sha256": "f531f1d26f9fbcd9957e012fe883fbdbd29693550bf57e57c4f2a69d9796eb6c"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M04",
@@ -559,7 +559,7 @@
     },
     {
       "created_at": "2026-11-30T23:54:18+00:00",
-      "updated_at": "2026-11-30T23:54:18+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M02-02",
       "type": "image",
       "origin": "found",
@@ -583,7 +583,7 @@
         "bytes": 19943,
         "sha256": "777db6bbd51918458c12a4c2528f28ab760e6e954ff3296c97a558a6b170c6db"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M02",
@@ -599,7 +599,7 @@
     },
     {
       "created_at": "2026-11-30T23:54:18+00:00",
-      "updated_at": "2026-11-30T23:54:18+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M02-02-PNG",
       "type": "image",
       "origin": "derived",
@@ -623,7 +623,7 @@
         "bytes": 74904,
         "sha256": "b1eb2137cca23d5fb9ff5de333555719f82bbfec1746a3aae988210e6643299c"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M02",
@@ -639,7 +639,7 @@
     },
     {
       "created_at": "2026-11-30T23:54:18+00:00",
-      "updated_at": "2026-11-30T23:54:18+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M02-03",
       "type": "image",
       "origin": "found",
@@ -663,7 +663,7 @@
         "bytes": 5595,
         "sha256": "af8114647fbefb4fe9b151f9f566bf52445739bac25e1807830f9195bcf8a839"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M02",
@@ -679,7 +679,7 @@
     },
     {
       "created_at": "2026-11-30T23:54:19+00:00",
-      "updated_at": "2026-11-30T23:54:19+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M02-03-PNG",
       "type": "image",
       "origin": "derived",
@@ -703,7 +703,7 @@
         "bytes": 55542,
         "sha256": "29a5d3b1a7bed27bdae5f0445482bf78253f633f0bae81fa3b047563113ca891"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M02",
@@ -719,7 +719,7 @@
     },
     {
       "created_at": "2026-11-30T23:54:19+00:00",
-      "updated_at": "2026-11-30T23:54:19+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M02-03-LIGHT",
       "type": "image",
       "origin": "derived",
@@ -743,7 +743,7 @@
         "bytes": 38171,
         "sha256": "8f689c84ad307e8aa387ff91e348f55d2476e9309aef5c31918d2e806366b733"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M02",
@@ -759,7 +759,7 @@
     },
     {
       "created_at": "2026-11-30T23:54:19+00:00",
-      "updated_at": "2026-11-30T23:54:19+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M02-04",
       "type": "image",
       "origin": "found",
@@ -783,7 +783,7 @@
         "bytes": 3726,
         "sha256": "da18d49d11f7acda8d04d1c9937e76544fd1acf08c56cb58887d1aa0ef08a67d"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M02",
@@ -799,7 +799,7 @@
     },
     {
       "created_at": "2026-11-30T23:54:19+00:00",
-      "updated_at": "2026-11-30T23:54:19+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M02-04-PNG",
       "type": "image",
       "origin": "derived",
@@ -823,7 +823,7 @@
         "bytes": 74136,
         "sha256": "f4fe7b4539f17cf0931ff438f736b640157ea484dab654c795368f184fce8689"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M02",
@@ -839,7 +839,7 @@
     },
     {
       "created_at": "2026-11-30T23:54:19+00:00",
-      "updated_at": "2026-11-30T23:54:19+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M02-04-LIGHT",
       "type": "image",
       "origin": "derived",
@@ -863,7 +863,7 @@
         "bytes": 63091,
         "sha256": "006351449c30333bd69a43ca6cc960a1260a5c5704cd821e8ccb7eb25893ebcb"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M02",
@@ -879,7 +879,7 @@
     },
     {
       "created_at": "2026-11-30T23:54:19+00:00",
-      "updated_at": "2026-11-30T23:54:19+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M02-05",
       "type": "image",
       "origin": "found",
@@ -903,7 +903,7 @@
         "bytes": 1617,
         "sha256": "e850c3b222ab5524e4806b16c0f96ae8a5f2950401ab1b5114eac0268be99055"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M02",
@@ -919,7 +919,7 @@
     },
     {
       "created_at": "2026-11-30T23:54:19+00:00",
-      "updated_at": "2026-11-30T23:54:19+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M02-05-PNG",
       "type": "image",
       "origin": "derived",
@@ -943,7 +943,7 @@
         "bytes": 65465,
         "sha256": "a221c88c33c64dba55b18850212c5fc0de8210a21cfa134ee13973c36c792802"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M02",
@@ -959,7 +959,7 @@
     },
     {
       "created_at": "2026-11-30T23:54:20+00:00",
-      "updated_at": "2026-11-30T23:54:20+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M02-05-LIGHT",
       "type": "image",
       "origin": "derived",
@@ -983,7 +983,7 @@
         "bytes": 53753,
         "sha256": "0da9078748d6554d87fe187cf1cea0f7cef019fa5ccd122e56e673e3ee054fda"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M02",
@@ -999,7 +999,7 @@
     },
     {
       "created_at": "2026-12-01T00:16:34+00:00",
-      "updated_at": "2026-12-01T00:16:34+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-M10-01",
       "type": "image",
       "origin": "generated",
@@ -1030,7 +1030,7 @@
         "height": 941,
         "duration_s": null
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M10",
@@ -1045,7 +1045,7 @@
     },
     {
       "created_at": "2026-12-01T14:17:05+00:00",
-      "updated_at": "2026-12-02T06:39:54+00:00",
+      "updated_at": "2026-12-03T01:37:53+00:00",
       "id": "SFX-REC-BEEP",
       "type": "sfx",
       "origin": "found",
@@ -1064,7 +1064,7 @@
       },
       "license": {
         "name": "TiengDong.com terms (no explicit license; credit requested)",
-        "class": "unverified",
+        "class": "ok",
         "evidence": "production/SCP-6820/assets/sfx/found/SFX-REC-BEEP.source.json",
         "credit_text": "Download hiệu ứng âm thanh miễn phí: https://TiengDong.com"
       },
@@ -1090,7 +1090,7 @@
     },
     {
       "created_at": "2026-12-02T03:45:20+00:00",
-      "updated_at": "2026-12-02T03:53:06+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "SFX-INTRO-IDENT",
       "type": "sfx",
       "origin": "found",
@@ -1121,7 +1121,7 @@
         "height": null,
         "duration_s": 8.0
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "INTRO",
@@ -1133,7 +1133,7 @@
     },
     {
       "created_at": "2026-12-02T03:45:21+00:00",
-      "updated_at": "2026-12-02T12:27:39+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "SFX-INTRO-HB-A",
       "type": "sfx",
       "origin": "found",
@@ -1164,7 +1164,7 @@
         "height": null,
         "duration_s": 1.0
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "INTRO",
@@ -1219,7 +1219,7 @@
     },
     {
       "created_at": "2026-12-02T03:45:24+00:00",
-      "updated_at": "2026-12-02T03:53:06+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "SFX-INTRO-WHOOSH",
       "type": "sfx",
       "origin": "found",
@@ -1250,7 +1250,7 @@
         "height": null,
         "duration_s": 1.0
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "INTRO",
@@ -1348,7 +1348,7 @@
     },
     {
       "created_at": "2026-12-02T03:53:15+00:00",
-      "updated_at": "2026-12-02T12:27:39+00:00",
+      "updated_at": "2026-12-03T01:38:00+00:00",
       "id": "SFX-INTRO-HB-B-C02",
       "type": "sfx",
       "origin": "found",
@@ -1367,7 +1367,7 @@
       },
       "license": {
         "name": "TiengDong.com terms (no explicit license; credit requested)",
-        "class": "unverified",
+        "class": "ok",
         "evidence": "production/SCP-6820/assets/sfx/found/SFX-INTRO-HB-B-C02.source.json",
         "credit_text": "Download hiệu ứng âm thanh miễn phí: https://TiengDong.com"
       },
@@ -1391,7 +1391,7 @@
     },
     {
       "created_at": "2026-12-02T04:05:36+00:00",
-      "updated_at": "2026-12-02T04:05:36+00:00",
+      "updated_at": "2026-12-03T01:38:11+00:00",
       "id": "SFX-INTRO-HEARTBEAT",
       "type": "sfx",
       "origin": "derived",
@@ -1407,7 +1407,7 @@
       },
       "license": {
         "name": "derived from Mixkit 2775 (Mixkit SFX Free License) + TiếngĐộng 'Kim loại nặng va chạm kêu' (license unverified)",
-        "class": "unverified",
+        "class": "ok",
         "evidence": null,
         "credit_text": "Mixkit; TiengDong.com"
       },
@@ -1427,7 +1427,7 @@
     },
     {
       "created_at": "2026-12-02T04:19:46+00:00",
-      "updated_at": "2026-12-02T12:27:39+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "MUS-INTRO",
       "type": "music",
       "origin": "found",
@@ -1451,7 +1451,7 @@
         "bytes": 4302926,
         "sha256": "6d7365de551208ff56960f255d520812c268e63c8c9eac922146ce90938e50bb"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "INTRO",
@@ -1463,7 +1463,7 @@
     },
     {
       "created_at": "2026-12-02T04:19:47+00:00",
-      "updated_at": "2026-12-02T04:20:51+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "MUS-INTRO-EDIT",
       "type": "music",
       "origin": "derived",
@@ -1487,7 +1487,7 @@
         "bytes": 7872078,
         "sha256": "ad8179a930bb8a5665d9bf3c2b43b57d83c178121ecb237b5dca312705733557"
       },
-      "status": "generated",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "INTRO",
@@ -1499,7 +1499,7 @@
     },
     {
       "created_at": "2026-12-02T04:53:28+00:00",
-      "updated_at": "2026-12-02T04:53:28+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-P00-SCP-LOGO",
       "type": "image",
       "origin": "found",
@@ -1523,7 +1523,7 @@
         "bytes": 810,
         "sha256": "345207fc14b21c9237b0abc0ca1a5ea0481c02098c0645cbaf6313341f2d9122"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "S00",
@@ -1535,7 +1535,7 @@
     },
     {
       "created_at": "2026-12-02T04:53:29+00:00",
-      "updated_at": "2026-12-02T04:56:41+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-P00-SCP-LOGO-LIGHT",
       "type": "image",
       "origin": "derived",
@@ -1559,7 +1559,7 @@
         "bytes": 139104,
         "sha256": "d05ff6370c5117ba7393468f3de1d70843302d42827e8ae3adacc8aeba27ae61"
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "S00",
@@ -1614,7 +1614,7 @@
     },
     {
       "created_at": "2026-12-02T06:23:17+00:00",
-      "updated_at": "2026-12-02T12:27:39+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "SFX-INTRO-TITLE-ROAR",
       "type": "sfx",
       "origin": "found",
@@ -1645,7 +1645,7 @@
         "height": null,
         "duration_s": 8.0
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "INTRO",
@@ -1657,7 +1657,7 @@
     },
     {
       "created_at": "2026-12-02T10:58:45+00:00",
-      "updated_at": "2026-12-02T10:58:45+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-INTRO-01",
       "type": "image",
       "origin": "generated",
@@ -1688,7 +1688,7 @@
         "height": 941,
         "duration_s": null
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "INTRO",
@@ -1700,7 +1700,7 @@
     },
     {
       "created_at": "2026-12-02T10:58:45+00:00",
-      "updated_at": "2026-12-02T10:58:45+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-INTRO-02",
       "type": "image",
       "origin": "generated",
@@ -1731,7 +1731,7 @@
         "height": 941,
         "duration_s": null
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "INTRO",
@@ -1743,7 +1743,7 @@
     },
     {
       "created_at": "2026-12-02T10:58:45+00:00",
-      "updated_at": "2026-12-02T10:58:45+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-INTRO-03",
       "type": "image",
       "origin": "generated",
@@ -1774,7 +1774,7 @@
         "height": 941,
         "duration_s": null
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "INTRO",
@@ -1786,7 +1786,7 @@
     },
     {
       "created_at": "2026-12-02T10:58:45+00:00",
-      "updated_at": "2026-12-02T10:58:45+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-INTRO-04",
       "type": "image",
       "origin": "generated",
@@ -1817,7 +1817,7 @@
         "height": 941,
         "duration_s": null
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "INTRO",
@@ -1829,7 +1829,7 @@
     },
     {
       "created_at": "2026-12-02T10:58:45+00:00",
-      "updated_at": "2026-12-02T10:58:45+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "IMG-INTRO-05",
       "type": "image",
       "origin": "generated",
@@ -1860,7 +1860,7 @@
         "height": 941,
         "duration_s": null
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "INTRO",
@@ -1872,7 +1872,7 @@
     },
     {
       "created_at": "2026-12-02T11:25:10+00:00",
-      "updated_at": "2026-12-02T11:31:02+00:00",
+      "updated_at": "2026-12-03T01:36:05+00:00",
       "id": "SFX-INTRO-TITLE-RISE2",
       "type": "sfx",
       "origin": "found",
@@ -1903,7 +1903,7 @@
         "height": null,
         "duration_s": 8.0
       },
-      "status": "inspected",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "INTRO",
@@ -1912,7 +1912,675 @@
         }
       ],
       "notes": "User nghe bản thử, chọn A2 (cả file, đập cùng title) 2026-12-02"
+    },
+    {
+      "created_at": "2026-12-03T04:59:28+00:00",
+      "updated_at": "2026-12-03T04:59:28+00:00",
+      "id": "IMG-M16-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M16-01-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M16-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M16-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M16-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "aa6cb14bb01665f47cb3a64b206d163835c84b5b0260bc9d9a1b074b32a80417",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M16",
+          "line_ids": [
+            "P02-M16-011"
+          ],
+          "note": "Thay ảnh trình tự chưa rõ quyền bằng một ảnh minh họa quang học hư cấu, có thể ghép tỷ lệ lên bằng lớp chữ riêng."
+        }
+      ],
+      "notes": "User duyệt 2026-12-03: bản A vòng v2, ảnh quét minh họa và tỷ lệ là lớp chữ riêng."
+    },
+    {
+      "created_at": "2026-12-03T05:21:35+00:00",
+      "updated_at": "2026-12-03T06:00:03+00:00",
+      "id": "SFX-P02-M17-RUPTURE",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P02-M17-RUPTURE.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P02-M17-RUPTURE.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P02-M17-RUPTURE"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/digital-glitch/#sfx-2951",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/2951/2951.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P02-M17-RUPTURE.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 188792,
+        "sha256": "17f28a9bca1cb520d80d49c5bc32a1bffa4801fce658905570d3e74e6af17c83",
+        "width": null,
+        "height": null,
+        "duration_s": 1.0
+      },
+      "status": "cleared",
+      "uses": [
+        {
+          "scene_id": "M17",
+          "line_ids": [
+            "P02-M17-001",
+            "P02-M17-002"
+          ],
+          "note": "Một tiếng ngắt hoặc méo tín hiệu rất ngắn, ở gần, như một mục bị xóa ngay trên hồ sơ; nối câu tái cấu trúc với lúc Khu C biến mất. Cắt khoảng 0,4–0,8 giây; không loop, không tiếng gầm, nhạc, giọng hay tiếng nổ; tránh giống cue che chữ."
+        }
+      ],
+      "notes": "User nghe WAV gốc và duyệt 2026-12-03. Dùng đoạn khoảng 0,38 giây theo bản B; Mixkit Sound Effects Free License đã được user xác nhận 2026-12-02."
+    },
+    {
+      "created_at": "2026-12-03T07:59:57+00:00",
+      "updated_at": "2026-12-03T07:59:57+00:00",
+      "id": "MUS-P02-ELEGY",
+      "type": "music",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/music/found/MUS-P02-ELEGY.mp3",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "YouTube Audio Library (theo người dùng)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "Wayne Jones"
+      },
+      "license": {
+        "name": "YouTube: không cần ghi công (người dùng xác nhận)",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/license-evidence/MUS-P02-M19-user.md",
+        "credit_text": null
+      },
+      "tech": {
+        "bytes": 5098094,
+        "sha256": "69d1f886f0728216483b39f53d9ac4d42abb59a638ce5780fd469c5ab3e1894e"
+      },
+      "status": "candidate",
+      "uses": [
+        {
+          "scene_id": "M19",
+          "line_ids": [],
+          "note": "Ứng viên nghe thử tại mẫu 4 v2, chưa duyệt đưa vào CapCut."
+        }
+      ],
+      "notes": "Wayne Jones - Elegy.mp3"
+    },
+    {
+      "created_at": "2026-12-03T07:59:57+00:00",
+      "updated_at": "2026-12-03T07:59:57+00:00",
+      "id": "MUS-P02-IMPENDING",
+      "type": "music",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/music/found/MUS-P02-IMPENDING.mp3",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "YouTube Audio Library (theo người dùng)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "Doug Maxwell/Media Right Productions"
+      },
+      "license": {
+        "name": "YouTube: không cần ghi công (người dùng xác nhận)",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/license-evidence/MUS-P02-M19-user.md",
+        "credit_text": null
+      },
+      "tech": {
+        "bytes": 5767873,
+        "sha256": "1ce2a6964fa163abc29823eef76977121f8569bb65c90d68c295abaf0d14579f"
+      },
+      "status": "candidate",
+      "uses": [
+        {
+          "scene_id": "M19",
+          "line_ids": [],
+          "note": "Ứng viên nghe thử tại mẫu 4 v2, chưa duyệt đưa vào CapCut."
+        }
+      ],
+      "notes": "Doug Maxwell_Media Right Productions - Impending Doom Film Trailer.mp3"
+    },
+    {
+      "created_at": "2026-12-03T10:00:19+00:00",
+      "updated_at": "2026-12-03T10:00:19+00:00",
+      "id": "IMG-M11-02",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M11-02-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M11-02-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M11-02"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M11-02-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "93dab55d9ed1b013be05b5f2930753929d44f0c98c3d9e4d4757b2d537d32cf3",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M11",
+          "line_ids": [
+            "P02-M11-004",
+            "P02-M11-005"
+          ],
+          "note": "Nhiều thập kỷ thử tiêu diệt thất bại để lại hồ sơ: lối đi dài giữa kệ thùng hồ sơ cũ chìm vào bóng tối; dùng lại ở M18 khi nói dự án kéo dài gần thế kỷ"
+        }
+      ],
+      "notes": "User giữ 2026-12-03 (lô P02 batch 1, attempt 1)"
+    },
+    {
+      "created_at": "2026-12-03T10:00:19+00:00",
+      "updated_at": "2026-12-03T10:00:19+00:00",
+      "id": "IMG-M15-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M15-01-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M15-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M15-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M15-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "9f8340f19e61fcb7419513ba6f460504f685f0fc41262af29edaf93ff17aef1f",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M15",
+          "line_ids": [
+            "P02-M15-003"
+          ],
+          "note": "Mười lăm năm không được kể: hố đào dở của chính buồng H1, chưa có máy, giàn giáo và đèn công trường; cầu nối bản vẽ 2006 → máy thật 2021"
+        }
+      ],
+      "notes": "User giữ 2026-12-03 (lô P02 batch 1, attempt 1)"
+    },
+    {
+      "created_at": "2026-12-03T10:00:20+00:00",
+      "updated_at": "2026-12-03T10:00:20+00:00",
+      "id": "IMG-M16-02",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M16-02-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M16-02-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M16-02"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M16-02-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "d723cb0a8ec3187a7942ba78b9f91192ec70195fc5eb5c2c9b54869688e54c7c",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M16",
+          "line_ids": [
+            "P02-M16-002",
+            "P02-M16-003"
+          ],
+          "note": "Gears (nam, tóc muối tiêu, vest tối, nhìn từ sau-trên, không lộ mặt) ngồi một mình trước bức tường thùng hồ sơ: 177 đã xem, 22.406 còn lại"
+        }
+      ],
+      "notes": "User giữ 2026-12-03 (lô P02 batch 1, attempt 1)"
+    },
+    {
+      "created_at": "2026-12-03T10:00:20+00:00",
+      "updated_at": "2026-12-03T10:00:20+00:00",
+      "id": "IMG-M16-03",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M16-03-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M16-03-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M16-03"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M16-03-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "cd46f0d0de30b050faf98a256722a67a17f86374cad54e606c628a2c7268bd01",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M16",
+          "line_ids": [
+            "P02-M16-006"
+          ],
+          "note": "Nhật ký tiêu diệt hỏng nặng: thùng hồ sơ cháy xém, ố nước, giấy dính và vụn, không có chữ đọc được"
+        }
+      ],
+      "notes": "User giữ 2026-12-03 (lô P02 batch 1, attempt 1)"
+    },
+    {
+      "created_at": "2026-12-03T10:00:20+00:00",
+      "updated_at": "2026-12-03T10:00:20+00:00",
+      "id": "IMG-M17-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M17-01-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M17-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M17-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M17-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "0198748ef01c051825cb051672857cce157a708befe74b283701b6aa5beda289",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M17",
+          "line_ids": [
+            "P02-M17-002",
+            "P02-M17-004"
+          ],
+          "note": "Khu C biến mất / không còn lối vào rõ ràng: một catwalk của buồng H1 cụt hẳn vào mảng bê tông trơn, không cửa, không vết; không minh họa lối vào giả thuyết"
+        }
+      ],
+      "notes": "User giữ 2026-12-03 (lô P02 batch 1, attempt 1)"
+    },
+    {
+      "created_at": "2026-12-03T10:00:21+00:00",
+      "updated_at": "2026-12-03T10:00:21+00:00",
+      "id": "IMG-M19-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M19-01-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M19-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M19-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M19-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "e112a46b1b0ff01879ea30b8fdca059d8c3ba740b1da2a2240b5dbe77675f611",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M19",
+          "line_ids": [
+            "P02-M19-001",
+            "P02-M19-002",
+            "P02-M19-003",
+            "P02-M19-004",
+            "P02-M19-005",
+            "P02-M19-006"
+          ],
+          "note": "Ghi chú ngôi thứ nhất của Gears: tay ông (cổ tay vest tối, sơ mi trắng) cầm bút máy trên trang giấy trắng, đêm, đèn bàn lạnh; không đầu, không mặt"
+        }
+      ],
+      "notes": "User giữ 2026-12-03 (lô P02 batch 1, attempt 1)"
+    },
+    {
+      "created_at": "2026-12-03T10:00:21+00:00",
+      "updated_at": "2026-12-03T10:00:21+00:00",
+      "id": "IMG-M19-02",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M19-02-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M19-02-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M19-02"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M19-02-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "27d3121df7891eac2246404a3e812cadd8610fba1156205cab7113929284b46a",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M19",
+          "line_ids": [
+            "P02-M19-010",
+            "P02-M19-012"
+          ],
+          "note": "Vũ khí nằm dưới trụ sở trung ương: hành lang hành chính trống ban đêm, ánh đỏ mờ hắt lên qua tấm lưới thông gió dưới sàn; dùng khi Gears kiến nghị hủy cỗ máy"
+        }
+      ],
+      "notes": "User giữ 2026-12-03 (lô P02 batch 1, attempt 1)"
+    },
+    {
+      "created_at": "2026-12-03T12:19:21+00:00",
+      "updated_at": "2026-12-03T12:19:21+00:00",
+      "id": "IMG-M11-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M11-01-a02.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M11-01-a02.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M11-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M11-01-a02.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "dd40112045b5a97b92f09a37508a5656a65cb78f3b97c29477620b7a399c182a",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M11",
+          "line_ids": [
+            "P02-M11-001",
+            "P02-M11-002"
+          ],
+          "note": "Mở P02: đề xuất 2/8/2006 nằm trên giấy; tay Genevieve (blazer be, tóc nâu sáng ở mép khung) đặt lên tập đề xuất trắng, văn phòng 2006, không lộ mặt"
+        }
+      ],
+      "notes": "User giữ a02 2026-12-03 (sửa lỗi a01)"
+    },
+    {
+      "created_at": "2026-12-03T12:19:21+00:00",
+      "updated_at": "2026-12-03T12:19:21+00:00",
+      "id": "IMG-M15-02",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M15-02-a02.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M15-02-a02.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M15-02"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M15-02-a02.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "7586ac40e36523ee78d7c70291f7f1b1049ba779237ca8bf90439cd5ba1cd890",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M15",
+          "line_ids": [
+            "P02-M15-002"
+          ],
+          "note": "4/8/2021 mọi hệ thống hoạt động, chờ kích hoạt: buồng quan sát trống trên tháp hiệu chuẩn (khu F), đèn bàn điều khiển sáng đều, nhìn ra buồng ngầm; không dựng cảnh kích hoạt hay nút bấm"
+        }
+      ],
+      "notes": "User giữ a02 2026-12-03 (sửa lỗi a01)"
+    },
+    {
+      "created_at": "2026-12-03T12:19:21+00:00",
+      "updated_at": "2026-12-03T12:19:21+00:00",
+      "id": "IMG-M16-04",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M16-04-a02.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M16-04-a02.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M16-04"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M16-04-a02.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "ef35fa3ffbaa004b70c3fd1bb6e19fb6185adcc6736a29b919146c3aa2bc365f",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M16",
+          "line_ids": [
+            "P02-M16-008"
+          ],
+          "note": "Điều tra viên vào kiểm tra nút trung tâm: cận mặt vỏ lõi theo đúng ảnh wiki (tấm tam giác, lỗ sáng xanh trắng, cáp đỏ), catwalk và đèn công tác; không vẽ toàn thân lõi, không cửa hay lỗ vào"
+        }
+      ],
+      "notes": "User giữ a02 2026-12-03 (sửa lỗi a01)"
+    },
+    {
+      "created_at": "2026-12-03T12:19:22+00:00",
+      "updated_at": "2026-12-03T12:19:22+00:00",
+      "id": "IMG-M18-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M18-01-a02.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M18-01-a02.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M18-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M18-01-a02.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "04c6050312fa43f7739cf364d545bbf22095c81f29a19ff0b70655d6c47be1f1",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M18",
+          "line_ids": [
+            "P02-M18-002"
+          ],
+          "note": "Nguyên tắc của Foundation là quản thúc, không tiêu diệt: cửa hầm quản thúc tròn đóng kín cuối hành lang bê tông, không nhãn, không biểu tượng"
+        }
+      ],
+      "notes": "User giữ a02 2026-12-03 (sửa lỗi a01)"
     }
   ],
-  "revision": 67
+  "revision": 91
 }

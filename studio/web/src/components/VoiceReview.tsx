@@ -8,8 +8,8 @@ import { MediaPreview } from './Media';
 import { Badge, ErrorBox, button, field, primaryButton } from './ui';
 
 /** One script line: a compact row that opens into its review panel. Stays mounted so drafts survive collapsing. */
-export function VoiceReview({ project, part, line, open, onToggle }: {
-  project: string; part: VoicePartView; line: VoiceLineView; open: boolean; onToggle: () => void;
+export function VoiceReview({ project, part, line, open, onToggle, individualReason }: {
+  project: string; part: VoicePartView; line: VoiceLineView; open: boolean; onToggle: () => void; individualReason?: string;
 }) {
   const qc = useQueryClient();
   const initial = () => ({
@@ -64,7 +64,7 @@ export function VoiceReview({ project, part, line, open, onToggle }: {
   const tone = line.state === 'approved' ? 'done' : line.state === 'needs_retake' || line.state === 'stale' ? 'review' : 'info';
 
   return (
-    <article className={open ? 'bg-ink-850' : undefined}>
+    <article className={individualReason ? 'border-l-2 border-amber-400 bg-amber-500/10' : open ? 'bg-ink-850' : undefined}>
       {/* Not a <button>: browsers do not let button text be selected, and the line must be copyable. */}
       <div onClick={() => { if (!window.getSelection()?.toString()) onToggle(); }}
         className="grid w-full cursor-pointer grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-1 px-4 py-2.5 text-left hover:bg-ink-850 md:grid-cols-[9rem_minmax(0,1fr)_auto]">
@@ -80,6 +80,9 @@ export function VoiceReview({ project, part, line, open, onToggle }: {
           <span className="hidden w-16 text-right text-xs text-ink-500 sm:inline">{line.planned_voice ?? '—'}</span>
           <span className="w-24 text-right"><Badge tone={tone}>{VOICE_STATE_LABEL[line.state]}</Badge></span>
         </span>
+        {individualReason && <span className="col-span-full text-xs text-amber-300">
+          <strong>Cần nghe riêng:</strong> {individualReason}
+        </span>}
       </div>
 
       {open && (

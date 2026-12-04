@@ -1,5 +1,6 @@
 """Offline checks for the shared studio data layer and studio.py."""
 
+import json
 import unittest
 
 from studio_fixture import SCRIPT, TempRepo, run, store, studio
@@ -44,6 +45,42 @@ class LockTests(unittest.TestCase):
         finally:
             repo.close()
 
+
+class AssetBulkClearTests(unittest.TestCase):
+    def setUp(self):
+        self.repo = TempRepo()
+        self.addCleanup(self.repo.close)
+        for name, license_class in (("ONE", "ok"), ("TWO", "sharealike"), ("BLOCKED", "unverified")):
+            path = self.repo.root / f"production/SCP-0000/{name}.png"
+            path.write_bytes(b"fixture")
+            out, code = run(studio, "asset", "--episode", "SCP-0000", "--id", f"IMG-{name}",
+                            "--path", str(path), "--license", "Fixture license", "--license-class", license_class)
+            self.assertEqual(code, 0, out)
+
+    def clear(self, revision, *ids):
+        out, code = run(studio, "--json", "asset-bulk-clear", "--episode", "SCP-0000",
+                        "--revision", str(revision), "--ids", *ids)
+        return json.loads(out), code
+
+    def test_only_selected_assets_are_changed_in_one_revision(self):
+        before = self.repo.load("assets")
+        result, code = self.clear(before["revision"], "IMG-ONE", "IMG-TWO")
+        self.assertEqual(code, 0, result)
+        after = self.repo.load("assets")
+        self.assertEqual(after["revision"], before["revision"] + 1)
+        self.assertEqual([a["status"] for a in after["assets"]], ["cleared", "cleared", "downloaded"])
+        self.assertEqual([a["license"] for a in after["assets"]], [a["license"] for a in before["assets"]])
+
+    def test_ineligible_unknown_duplicate_and_stale_requests_never_partially_save(self):
+        before = self.repo.load("assets")
+        for asset_id in ("IMG-BLOCKED", "IMG-MISSING", "IMG-ONE"):
+            result, code = self.clear(before["revision"], "IMG-ONE", asset_id)
+            self.assertNotEqual(code, 0, result)
+            self.assertEqual(self.repo.load("assets"), before)
+        result, code = self.clear(before["revision"] - 1, "IMG-ONE")
+        self.assertNotEqual(code, 0)
+        self.assertTrue(result["conflict"])
+        self.assertEqual(self.repo.load("assets"), before)
 
 class ScriptSpineTests(unittest.TestCase):
     def setUp(self):

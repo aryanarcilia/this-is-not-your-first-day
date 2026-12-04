@@ -29,8 +29,13 @@ overlap output: `scripts-en/SCP-XXXX/partNN-overlap-report.txt`; superseded draf
 ## Gates before and after drafting (added 2026-11-28)
 
 Before drafting:
-- Read the WHOLE primary article first, even if this part covers only its opening; secrecy applies
-  to the script, not to the writer, who must know where planted details pay off.
+- Know the whole SCP: read the WHOLE primary article in this session, or the episode's complete
+  source digest (`research/SCP-XXXX/SOURCE_DIGEST.md`, `templates/SOURCE_DIGEST_TEMPLATE.md`) plus
+  the primary spans of this part and of every plant/payoff linked to it. Secrecy applies to the
+  script, not to the writer, who must know where planted details pay off. Write the understanding
+  check in the header (skill `scp-script-writer` step 1).
+- Design the part's structure for this SCP (`production/STRUCTURE_DESIGN.md`); document order is
+  one option, not the default. User approves before drafting.
 - Term check order: the article's own notes/footnotes → wiki guide pages (Anomaly Classification
   System, Object Classes) → wiki complete lists (esoteric classes, K-Class) → mark unverified. If
   pages disagree, record it and follow the article's usage.

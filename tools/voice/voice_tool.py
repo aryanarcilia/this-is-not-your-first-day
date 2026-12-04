@@ -191,6 +191,63 @@ def duration_of(path):
     return round(float(match.group(1)), 3) if match else None
 
 
+NUMBER_RE = re.compile(r"\d|\b(eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|"
+                       r"twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|"
+                       r"hundredth|thousandth|fifteenth)\b", re.I)   # digits and compound numbers, not "one"/"second"
+WORDS_PER_S = 2.6          # about 156 wpm, the narrator's measured pace
+SILENT_DB = -45.0          # 20 ms frames above this count as voiced
+SHORT_RATIO = 0.35
+
+
+def audio_qc(wav, spoken):
+    """Check the AUDIO, not the gateway's text_match header (user 2026-12-02: a
+    one-word take, "Reptiles.", came back silent with text_match 1.0).
+    Flags: silent (almost no voiced audio), short (voiced time far below what the
+    words need: a dropped word or number), number / very_short (listen-first lines)."""
+    import math, struct, wave as wavemod
+    qc = {"flags": []}
+    try:
+        w = wavemod.open(str(wav))
+        rate, ch, sw = w.getframerate(), w.getnchannels(), w.getsampwidth()
+        raw = w.readframes(w.getnframes())
+        w.close()
+    except (OSError, EOFError, wavemod.Error):
+        qc["flags"].append("unreadable")
+        return qc
+    if sw != 2:
+        qc["flags"].append("unchecked_format")
+        return qc
+    x = struct.unpack("<%dh" % (len(raw) // 2), raw)[::ch]
+    hop = max(1, rate // 50)
+    voiced = 0
+    total_sq = 0.0
+    for i in range(0, len(x), hop):
+        seg = x[i:i + hop]
+        sq = sum(v * v for v in seg)
+        total_sq += sq
+        r = math.sqrt(sq / len(seg)) if seg else 0
+        if r and 20 * math.log10(r / 32768) > SILENT_DB:
+            voiced += len(seg)
+    rms = math.sqrt(total_sq / len(x)) if x else 0
+    words = len(re.findall(r"[A-Za-z0-9']+", spoken))
+    qc.update(rms_db=round(20 * math.log10(rms / 32768), 1) if rms else None,
+              voiced_s=round(voiced / rate, 2), expected_s=round(words / WORDS_PER_S, 2))
+    if qc["voiced_s"] < 0.25 or (qc["rms_db"] is not None and qc["rms_db"] < SILENT_DB):
+        qc["flags"].append("silent")
+    # approved SCP-6820 takes run 0.43-1.0 voiced/expected (median ~0.7), so 0.35
+    # only catches gross failures; a number dropped inside a long line still needs ears
+    elif qc["expected_s"] >= 1.0 and qc["voiced_s"] < SHORT_RATIO * qc["expected_s"]:
+        qc["flags"].append("short")
+    if NUMBER_RE.search(spoken):
+        qc["flags"].append("number")
+    if words <= 3:
+        qc["flags"].append("very_short")
+    return qc
+
+
+BAD_QC = {"silent", "short", "unreadable"}
+
+
 def to_float(value):
     try:
         return float(value)
@@ -558,6 +615,7 @@ def cmd_synth(args):
                         duration_s=duration_of(wav or audio_path), text_match=to_float(lower.get("x-text-match")),
                         chunks=int(lower["x-chunks"]) if lower.get("x-chunks", "").isdigit() else None,
                         status="generated", notes=note)
+            take["qc"] = audio_qc(wav, spoken) if wav else {"flags": ["unchecked_format"]}
             # A new successful retake needs a fresh verdict; the old chosen take
             # must not mask it or make it inherit the previous approval.
             if record["review"].get("reviewed_at") and "review_history" not in record:
@@ -567,6 +625,9 @@ def cmd_synth(args):
                     previous["status"] = "generated"
             record["review"].update(status="pending", chosen_take=None, reviewed_at=None, actor=None)
             print(f"   saved {store.rel(wav or audio_path)} ({take['duration_s']} s, match {take['text_match']})")
+            if set(take["qc"]["flags"]) & BAD_QC:
+                print(f"   QC {'/'.join(sorted(set(take['qc']['flags']) & BAD_QC)).upper()}: "
+                      f"voiced {take['qc'].get('voiced_s')} s for ~{take['qc'].get('expected_s')} s of words; retake", file=sys.stderr)
         record["takes"].append(take)
         store.save(args.episode, "voice_part", voice, part=args.part)
         if fatal:
@@ -646,6 +707,8 @@ def cmd_bulk_review(args):
             reason = "has a redaction"
         elif take.get("text_match") != 1:
             reason = "text match below 100%"
+        elif set((take.get("qc") or {}).get("flags", [])) & (BAD_QC | {"number", "very_short"}):
+            reason = "audio QC: listen one by one"
         elif record["review"]["notes"]:
             reason = "has a review note"
         else:
@@ -686,6 +749,31 @@ def cmd_report(args):
                if (t := store.current_take(l, voice["lines"].get(l["id"]), cast)) and (t["text_match"] or 0) < 1]
         if low:
             print(f"  text_match < 1: {', '.join(low)}")
+        qc = {}
+        for l in script["lines"]:
+            t = store.current_take(l, voice["lines"].get(l["id"]), cast)
+            for f in ((t or {}).get("qc") or {}).get("flags", []):
+                qc.setdefault(f, []).append(l["id"])
+        for f in ("silent", "short", "unreadable", "number", "very_short"):
+            if qc.get(f):
+                print(f"  QC {f}: {', '.join(qc[f])}")
+
+
+def cmd_qc(args):
+    """(Re)run the audio check on every existing take of a part and store it."""
+    cast = store.load(args.episode, "voice_cast", default={}) or None
+    script, voice = load_part(args.episode, args.part)
+    by_id = {l["id"]: l for l in script["lines"]}
+    n = 0
+    for line_id, record in voice["lines"].items():
+        for take in record.get("takes", []):
+            if take.get("wav"):
+                spoken = take.get("spoken_text") or spoken_text(by_id.get(line_id, {}).get("text", ""), cast)
+                take["qc"] = audio_qc(store.REPO / take["wav"], spoken)
+                n += 1
+    store.save(args.episode, "voice_part", voice, part=args.part)
+    print(f"QC stored for {n} take(s)")
+    cmd_report(args)
 
 
 def cmd_status(_args):
@@ -749,10 +837,13 @@ def main():
     p = sub.add_parser("report")
     p.add_argument("--episode", required=True)
     p.add_argument("--part", type=int)
+    q = sub.add_parser("qc", help="re-run the audio check (silence, dropped words) on existing takes")
+    q.add_argument("--episode", required=True)
+    q.add_argument("--part", type=int, required=True)
     args = parser.parse_args()
     try:
         {"status": cmd_status, "cast": cmd_cast, "audition": cmd_audition, "synth": cmd_synth,
-         "review": cmd_review, "report": cmd_report}[args.command](args)
+         "review": cmd_review, "report": cmd_report, "qc": cmd_qc}[args.command](args)
     except store.DataError as exc:
         sys.exit(f"ERROR: {exc}")
 

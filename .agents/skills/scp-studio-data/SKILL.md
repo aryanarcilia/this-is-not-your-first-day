@@ -216,6 +216,14 @@ re-run push or pull from the Sync page.
   locking and the index stay correct. Send `revision` with every edit.
 - **Media:** serve the files at the paths stored in the data (`file`, `wav`,
   `path`). Do not move media after CapCut has imported it.
+- **Browser-playable review links in chat:** For each local audio/video the
+  user needs to review, give a separate labeled Studio playback link, not
+  just a file path. Use the running Studio address (default `127.0.0.1:4810`)
+  and `/api/projects/<episode>/media?path=<URL-encoded repo-relative path>`.
+  Verify the link returns `200` or `206` with the expected media type before
+  sharing it. Say that it works on the machine running Studio. If Studio
+  cannot serve the file, give its clickable local path instead; do not
+  upload media or expose Studio outside loopback to make a link work.
 - The Markdown script stays the authored source. An in-app script editor would
   edit the Markdown and then re-run `sync-script`. It should not edit the JSON spine.
 

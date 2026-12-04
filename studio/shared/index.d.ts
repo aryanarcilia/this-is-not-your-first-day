@@ -250,6 +250,7 @@ export interface VoiceTakeView {
   file: FileRef | null;
   duration_s: number | null;
   text_match: number | null;
+  qc_flags: string[];
   current: boolean;
   matches_text: boolean;
   matches_cast: boolean;
@@ -387,9 +388,14 @@ export interface AssetUpdate {
   note?: string;
 }
 
+export interface AssetBulkClear {
+  revision: number;
+  ids: string[];
+}
+
 // ------------------------------------------------------------------ Drive sync (step 4)
 
-export type FileState = 'synced' | 'local' | 'modified' | 'remote' | 'unchecked' | 'lost';
+export type FileState = 'synced' | 'local' | 'modified' | 'remote' | 'unchecked' | 'lost' | 'excluded' | 'export';
 export type SyncKind = 'push' | 'pull' | 'free';
 
 export interface ScopeFile {
@@ -399,6 +405,10 @@ export interface ScopeFile {
   local: boolean;
   drive_id: string | null;
   uploaded_at: string | null;
+  /** Exclude pattern that keeps this file off Drive (state 'excluded'). */
+  excluded_by: string | null;
+  /** Span label of a suspected finished export (V01, V01-INTRO…), state 'export'. */
+  export_label: string | null;
 }
 
 export interface ScopeStatus {
@@ -461,6 +471,8 @@ export interface SyncState {
   repo_config_file: string;
   scopes: string[];
   selected: string[] | null;
+  /** studio/media-sync.json → exclude: files never synced (finished videos, renders…). */
+  exclude: string[];
   hashing: { running: boolean; done: number; total: number; current: string | null };
   busy: boolean;
 }

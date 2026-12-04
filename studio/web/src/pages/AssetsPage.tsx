@@ -1,10 +1,11 @@
 import { CastingReview } from '../components/CastingReview';
+import { AssetBulkClear, assetRightsIssues } from '../components/AssetBulkClear';
 import type { AssetItem, AssetLibrary, AssetUpdate, FileRef } from '@studio/shared';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { useMemo, useState, type ReactNode } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router';
 import { MediaPreview, formatBytes } from '../components/Media';
-import { VoiceBulkApprove } from '../components/VoiceBulkApprove';
+import { VoiceBulkApprove, voiceIndividualReason } from '../components/VoiceBulkApprove';
 import { VoiceReview } from '../components/VoiceReview';
 import { Badge, Card, ErrorBox, PathLink, Spinner } from '../components/ui';
 import { ApiError, api, keys, useAssets } from '../lib/api';
@@ -32,7 +33,7 @@ function FileCell({ file }: { file: FileRef | null }) {
 
 // ------------------------------------------------------------ registered assets
 
-function AssetRow({ project, lib, a }: { project: string; lib: AssetLibrary; a: AssetItem }) {
+function AssetRow({ project, lib, a, rightsIssues }: { project: string; lib: AssetLibrary; a: AssetItem; rightsIssues: string[] }) {
   const qc = useQueryClient();
   const write = useMutation({
     mutationFn: (body: Omit<AssetUpdate, 'revision'>) => api.setAsset(project, a.id, { ...body, revision: lib.revisions.assets }),
@@ -41,7 +42,7 @@ function AssetRow({ project, lib, a }: { project: string; lib: AssetLibrary; a: 
   });
   const scenes = [...new Set(a.uses.map((u) => u.scene_id).filter(Boolean))];
   return (
-    <tr className="align-top">
+    <tr className={`align-top ${rightsIssues.length ? 'bg-amber-500/10' : ''}`}>
       <td className="py-2 pr-3">
         <MediaPreview project={project} file={a.file} />
       </td>
@@ -76,6 +77,12 @@ function AssetRow({ project, lib, a }: { project: string; lib: AssetLibrary; a: 
           ))}
         </select>
         <div className="mt-1 max-w-48 text-[11px] text-ink-500">{a.license.name || 'chưa ghi license'}</div>
+        {rightsIssues.length > 0 && (
+          <div className="mt-1 max-w-48 text-xs text-amber-300">
+            <div className="font-semibold">Cần kiểm tra quyền</div>
+            {rightsIssues.join(' · ')}
+          </div>
+        )}
         {a.license.evidence && <PathLink path={a.license.evidence} label="bằng chứng" />}
       </td>
       <td className="py-2 pr-3 text-[11px] text-ink-300">
@@ -101,12 +108,16 @@ function Registered({ project, lib }: { project: string; lib: AssetLibrary }) {
   const [type, setType] = useState('');
   const [status, setStatus] = useState('');
   const [q, setQ] = useState('');
-  const rows = lib.registered.filter(
+  const [onlyRightsIssues, setOnlyRightsIssues] = useState(false);
+  const filtered = lib.registered.filter(
     (a) =>
       (!type || a.type === type) &&
       (!status || a.status === status) &&
       (!q || `${a.id} ${a.notes} ${a.license.name ?? ''} ${a.source.site ?? ''}`.toLowerCase().includes(q.toLowerCase())),
   );
+  const rightsIssues = new Map(filtered.map((a) => [a.id, assetRightsIssues(a)]));
+  const flagged = filtered.filter((a) => rightsIssues.get(a.id)!.length > 0);
+  const rows = onlyRightsIssues ? flagged : [...flagged, ...filtered.filter((a) => !rightsIssues.get(a.id)!.length)];
   return (
     <>
       <div className="mb-3 flex flex-wrap gap-2">
@@ -128,6 +139,16 @@ function Registered({ project, lib }: { project: string; lib: AssetLibrary }) {
           ))}
         </select>
       </div>
+      {(flagged.length > 0 || onlyRightsIssues) && (
+        <div className="mb-3 flex flex-wrap items-center justify-between gap-2 rounded-md border border-amber-500/50 bg-amber-500/10 px-3 py-2 text-sm text-amber-200">
+          <span><strong>{flagged.length} asset cần kiểm tra quyền riêng</strong> trong bộ lọc hiện tại.</span>
+          <button type="button" aria-pressed={onlyRightsIssues} onClick={() => setOnlyRightsIssues((on) => !on)}
+            className="rounded border border-amber-500/60 px-2 py-1 text-xs font-semibold">
+            {onlyRightsIssues ? 'Bỏ lọc kiểm tra quyền' : 'Chỉ xem asset cần kiểm tra'}
+          </button>
+        </div>
+      )}
+      {!onlyRightsIssues && <AssetBulkClear key={JSON.stringify([project, type, status, q])} project={project} revision={lib.revisions.assets} rows={rows} />}
       {rows.length ? (
         <div className="overflow-x-auto">
           <table className="w-full min-w-[900px]">
@@ -144,7 +165,7 @@ function Registered({ project, lib }: { project: string; lib: AssetLibrary }) {
             </thead>
             <tbody className="divide-y divide-ink-800">
               {rows.map((a) => (
-                <AssetRow key={a.id} project={project} lib={lib} a={a} />
+                <AssetRow key={a.id} project={project} lib={lib} a={a} rightsIssues={rightsIssues.get(a.id)!} />
               ))}
             </tbody>
           </table>
@@ -263,10 +284,14 @@ function Voice({ project, lib }: { project: string; lib: AssetLibrary }) {
   const [state, setState] = useState('');
   const [role, setRole] = useState('');
   const [openId, setOpenId] = useState('');
+  const [onlyIndividual, setOnlyIndividual] = useState(false);
   const vp = lib.voice.find((p) => p.part === part);
   const roles = useMemo(() => [...new Set(vp?.lines.map((l) => l.role) ?? [])].sort(), [vp]);
   if (!vp) return <Empty>Chưa có script part nào (chạy studio.py sync-script).</Empty>;
-  const lines = vp.lines.filter((l) => (!state || l.state === state) && (!role || l.role === role));
+  const individual = new Map(vp.lines.map((l) => [l.id, voiceIndividualReason(l)]));
+  const filtered = vp.lines.filter((l) => (!state || l.state === state) && (!role || l.role === role));
+  const held = filtered.filter((l) => individual.get(l.id));
+  const lines = onlyIndividual ? held : filtered;
   const states = [['', 'Tất cả', vp.lines.length] as const,
     ...Object.entries(VOICE_STATE_LABEL).map(([k, v]) => [k, v, vp.states[k as keyof typeof vp.states] ?? 0] as const).filter(([k, , n]) => n || k === state)];
   return (
@@ -288,12 +313,31 @@ function Voice({ project, lib }: { project: string; lib: AssetLibrary }) {
           {roles.map((r) => <option key={r} value={r}>{roleName(r)}</option>)}
         </select>
       </div>
-      <VoiceBulkApprove project={project} part={vp} lines={lines} />
+      {(held.length > 0 || onlyIndividual) && (
+        <div className="mb-3 rounded-md border border-amber-500/50 bg-amber-500/10 px-3 py-2 text-sm text-amber-200">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <strong>{held.length} câu cần nghe riêng</strong>
+            <button type="button" aria-pressed={onlyIndividual} onClick={() => setOnlyIndividual((on) => !on)}
+              className="rounded border border-amber-500/60 px-2 py-1 text-xs font-semibold">
+              {onlyIndividual ? 'Bỏ lọc nghe riêng' : 'Chỉ xem câu cần nghe riêng'}
+            </button>
+          </div>
+          <div className="mt-1 flex flex-wrap gap-x-3 gap-y-1">
+            {held.map((l) => <button key={l.id} type="button" title={individual.get(l.id) ?? undefined}
+              className="font-mono text-xs underline underline-offset-2" onClick={() => {
+                setOpenId(l.id);
+                requestAnimationFrame(() => document.getElementById(`voice-row-${l.id}`)?.scrollIntoView({ block: 'start' }));
+              }}>{l.id}</button>)}
+          </div>
+        </div>
+      )}
+      {!onlyIndividual && <VoiceBulkApprove key={JSON.stringify([part, state, role])} project={project} part={vp} lines={lines} />}
       <div className="divide-y divide-ink-800 overflow-hidden rounded-lg border border-ink-800 bg-ink-900">
         {/* Filtered-out lines stay mounted (hidden) so unsaved notes are kept. */}
         {vp.lines.map((l) => (
-          <div key={`${part}/${l.id}`} hidden={!lines.includes(l)}>
-            <VoiceReview project={project} part={vp} line={l} open={openId === l.id} onToggle={() => setOpenId(openId === l.id ? '' : l.id)} />
+          <div key={`${part}/${l.id}`} id={`voice-row-${l.id}`} className="scroll-mt-4" hidden={!lines.includes(l)}>
+            <VoiceReview project={project} part={vp} line={l} open={openId === l.id} individualReason={individual.get(l.id) ?? undefined}
+              onToggle={() => setOpenId(openId === l.id ? '' : l.id)} />
           </div>
         ))}
         {!lines.length && <div className="p-4"><Empty>Không có đoạn nào khớp bộ lọc.</Empty></div>}

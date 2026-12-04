@@ -21,19 +21,24 @@ Các phần dưới là đơn vị soạn/review/thu âm, không mặc định c
 - Vạch ẩn trong thoại: một cue nhiễu ngắn cố định mỗi nhóm, cùng sample mọi Addendum; im/không hiểu không tự thay bằng cue ấy.
 - Dịch nghĩa VI ngay dưới từng đoạn EN là yêu cầu của **script review sau này**. Vòng này chưa viết nên không có đoạn EN để dịch.
 
+- Tên nhân vật (user 2026-12-02, áp toàn dự án): nguồn ghi "Master Paratechnician Place H. MD. PhD." và nhãn thoại "PHMD"; kịch bản, phụ đề và thẻ chữ **viết và đọc là Placeholder**. ID vai giữ `ROLE_PHMD` (mã nội bộ, không đọc).
+
 ### Phân loại thoại
 
 | Đoạn nguồn | Cảnh | Loại | Lý do / ranh giới | Trạng thái |
 |---|---|---|---|---|
 | Addendum I, hội nghị tiền đề xuất (TXT L721–806) | M05–M09 | 1 | Giới thiệu bối cảnh, mâu thuẫn O5-8 với nhóm, manh mối essophysics; không tách | User xác nhận 2026-11-29. P01 đã áp nguyên văn và được duyệt (2026-11-30) |
-| Mọi đoạn hội thoại khác (gồm Addendum V, log cuối) | | chưa phân loại | Phải đọc lại nguồn, lập bảng và được user duyệt trước khi viết phần chứa đoạn đó | Chờ |
+| Addendum II, đề xuất #13225 + UPDATE 2021/08/04 (TXT L832–915) | M11–M15 (P02) | Không phải hội thoại | Văn bản đề xuất/bản cập nhật, không có lượt nói. NARRATOR kể lại đủ ý từng phân khu A–H. Chỉ trích ngắn có ghi rõ là nguyên văn các cụm có giá trị: "ontokinetic webcrawler", "Self-explanatory.", "Pre-existing structures." Không đọc ba mã phép thử trong abstract (quyết định user trước đó) | **User duyệt 2026-12-02** (P02 = M11–M19) |
+| Addendum III, phần kết quả điều tra (TXT L922–995) | M16–M18 (P02) | Không phải hội thoại | Báo cáo của Gears gồm 3 mục và mục INCONCLUSIVE. NARRATOR diễn nghĩa chi tiết, giữ 177/22.406, chú thích ảnh 1/215 và mức chắc chắn ("suggests", "hypothesized", "unlikely") | **User duyệt 2026-12-02** (P02 = M11–M19) |
+| Addendum III, NOTES ngôi thứ nhất của Gears (TXT L999–1007) | M19 (P02) | **1** (ROLE_GEARS nguyên văn) | Không phải trao đổi qua lại, nhưng là lời tự thuật mang mâu thuẫn chính (nghi máy thao túng, "cannot trust") và manh mối (máy có thể tự tạo -A cùng ký ức; xoá lối vào ngay sau công bố). Đạt tiêu chí loại 1, khi phân vân chọn loại 1. ROLE_GEARS đọc **nguyên văn trọn khối** L999–1007, kể cả dòng kiến nghị; giữ các từ trong ngoặc kép; NARRATOR chỉ dẫn vào/ra, không chen giữa. Phương án khác: NARRATOR kể lại (loại 2) | **User duyệt 2026-12-02** (P02 = M11–M19) |
+| Mọi đoạn hội thoại khác (File 2 trở đi, gồm Addendum V, log cuối) | | chưa phân loại | Phải đọc lại nguồn, lập bảng và được user duyệt trước khi viết phần chứa đoạn đó | Chờ |
 
 | ID vai | Cảnh dùng | Chức năng và kiểm soát |
 |---|---|---|
 | NARRATOR | P00 và mọi M khi cần, không I00 | Giọng đồng hành, chính xác về nguồn; M01 lạnh/phẳng; không tự hóa thành tiếng thực thể |
 | ROLE_O5_8 | M05–M09 | Cố vấn khó chịu/hoài nghi, không tiên tri kết quả |
 | ROLE_GEARS | M05–M09; M19; M32–M36 | Suy luận, ký ức và giới hạn; M19 là báo cáo, không thêm cuộc họp |
-| ROLE_PHMD | M05–M09 | Châm nhẹ/đỡ lời rồi hỏi khác biệt quên và xoá khái niệm; giữ vai của anh trong phát triển hiểu biết |
+| ROLE_PHMD (Placeholder) | M05–M09 | Châm nhẹ/đỡ lời rồi hỏi khác biệt quên và xoá khái niệm; giữ vai của anh trong phát triển hiểu biết |
 | ROLE_GENEVIEVE | M05–M09; M34–M36; M43–M44 | Ý tưởng ban đầu → tìm đối sách → người trong log cuối; không bịa độc thoại nội tâm nối ba chặng |
 | ROLE_O5_3 | M32–M36 | Cứu người, warheads, quyền biết bí mật/055; tên Sophia chỉ được Gears dùng ở lúc nguồn dùng |
 | ROLE_O5_7 | M32 | Câu hỏi bảo trì; ra khỏi khung rồi không có bằng chứng số phận |
@@ -139,6 +144,8 @@ Nguồn I01–I06; M05–M09 diễn cả bốn vai; narrator chỉ dẫn hành �
 - Dừng tự nhiên phần B: mục tiêu đã đổi từ gây hỏng cơ thể sang làm mất đặc tính bất khả sát; nguồn kế tiếp trả lời họ định chế tạo gì.
 
 ## 5. Phần C — bản đề xuất và kiến trúc
+
+**Bố cục P02 (M11–M19): phương án 2, user duyệt 2026-12-02** (`scripts-en/SCP-6820/part02-structure.md`): giữ thứ tự tài liệu; trong mô tả cỗ máy kể theo chức năng A → D → B (M13), E → F → G/H → C cuối (M14).
 
 ### M11 — đề xuất ngày 02/08/2006
 

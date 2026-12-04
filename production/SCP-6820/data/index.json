@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-02T12:27:40+00:00",
+  "updated_at": "2026-12-03T12:19:22+00:00",
   "videos": [
     {
       "id": "V01",
@@ -9,7 +9,8 @@
       "status": "in_progress",
       "parts": [
         "P00",
-        "P01"
+        "P01",
+        "P02"
       ],
       "implicit": true
     }
@@ -33,13 +34,25 @@
         "source": "scripts-en/SCP-6820/part01-review.md",
         "scenes": 10,
         "lines": 55,
-        "chars": 9444,
+        "chars": 9449,
         "roles": [
           "NARRATOR",
           "ROLE_GEARS",
           "ROLE_GENEVIEVE",
           "ROLE_O5_8",
           "ROLE_PHMD"
+        ]
+      },
+      {
+        "part": "P02",
+        "file": "production/SCP-6820/data/script/part02.json",
+        "source": "scripts-en/SCP-6820/part02-review.md",
+        "scenes": 9,
+        "lines": 73,
+        "chars": 14011,
+        "roles": [
+          "NARRATOR",
+          "ROLE_GEARS"
         ]
       }
     ]
@@ -61,7 +74,14 @@
         "states": {
           "approved": 55
         },
-        "rendered_duration_s": 587.8
+        "rendered_duration_s": 587.3
+      },
+      {
+        "part": "P02",
+        "states": {
+          "approved": 73
+        },
+        "rendered_duration_s": 874.4
       }
     ]
   },
@@ -77,36 +97,45 @@
       },
       {
         "part": "P01",
-        "built_at": "2026-11-30T13:19:00+00:00",
+        "built_at": "2026-12-02T16:10:59+00:00",
         "provisional": false,
-        "duration_s": 598.759,
-        "subtitles": 192,
+        "duration_s": 598.352,
+        "subtitles": 193,
+        "stale": false
+      },
+      {
+        "part": "P02",
+        "built_at": "2026-12-03T04:03:30+00:00",
+        "provisional": false,
+        "duration_s": 878.222,
+        "subtitles": 286,
         "stale": false
       }
     ]
   },
   "images": {
     "requests": {
-      "kept": 11
+      "kept": 23
     }
   },
   "sounds": {
     "cues": {
-      "fulfilled": 9
+      "fulfilled": 10
     },
-    "candidates": 311
+    "candidates": 323
   },
   "assets": {
     "by_type": {
-      "sfx": 15,
-      "image": 29,
-      "music": 2
+      "sfx": 16,
+      "image": 41,
+      "music": 4
     },
     "by_status": {
       "rejected": 5,
-      "inspected": 40,
-      "generated": 1
+      "cleared": 39,
+      "inspected": 15,
+      "candidate": 2
     }
   },
-  "revision": 491
+  "revision": 818
 }

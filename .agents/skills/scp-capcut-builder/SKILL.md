@@ -19,6 +19,7 @@ Established on SCP-6820 (2026-12-01/02). Tools live in `tools/capcut/`.
 | `tools/capcut/cards.py` | Card/label text as exact transparent PNG layers (Metropolis = CapCut system font, fallback glyphs) |
 | `tools/capcut/scpXXXX_pNN.py` | One builder per part; `build(name, stage, into=None, offset=0)` |
 | `tools/capcut/timeline_guard.py`, `timeline_times.py` | Stop on STALE/PROVISIONAL timeline; times by line ID/phrase |
+| `tools/capcut/handoff_guard.py` | Stop a production build without an approved edit plan, or if actual placements don't match its beat table |
 | `tools/capcut/scpXXXX_intro.py` | Opening: ident + P00 preamble + INTRO; `build(name, stage, into=None)` returns the end time |
 | `tools/capcut/scpXXXX_v01.py` | **Full video**: opening → P01 → P02 … in one draft + `subtitles/V01.en.srt` |
 | `production/character_voice_fx.json` | Cross-episode voice identity: CapCut voice changer/filter per character, context filters, clip gains, loudness targets |
@@ -28,9 +29,37 @@ Established on SCP-6820 (2026-12-01/02). Tools live in `tools/capcut/`.
 
 - script part `approved`, every line has an approved take, timeline built
   (`tools/timeline/timeline_tool.py build`, not STALE);
-- images/SFX the user approved, registered in `data/assets.json`;
-- the part's edit plan (`P0N_CAPCUT_EDIT.md` / `SCENE_ASSET_MAP.md`): image per
-  span, motion, cards, effects, sound cues.
+- every planned image, video, SFX, ambience and music file selected/reviewed,
+  available locally and registered in `data/assets.json`; real effects and
+  parameters checked, or their alternatives approved;
+- an approved `P0N_CAPCUT_EDIT.md` (use `templates/CAPCUT_EDIT_TEMPLATE.md`).
+  Reuse existing recorded approvals; don't ask the user to approve an
+  unchanged asset twice. Approve the assembled plan before production build.
+
+**Complete means all planned layers, not just a running timeline.** For each
+  beat record the visual treatment and the exact image/video, voice, SFX,
+  ambience, music, and VFX used. Specify deliberate silence, stills instead
+  of video, or deliberate cards/holds with their narrative purpose. An
+  approved card is a real treatment; a temporary card in place of planned
+  footage, an unexplained long hold, a missing effect, or unresolved media
+  is not. Do not require music or effects in every scene. If a planned layer
+  is missing, return to preparation or have the user approve a specific
+  replacement. Do not turn a missing layer into an editorial omission.
+
+**Two checks for a production draft.** Before assembling, verify the user
+  approved the *current* handoff, file/provenance status and approved voices.
+  Before `Draft.save()`, compare the handoff independently to actual segments:
+  named visual coverage for each beat and all named audio/effect placements.
+  Wire `handoff_guard` into new builders; SCP-6820 V01 enforces it for P02.
+  Then inspect the saved draft, check representative rendered beats for the
+  chosen framing, movement, mix and effects, and label any playback not yet
+  verified. A test requested before preparation is complete must be labeled
+  **rough assembly**, saved separately, and must not replace the production
+  draft, SRT, spans, or status.
+
+An approved video clip must be placed as playable footage. If the builder
+only supports stills for that beat, implement/verify real video placement or
+stop; a frame grab is not a substitute unless the user approved it.
 
 Every part builder starts with `timeline_guard.require_fresh(EPISODE, part)`.
 It stops the build when the timeline is STALE or PROVISIONAL (user 2026-12-02).
@@ -53,6 +82,21 @@ on silence. Clip gains and CapCut voice effects come from
 `character_voice_fx.json` (`context_defaults`, per-character `clip_gain_db`).
 An audio material with a voice effect must carry `check_flag` 3, or CapCut shows
 the effect but does not play it (fixed in `capcut_draft.audio`).
+
+**Every role track gets its voice effect from the builder (user 2026-12-04).**
+For each new part, list every speaking role and decide its effect from
+`character_voice_fx.json`: a character's own `capcut_voice_changer`, plus the
+`context_defaults` filter when the line is presented as a recording, log or
+transcript (beeps, room tone and "recorded" framing count). Narrator stays
+clean. Write the decision in the part's edit plan, and have the builder call
+`handoff_guard.check_voice_fx(draft, {track: effect or None})` for the narrator
+and every role track, so a missing effect stops the build. Never leave an
+effect the builder can apply as "user adds it in CapCut". If a role's framing
+changes during review (for example, a recorder beep is added), decide its
+effect again in the same round. Manual work is only for an effect with no
+template; then ask the user to harvest it (§5). SCP-6820 P02 Gears missed
+Lo-Fi in r10 because an earlier note said "user adds it" and the builder had
+marked the lines as a "written report".
 
 ## 3. One full CapCut project per video
 
@@ -106,9 +150,30 @@ Assembly rules:
 
 ## 6. Report after a build
 
-Draft name, duration, part start times, what is missing/stand-in, SRT cue count
-and the sync check, measured loudness/peak with caveats, which drafts were
-superseded. Record it in `progress/CURRENT_STATE.md`.
+Before seeking approval from a preview, apply the scoped-verdict rule in
+`scp-media-review`: the intended picture, copy, layout, color or timing
+being approved must actually be shown. Record exactly which decision carries
+into CapCut. A sample-level OK is not edit-plan approval. Verify technical
+alignment yourself; ask the user only about remaining editorial choices.
+
+Draft name, duration, part start times, which planned layers are in the draft
+and intentional exceptions, SRT count/sync, measured loudness/peak with
+caveats, what was actually played and which drafts were superseded. Record
+it in `progress/CURRENT_STATE.md`. If a planned layer is still missing, the
+draft is not ready for production review.
+
+Finished exports go to `production/SCP-XXXX/exports/`, named
+`<VIDEO>.production.mp4` (e.g. `V01.production.mp4`). Git and Drive sync both
+exclude them (`.gitignore`, `studio/media-sync.json` → `exclude`; user
+2026-12-02). Drive holds only the ingredients needed to rebuild the edit.
+CapCut drafts live outside the repo and are not synced either.
+Each `v01` build writes `exports/spans.json` (the length of the whole video and of
+each segment). `tools/exports/exports_tool.py scan|sweep --episode SCP-XXXX` uses it
+to catch an export saved anywhere else in the project. A catch is an unregistered
+video of 10 s or more; the tool moves it to `exports/<VIDEO>[-SPAN].production.<ext>`.
+Studio's Sync page blocks the upload of such a file and offers the same move. A
+file the user takes back out of `exports/` is released (`export_released`) and is
+never moved again.
 
 ## 7. Credits (user, 2026-12-02): keep `CREDITS.md` current
 

@@ -1,0 +1,1336 @@
+1
+00:00:00,000 --> 00:00:03,590
+Less than two months after that meeting,
+the idea is on paper.
+
+2
+00:00:03,670 --> 00:00:05,760
+August the second, two thousand six.
+
+3
+00:00:06,180 --> 00:00:09,350
+Director Harlow Genevieve,
+the woman who called that meeting,
+
+4
+00:00:09,430 --> 00:00:12,590
+is now asking the Foundation
+to build a weapon.
+
+5
+00:00:12,670 --> 00:00:15,680
+The proposal comes
+from her Essophysics Department.
+
+6
+00:00:16,100 --> 00:00:17,900
+Its purpose fits in one line:
+
+7
+00:00:17,980 --> 00:00:21,340
+construct an anomalous weapon
+capable of neutralizing █████.
+
+8
+00:00:21,420 --> 00:00:24,520
+Even here,
+in a proposal written to destroy it,
+
+9
+00:00:24,600 --> 00:00:26,060
+the target's name is blacked out.
+
+10
+00:00:26,480 --> 00:00:29,860
+And she opens with an admission
+the meeting had already hinted at.
+
+11
+00:00:29,940 --> 00:00:34,140
+For several decades, ANTIKILL's
+termination attempts have failed,
+
+12
+00:00:34,220 --> 00:00:37,780
+including tests that used other
+anomalies against the target.
+
+13
+00:00:37,860 --> 00:00:41,120
+But the proposal does
+not call those decades wasted.
+
+14
+00:00:41,200 --> 00:00:42,640
+It calls them useful.
+
+15
+00:00:43,060 --> 00:00:46,180
+Every failure left a record
+of how the target reacted,
+
+16
+00:00:46,260 --> 00:00:49,060
+and of what followed.
+That word, too, is blacked out.
+
+17
+00:00:49,140 --> 00:00:52,414
+The Essophysics Department
+studied those records
+
+18
+00:00:52,494 --> 00:00:56,540
+and compared them closely.
+And from them it drew a new approach:
+
+19
+00:00:56,620 --> 00:00:59,370
+an anomalous weapon built
+for one express purpose.
+
+20
+00:00:59,450 --> 00:01:03,440
+To purge the target from reality,
+tangibly and conceptually.
+
+21
+00:01:03,860 --> 00:01:07,970
+Tangibly and conceptually.
+That's the whole meeting in two words.
+
+22
+00:01:08,050 --> 00:01:09,195
+Not just destroying a body,
+
+23
+00:01:09,275 --> 00:01:12,460
+but removing the idea
+that keeps the body from dying.
+
+24
+00:01:13,780 --> 00:01:15,780
+So where do you hide a weapon like that?
+
+25
+00:01:16,200 --> 00:01:20,006
+The proposal's answer:
+beneath Secure Administration Site One.
+
+26
+00:01:20,086 --> 00:01:21,230
+The reasons are practical.
+
+27
+00:01:21,310 --> 00:01:26,382
+Site One gives the weapon ample
+administrative and computing resources.
+
+28
+00:01:26,462 --> 00:01:29,760
+And it keeps the project secret
+from relevant groups of interest.
+
+29
+00:01:29,840 --> 00:01:34,872
+Those are the other organizations
+in this world that know about anomalies,
+
+30
+00:01:34,952 --> 00:01:38,360
+and that the Foundation would
+rather keep in the dark.
+
+31
+00:01:38,780 --> 00:01:41,330
+To house it, the Foundation would dig out
+
+32
+00:01:41,410 --> 00:01:43,700
+over fifty million cubic meters of earth.
+
+33
+00:01:43,780 --> 00:01:46,880
+That's roughly twenty thousand
+Olympic swimming pools,
+
+34
+00:01:46,960 --> 00:01:49,330
+carved out from under its own
+headquarters.
+
+35
+00:01:49,410 --> 00:01:52,230
+Even with anomalous
+technology speeding the work,
+
+36
+00:01:52,310 --> 00:01:55,920
+the digging alone was planned
+to take eight months.
+
+37
+00:01:56,000 --> 00:01:59,920
+For now, the weapon has only
+a working name: AO-sixty-eight twenty.
+
+38
+00:02:00,340 --> 00:02:02,650
+Eight months,
+just to hollow out the ground.
+
+39
+00:02:02,730 --> 00:02:05,459
+What's left will be a vast chamber beneath
+
+40
+00:02:05,539 --> 00:02:08,800
+the Foundation's own seat of power:
+ANTIKILL Facility A.
+
+41
+00:02:08,880 --> 00:02:11,520
+And into it goes a machine
+in eight sections,
+
+42
+00:02:11,600 --> 00:02:14,000
+lettered A to H, each with one job.
+
+43
+00:02:14,420 --> 00:02:15,440
+Start with its mind.
+
+44
+00:02:16,760 --> 00:02:18,800
+Section A, the Central Computing Node.
+
+45
+00:02:19,220 --> 00:02:20,790
+It's an artificial intelligence,
+
+46
+00:02:20,870 --> 00:02:24,540
+a complex neural network
+that improves itself by repeating
+
+47
+00:02:24,620 --> 00:02:27,630
+and refining its own work.
+It has two main jobs.
+
+48
+00:02:27,710 --> 00:02:30,640
+Pattern recognition,
+and reality manipulation.
+
+49
+00:02:31,060 --> 00:02:35,220
+To learn the pattern,
+it would be fed records as training data.
+
+50
+00:02:35,300 --> 00:02:38,550
+All the records of the target's
+termination attempts,
+
+51
+00:02:38,630 --> 00:02:41,740
+and all the records of something
+else about the target.
+
+52
+00:02:41,820 --> 00:02:45,240
+What that something else
+is, the file blacks out.
+
+53
+00:02:45,320 --> 00:02:46,480
+From all of it, the network would
+
+54
+00:02:46,560 --> 00:02:49,320
+be conditioned to map one specific thing:
+
+55
+00:02:49,400 --> 00:02:50,920
+a structure of quantum information
+
+56
+00:02:51,000 --> 00:02:55,580
+that corresponds to the target
+reduced to its underlying concept.
+
+57
+00:02:56,000 --> 00:02:58,247
+Put simply: teach the machine exactly what
+
+58
+00:02:58,327 --> 00:03:01,150
+the target is, down
+to the idea underneath.
+
+59
+00:03:01,230 --> 00:03:04,260
+Then it can recognize
+that idea wherever it shows up.
+
+60
+00:03:04,680 --> 00:03:07,620
+Once the weapon is switched
+on, the proposal says,
+
+61
+00:03:07,700 --> 00:03:10,680
+the node becomes
+an "ontokinetic webcrawler."
+
+62
+00:03:10,760 --> 00:03:12,611
+Ontokinetic means reality-bending.
+
+63
+00:03:12,691 --> 00:03:15,057
+Think of the programs search engines send
+
+64
+00:03:15,137 --> 00:03:17,870
+crawling from page to page
+across the internet.
+
+65
+00:03:17,950 --> 00:03:20,980
+Now picture one crawling
+through reality itself,
+
+66
+00:03:21,060 --> 00:03:23,540
+hunting every trace of a single idea.
+
+67
+00:03:23,620 --> 00:03:28,340
+And when it finds one, the job is simple:
+scrub it from consensus reality.
+
+68
+00:03:28,760 --> 00:03:31,830
+Section D gives the central
+node extra computing power.
+
+69
+00:03:31,910 --> 00:03:35,637
+The proposal expects it to help
+the system improve itself,
+
+70
+00:03:35,717 --> 00:03:38,840
+solve problems using rules of thumb,
+choose which rules to apply,
+
+71
+00:03:38,920 --> 00:03:43,420
+and even simulate creativity.
+One more function is blacked out.
+
+72
+00:03:43,840 --> 00:03:47,680
+So, a weapon that would improve itself,
+solve problems its own way,
+
+73
+00:03:47,760 --> 00:03:49,620
+and simulate creativity.
+
+74
+00:03:49,700 --> 00:03:52,600
+On a design document,
+that's just a list of features.
+
+75
+00:03:53,020 --> 00:03:54,940
+But a mind can only find the target.
+
+76
+00:03:55,020 --> 00:03:58,070
+Erasing it takes something
+that can act on reality.
+
+77
+00:03:58,150 --> 00:03:59,140
+That's Section B.
+
+78
+00:03:59,560 --> 00:04:03,730
+Section B is the Placeholder-Gears
+Ontokinetic Sink, or PH-GOS.
+
+79
+00:04:03,810 --> 00:04:06,460
+It's designed
+as an enormous reality anchor,
+
+80
+00:04:06,540 --> 00:04:08,600
+a machine that holds reality steady,
+
+81
+00:04:08,680 --> 00:04:10,840
+and also as an interface with reality.
+
+82
+00:04:11,260 --> 00:04:13,210
+The file never explains that name.
+
+83
+00:04:13,290 --> 00:04:15,420
+But notice it carries
+two from that meeting.
+
+84
+00:04:15,500 --> 00:04:17,140
+Placeholder. And Gears.
+
+85
+00:04:17,560 --> 00:04:19,830
+Its first job: read the universe.
+All of it.
+
+86
+00:04:19,910 --> 00:04:23,610
+The sum quantum information
+of everything that exists,
+
+87
+00:04:23,690 --> 00:04:26,220
+encoded in a format
+other machines can read.
+
+88
+00:04:26,300 --> 00:04:28,850
+In other words,
+it turns the whole state of reality
+
+89
+00:04:28,930 --> 00:04:31,920
+into data other systems can read,
+and respond to.
+
+90
+00:04:32,340 --> 00:04:35,050
+Its second task is the one
+that makes it a weapon.
+
+91
+00:04:35,130 --> 00:04:37,549
+The PH-GOS can be piloted to carry out
+
+92
+00:04:37,629 --> 00:04:40,350
+localized reality-restructuring events.
+
+93
+00:04:40,430 --> 00:04:43,315
+Based on its source data,
+it would directly edit what
+
+94
+00:04:43,395 --> 00:04:46,580
+the proposal calls
+the narrative-space-time continuum.
+
+95
+00:04:46,660 --> 00:04:50,560
+Not just space and time,
+but the story reality is telling.
+
+96
+00:04:50,980 --> 00:04:54,900
+So the two sections work as a pair.
+A recognizes the target.
+
+97
+00:04:54,980 --> 00:04:57,063
+B edits reality wherever
+the target is found.
+
+98
+00:04:57,143 --> 00:05:00,450
+And together,
+they are meant to keep it from existing.
+
+99
+00:05:00,530 --> 00:05:01,380
+Indefinitely.
+
+100
+00:05:02,700 --> 00:05:05,780
+A machine like this needs power,
+and it brings its own.
+
+101
+00:05:05,860 --> 00:05:08,480
+Section E, the Dual-Antifusion Reactor:
+
+102
+00:05:08,560 --> 00:05:12,650
+an isolated power source built
+for the weapon, and dependent on it.
+
+103
+00:05:12,730 --> 00:05:15,900
+The weapon needs the reactor.
+The reactor needs the weapon.
+
+104
+00:05:16,320 --> 00:05:20,263
+It has two cores. It manipulates
+an embedded antimatter drive to produce
+
+105
+00:05:20,343 --> 00:05:24,980
+high-energy fusion reactions in pairs,
+both matter and antimatter.
+
+106
+00:05:25,060 --> 00:05:27,643
+Then it neutralizes them,
+each at its peak of activity.
+
+107
+00:05:27,723 --> 00:05:31,200
+The proposal goes no further
+into the physics than that.
+
+108
+00:05:31,620 --> 00:05:33,770
+And someone has to watch it work.
+
+109
+00:05:33,850 --> 00:05:36,241
+That's Section F, the Calibration Towers:
+
+110
+00:05:36,321 --> 00:05:39,241
+the main observation
+and diagnostic facilities,
+
+111
+00:05:39,321 --> 00:05:41,260
+where people would keep
+an eye on the machine
+
+112
+00:05:41,340 --> 00:05:44,300
+and check that it was doing its job.
+
+113
+00:05:44,720 --> 00:05:47,770
+Two things were already in place
+before the digging began.
+
+114
+00:05:47,850 --> 00:05:50,894
+The proposal lists Site
+One's secure database
+
+115
+00:05:50,974 --> 00:05:54,330
+as Section G and elevator
+access as Section H.
+
+116
+00:05:54,410 --> 00:05:56,840
+It doesn't tell us
+anything else about either.
+
+117
+00:05:57,260 --> 00:06:00,220
+That's seven of the eight.
+The last one is Section C.
+
+118
+00:06:00,300 --> 00:06:02,480
+Its name is blacked out.
+
+119
+00:06:02,560 --> 00:06:06,180
+█████ And its entire description
+is one word: "Self-explanatory."
+
+120
+00:06:06,600 --> 00:06:10,960
+Notice that. Every other section
+is explained, or at least labelled.
+
+121
+00:06:11,040 --> 00:06:15,170
+This one gets a blacked-out name
+and a word that explains nothing.
+
+122
+00:06:15,250 --> 00:06:17,790
+Whoever wrote this assumed
+the reader would know.
+
+123
+00:06:17,870 --> 00:06:20,880
+We don't. Hold on to Section C.
+We'll need it later.
+
+124
+00:06:21,350 --> 00:06:23,520
+One more line closes the proposal:
+
+125
+00:06:23,600 --> 00:06:26,100
+"Find attached a list
+of relevant departments
+
+126
+00:06:26,180 --> 00:06:29,990
+and research personnel." The file
+we have doesn't include that list.
+
+127
+00:06:31,310 --> 00:06:34,630
+Then one line, added at the bottom.
+It jumps fifteen years.
+
+128
+00:06:35,050 --> 00:06:37,910
+August the fourth,
+two thousand twenty-one.
+
+129
+00:06:37,990 --> 00:06:41,320
+The sub-project has been completed
+with minimal incident.
+
+130
+00:06:41,400 --> 00:06:44,990
+All systems are operational.
+Preparations are being made to activate
+
+131
+00:06:45,070 --> 00:06:47,410
+the weapon within twenty-four hours.
+
+132
+00:06:47,830 --> 00:06:49,810
+Eight months were planned for the digging.
+
+133
+00:06:49,890 --> 00:06:52,490
+The whole project took fifteen years.
+
+134
+00:06:52,570 --> 00:06:55,080
+The file doesn't say what filled them.
+
+135
+00:06:55,160 --> 00:06:57,910
+It only says it ended
+with minimal incident.
+
+136
+00:06:58,330 --> 00:07:01,560
+Okay. We already know the next
+day from the first file.
+
+137
+00:07:01,640 --> 00:07:04,080
+On August the fifth,
+the weapon was activated,
+
+138
+00:07:04,160 --> 00:07:08,570
+and reality was restructured.
+The target was erased, retroactively,
+
+139
+00:07:08,650 --> 00:07:10,810
+along with its place in human thought.
+
+140
+00:07:10,890 --> 00:07:12,530
+The machine kept running.
+
+141
+00:07:12,950 --> 00:07:16,150
+So the next document comes
+from the other side of that day.
+
+142
+00:07:16,230 --> 00:07:20,150
+A week later, someone has to work
+out what the Foundation just did.
+
+143
+00:07:21,470 --> 00:07:24,040
+On August the twelfth,
+two thousand twenty-one,
+
+144
+00:07:24,120 --> 00:07:27,110
+Director Charles Gears
+records his initial findings.
+
+145
+00:07:27,530 --> 00:07:30,140
+Gears was at that table
+in two thousand six.
+
+146
+00:07:30,220 --> 00:07:32,250
+He led Project ANTIKILL.
+
+147
+00:07:32,330 --> 00:07:35,020
+Now, with the Overseers
+investigating the project,
+
+148
+00:07:35,100 --> 00:07:36,390
+he's going through its records.
+
+149
+00:07:36,810 --> 00:07:40,010
+Gears has reviewed
+one hundred seventy-seven documents.
+
+150
+00:07:40,090 --> 00:07:44,000
+He still has twenty-two thousand,
+four hundred and six to go.
+
+151
+00:07:44,080 --> 00:07:46,870
+Less than one percent
+of the paperwork has been reviewed.
+
+152
+00:07:47,290 --> 00:07:49,360
+His first question is the obvious one.
+
+153
+00:07:49,440 --> 00:07:51,050
+What, exactly, did they erase?
+
+154
+00:07:51,470 --> 00:07:55,390
+From the documents reviewed so far,
+ANTIKILL's intent is clear.
+
+155
+00:07:55,470 --> 00:07:57,430
+It wanted the target gone in every form.
+
+156
+00:07:57,510 --> 00:08:00,470
+That includes any arrangement of data
+
+157
+00:08:00,550 --> 00:08:02,550
+that might carry the target
+and help it spread.
+
+158
+00:08:02,630 --> 00:08:04,760
+Gears notes what that suggests:
+
+159
+00:08:04,840 --> 00:08:07,570
+the target may have been
+a conceptual entity.
+
+160
+00:08:07,650 --> 00:08:09,770
+Something that exists as an idea.
+
+161
+00:08:10,190 --> 00:08:12,350
+But that contradicts the termination logs.
+
+162
+00:08:12,430 --> 00:08:15,590
+They're heavily corrupted,
+but there are a lot of them,
+
+163
+00:08:15,670 --> 00:08:18,750
+and they talk about the target
+as if it were physical.
+
+164
+00:08:18,830 --> 00:08:21,450
+They often use the phrase "body mass."
+
+165
+00:08:21,870 --> 00:08:23,380
+An idea with a body.
+
+166
+00:08:23,460 --> 00:08:26,450
+Which is exactly what Genevieve
+described in that meeting.
+
+167
+00:08:26,870 --> 00:08:29,430
+Then the report goes inside the machine.
+
+168
+00:08:29,510 --> 00:08:34,200
+Investigators inspected the weapon's
+central computing node, Section A.
+
+169
+00:08:34,280 --> 00:08:36,070
+They were able to partially
+map the arrangement
+
+170
+00:08:36,150 --> 00:08:38,490
+of data it was trained to eliminate,
+
+171
+00:08:38,570 --> 00:08:41,090
+the very pattern it
+was built to recognize.
+
+172
+00:08:41,510 --> 00:08:44,450
+The Department of Xenobiology
+analyzed that pattern.
+
+173
+00:08:44,530 --> 00:08:48,340
+Its analysis confirms that the pattern
+describes a genetic sequence.
+
+174
+00:08:48,420 --> 00:08:52,480
+A unique one. It combines features
+of three kingdoms of life:
+
+175
+00:08:52,560 --> 00:08:54,600
+animals, plants, and fungi.
+
+176
+00:08:54,680 --> 00:08:58,460
+It contains several embedded structures
+that aren't organic at all.
+
+177
+00:08:58,540 --> 00:09:02,330
+And its most prominent structures
+closely resemble one class of animal.
+
+178
+00:09:02,750 --> 00:09:03,550
+Reptiles.
+
+179
+00:09:03,647 --> 00:09:05,617
+The report shows just one part
+
+180
+00:09:05,697 --> 00:09:08,735
+in thirty-two thousand seven
+hundred and sixty-eight
+
+181
+00:09:08,815 --> 00:09:11,167
+of SCP-6820-A's genetic sequence.
+
+182
+00:09:12,487 --> 00:09:16,327
+And then, the report says, immediately
+after this analysis was published,
+
+183
+00:09:16,407 --> 00:09:19,587
+a localized reality-restructuring
+event occurred.
+
+184
+00:09:20,007 --> 00:09:23,497
+Section C of ANTIKILL
+Facility A no longer exists.
+
+185
+00:09:23,577 --> 00:09:25,747
+Nor does any record
+of what it may have been.
+
+186
+00:09:26,167 --> 00:09:27,567
+That's the section we flagged.
+
+187
+00:09:27,647 --> 00:09:30,637
+Blacked-out name,
+"self-explanatory." Now even the people
+
+188
+00:09:30,717 --> 00:09:33,767
+who built the facility can't explain it.
+
+189
+00:09:34,187 --> 00:09:36,177
+But there's a clue in what's missing.
+
+190
+00:09:36,257 --> 00:09:41,147
+Right now, there is no clear way
+for a person to get into SCP-6820.
+
+191
+00:09:41,227 --> 00:09:43,217
+And yet people must have got in.
+
+192
+00:09:43,297 --> 00:09:46,427
+Investigators entered
+the central node to inspect it,
+
+193
+00:09:46,507 --> 00:09:50,607
+and they remember entering. So
+the report's hypothesis is this: Section C
+
+194
+00:09:50,687 --> 00:09:54,067
+was some kind of staff
+access to the chamber.
+
+195
+00:09:54,487 --> 00:09:56,227
+A hypothesis, nothing more.
+
+196
+00:09:56,307 --> 00:09:58,487
+And the report is just
+as plain about the rest:
+
+197
+00:09:58,567 --> 00:10:01,187
+the reasons for the erasure
+remain unclear.
+
+198
+00:10:02,507 --> 00:10:05,797
+Then Gears turns to motive.
+Why kill this target at all?
+
+199
+00:10:05,877 --> 00:10:07,447
+And why spend so much trying?
+
+200
+00:10:07,867 --> 00:10:12,367
+Gears starts from the rules.
+The Foundation runs on strict protocols,
+
+201
+00:10:12,447 --> 00:10:16,047
+and one of them is to contain anomalies,
+not eradicate them.
+
+202
+00:10:16,127 --> 00:10:18,384
+Decommissioning,
+meaning destroying an anomaly,
+
+203
+00:10:18,464 --> 00:10:22,887
+is reserved for two situations.
+When it's absolutely necessary.
+
+204
+00:10:22,967 --> 00:10:25,187
+Or when it raises
+no ethical problems at all.
+
+205
+00:10:25,607 --> 00:10:26,917
+So ANTIKILL doesn't fit.
+
+206
+00:10:26,997 --> 00:10:31,007
+Its persistence is out
+of character for the Foundation.
+
+207
+00:10:31,087 --> 00:10:32,507
+And the money points the same way.
+
+208
+00:10:32,587 --> 00:10:35,605
+More resources went
+into this target than into any
+
+209
+00:10:35,685 --> 00:10:38,101
+other single anomaly, or anything else.
+
+210
+00:10:38,181 --> 00:10:42,817
+The vast majority of those funds
+were spent on termination attempts.
+
+211
+00:10:42,897 --> 00:10:44,377
+By that measure, the target must have been
+
+212
+00:10:44,457 --> 00:10:47,527
+a prime threat
+to the Foundation's directives.
+
+213
+00:10:47,947 --> 00:10:51,447
+And yet, Gears writes, there's
+no evidence the threat was imminent.
+
+214
+00:10:51,527 --> 00:10:55,016
+In fact, the project ran
+for most of the past century.
+
+215
+00:10:55,096 --> 00:10:57,743
+If the target had posed
+an existential threat,
+
+216
+00:10:57,823 --> 00:10:59,672
+or a threat to the organization,
+
+217
+00:10:59,752 --> 00:11:03,947
+that threat could not yet have happened
+before the target was erased.
+
+218
+00:11:04,367 --> 00:11:05,977
+So he offers an alternative.
+
+219
+00:11:06,057 --> 00:11:09,917
+Maybe the target had a memetic effect,
+or some other compulsion,
+
+220
+00:11:09,997 --> 00:11:12,437
+that pushed Foundation
+personnel to destroy it.
+
+221
+00:11:12,517 --> 00:11:16,467
+Put simply: maybe the urge to kill
+it came from the target itself.
+
+222
+00:11:16,547 --> 00:11:18,517
+But he doesn't find that likely either.
+
+223
+00:11:18,597 --> 00:11:22,297
+An effect that drastic,
+going unnoticed for several decades?
+
+224
+00:11:22,377 --> 00:11:23,387
+Unlikely.
+
+225
+00:11:23,807 --> 00:11:25,957
+Which leaves the last
+question on his list.
+
+226
+00:11:26,037 --> 00:11:28,797
+Why did everyone hate it? Unconditionally.
+
+227
+00:11:28,877 --> 00:11:29,677
+Universally.
+
+228
+00:11:30,067 --> 00:11:32,707
+The report's answer is one word.
+Inconclusive.
+
+229
+00:11:34,027 --> 00:11:36,727
+Below the findings,
+Gears adds a section of notes.
+
+230
+00:11:36,807 --> 00:11:39,247
+Here the report stops being a report.
+
+231
+00:11:39,327 --> 00:11:41,947
+He writes them himself,
+in the first person.
+
+232
+00:11:42,517 --> 00:11:44,426
+GEARS:
+As former Project ANTIKILL Director,
+
+233
+00:11:44,506 --> 00:11:46,919
+I feel obligated to share
+my anecdotal experience
+
+234
+00:11:46,999 --> 00:11:49,497
+regarding this deeply confusing situation.
+
+235
+00:11:49,917 --> 00:11:53,327
+To be clear: I retain all memories
+of working on the project,
+
+236
+00:11:53,407 --> 00:11:57,087
+insofar as I can discern. I have
+grown rather accustomed to horrifying
+
+237
+00:11:57,167 --> 00:11:59,717
+phenomena over my lengthy tenure
+with the Foundation,
+
+238
+00:11:59,797 --> 00:12:03,757
+yet I distinctly recall
+an intense reaction to…
+
+239
+00:12:03,837 --> 00:12:06,637
+something, on levels both
+administrative and personal.
+
+240
+00:12:07,057 --> 00:12:10,607
+I recall my presence and involvement
+in drafting relevant documents,
+
+241
+00:12:10,687 --> 00:12:14,828
+submitting and approving
+termination attempt requests,
+
+242
+00:12:14,908 --> 00:12:17,659
+organizing increasingly involved projects,
+
+243
+00:12:17,739 --> 00:12:20,544
+and yet,
+I know not the content of these events;
+
+244
+00:12:20,624 --> 00:12:21,936
+hardly any information
+
+245
+00:12:22,016 --> 00:12:25,118
+which would distinguish
+SCP-6820-A from any other item
+
+246
+00:12:25,198 --> 00:12:28,597
+or entity has persisted,
+and none of it is in my head.
+
+247
+00:12:29,017 --> 00:12:31,360
+Strikingly,
+all I can recall of the subject
+
+248
+00:12:31,440 --> 00:12:33,549
+is my emotional relationship to it,
+
+249
+00:12:33,629 --> 00:12:37,167
+which is apparently shared
+by all other ANTIKILL personnel:
+
+250
+00:12:37,247 --> 00:12:40,437
+SCP-6820-A was universally
+perceived as loathsome,
+
+251
+00:12:40,517 --> 00:12:43,257
+directly prejudicial to life,
+and "disgusting".
+
+252
+00:12:43,677 --> 00:12:45,537
+Whatever it was, I detested it,
+
+253
+00:12:45,617 --> 00:12:49,707
+as did my peers and, as it seems,
+all whom it came into contact with.
+
+254
+00:12:49,787 --> 00:12:53,567
+Despite its erasure,
+these feelings have not dissipated,
+
+255
+00:12:53,647 --> 00:12:57,397
+nor have I felt satisfaction
+in our "defeat" of SCP-6820-A.
+
+256
+00:12:57,817 --> 00:13:01,217
+Instead, I am wary
+that we have been manipulated —
+
+257
+00:13:01,297 --> 00:13:05,516
+it is entirely possible that SCP-6820
+brought itself into existence,
+
+258
+00:13:05,596 --> 00:13:07,776
+along with all related memories,
+
+259
+00:13:07,856 --> 00:13:11,447
+during its initial
+reality-restructuring event,
+
+260
+00:13:11,527 --> 00:13:13,671
+and manufactured the supposed existence
+
+261
+00:13:13,751 --> 00:13:17,742
+(and subsequent non-existence)
+of SCP-6820-A to distract us.
+
+262
+00:13:18,042 --> 00:13:21,412
+It appears to have erased
+the access shaft to its chamber,
+
+263
+00:13:21,492 --> 00:13:25,002
+limiting research
+and investigation of its components,
+
+264
+00:13:25,082 --> 00:13:27,772
+immediately following the publishing
+
+265
+00:13:27,852 --> 00:13:30,522
+of information vital
+to the nature of SCP-6820-A.
+
+266
+00:13:30,942 --> 00:13:34,180
+This could be excused
+as it fulfilling its function,
+
+267
+00:13:34,260 --> 00:13:37,722
+keeping SCP-6820-A excluded
+from the Noösphere — though,
+
+268
+00:13:37,802 --> 00:13:42,102
+the fact that our research is still
+intact is contradictory to this.
+
+269
+00:13:42,522 --> 00:13:46,692
+Given that our dedication to such
+a project as ANTIKILL does not "add up",
+
+270
+00:13:46,772 --> 00:13:51,152
+as it were, I am inclined to believe
+that we cannot trust the intelligent,
+
+271
+00:13:51,232 --> 00:13:53,292
+omniscient, omnipotent paraweapon beneath
+
+272
+00:13:53,372 --> 00:13:56,602
+the Foundation's central
+administrative facilities.
+
+273
+00:13:57,022 --> 00:14:00,702
+Recommending immediate
+decommissioning of SCP-6820,
+
+274
+00:14:00,782 --> 00:14:02,142
+by any means necessary.
+
+275
+00:14:02,712 --> 00:14:05,172
+Not the target, this time. The weapon.
+
+276
+00:14:05,252 --> 00:14:09,012
+The man who ran the project
+to erase SCP-6820-A is now asking
+
+277
+00:14:09,092 --> 00:14:13,372
+for the machine itself to be destroyed,
+by any means necessary.
+
+278
+00:14:13,792 --> 00:14:17,882
+Notice what Gears has done.
+He has put two explanations on the table.
+
+279
+00:14:17,962 --> 00:14:20,112
+Maybe the machine invented its own target.
+
+280
+00:14:20,192 --> 00:14:22,332
+Or maybe it is just doing its job.
+
+281
+00:14:22,412 --> 00:14:24,722
+He admits the evidence doesn't settle it.
+
+282
+00:14:24,802 --> 00:14:26,584
+What he's sure of is how he feels about
+
+283
+00:14:26,664 --> 00:14:28,912
+something he can no longer remember.
+
+284
+00:14:29,382 --> 00:14:31,312
+That's where the first file ends.
+
+285
+00:14:31,392 --> 00:14:34,772
+The people who built the weapon
+now want it destroyed.
+
+286
+00:14:34,852 --> 00:14:38,102
+The second file is what they found
+when they looked closer.
+

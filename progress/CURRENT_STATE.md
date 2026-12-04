@@ -1,5 +1,51 @@
 # BÀN GIAO — đọc mục này trước, 2026-12-02 (cập nhật tối)
 
+**V01-r12 đã dựng, 2026-12-04 — chờ user nghe.** User nghe r11 và hạ Lo-Fi 50 → **40** cho mọi thoại vai trong bản ghi, cả P01 và P02. `character_voice_fx.json`: filter mới `capcut-lofi-40` là `context_defaults.recorded_dialogue` (50 giữ làm lịch sử; PHMD +8 dB không đổi); VOICE_LIBRARY, P02_CAPCUT_EDIT cập nhật. Đã kiểm trong draft: 34 clip vai đều Lo-Fi 0,4 (P01: O5-8 6, Genevieve 12, Gears 3, Placeholder 3 kèm David; P02: Gears 10); narrator sạch. Dài 26:26,02 như r11. r9–r11 giữ nguyên.
+
+**V01-r11 đã dựng, 2026-12-04 — chờ user nghe Gears trong CapCut.** Theo yêu cầu user, builder P02 tự gắn CapCut Lo-Fi 50 (Voice filters, không David) lên 10 clip Gears (một clip mỗi câu, 23:28–25:48), clip volume 0 dB, check_flag 3, y như vai trong bản ghi P01; track `P02 Gears (Lo-Fi)`. Phần còn lại giống r10 (26:26,02; P02 11:42,48; SRT 492 cue). r9, r10 giữ nguyên.
+
+**V01-r10 đã dựng, 2026-12-03 — chờ user xem trong CapCut.** User duyệt P02 (chat “Duyệt P02”; `Build approval` đã ghi). Draft `SCP-6820-V01-r10`: mở đầu → P01 → P02 (builder mới theo bảng 74 nhịp), dài 26:26,02; P01 01:40,13; P02 11:42,48. Đã kiểm theo draft: voice/SRT khớp ở đầu P02, sau nghỉ M17, sau 2 beep Gears, cuối P02; beep đúng 1406,15 s và 1548,65 s. SRT `subtitles/V01.en.srt` 492 cue. Mix mô phỏng −13,8 LUFS, true peak +6,0 dBFS (giống r9, không đổi do P02; mô phỏng không có limiter/hiệu ứng CapCut). CREDITS: AKF-A ghi đủ EstrellaYoshte + HarryBlank (bản chỉnh sửa); ảnh AI lô P02 đã vào r10. Beep P02 trong draft tên `P02-REC-BEEP.p3.st.wav` (tránh trùng tên P01). r9 giữ nguyên, chưa xóa. Chưa: FX giọng Gears (user tự thêm), user xem chuyển động/hiệu ứng trong CapCut. Thẻ sơ đồ M12–M14 là plate 1280 phóng lên 1920.
+
+**P02, 2026-12-03 — mọi đoạn đã được user giữ** (M11 v10, M12–M14 v12, M15–M17 v9, M18–M19 v12 có beep Gears). `P02_CAPCUT_EDIT.md` 74 nhịp liền mạch, thêm `fx:Misaligned Glitch` ở 2 chỗ che. Builder `scp6820_p02.py` đã viết lại phần hình theo bảng (bảng VISUALS + đọc chuyển động từ cột Purpose), chạy thử khô (không ghi CapCut) qua `check_placements`: 74 hình, 3 fx, beep, C06 đủ. Còn chờ: user duyệt toàn P02 (`Build approval: pending`) → rồi dựng V01 r10 (mở đầu → P01 → P02). r9 chưa sửa.
+
+**P02 vòng v9, 2026-12-03 — user giữ:** M15–M17 theo `capcut/P02_edit_v9_M15-M17.preview.mp4` (ảnh + chuyển động style P01, 2 thẻ ngày, 1/32,768). Bảng M15–M17 trong `P02_CAPCUT_EDIT.md` đã thay theo v9; resolver `scp6820_p02.py` nhận mốc `LINE@cụm từ` và `P02-M17-C06`. Builder chưa đặt ảnh mới; chưa duyệt toàn P02; r9 chưa sửa. **Trang duyệt template v2 (user 2026-12-03):** `scp-media-review` dùng `assets/review_template.html` + sidecar JSON, font sans dễ đọc, câu hỏi lên đầu, mốc thời gian bấm được, `--verdict`, `--reply`, `--rebuild`; đã chuyển 3 trang P02 (edit, M16, M17) và ghi verdict các vòng cũ. **v10, 2026-12-03:** dựng thử `capcut/P02_v10_M11.preview.mp4` (01:13,77) và `capcut/P02_v10_M18-M19.preview.mp4` (04:35,70) bằng ảnh mới, style như v9 (thẻ `2 AUGUST 2006`, nhịp đen ở “Inconclusive.”, Fade Out 0,8 s cuối). Gears chưa có FX (user tự thêm). **User giữ M11 và M18–M19**; bảng P02_CAPCUT_EDIT.md đã đủ 71 nhịp liền mạch START→END (đã kiểm theo timeline). Còn mở: M12–M14 (v7 sơ đồ + thẻ nhãn + 2 ảnh P01 chèn) chưa có verdict sau phản hồi “không thích ảnh có chữ kiểu học thuật”; đã hỏi user hướng. **Quy tắc mới (user):** trang review chỉ dùng khi so sánh; một file thì gửi link trong chat + nói cần xem gì (skill scp-media-review, AGENTS.md).
+
+**P02 ảnh mới, 2026-12-03:** User bỏ concept v7 (ảnh làm nền cho thẻ chữ) và muốn bớt lặp ảnh P01; theo style P01 (ảnh điện ảnh tối + chuyển động, ít chữ). Đã ghi 11 request **draft** trong `data/images.json`: IMG-M11-01, M11-02, M15-01, M15-02, M16-02, M16-03, M16-04, M17-01, M18-01, M19-01, M19-02. User duyệt cả 11 prompt; tạo 11/11. User giữ 7 (M11-02, M15-01, M16-02, M16-03, M17-01, M19-01, M19-02 — đã `review --keep`, ghi CREDITS). Sửa lỗi theo quy tắc 2026-11-30 (không cần duyệt prompt): M11-01 (ngón tay dài đều — user), M15-02 (đỏ), M16-04 (kính như nhà cao tầng), M18-01 (tường đỏ) → a02 đã tạo và tự xem, đề xuất giữ cả 4; chờ user xem.
+
+**P02 vòng v6:** user đã duyệt vùng mờ Khu C không viền chữ nhật trên cả hai hình chiếu M12–M14. Dùng v6 thay v4 khi dựng, không hỏi lại chi tiết này. Các lựa chọn hình khác và duyệt toàn P02 không thuộc vòng này; chưa sửa r9.
+
+**P02 vòng v5:** đã ráp thử liền M12–M14 (05:17,53; 19 nhịp hình) và thêm vào trang duyệt P02. Chờ nhận xét về cách xen hình hồ sơ/sơ đồ, không hỏi lại blur v4. M19 không nhạc; chưa ghi draft mới.
+
+**P02 vòng v4:** người dùng đã duyệt mức mờ v4 cho vùng che Khu C ở cả hai hình chiếu trong M1–M2. Không cần hỏi lại mức mờ. Đây không phải duyệt toàn P02; r9 chưa sửa, M19 vẫn không nhạc.
+
+**P02 vòng v3:** M19 chốt không nhạc; user sẽ thêm hiệu ứng thoại Gears như P01, giữ narrator sạch. Sơ đồ mẫu 1–2 đổi sang hai hình chiếu đầy đủ có đốm pixel trắng xám che C, chờ duyệt riêng. R9 chưa sửa.
+
+**P02, vòng v2:** Đã làm lại mẫu 1–2 với đúng nhãn A/E/F và mốc lời. Mẫu 3 giữ nguyên không nhạc; mẫu 4A (*Elegy*) và 4B (*Impending Doom Film Trailer*) nhỏ hơn nền cũ 8 LU. Hai tệp đã nhập media theo lời xác nhận license của user. `production/SCP-6820/capcut/P02_edit_review.html` chờ hai quyết định độc lập: hình/nhịp 1–2 và nhạc cuối M19. Không sửa CapCut, chưa duyệt cả part.
+**Đính chính phạm vi duyệt P02:** rút yêu cầu duyệt chung v1. Mẫu 1–2 không phải mẫu chốt chữ/bố cục; mẫu 3–4 chỉ so sánh nhạc M19. Chưa có quyết định mới, chưa dựng lại. Khi cần quyết định về chữ/căn nhịp, trình mẫu có đúng nội dung dự kiến sau khi tự kiểm kỹ thuật.
+
+**Phương án P02 v1, 2026-12-03:** `production/SCP-6820/P02_CAPCUT_EDIT.md`
+có bảng 49 nhịp phủ trọn P02. Đã kiểm mốc theo line ID; bốn đoạn mẫu tại
+`production/SCP-6820/capcut/P02_edit_review.html` để duyệt trích đoạn sơ đồ
+đã bỏ hình học Khu C và lựa chọn nhạc A/B cuối M19. Voice, ảnh M16, C06 và
+khoảng nghỉ M17 giữ nguyên. Chờ duyệt phương án; chưa dựng lại hoặc sửa r9.
+
+**Kiểm lại quy trình dựng 2026-12-03:** User yêu cầu chuẩn bị, chọn và duyệt
+đầy đủ hình/video, voice, SFX, nhạc và hiệu ứng trước khi dựng CapCut. r9
+là bản ráp P02, không phải bản đủ hình. Skill và workflow đã cập nhật;
+builder V01 chặn P02 khi chưa duyệt `production/SCP-6820/P02_CAPCUT_EDIT.md`
+hoặc các đoạn dựng không khớp bảng đặt asset. Việc kế: soạn phương án hình
+và thiết kế các lớp còn thiếu cho P02; giữ duyệt M16/M17, chưa dựng lại.
+
+**Cập nhật 2026-12-03 — P02 đã nối vào CapCut, chờ xem:** Draft `SCP-6820-V01-r9`
+gồm mở đầu → P01 → P02, dài 26:21,425. P02 bắt đầu 11:42,483.
+M16 ảnh minh họa + tỷ lệ tại 20:46,130; M17 C06 tại 21:02,095,
+lời “Section C…” tại 21:03,210. Thẻ chức năng M12–M14 không thể hiện
+hình dạng hoặc vị trí Khu C; không dùng SVG gốc. SRT riêng có 492 cue,
+P00/P01 không đổi, đã kiểm bốn mốc P02. Mix mô phỏng −13,8 LUFS,
+peak +6,0 dBTP trước hiệu ứng giọng CapCut; kiểm lại các câu Placeholder
+trong CapCut trước khi xuất. r7 và r8 còn nguyên, không dọn.
+P03 vẫn tạm hoãn đến khi xong P02.
+
 User tạm dừng để tiếp tục ở chat mới. Mục dưới là trạng thái thật; chi tiết
 từng bước ở "Nhật ký INTRO v2 + V01" ngay sau, và các mục cũ hơn bên dưới.
 
@@ -37,27 +83,121 @@ từng bước ở "Nhật ký INTRO v2 + V01" ngay sau, và các mục cũ hơn
   trong ảnh nên crop trong `CROPS` chỉ nằm ở dải 0,09–0,89 chiều cao). X1/X2 vẫn là crop ảnh P01.
 - **Credit:** `production/SCP-6820/CREDITS.md` (khối description tiếng Anh + bảng kiểm
   license). Cập nhật mỗi khi dùng asset mới.
-- **P02 trở đi:** chưa viết. Outline `scripts-en/SCP-6820/outline.md`; phân loại thoại
+- **P02:** bản nháp M11–M19 đã viết, chờ user review (xem mục "P02 — đang làm"). P03 trở đi chưa viết; phân loại thoại
   đoạn tiếp theo và user duyệt trước khi viết (skill `scp-script-writer`).
 
 ## Dọn dẹp + đồng bộ, 2026-12-02 tối (user duyệt r5)
 
 - Đã xoá `assets/sfx/derived/preview/`. Trạng thái asset đã sửa (RISE #790 → rejected; ROAR, HB-A,
   HB-B-C02, REDACTION-C10, MUS-INTRO → inspected).
-- **Chưa xong:** chuyển draft `SCP-6820-V01-r2/r3/r4` vào Thùng rác. `root_meta_info.json` đã bỏ 3 mục (backup
-  `draft-backups/root_meta_info.before-trash-V01-r2-r4.*.json`) nhưng CapCut đang mở lúc đó → khi CapCut đã
-  thoát: ghi lại 3 mục bỏ ra và chuyển 3 thư mục draft vào Thùng rác.
+- Draft `SCP-6820-V01-r2/r3/r4` đã vào Thùng rác (Finder), bỏ khỏi `root_meta_info.json` (CapCut ghi lại
+  khi thoát nên làm 2 lần; backup trong `draft-backups/`). CapCut chỉ còn `SCP-6820-V01-r5`.
 - Builder CapCut dừng khi timeline STALE/PROVISIONAL (`tools/capcut/timeline_guard.py`); từ P02 đặt giờ theo
   line ID/câu phụ đề (`tools/capcut/timeline_times.py`; skill scp-capcut-builder §2).
+- Drive sync có **loại trừ** (user 2026-12-02): `studio/media-sync.json` → `exclude` (`*.production.*`,
+  `production/*/exports/`, `production/*/capcut/`), sửa ở thẻ *Không đồng bộ*. Video export → `exports/V01.production.mp4`
+  (cũng git-ignore). Video export bị bắt tự động: `tools/exports/exports_tool.py` (video chưa đăng ký
+  ≥ 10 s → *Nghi là export*, Studio chặn upload, nút *Đưa vào exports/* chuyển thành `<VIDEO>[-ĐOẠN].production.*`;
+  builder ghi `exports/spans.json`; user đưa file ra khỏi exports/ = released). Test: server 37/37, python 110.
 - Google Drive (studio trang Đồng bộ): mới upload 1/313 file media (~348 MB chỉ có trên máy). Xem phân tích
   trong chat 2026-12-02; cần upload rồi commit `media.lock.json` + `studio/media-sync.json`.
+
+## P02 — đang làm (bắt đầu 2026-12-02 tối)
+
+**Âm thanh M17, 2026-12-03:** User chọn B (C06, Mixkit #2951) và nghe duyệt WAV gốc. `SFX-P02-M17-RUPTURE` đã được đánh dấu `cleared`. V01-r9 dùng đoạn 0,38 giây và giữ nhịp nghỉ thêm 0,72 giây trước `P02-M17-002`.
+
+**Ảnh M16, 2026-12-03:** User duyệt bản A vòng v2 tại `production/SCP-6820/capcut/P02_M16_review.html`. Đã giữ `IMG-M16-01` (attempt 1), đăng ký asset và cập nhật bản đồ cảnh/credit. V01-r9 dùng ảnh minh họa với `1/32,768` là lớp chữ riêng ở `P02-M16-011`.
+
+**Ưu tiên ngày 2026-12-03:** User yêu cầu tạm hoãn P03 đến khi xong P02. M16 và M17 đã chốt theo hai mục trên.
+
+**Cập nhật voice P02, 2026-12-03:** Đợt 2 đã render đủ 44/44; toàn part có 73/73 take,
+29 đã duyệt và 44 chờ nghe. `P02-M15-003` lỗi khớp chữ ở t01, t02 đạt 1.0.
+Không còn take bị QC báo im lặng hoặc quá ngắn. Timeline hiện hành: 15:04.94, 296 cue,
+20 cảnh báo tốc độ đọc phụ đề trên 21 ký tự/giây. `studio.py validate` OK.
+Danh sách nghe theo ưu tiên: `production/SCP-6820/P02_LISTENING.md`.
+
+**Sửa M16, 2026-12-03:** Đã áp hướng user chọn cho `P02-M16-001` và
+`P02-M16-002`: lời kể dẫn vào báo cáo của Gears, tên giao thức và mã điều tra để
+trên thẻ chữ. Đã sửa thêm 5 câu sau đợt rà nhịp liệt kê (`P02-M11-002`,
+`P02-M13-006`, `P02-M14-004`, `P02-M16-003`, `P02-M16-011`). Giữ nguyên 73 ID.
+Cả 7 take mới đã hiện trong Studio ở take 2, khớp chữ 1.0; `P02-M14-004` đạt
+ở lượt thử lại. Timeline đã build lại: 14:36.10, 285 cue; validate OK.
+
+**P02 voice hoàn tất, 2026-12-03:** Studio ghi nhận 73/73 take đã duyệt
+(63 narrator, 10 Gears). Timeline hiện hành, không stale. Đã lập bản đồ
+chuẩn bị hình/VFX/SFX theo mốc voice ở `production/SCP-6820/SCENE_ASSET_MAP.md`
+mục P02; chưa dựng CapCut.
+
+**Kiểm asset P02:** Đã xem bản render sơ đồ AKF-A (cần che hình dạng C ở cả
+hai hình chiếu) và ảnh trình tự. HTML gốc ghi `1/2^15`, không phải `1/215`
+như bản TXT mất số mũ; `P02-M16-011` đang chờ chốt lời sửa và render lại.
+Cue `P02-M17-RUPTURE` có shortlist C06, C07, C01 trong Studio; chưa tải SFX đầy đủ.
+Đã sửa/render `P02-M16-011` take 3 (khớp chữ 1.0, chờ nghe); timeline mới
+14:38.22, 286 cue, validate OK. Bản thử M17 nghe A/B trong ngữ cảnh:
+`production/SCP-6820/capcut/P02_M17_C06_AB.preview.mp4` (chưa duyệt C06).
+
+**Quy trình mới (user 2026-12-02, áp từ P02):** skill `scp-script-writer` có 2 gate mới. (1) Mỗi phiên viết phải nắm
+trọn SCP: đọc trọn bài gốc, hoặc đọc trọn `research/SCP-XXXX/SOURCE_DIGEST.md` (mẫu `templates/SOURCE_DIGEST_TEMPLATE.md`)
+rồi đọc nguồn của part + mọi chỗ gieo/trả liên quan; ghi tự tóm "SCP này là gì" vào header. (2) Thiết kế bố cục
+part theo `production/STRUCTURE_DESIGN.md` (không mặc định thứ tự hồ sơ), user duyệt. EDITORIAL_CONTRACT "Sequence and
+reveals", NARRATIVE_RETELLING, NEW_SCP_SESSION_PROMPTS, AGENTS.md đã sửa theo. P01 là bản thử, không làm lại.
+
+**Đã làm 2026-12-02:** đọc trọn P1 TXT L1–1860 → `research/SCP-6820/SOURCE_DIGEST.md` (bản đủ ý, chỉ từ bài gốc) →
+`scripts-en/SCP-6820/part02-structure.md` (tự tóm SCP, 2 phương án bố cục + bảng điểm, kiểm gieo/trả, bảng trước/sau).
+**User duyệt 2026-12-02:** PA2 + câu Placeholder-Gears + giữ G/H. Đã sửa `part02-review.md` (bản cũ
+`archive/part02-review-before-structure-2026-12-02.md`): M12 câu cuối, M13 = A→D→B, M14 = E→F→G/H→C. 2.447 từ ~16 phút.
+Kiểm lại: overlap exit 0, dialogue M19 exit 0. **Chờ user review toàn bản** → `studio.py part --status approved` → sync-script → voice.
+**Chất văn (user 2026-12-02: câu kể phẳng, không điện ảnh):** thêm `knowledge/NARRATOR_MOVES_EN.md` Part E (chuẩn điện ảnh
+thân bài + danh sách câu cần tránh + quy trình rà) và bước rà chất văn vào skill (bước 5.4). Đã rà 62 câu narrator P02:
+`scripts-en/SCP-6820/part02-style-pass.md`, 20 câu; **user duyệt, đã áp 2026-12-02** (bản trước
+`archive/part02-review-before-style-pass-2026-12-02.md`), kèm bỏ lặp "one week" ở M16. 2.424 từ ~16 phút. dialogue M19
+exit 0; overlap exit 1 chỉ do trùng vòng tròn với ví dụ Part E (câu của chính P02), 0 trùng inbox/Reddit.
+**User duyệt toàn bản P02 2026-12-02.** sync-script: 73 câu (NARRATOR 63, ROLE_GEARS 10) → `data/script/part02.json`; part P02 =
+approved; validate OK. Vòng nâng cấp scp-english-narration lần 1: +6 mẫu approved, 10 cặp P02 → approved, chưa nâng quy tắc
+(chỉnh sửa của user mới ở 1 part). **Voice duyệt 2026-12-02:** P01 55/55 approved (gồm 4 câu Placeholder mới); P02 29/73 approved (đợt thử; M16-010 = t02).
+TTS: dấu hai chấm trên orbit ổn (ghi TTS_NOTES). **Tiếp theo: đợt 2 P02 (44 câu) khi user yêu cầu.**
+**Voice P02:** đợt thử 29/73 câu đã render 2026-12-02 (M13 trừ M13-010, M19, M12-005, M14-005, M16-010), 29/29 khớp chữ 1.0,
+**chờ user nghe**. Pronunciation mới: PH-GOS = "P.H. Goss". Đợt 2: 44 câu còn lại (gồm M13-010 mới), chờ user yêu cầu.
+**Đổi tên Placeholder (user 2026-12-02, toàn dự án):** "Place H. MD. PhD." / "PHMD" → viết và đọc **Placeholder**. P01: 4 câu narrator sửa +
+render lại (t02, khớp 1.0, chờ user nghe); display name ROLE_PHMD = Placeholder (phụ đề); thẻ CapCut "Placeholder · M.D., Ph.D.";
+P02 M13-010 sửa; ghi vào AGENTS, digest, outline, CHARACTER_VISUALS, VOICE_LIBRARY, character_voice_fx. Timeline P01 build lại
+(09:58,95, 193 cue). **Builder P01:** `remap()` quy đổi mốc viết cứng theo `tools/capcut/scp6820_p01_ref_timeline.json`
+(timeline 30/11); beep và thẻ tên kiểm đúng. Draft hiện hành **SCP-6820-V01-r7**; r5, r6 đã vào Thùng rác 2026-12-02 (CapCut chỉ còn r7).
+M05-002 (user 2026-12-02): đọc chỉ "Placeholder", chữ viết giữ "Placeholder, M.D., Ph.D." → pronunciation riêng trong
+voice_cast.json, take t03 (QC đạt); timeline P01 09:58,35; r7: beep 375,2 / 570,29, thẻ tên theo cue.
+Sự cố: lúc sửa builder đã lỡ xoá khối hằng số (ROLE_CHAIN, NARR_LUFS, ROOM_SPAN…), đã khôi phục từ commit 224ba1f.
+**QC âm thanh (user 2026-12-02):** P02 M16-010 "Reptiles." t01 im lặng dù gateway báo text_match 1.0 → retake t02 có tiếng.
+`voice_tool.py` thêm `audio_qc` (silent/short/number/very_short) khi synth, lệnh `qc`, `report` liệt kê, bulk-review từ chối;
+ngưỡng short < 0,35 (take đã duyệt 0,43–1,0). Quy tắc ghi ở scp-english-narration TTS_NOTES + voice-producer. Test 111 OK.
+Đề xuất chờ user: bỏ NARRATOR_MOVES_EN/EXEMPLARS khỏi danh sách so khi check_overlap (trùng vòng tròn).
+**Skill mới `scp-english-narration` (2026-12-02):** SKILL.md + references/SOURCES.md (7 nguồn đọc trực tiếp, 5 nguồn hỏng ghi rõ),
+EXEMPLARS.md (mẫu P01 đã duyệt + cặp trước/sau P02), TTS_NOTES.md (lỗi bỏ số ở P00 + mục cần thử: dấu hai chấm, gạch dài,
+câu một chữ). Vòng nâng cấp §4: sau mỗi part được duyệt và mỗi lần review voice → thu mẫu, ghi chỉnh sửa của user,
+nâng thành quy tắc khi lặp ≥2 lần, changelog. Đã nối vào scp-script-writer (bước 4, handoff), scp-voice-producer (§4), AGENTS.md. User đã trả lời 4 điểm review của bản nháp:
+(1) đồng ý không đọc "NOTES:"; (2) hỏi nghĩa "Pre-existing structures" (đã giải thích, đề xuất giữ G+H); (3) giữ các câu ĐC;
+(4) giữ checkpoint nhỏ M15.
+
+- Đề xuất P02 = **M11–M19** (Addendum II TXT L832–915 + Addendum III L922–1010), dừng ở "Recommending immediate
+  decommissioning", trước FILE 2/2. Bảng phân loại 3 dòng đã ghi vào outline ("Chờ user duyệt"): II và phần
+  findings III = không phải hội thoại (NARRATOR); NOTES Gears L999–1007 = đề xuất loại 1, ROLE_GEARS đọc nguyên văn.
+- Đã đọc: EDITORIAL_CONTRACT, DIALOGUE_HANDLING, outline, P1 L806–1025, notes (bản đồ II/III), header P01.
+  Sau đó đọc thêm: template, knowledge/README, STYLE_SYNTHESIS, NARRATOR_MOVES_EN, CORPUS_REGISTER, episodes/ADMONITION,
+  corpus 6488 P0032–58/P0140–46, 6747 P0032–48, 6183 P0049–53. EPISODE_BRIEF chưa đọc lại phiên này.
+- **User duyệt 2026-12-02:** P02 = M11–M19; M19 Gears đọc nguyên văn NOTES L999–1007.
+- **Bản nháp P02 đã viết:** `scripts-en/SCP-6820/part02-review.md` (2.378 từ, ~15–16 phút ở 150 wpm).
+  check_dialogue M19 exit 0 (`part02-dialogue-check-M19.md`, chạy trên bản sao P1 có nhãn "Dir. Gears:" trong
+  scratchpad); check_overlap exit 0 (`part02-overlap-report.txt`). **Chờ user review** 4 điểm cuối file (nhãn
+  "NOTES:" không đọc; "Pre-existing structures" cho G+H; các câu ĐC; checkpoint M15). Chưa `part --status`,
+  chưa sync-script, chưa voice.
+- Quarantine: phiên này chưa mở inbox/Reddit/declass.
+- Song song: user đang sync Drive (Studio). Sau sync: commit (khi user yêu cầu) kèm `media.lock.json` + `studio/media-sync.json`.
 
 ## Việc tiếp theo (theo thứ tự)
 
 1. ~~Batch 5 ảnh khu INTRO~~ xong 2026-12-02: duyệt → tạo (10 lần gọi gateway: lần đầu mất
    5 vì máy thiếu Pillow, đã cài `pip --user`) → giữ cả 5 → `CROPS` mới → `SCP-6820-V01-r3` →
    CREDITS.md. Còn: user mở r3 trong CapCut xem INTRO.
-2. **Viết P02** (skill `scp-script-writer`): phân loại thoại → user duyệt → viết → review.
+2. **P02**: phân loại ✔ (duyệt) → viết ✔ → kiểm ✔ → **user review** → `studio.py part --status approved` → sync-script → voice.
 3. Khi có P02: voice → timeline → asset → `scp6820_p02.py` → thêm vào `scp6820_v01.py`
    (skill `scp-capcut-builder` §3).
 4. **Commit:** từ 2026-12-01 chưa commit gì (công cụ `tools/capcut/`, skill mới

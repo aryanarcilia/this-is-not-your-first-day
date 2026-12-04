@@ -1,5 +1,6 @@
 import { QueryClient, useQuery, useQueryClient } from '@tanstack/react-query';
 import type {
+  AssetBulkClear,
   AssetLibrary,
   AssetUpdate,
   FileContent,
@@ -101,12 +102,16 @@ export const syncApi = {
   cancelLogin: () => post('/api/sync/login/cancel'),
   logout: () => post('/api/sync/logout'),
   select: (scopes: string[]) => post<{ selected: string[] }>('/api/sync/selection', { scopes }),
+  exclude: (patterns: string[]) => post<{ exclude: string[] }>('/api/sync/exclude', { patterns }),
+  sweepExports: (scope: string) => post<{ moves: { path: string; to: string; label: string | null }[] }>('/api/sync/exports/sweep', { scope }),
   start: (kind: SyncKind, target: { scopes?: string[]; paths?: string[] }) => post<SyncJob>('/api/sync/jobs', { kind, ...target }),
   cancel: (id: string) => post<SyncJob>(`/api/sync/jobs/cancel?id=${encodeURIComponent(id)}`),
   resume: (id: string) => post<SyncJob>(`/api/sync/jobs/resume?id=${encodeURIComponent(id)}`),
 };
 
 export const api = {
+  bulkClearAssets: (id: string, body: AssetBulkClear) =>
+    request<AssetLibrary>(`/api/projects/${encodeURIComponent(id)}/assets/bulk-clear`, { method: 'PUT', body: JSON.stringify(body) }),
   setCasting: (id: string, body: CastingUpdate) =>
     request<AssetLibrary>(`/api/projects/${encodeURIComponent(id)}/casting`, { method: 'PUT', body: JSON.stringify(body) }),
   reviewVoice: (id: string, part: string, line: string, body: VoiceReviewUpdate) =>

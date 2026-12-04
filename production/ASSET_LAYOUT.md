@@ -38,7 +38,8 @@ production/SCP-XXXX/
 │   ├── ambience/   {found, generated, derived}/
 │   ├── music/      {found, generated, derived}/
 │   └── license-evidence/     # license captures/PDFs/metadata, named <ASSET_ID>.<ext>
-└── capcut/                   # exported notes, renders/previews (not CapCut's own draft folder)
+├── capcut/                   # exported notes, renders/previews (not CapCut's own draft folder)
+└── exports/                  # finished video exports (V01.production.mp4…): NOT in git, NOT on Drive
 ```
 
 Rules:

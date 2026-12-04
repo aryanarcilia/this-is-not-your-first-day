@@ -125,6 +125,38 @@ afterEach(() => {
 });
 
 describe('Drive sync between two machines', () => {
+  it('an unregistered video (finished export) is blocked from upload', async () => {
+    const drive = new FakeDrive();
+    const root = repoA();
+    const VID = `${P}/SCP-0000-V01-r5.mp4`;
+    write(root, VID, Buffer.from('finished-video-bytes'));
+    // temp repo has no tools/exports: the scan cannot run -> fail closed
+    const A = machine(root, drive);
+    expect(states(A)[VID]).toBe('export');
+    await A.ops.push(A.ops.selectFiles({ scopes: [P] }, STATES_FOR.push));
+    expect(drive.uploads).toBe(2);
+    await A.ops.push(A.ops.selectFiles({ scopes: [P] }, ['local', 'modified', 'unchecked', 'export']));
+    expect(drive.uploads).toBe(2);
+  });
+
+  it('excluded files are listed but never uploaded or pulled', async () => {
+    const drive = new FakeDrive();
+    const root = repoA();
+    const OUT = `${P}/exports/V01.production.mp4`;
+    write(root, OUT, Buffer.from('finished-video'));
+    write(root, 'studio/media-sync.json', { exclude: ['*.production.*'] });
+    const A = machine(root, drive);
+    expect(states(A)[OUT]).toBe('excluded');
+    const row = A.state.scopeStatus(P).files.find((f) => f.path === OUT)!;
+    expect(row.excluded_by).toBe('*.production.*');
+    await A.ops.push(A.ops.selectFiles({ scopes: [P] }, STATES_FOR.push));
+    expect(drive.uploads).toBe(2);
+    await A.ops.push([{ ...row, state: 'local' }]); // even a forced row is skipped
+    expect(drive.uploads).toBe(2);
+    const lock = JSON.parse(fs.readFileSync(path.join(A.root, P, 'media.lock.json'), 'utf8'));
+    expect(Object.keys(lock.files)).not.toContain(OUT);
+  });
+
   it('push on A, pull on B: nothing missing, md5 verified, lost files reported', async () => {
     const drive = new FakeDrive();
     const A = machine(repoA(), drive);

@@ -46,13 +46,14 @@ inside CapCut, so the order is:
 
 | Character (continuity) | Role ID | Episode | Aryice voice | CapCut preset (group) | Slider values | Sample / line | Date | Verdict and user note |
 |---|---|---|---|---|---|---|---|---|
-| PHMD (Place H., M.D., Ph.D.) | ROLE_PHMD | SCP-6820 | orbit (same as narrator) | David (Voice characters) + Lo-Fi (Voice filters) in recordings | David: none reported; Lo-Fi strength 50; clip volume +8 dB | P01 PHMD lines (M05-007, M07-011, M09-006) | 2026-12-01 | Kept by user to separate PHMD from narrator. Combine with rec-room-E in recorded scenes |
+| Placeholder (PHMD; source: Place H., M.D., Ph.D.) | ROLE_PHMD | SCP-6820 | orbit (same as narrator) | David (Voice characters) + Lo-Fi (Voice filters) in recordings | David: none reported; Lo-Fi strength 40 (50 until 2026-12-04); clip volume +8 dB | P01 PHMD lines (M05-007, M07-011, M09-006) | 2026-12-01 | Kept by user to separate PHMD from narrator. Combine with rec-room-E in recorded scenes |
 
 ## Context filters
 
 | ID | Use when | Chain / level | Approved |
 |---|---|---|---|
-| capcut-lofi-50 (**default** for recordings, user 2026-12-02) | Character lines inside a recording/transcript. Never on narrator | CapCut Voice filters → **Lo-Fi**, strength 50, resource 7025484400313766402; plain stem −13.5 LUFS + clip volume 0 dB (PHMD +8), user 2026-12-02 final P01. Stacks with David on the same clip | user 2026-12-02, SCP-6820 P01 v9 |
+| capcut-lofi-40 (**default** for recordings, user 2026-12-04) | Character lines inside a recording/transcript. Never on narrator | CapCut Voice filters → **Lo-Fi**, strength 40, resource 7025484400313766402; plain stem −13.5 LUFS + clip volume 0 dB (PHMD +8). Stacks with David on the same clip. Builder applies it to every role clip in P01 and P02 | user 2026-12-04, SCP-6820 V01-r11 (lowered from 50 after hearing Gears) |
+| capcut-lofi-50 (superseded 2026-12-04 by capcut-lofi-40) | Character lines inside a recording/transcript. Never on narrator | CapCut Voice filters → **Lo-Fi**, strength 50, resource 7025484400313766402; plain stem −13.5 LUFS + clip volume 0 dB (PHMD +8), user 2026-12-02 final P01. Stacks with David on the same clip | user 2026-12-02, SCP-6820 P01 v9 |
 | rec-room-E | Character lines inside a recording/transcript. Never on narrator | `character_voice_fx.json` → `filters.rec-room-E`; roles −13.5 LUFS, narrator −14 | user 2026-12-01, SCP-6820 P01 (picked from samples A–G) |
 
 ## Recurring characters registry
@@ -62,4 +63,4 @@ differs. Record changes with a reason.
 
 | Character (continuity) | Role ID used | Voice | Episode approved | Notes |
 |---|---|---|---|---|
-| PHMD (Place H., M.D., Ph.D.) | ROLE_PHMD | orbit + CapCut David | SCP-6820 (2026-12-01) | Shares narrator voice; David keeps him distinct |
+| Placeholder (PHMD; source: Place H., M.D., Ph.D.) | ROLE_PHMD | orbit + CapCut David | SCP-6820 (2026-12-01) | Shares narrator voice; David keeps him distinct |

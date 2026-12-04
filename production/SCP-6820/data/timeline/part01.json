@@ -1,8 +1,8 @@
 {
   "part": "P01",
-  "built_at": "2026-11-30T13:19:00+00:00",
+  "built_at": "2026-12-02T16:10:59+00:00",
   "provisional": false,
-  "inputs_hash": "1c094bbef7efdca6",
+  "inputs_hash": "7cf7deeb1dbadd6a",
   "settings": {
     "gap_same_speaker_s": 0.3,
     "gap_speaker_change_s": 0.45,
@@ -22,38 +22,38 @@
   "audio": {
     "file": "production/SCP-6820/voice/assembled/part01.wav",
     "sample_rate": 24000,
-    "duration_s": 598.759,
-    "sha256": "ee209cce12c839255088ca6a8728e14abf38e30bb0d3e5fc700013fdccaa6252",
+    "duration_s": 598.352,
+    "sha256": "48ae639c48bf534bb5807ab28acea1407a5781c04f1be5757d83e8d3eaf4c0d5",
     "stems": [
       {
         "role": "NARRATOR",
         "file": "production/SCP-6820/voice/assembled/stems/part01/part01.NARRATOR.wav",
-        "sha256": "25b1815bbe561390a7d18603d3e8f8d86f09f9bd45b891e850b0c8c86103db8d"
+        "sha256": "831aeaaf0ef45306018cd15e5214552c06cc13d23cfb365e484b122f969c2c88"
       },
       {
         "role": "ROLE_O5_8",
         "file": "production/SCP-6820/voice/assembled/stems/part01/part01.ROLE_O5_8.wav",
-        "sha256": "344542da320530e4b6119ab5a8d214a36f35094a97ea0862a007b25350ef770a"
+        "sha256": "f2c66da08ac8de845647ca23ab76b4ef567e5c46fd39c36f840dc85cebc13373"
       },
       {
         "role": "ROLE_GENEVIEVE",
         "file": "production/SCP-6820/voice/assembled/stems/part01/part01.ROLE_GENEVIEVE.wav",
-        "sha256": "cea7f2c662c5c35f0dacc1486c5a76ab875e1c639959668f633babddeef5b9fc"
+        "sha256": "a24fa5b1dfa1e542d6bb6b334168092aa9bcaf43edcea98157e6501d42dc7a16"
       },
       {
         "role": "ROLE_GEARS",
         "file": "production/SCP-6820/voice/assembled/stems/part01/part01.ROLE_GEARS.wav",
-        "sha256": "75948c35341228592a46bd2da0ceb65a2b596a3d474133ba21c8de3abdd9e110"
+        "sha256": "56bfd9f01361af84fe16859c6e81371c012f4eadfdf9f565620e0660335794e8"
       },
       {
         "role": "ROLE_PHMD",
         "file": "production/SCP-6820/voice/assembled/stems/part01/part01.ROLE_PHMD.wav",
-        "sha256": "be053bf36fef29b42593db4b45f7c803c1a5bd0891907983203922211c58ef16"
+        "sha256": "76b07edd839c92f3e99f8639f0eed45271c5d40898c4d5ead3c21e365f2994a4"
       },
       {
         "role": "REDACTION",
         "file": "production/SCP-6820/voice/assembled/stems/part01/part01.REDACTION.wav",
-        "sha256": "82a4ca444aec81da0a2c71477990b7b3d8d18ba32865f299c411302fc7dfa38f"
+        "sha256": "1b0bf77c9a93b881ee82696b0aeec206db5416ce10538723a5d71df4a6e39483"
       }
     ]
   },
@@ -304,12 +304,12 @@
       "line_id": "P01-M05-002",
       "scene": "M05",
       "role": "NARRATOR",
-      "take": 1,
+      "take": 3,
       "estimated": false,
       "start_s": 359.5,
-      "end_s": 375.7,
+      "end_s": 374.2,
       "speech_start_s": 359.5,
-      "speech_end_s": 375.58
+      "speech_end_s": 374.08
     },
     {
       "line_id": "P01-M05-003",
@@ -317,10 +317,10 @@
       "role": "ROLE_O5_8",
       "take": 2,
       "estimated": false,
-      "start_s": 376.15,
-      "end_s": 382.73,
-      "speech_start_s": 376.15,
-      "speech_end_s": 382.61
+      "start_s": 374.65,
+      "end_s": 381.23,
+      "speech_start_s": 374.65,
+      "speech_end_s": 381.11
     },
     {
       "line_id": "P01-M05-004",
@@ -328,10 +328,10 @@
       "role": "ROLE_GENEVIEVE",
       "take": 2,
       "estimated": false,
-      "start_s": 383.18,
-      "end_s": 387.9,
-      "speech_start_s": 383.18,
-      "speech_end_s": 387.78
+      "start_s": 381.68,
+      "end_s": 386.4,
+      "speech_start_s": 381.68,
+      "speech_end_s": 386.28
     },
     {
       "line_id": "P01-M05-005",
@@ -339,10 +339,10 @@
       "role": "ROLE_GEARS",
       "take": 2,
       "estimated": false,
-      "start_s": 388.35,
-      "end_s": 390.825,
-      "speech_start_s": 388.35,
-      "speech_end_s": 390.825
+      "start_s": 386.85,
+      "end_s": 389.325,
+      "speech_start_s": 386.85,
+      "speech_end_s": 389.325
     },
     {
       "line_id": "P01-M05-006",
@@ -350,10 +350,10 @@
       "role": "ROLE_O5_8",
       "take": 2,
       "estimated": false,
-      "start_s": 391.275,
-      "end_s": 396.975,
-      "speech_start_s": 391.275,
-      "speech_end_s": 396.855
+      "start_s": 389.775,
+      "end_s": 395.475,
+      "speech_start_s": 389.775,
+      "speech_end_s": 395.355
     },
     {
       "line_id": "P01-M05-007",
@@ -361,21 +361,21 @@
       "role": "ROLE_PHMD",
       "take": 2,
       "estimated": false,
-      "start_s": 397.425,
-      "end_s": 399.245,
-      "speech_start_s": 397.425,
-      "speech_end_s": 399.125
+      "start_s": 395.925,
+      "end_s": 397.745,
+      "speech_start_s": 395.925,
+      "speech_end_s": 397.625
     },
     {
       "line_id": "P01-M05-008",
       "scene": "M05",
       "role": "NARRATOR",
-      "take": 1,
+      "take": 2,
       "estimated": false,
-      "start_s": 399.695,
-      "end_s": 401.334,
-      "speech_start_s": 399.695,
-      "speech_end_s": 401.214
+      "start_s": 398.195,
+      "end_s": 400.235,
+      "speech_start_s": 398.195,
+      "speech_end_s": 400.115
     },
     {
       "line_id": "P01-M05-009",
@@ -383,10 +383,10 @@
       "role": "ROLE_O5_8",
       "take": 2,
       "estimated": false,
-      "start_s": 401.784,
-      "end_s": 403.044,
-      "speech_start_s": 401.784,
-      "speech_end_s": 402.924
+      "start_s": 400.685,
+      "end_s": 401.945,
+      "speech_start_s": 400.685,
+      "speech_end_s": 401.825
     },
     {
       "line_id": "P01-M05-010",
@@ -394,10 +394,10 @@
       "role": "ROLE_GENEVIEVE",
       "take": 2,
       "estimated": false,
-      "start_s": 403.494,
-      "end_s": 405.286,
-      "speech_start_s": 403.494,
-      "speech_end_s": 405.286
+      "start_s": 402.394,
+      "end_s": 404.186,
+      "speech_start_s": 402.394,
+      "speech_end_s": 404.186
     },
     {
       "line_id": "P01-M05-011",
@@ -405,10 +405,10 @@
       "role": "NARRATOR",
       "take": 1,
       "estimated": false,
-      "start_s": 405.736,
-      "end_s": 407.256,
-      "speech_start_s": 405.736,
-      "speech_end_s": 407.136
+      "start_s": 404.636,
+      "end_s": 406.156,
+      "speech_start_s": 404.636,
+      "speech_end_s": 406.036
     },
     {
       "line_id": "P01-M05-012",
@@ -416,10 +416,10 @@
       "role": "ROLE_GENEVIEVE",
       "take": 3,
       "estimated": false,
-      "start_s": 407.706,
-      "end_s": 420.186,
-      "speech_start_s": 407.706,
-      "speech_end_s": 420.066,
+      "start_s": 406.606,
+      "end_s": 419.086,
+      "speech_start_s": 406.606,
+      "speech_end_s": 418.966,
       "redactions": [
         {
           "take_cut_s": [
@@ -427,8 +427,8 @@
             7.0
           ],
           "confident": false,
-          "start_s": 413.731,
-          "end_s": 414.219
+          "start_s": 412.631,
+          "end_s": 413.119
         }
       ],
       "preview": "production/SCP-6820/voice/assembled/lines/part01/P01-M05-012.wav"
@@ -439,10 +439,10 @@
       "role": "NARRATOR",
       "take": 1,
       "estimated": false,
-      "start_s": 420.636,
-      "end_s": 421.362,
-      "speech_start_s": 420.636,
-      "speech_end_s": 421.256
+      "start_s": 419.536,
+      "end_s": 420.262,
+      "speech_start_s": 419.536,
+      "speech_end_s": 420.156
     },
     {
       "line_id": "P01-M06-001",
@@ -450,10 +450,10 @@
       "role": "ROLE_GENEVIEVE",
       "take": 2,
       "estimated": false,
-      "start_s": 422.562,
-      "end_s": 440.994,
-      "speech_start_s": 422.562,
-      "speech_end_s": 440.994
+      "start_s": 421.462,
+      "end_s": 439.894,
+      "speech_start_s": 421.462,
+      "speech_end_s": 439.894
     },
     {
       "line_id": "P01-M06-002",
@@ -461,21 +461,21 @@
       "role": "ROLE_GENEVIEVE",
       "take": 2,
       "estimated": false,
-      "start_s": 441.294,
-      "end_s": 452.874,
-      "speech_start_s": 441.294,
-      "speech_end_s": 452.754
+      "start_s": 440.194,
+      "end_s": 451.774,
+      "speech_start_s": 440.194,
+      "speech_end_s": 451.654
     },
     {
       "line_id": "P01-M06-003",
       "scene": "M06",
       "role": "NARRATOR",
-      "take": 1,
+      "take": 2,
       "estimated": false,
-      "start_s": 453.324,
-      "end_s": 457.404,
-      "speech_start_s": 453.324,
-      "speech_end_s": 457.284
+      "start_s": 452.224,
+      "end_s": 456.744,
+      "speech_start_s": 452.224,
+      "speech_end_s": 456.624
     },
     {
       "line_id": "P01-M06-004",
@@ -483,10 +483,10 @@
       "role": "ROLE_GENEVIEVE",
       "take": 2,
       "estimated": false,
-      "start_s": 457.854,
-      "end_s": 468.051,
-      "speech_start_s": 457.854,
-      "speech_end_s": 468.051
+      "start_s": 457.194,
+      "end_s": 467.391,
+      "speech_start_s": 457.194,
+      "speech_end_s": 467.391
     },
     {
       "line_id": "P01-M07-007",
@@ -494,10 +494,10 @@
       "role": "ROLE_GENEVIEVE",
       "take": 1,
       "estimated": false,
-      "start_s": 469.251,
-      "end_s": 483.711,
-      "speech_start_s": 469.251,
-      "speech_end_s": 483.591
+      "start_s": 468.591,
+      "end_s": 483.051,
+      "speech_start_s": 468.591,
+      "speech_end_s": 482.931
     },
     {
       "line_id": "P01-M07-008",
@@ -505,10 +505,10 @@
       "role": "ROLE_GEARS",
       "take": 2,
       "estimated": false,
-      "start_s": 484.161,
-      "end_s": 489.276,
-      "speech_start_s": 484.161,
-      "speech_end_s": 489.161,
+      "start_s": 483.501,
+      "end_s": 488.616,
+      "speech_start_s": 483.501,
+      "speech_end_s": 488.501,
       "redactions": [
         {
           "take_cut_s": [
@@ -516,8 +516,8 @@
             4.57
           ],
           "confident": false,
-          "start_s": 488.201,
-          "end_s": 488.689
+          "start_s": 487.541,
+          "end_s": 488.029
         }
       ],
       "preview": "production/SCP-6820/voice/assembled/lines/part01/P01-M07-008.wav"
@@ -528,10 +528,10 @@
       "role": "ROLE_GENEVIEVE",
       "take": 1,
       "estimated": false,
-      "start_s": 489.726,
-      "end_s": 490.186,
-      "speech_start_s": 489.726,
-      "speech_end_s": 490.066
+      "start_s": 489.066,
+      "end_s": 489.526,
+      "speech_start_s": 489.066,
+      "speech_end_s": 489.406
     },
     {
       "line_id": "P01-M07-010",
@@ -539,10 +539,10 @@
       "role": "ROLE_O5_8",
       "take": 2,
       "estimated": false,
-      "start_s": 490.636,
-      "end_s": 498.976,
-      "speech_start_s": 490.636,
-      "speech_end_s": 498.856,
+      "start_s": 489.976,
+      "end_s": 498.316,
+      "speech_start_s": 489.976,
+      "speech_end_s": 498.196,
       "redactions": [
         {
           "take_cut_s": [
@@ -550,8 +550,8 @@
             4.57
           ],
           "confident": true,
-          "start_s": 494.466,
-          "end_s": 494.954
+          "start_s": 493.806,
+          "end_s": 494.294
         }
       ],
       "preview": "production/SCP-6820/voice/assembled/lines/part01/P01-M07-010.wav"
@@ -562,10 +562,10 @@
       "role": "ROLE_PHMD",
       "take": 1,
       "estimated": false,
-      "start_s": 499.426,
-      "end_s": 501.966,
-      "speech_start_s": 499.426,
-      "speech_end_s": 501.846
+      "start_s": 498.766,
+      "end_s": 501.306,
+      "speech_start_s": 498.766,
+      "speech_end_s": 501.186
     },
     {
       "line_id": "P01-M07-006",
@@ -573,10 +573,10 @@
       "role": "NARRATOR",
       "take": 1,
       "estimated": false,
-      "start_s": 502.416,
-      "end_s": 506.516,
-      "speech_start_s": 502.416,
-      "speech_end_s": 506.396
+      "start_s": 501.756,
+      "end_s": 505.856,
+      "speech_start_s": 501.756,
+      "speech_end_s": 505.736
     },
     {
       "line_id": "P01-M08-001",
@@ -584,10 +584,10 @@
       "role": "ROLE_GENEVIEVE",
       "take": 3,
       "estimated": false,
-      "start_s": 507.716,
-      "end_s": 518.582,
-      "speech_start_s": 507.716,
-      "speech_end_s": 518.582,
+      "start_s": 507.056,
+      "end_s": 517.922,
+      "speech_start_s": 507.056,
+      "speech_end_s": 517.922,
       "redactions": [
         {
           "take_cut_s": [
@@ -595,8 +595,8 @@
             0.85
           ],
           "confident": false,
-          "start_s": 507.716,
-          "end_s": 508.204
+          "start_s": 507.056,
+          "end_s": 507.544
         },
         {
           "take_cut_s": [
@@ -604,8 +604,8 @@
             3.41
           ],
           "confident": false,
-          "start_s": 510.294,
-          "end_s": 510.781
+          "start_s": 509.634,
+          "end_s": 510.121
         },
         {
           "take_cut_s": [
@@ -613,8 +613,8 @@
             4.17
           ],
           "confident": false,
-          "start_s": 511.176,
-          "end_s": 511.664
+          "start_s": 510.516,
+          "end_s": 511.004
         }
       ],
       "preview": "production/SCP-6820/voice/assembled/lines/part01/P01-M08-001.wav"
@@ -625,10 +625,10 @@
       "role": "ROLE_GENEVIEVE",
       "take": 3,
       "estimated": false,
-      "start_s": 518.882,
-      "end_s": 526.182,
-      "speech_start_s": 518.882,
-      "speech_end_s": 526.062,
+      "start_s": 518.222,
+      "end_s": 525.522,
+      "speech_start_s": 518.222,
+      "speech_end_s": 525.402,
       "redactions": [
         {
           "take_cut_s": [
@@ -636,8 +636,8 @@
             2.18
           ],
           "confident": false,
-          "start_s": 520.142,
-          "end_s": 520.629
+          "start_s": 519.482,
+          "end_s": 519.969
         }
       ],
       "preview": "production/SCP-6820/voice/assembled/lines/part01/P01-M08-002.wav"
@@ -648,10 +648,10 @@
       "role": "ROLE_GEARS",
       "take": 2,
       "estimated": false,
-      "start_s": 526.632,
-      "end_s": 530.312,
-      "speech_start_s": 526.632,
-      "speech_end_s": 530.192
+      "start_s": 525.972,
+      "end_s": 529.652,
+      "speech_start_s": 525.972,
+      "speech_end_s": 529.532
     },
     {
       "line_id": "P01-M08-004",
@@ -659,10 +659,10 @@
       "role": "ROLE_GENEVIEVE",
       "take": 2,
       "estimated": false,
-      "start_s": 530.762,
-      "end_s": 532.282,
-      "speech_start_s": 530.762,
-      "speech_end_s": 532.162
+      "start_s": 530.102,
+      "end_s": 531.622,
+      "speech_start_s": 530.102,
+      "speech_end_s": 531.502
     },
     {
       "line_id": "P01-M09-006",
@@ -670,10 +670,10 @@
       "role": "ROLE_PHMD",
       "take": 2,
       "estimated": false,
-      "start_s": 533.482,
-      "end_s": 541.982,
-      "speech_start_s": 533.482,
-      "speech_end_s": 541.862,
+      "start_s": 532.822,
+      "end_s": 541.322,
+      "speech_start_s": 532.822,
+      "speech_end_s": 541.202,
       "redactions": [
         {
           "take_cut_s": [
@@ -681,8 +681,8 @@
             3.1
           ],
           "confident": false,
-          "start_s": 536.112,
-          "end_s": 536.599
+          "start_s": 535.452,
+          "end_s": 535.939
         }
       ],
       "preview": "production/SCP-6820/voice/assembled/lines/part01/P01-M09-006.wav"
@@ -693,10 +693,10 @@
       "role": "ROLE_GENEVIEVE",
       "take": 2,
       "estimated": false,
-      "start_s": 542.432,
-      "end_s": 555.552,
-      "speech_start_s": 542.432,
-      "speech_end_s": 555.432,
+      "start_s": 541.772,
+      "end_s": 554.892,
+      "speech_start_s": 541.772,
+      "speech_end_s": 554.772,
       "redactions": [
         {
           "take_cut_s": [
@@ -704,8 +704,8 @@
             4.04
           ],
           "confident": true,
-          "start_s": 546.042,
-          "end_s": 546.529
+          "start_s": 545.382,
+          "end_s": 545.869
         }
       ],
       "preview": "production/SCP-6820/voice/assembled/lines/part01/P01-M09-007.wav"
@@ -716,21 +716,21 @@
       "role": "ROLE_O5_8",
       "take": 1,
       "estimated": false,
-      "start_s": 556.002,
-      "end_s": 558.882,
-      "speech_start_s": 556.002,
-      "speech_end_s": 558.762
+      "start_s": 555.342,
+      "end_s": 558.222,
+      "speech_start_s": 555.342,
+      "speech_end_s": 558.102
     },
     {
       "line_id": "P01-M09-004",
       "scene": "M09",
       "role": "NARRATOR",
-      "take": 1,
+      "take": 2,
       "estimated": false,
-      "start_s": 559.332,
-      "end_s": 564.879,
-      "speech_start_s": 559.332,
-      "speech_end_s": 564.772
+      "start_s": 558.672,
+      "end_s": 564.472,
+      "speech_start_s": 558.672,
+      "speech_end_s": 564.352
     },
     {
       "line_id": "P01-M09-005",
@@ -738,10 +738,10 @@
       "role": "ROLE_GENEVIEVE",
       "take": 2,
       "estimated": false,
-      "start_s": 565.329,
-      "end_s": 567.369,
-      "speech_start_s": 565.329,
-      "speech_end_s": 567.249
+      "start_s": 564.922,
+      "end_s": 566.962,
+      "speech_start_s": 564.922,
+      "speech_end_s": 566.842
     },
     {
       "line_id": "P01-M10-001",
@@ -749,10 +749,10 @@
       "role": "NARRATOR",
       "take": 1,
       "estimated": false,
-      "start_s": 568.569,
-      "end_s": 582.789,
-      "speech_start_s": 568.569,
-      "speech_end_s": 582.669
+      "start_s": 568.162,
+      "end_s": 582.382,
+      "speech_start_s": 568.162,
+      "speech_end_s": 582.262
     },
     {
       "line_id": "P01-M10-002",
@@ -760,10 +760,10 @@
       "role": "NARRATOR",
       "take": 1,
       "estimated": false,
-      "start_s": 583.089,
-      "end_s": 598.759,
-      "speech_start_s": 583.139,
-      "speech_end_s": 598.639
+      "start_s": 582.682,
+      "end_s": 598.352,
+      "speech_start_s": 582.732,
+      "speech_end_s": 598.232
     }
   ],
   "gaps": [
@@ -794,32 +794,32 @@
     {
       "kind": "scene_break",
       "label": "M05→M06",
-      "start_s": 421.362,
-      "end_s": 422.562
+      "start_s": 420.262,
+      "end_s": 421.462
     },
     {
       "kind": "scene_break",
       "label": "M06→M07",
-      "start_s": 468.051,
-      "end_s": 469.251
+      "start_s": 467.391,
+      "end_s": 468.591
     },
     {
       "kind": "scene_break",
       "label": "M07→M08",
-      "start_s": 506.516,
-      "end_s": 507.716
+      "start_s": 505.856,
+      "end_s": 507.056
     },
     {
       "kind": "scene_break",
       "label": "M08→M09",
-      "start_s": 532.282,
-      "end_s": 533.482
+      "start_s": 531.622,
+      "end_s": 532.822
     },
     {
       "kind": "scene_break",
       "label": "M09→M10",
-      "start_s": 567.369,
-      "end_s": 568.569
+      "start_s": 566.962,
+      "end_s": 568.162
     }
   ],
   "subtitles": [
@@ -1714,650 +1714,658 @@
     {
       "line_id": "P01-M05-002",
       "start_s": 359.5,
-      "end_s": 363.256,
+      "end_s": 362.66,
       "text": "Four people sit at a black desk\nin the administrative offices.",
-      "cps": 16.5,
+      "cps": 19.6,
       "n": 112
     },
     {
       "line_id": "P01-M05-002",
-      "start_s": 363.336,
-      "end_s": 366.101,
+      "start_s": 362.74,
+      "end_s": 365.21,
       "text": "O5-Eight, the project advisor.\nDirector Gears.",
-      "cps": 16.6,
+      "cps": 18.6,
       "n": 113
     },
     {
       "line_id": "P01-M05-002",
-      "start_s": 366.181,
-      "end_s": 370.31,
-      "text": "The master paratechnician listed\nas Place H., M.D., Ph.D., or PHMD.",
-      "cps": 16.2,
+      "start_s": 365.29,
+      "end_s": 368.93,
+      "text": "The master paratechnician,\nPlaceholder, M.D., Ph.D.",
+      "cps": 14.0,
       "n": 114
     },
     {
       "line_id": "P01-M05-002",
-      "start_s": 370.39,
-      "end_s": 372.52,
+      "start_s": 369.01,
+      "end_s": 371.02,
       "text": "And Genevieve, director of Essophysics.",
-      "cps": 18.3,
+      "cps": 19.4,
       "n": 115
     },
     {
       "line_id": "P01-M05-002",
-      "start_s": 372.6,
-      "end_s": 375.58,
+      "start_s": 371.1,
+      "end_s": 374.08,
       "text": "The recording opens\nwith Eight already objecting.",
       "cps": 16.4,
       "n": 116
     },
     {
       "line_id": "P01-M05-003",
-      "start_s": 376.15,
-      "end_s": 379.27,
+      "start_s": 374.65,
+      "end_s": 377.77,
       "text": "O5-8: — and you didn't think\nto notify the scheduling algorithm?",
       "cps": 20.5,
       "n": 117
     },
     {
       "line_id": "P01-M05-003",
-      "start_s": 379.35,
-      "end_s": 382.61,
+      "start_s": 377.85,
+      "end_s": 381.11,
       "text": "I'm sure you're aware I have\nother projects to oversee.",
       "cps": 16.9,
       "n": 118
     },
     {
       "line_id": "P01-M05-004",
-      "start_s": 383.18,
-      "end_s": 384.64,
+      "start_s": 381.68,
+      "end_s": 383.14,
       "text": "GENEVIEVE: My apologies, Advisor.",
       "cps": 22.6,
       "n": 119
     },
     {
       "line_id": "P01-M05-004",
-      "start_s": 384.72,
-      "end_s": 387.78,
+      "start_s": 383.22,
+      "end_s": 386.28,
       "text": "It was only a few hours ago\nthat the idea was proposed.",
       "cps": 18.0,
       "n": 120
     },
     {
       "line_id": "P01-M05-005",
-      "start_s": 388.35,
-      "end_s": 390.825,
+      "start_s": 386.85,
+      "end_s": 389.325,
       "text": "GEARS: Respectfully,\nthis project takes precedence.",
       "cps": 20.6,
       "n": 121
     },
     {
       "line_id": "P01-M05-006",
-      "start_s": 391.275,
-      "end_s": 394.315,
+      "start_s": 389.775,
+      "end_s": 392.815,
       "text": "O5-8: Yes, but, this meeting\ndoes not, unless you've just",
       "cps": 18.7,
       "n": 122
     },
     {
       "line_id": "P01-M05-006",
-      "start_s": 394.395,
-      "end_s": 396.855,
+      "start_s": 392.895,
+      "end_s": 395.355,
       "text": "solved our longest-standing\ncontainment crisis.",
       "cps": 19.1,
       "n": 123
     },
     {
       "line_id": "P01-M05-007",
-      "start_s": 397.425,
-      "end_s": 399.125,
-      "text": "PHMD: Whew, Eight's optimistic today.",
-      "cps": 21.8,
+      "start_s": 395.925,
+      "end_s": 397.625,
+      "text": "Placeholder: Whew,\nEight's optimistic today.",
+      "cps": 25.9,
       "n": 124
     },
     {
       "line_id": "P01-M05-008",
-      "start_s": 399.695,
-      "end_s": 401.214,
-      "text": "Eight gestures toward PHMD.",
-      "cps": 17.8,
+      "start_s": 398.195,
+      "end_s": 400.115,
+      "text": "Eight gestures toward Placeholder.",
+      "cps": 17.7,
       "n": 125
     },
     {
       "line_id": "P01-M05-009",
-      "start_s": 401.784,
-      "end_s": 402.924,
+      "start_s": 400.685,
+      "end_s": 401.825,
       "text": "O5-8: Does he need to be here?",
       "cps": 26.3,
       "n": 126
     },
     {
       "line_id": "P01-M05-010",
-      "start_s": 403.494,
-      "end_s": 405.286,
+      "start_s": 402.394,
+      "end_s": 404.186,
       "text": "GENEVIEVE:\nAre we trying to delay this meeting?",
       "cps": 26.2,
       "n": 127
     },
     {
       "line_id": "P01-M05-011",
-      "start_s": 405.736,
-      "end_s": 407.136,
+      "start_s": 404.636,
+      "end_s": 406.036,
       "text": "The recording falls silent.",
       "cps": 19.3,
       "n": 128
     },
     {
       "line_id": "P01-M05-012",
-      "start_s": 407.706,
-      "end_s": 410.266,
+      "start_s": 406.606,
+      "end_s": 409.166,
       "text": "GENEVIEVE: I thought not. Now,\nOverseer, I'm aware you've seen tens",
       "cps": 26.2,
       "n": 129
     },
     {
       "line_id": "P01-M05-012",
-      "start_s": 410.346,
-      "end_s": 413.121,
+      "start_s": 409.246,
+      "end_s": 412.021,
       "text": "of thousands of termination\nattempts on █████,",
       "cps": 16.6,
       "n": 130
     },
     {
       "line_id": "P01-M05-012",
-      "start_s": 413.201,
-      "end_s": 416.776,
+      "start_s": 412.101,
+      "end_s": 415.676,
       "text": "and I, of course,\nknow their collective success rate.",
       "cps": 14.8,
       "n": 131
     },
     {
       "line_id": "P01-M05-012",
-      "start_s": 416.856,
-      "end_s": 420.066,
+      "start_s": 415.756,
+      "end_s": 418.966,
       "text": "Your skepticism is warranted,\nbut please hear me in earnest.",
       "cps": 18.7,
       "n": 132
     },
     {
       "line_id": "P01-M05-013",
-      "start_s": 420.636,
-      "end_s": 421.436,
+      "start_s": 419.536,
+      "end_s": 420.336,
       "text": "Eight nods.",
       "cps": 13.7,
       "n": 133
     },
     {
       "line_id": "P01-M06-001",
-      "start_s": 422.562,
-      "end_s": 424.801,
+      "start_s": 421.462,
+      "end_s": 423.701,
       "text": "GENEVIEVE:\nI direct the Essophysics Department,",
       "cps": 21.0,
       "n": 134
     },
     {
       "line_id": "P01-M06-001",
-      "start_s": 424.881,
-      "end_s": 428.143,
+      "start_s": 423.781,
+      "end_s": 427.043,
       "text": "which you all well know is concerned\nwith embodiments —",
       "cps": 16.9,
       "n": 135
     },
     {
       "line_id": "P01-M06-001",
-      "start_s": 428.223,
-      "end_s": 431.222,
+      "start_s": 427.123,
+      "end_s": 430.122,
       "text": "manifestations of concepts within reality.",
       "cps": 14.0,
       "n": 136
     },
     {
       "line_id": "P01-M06-001",
-      "start_s": 431.302,
-      "end_s": 433.849,
+      "start_s": 430.202,
+      "end_s": 432.749,
       "text": "An embodiment of the concept\n\"red\" would carry all",
       "cps": 19.6,
       "n": 137
     },
     {
       "line_id": "P01-M06-001",
-      "start_s": 433.929,
-      "end_s": 438.322,
+      "start_s": 432.829,
+      "end_s": 437.222,
       "text": "of the characteristics conceptually\nassociated with that color,",
       "cps": 14.3,
       "n": 138
     },
     {
       "line_id": "P01-M06-001",
-      "start_s": 438.402,
-      "end_s": 440.994,
+      "start_s": 437.302,
+      "end_s": 439.894,
       "text": "such as being angry,\nor desirable, or malevolent.",
       "cps": 18.9,
       "n": 139
     },
     {
       "line_id": "P01-M06-002",
-      "start_s": 441.294,
-      "end_s": 443.802,
+      "start_s": 440.194,
+      "end_s": 442.702,
       "text": "This is a simplified\nmethod of conceptualizing",
       "cps": 18.3,
       "n": 140
     },
     {
       "line_id": "P01-M06-002",
-      "start_s": 443.882,
-      "end_s": 445.044,
+      "start_s": 442.782,
+      "end_s": 443.944,
       "text": "what's actually going on here;",
       "cps": 25.8,
       "n": 141
     },
     {
       "line_id": "P01-M06-002",
-      "start_s": 445.124,
-      "end_s": 449.058,
+      "start_s": 444.024,
+      "end_s": 447.958,
       "text": "a tangible object or entity\nembodies a memetic structure within",
       "cps": 16.0,
       "n": 142
     },
     {
       "line_id": "P01-M06-002",
-      "start_s": 449.138,
-      "end_s": 452.754,
+      "start_s": 448.038,
+      "end_s": 451.654,
       "text": "the Noösphere by conforming\nto its idealistic ideatic shape.",
       "cps": 16.6,
       "n": 143
     },
     {
       "line_id": "P01-M06-003",
-      "start_s": 453.324,
-      "end_s": 457.284,
-      "text": "PHMD follows along, nodding.\nEight and Gears exchange a confused look.",
-      "cps": 17.7,
+      "start_s": 452.224,
+      "end_s": 454.364,
+      "text": "Placeholder follows along, nodding.",
+      "cps": 16.4,
       "n": 144
     },
     {
-      "line_id": "P01-M06-004",
-      "start_s": 457.854,
-      "end_s": 459.394,
-      "text": "GENEVIEVE: Simply put,\nan embodiment is a physical",
-      "cps": 32.5,
+      "line_id": "P01-M06-003",
+      "start_s": 454.444,
+      "end_s": 456.624,
+      "text": "Eight and Gears exchange a confused look.",
+      "cps": 18.8,
       "n": 145
     },
     {
       "line_id": "P01-M06-004",
-      "start_s": 459.474,
-      "end_s": 461.964,
-      "text": "item that's shaped like an idea.",
-      "cps": 12.9,
+      "start_s": 457.194,
+      "end_s": 458.734,
+      "text": "GENEVIEVE: Simply put,\nan embodiment is a physical",
+      "cps": 32.5,
       "n": 146
     },
     {
       "line_id": "P01-M06-004",
-      "start_s": 462.044,
-      "end_s": 465.064,
-      "text": "And, given the progression\nof human intelligence",
-      "cps": 15.9,
+      "start_s": 458.814,
+      "end_s": 461.304,
+      "text": "item that's shaped like an idea.",
+      "cps": 12.9,
       "n": 147
     },
     {
       "line_id": "P01-M06-004",
-      "start_s": 465.144,
-      "end_s": 468.051,
-      "text": "and development, over time,\nthat shape can change.",
-      "cps": 17.2,
+      "start_s": 461.384,
+      "end_s": 464.404,
+      "text": "And, given the progression\nof human intelligence",
+      "cps": 15.9,
       "n": 148
     },
     {
-      "line_id": "P01-M07-007",
-      "start_s": 469.251,
-      "end_s": 471.567,
-      "text": "This means that, if\nthe essophysical nature",
-      "cps": 18.6,
+      "line_id": "P01-M06-004",
+      "start_s": 464.484,
+      "end_s": 467.391,
+      "text": "and development, over time,\nthat shape can change.",
+      "cps": 17.2,
       "n": 149
     },
     {
       "line_id": "P01-M07-007",
-      "start_s": 471.647,
-      "end_s": 473.561,
-      "text": "of an entity is not readily apparent,",
-      "cps": 19.3,
+      "start_s": 468.591,
+      "end_s": 470.907,
+      "text": "This means that, if\nthe essophysical nature",
+      "cps": 18.6,
       "n": 150
     },
     {
       "line_id": "P01-M07-007",
-      "start_s": 473.641,
-      "end_s": 477.869,
-      "text": "it can be discerned by comparing\nthat entity's change over time to changes",
-      "cps": 17.5,
+      "start_s": 470.987,
+      "end_s": 472.901,
+      "text": "of an entity is not readily apparent,",
+      "cps": 19.3,
       "n": 151
     },
     {
       "line_id": "P01-M07-007",
-      "start_s": 477.949,
-      "end_s": 480.511,
-      "text": "in human conception and ideatic space;",
-      "cps": 14.8,
+      "start_s": 472.981,
+      "end_s": 477.209,
+      "text": "it can be discerned by comparing\nthat entity's change over time to changes",
+      "cps": 17.5,
       "n": 152
     },
     {
       "line_id": "P01-M07-007",
-      "start_s": 480.591,
-      "end_s": 483.591,
-      "text": "a correlation almost\ncertainly indicates causation.",
-      "cps": 17.0,
+      "start_s": 477.289,
+      "end_s": 479.851,
+      "text": "in human conception and ideatic space;",
+      "cps": 14.8,
       "n": 153
     },
     {
-      "line_id": "P01-M07-008",
-      "start_s": 484.161,
-      "end_s": 486.19,
-      "text": "GEARS: So,\nI'm assuming your Department has",
-      "cps": 21.2,
+      "line_id": "P01-M07-007",
+      "start_s": 479.931,
+      "end_s": 482.931,
+      "text": "a correlation almost\ncertainly indicates causation.",
+      "cps": 17.0,
       "n": 154
     },
     {
       "line_id": "P01-M07-008",
-      "start_s": 486.27,
-      "end_s": 489.161,
-      "text": "observed such a correlation\nin █████'s case.",
-      "cps": 15.2,
+      "start_s": 483.501,
+      "end_s": 485.53,
+      "text": "GEARS: So,\nI'm assuming your Department has",
+      "cps": 21.2,
       "n": 155
     },
     {
-      "line_id": "P01-M07-009",
-      "start_s": 489.726,
-      "end_s": 490.526,
-      "text": "GENEVIEVE: Correct.",
-      "cps": 23.7,
+      "line_id": "P01-M07-008",
+      "start_s": 485.61,
+      "end_s": 488.501,
+      "text": "observed such a correlation\nin █████'s case.",
+      "cps": 15.2,
       "n": 156
     },
     {
-      "line_id": "P01-M07-010",
-      "start_s": 490.636,
-      "end_s": 493.396,
-      "text": "O5-8: You must know you're\nnot the first to suggest this.",
-      "cps": 20.7,
+      "line_id": "P01-M07-009",
+      "start_s": 489.066,
+      "end_s": 489.866,
+      "text": "GENEVIEVE: Correct.",
+      "cps": 23.7,
       "n": 157
     },
     {
       "line_id": "P01-M07-010",
-      "start_s": 493.476,
-      "end_s": 495.965,
-      "text": "Whether or not █████'s a conceptual entity",
-      "cps": 16.9,
+      "start_s": 489.976,
+      "end_s": 492.736,
+      "text": "O5-8: You must know you're\nnot the first to suggest this.",
+      "cps": 20.7,
       "n": 158
     },
     {
       "line_id": "P01-M07-010",
-      "start_s": 496.045,
-      "end_s": 498.856,
-      "text": "has no impact on the success\nof the Project.",
-      "cps": 15.7,
+      "start_s": 492.816,
+      "end_s": 495.305,
+      "text": "Whether or not █████'s a conceptual entity",
+      "cps": 16.9,
       "n": 159
     },
     {
-      "line_id": "P01-M07-011",
-      "start_s": 499.426,
-      "end_s": 501.846,
-      "text": "PHMD: If that were true,\nshe wouldn't have called a meeting.",
-      "cps": 24.8,
+      "line_id": "P01-M07-010",
+      "start_s": 495.385,
+      "end_s": 498.196,
+      "text": "has no impact on the success\nof the Project.",
+      "cps": 15.7,
       "n": 160
     },
     {
-      "line_id": "P01-M07-006",
-      "start_s": 502.416,
-      "end_s": 506.396,
-      "text": "Eight opens their mouth, closes it,\nthen motions for Genevieve to go on.",
-      "cps": 18.1,
+      "line_id": "P01-M07-011",
+      "start_s": 498.766,
+      "end_s": 501.186,
+      "text": "Placeholder: If that were true,\nshe wouldn't have called a meeting.",
+      "cps": 27.7,
       "n": 161
     },
     {
-      "line_id": "P01-M08-001",
-      "start_s": 507.716,
-      "end_s": 511.706,
-      "text": "GENEVIEVE: █████ has grown increasingly\n█████ and █████ to containment",
-      "cps": 17.5,
+      "line_id": "P01-M07-006",
+      "start_s": 501.756,
+      "end_s": 505.736,
+      "text": "Eight opens their mouth, closes it,\nthen motions for Genevieve to go on.",
+      "cps": 18.1,
       "n": 162
     },
     {
       "line_id": "P01-M08-001",
-      "start_s": 511.786,
-      "end_s": 513.688,
-      "text": "and termination efforts over time,",
-      "cps": 17.9,
+      "start_s": 507.056,
+      "end_s": 511.046,
+      "text": "GENEVIEVE: █████ has grown increasingly\n█████ and █████ to containment",
+      "cps": 17.5,
       "n": 163
     },
     {
       "line_id": "P01-M08-001",
-      "start_s": 513.768,
-      "end_s": 515.708,
-      "text": "corresponding with the growth",
-      "cps": 14.9,
+      "start_s": 511.126,
+      "end_s": 513.028,
+      "text": "and termination efforts over time,",
+      "cps": 17.9,
       "n": 164
     },
     {
       "line_id": "P01-M08-001",
-      "start_s": 515.788,
-      "end_s": 518.582,
-      "text": "of the human intellectual capacity.",
-      "cps": 12.5,
+      "start_s": 513.108,
+      "end_s": 515.048,
+      "text": "corresponding with the growth",
+      "cps": 14.9,
       "n": 165
     },
     {
-      "line_id": "P01-M08-002",
-      "start_s": 518.882,
-      "end_s": 521.812,
-      "text": "Whatever concept █████\nembodies is extremely complex,",
-      "cps": 18.1,
+      "line_id": "P01-M08-001",
+      "start_s": 515.128,
+      "end_s": 517.922,
+      "text": "of the human intellectual capacity.",
+      "cps": 12.5,
       "n": 166
     },
     {
       "line_id": "P01-M08-002",
-      "start_s": 521.892,
-      "end_s": 526.062,
-      "text": "and is so large that it can only\npartially intersect with the Noösphere.",
-      "cps": 17.3,
+      "start_s": 518.222,
+      "end_s": 521.152,
+      "text": "Whatever concept █████\nembodies is extremely complex,",
+      "cps": 18.1,
       "n": 167
     },
     {
-      "line_id": "P01-M08-003",
-      "start_s": 526.632,
-      "end_s": 528.432,
-      "text": "GEARS: And, if it's\nnot native to human thought,",
-      "cps": 26.7,
+      "line_id": "P01-M08-002",
+      "start_s": 521.232,
+      "end_s": 525.402,
+      "text": "and is so large that it can only\npartially intersect with the Noösphere.",
+      "cps": 17.3,
       "n": 168
     },
     {
       "line_id": "P01-M08-003",
-      "start_s": 528.512,
-      "end_s": 530.192,
-      "text": "it can be removed without risk.",
-      "cps": 18.5,
+      "start_s": 525.972,
+      "end_s": 527.772,
+      "text": "GEARS: And, if it's\nnot native to human thought,",
+      "cps": 26.7,
       "n": 169
     },
     {
-      "line_id": "P01-M08-004",
-      "start_s": 530.762,
-      "end_s": 532.162,
-      "text": "GENEVIEVE: As far as we understand it.",
-      "cps": 27.1,
+      "line_id": "P01-M08-003",
+      "start_s": 527.852,
+      "end_s": 529.532,
+      "text": "it can be removed without risk.",
+      "cps": 18.5,
       "n": 170
     },
     {
-      "line_id": "P01-M09-006",
-      "start_s": 533.482,
-      "end_s": 536.582,
-      "text": "PHMD: Just so I understand:\nwe'll remove █████ from human thought,",
-      "cps": 21.3,
+      "line_id": "P01-M08-004",
+      "start_s": 530.102,
+      "end_s": 531.502,
+      "text": "GENEVIEVE: As far as we understand it.",
+      "cps": 27.1,
       "n": 171
     },
     {
       "line_id": "P01-M09-006",
-      "start_s": 536.662,
-      "end_s": 539.832,
-      "text": "thereby making everyone forget about it?",
-      "cps": 12.6,
+      "start_s": 532.822,
+      "end_s": 535.922,
+      "text": "Placeholder: Just so I understand:\nwe'll remove █████ from human thought,",
+      "cps": 23.5,
       "n": 172
     },
     {
       "line_id": "P01-M09-006",
-      "start_s": 539.912,
-      "end_s": 541.862,
-      "text": "What good will that accomplish?",
-      "cps": 15.9,
+      "start_s": 536.002,
+      "end_s": 539.172,
+      "text": "thereby making everyone forget about it?",
+      "cps": 12.6,
       "n": 173
     },
     {
-      "line_id": "P01-M09-007",
-      "start_s": 542.432,
-      "end_s": 543.762,
-      "text": "GENEVIEVE: You misunderstand.",
-      "cps": 21.8,
+      "line_id": "P01-M09-006",
+      "start_s": 539.252,
+      "end_s": 541.202,
+      "text": "What good will that accomplish?",
+      "cps": 15.9,
       "n": 174
     },
     {
       "line_id": "P01-M09-007",
-      "start_s": 543.842,
-      "end_s": 548.212,
-      "text": "I am suggesting we eject\nthe █████-concept from the Noösphere.",
-      "cps": 14.2,
+      "start_s": 541.772,
+      "end_s": 543.102,
+      "text": "GENEVIEVE: You misunderstand.",
+      "cps": 21.8,
       "n": 175
     },
     {
       "line_id": "P01-M09-007",
-      "start_s": 548.292,
-      "end_s": 551.652,
-      "text": "If there are no minds able\nto comprehend a given concept,",
-      "cps": 17.0,
+      "start_s": 543.182,
+      "end_s": 547.552,
+      "text": "I am suggesting we eject\nthe █████-concept from the Noösphere.",
+      "cps": 14.2,
       "n": 176
     },
     {
       "line_id": "P01-M09-007",
-      "start_s": 551.732,
-      "end_s": 553.282,
-      "text": "its embodiments are broken —",
-      "cps": 18.1,
+      "start_s": 547.632,
+      "end_s": 550.992,
+      "text": "If there are no minds able\nto comprehend a given concept,",
+      "cps": 17.0,
       "n": 177
     },
     {
       "line_id": "P01-M09-007",
-      "start_s": 553.362,
-      "end_s": 555.432,
-      "text": "they return to following natural law.",
-      "cps": 17.9,
+      "start_s": 551.072,
+      "end_s": 552.622,
+      "text": "its embodiments are broken —",
+      "cps": 18.1,
       "n": 178
     },
     {
-      "line_id": "P01-M09-008",
-      "start_s": 556.002,
-      "end_s": 558.762,
-      "text": "O5-8: Meaning what, exactly?\nThey become non-Anomalous?",
-      "cps": 19.9,
+      "line_id": "P01-M09-007",
+      "start_s": 552.702,
+      "end_s": 554.772,
+      "text": "they return to following natural law.",
+      "cps": 17.9,
       "n": 179
     },
     {
-      "line_id": "P01-M09-004",
-      "start_s": 559.332,
-      "end_s": 561.682,
-      "text": "PHMD and Genevieve exchange a look.",
-      "cps": 14.9,
+      "line_id": "P01-M09-008",
+      "start_s": 555.342,
+      "end_s": 558.102,
+      "text": "O5-8: Meaning what, exactly?\nThey become non-Anomalous?",
+      "cps": 19.9,
       "n": 180
     },
     {
       "line_id": "P01-M09-004",
-      "start_s": 561.762,
-      "end_s": 564.772,
-      "text": "The transcript describes it\nas apparent realization.",
-      "cps": 17.3,
+      "start_s": 558.672,
+      "end_s": 561.152,
+      "text": "Placeholder and Genevieve exchange a look.",
+      "cps": 16.9,
       "n": 181
     },
     {
-      "line_id": "P01-M09-005",
-      "start_s": 565.329,
-      "end_s": 567.249,
-      "text": "GENEVIEVE: Better yet —\nthey become killable.",
-      "cps": 23.4,
+      "line_id": "P01-M09-004",
+      "start_s": 561.232,
+      "end_s": 564.352,
+      "text": "The transcript describes it\nas apparent realization.",
+      "cps": 16.7,
       "n": 182
     },
     {
-      "line_id": "P01-M10-001",
-      "start_s": 568.569,
-      "end_s": 570.459,
-      "text": "That closes the conference transcript.",
-      "cps": 20.1,
+      "line_id": "P01-M09-005",
+      "start_s": 564.922,
+      "end_s": 566.842,
+      "text": "GENEVIEVE: Better yet —\nthey become killable.",
+      "cps": 23.4,
       "n": 183
     },
     {
       "line_id": "P01-M10-001",
-      "start_s": 570.539,
-      "end_s": 572.869,
-      "text": "Its afterword records the next step:",
-      "cps": 15.5,
+      "start_s": 568.162,
+      "end_s": 570.052,
+      "text": "That closes the conference transcript.",
+      "cps": 20.1,
       "n": 184
     },
     {
       "line_id": "P01-M10-001",
-      "start_s": 572.949,
-      "end_s": 575.675,
-      "text": "a new ANTIKILL sub-proposal\nis being drafted",
-      "cps": 16.1,
+      "start_s": 570.132,
+      "end_s": 572.462,
+      "text": "Its afterword records the next step:",
+      "cps": 15.5,
       "n": 185
     },
     {
       "line_id": "P01-M10-001",
-      "start_s": 575.755,
-      "end_s": 578.399,
-      "text": "for express approval by Administration.",
-      "cps": 14.8,
+      "start_s": 572.542,
+      "end_s": 575.268,
+      "text": "a new ANTIKILL sub-proposal\nis being drafted",
+      "cps": 16.1,
       "n": 186
     },
     {
       "line_id": "P01-M10-001",
-      "start_s": 578.479,
-      "end_s": 582.669,
-      "text": "Relevant, loyal personnel are to be\nreassigned in advance where needed.",
-      "cps": 16.9,
+      "start_s": 575.348,
+      "end_s": 577.992,
+      "text": "for express approval by Administration.",
+      "cps": 14.8,
       "n": 187
     },
     {
-      "line_id": "P01-M10-002",
-      "start_s": 583.139,
-      "end_s": 585.719,
-      "text": "They have not yet described\nthe weapon's design.",
-      "cps": 18.6,
+      "line_id": "P01-M10-001",
+      "start_s": 578.072,
+      "end_s": 582.262,
+      "text": "Relevant, loyal personnel are to be\nreassigned in advance where needed.",
+      "cps": 16.9,
       "n": 188
     },
     {
       "line_id": "P01-M10-002",
-      "start_s": 585.799,
-      "end_s": 588.669,
-      "text": "They have established what\nthey want it to change:",
-      "cps": 17.4,
+      "start_s": 582.732,
+      "end_s": 585.312,
+      "text": "They have not yet described\nthe weapon's design.",
+      "cps": 18.6,
       "n": 189
     },
     {
       "line_id": "P01-M10-002",
-      "start_s": 588.749,
-      "end_s": 591.069,
-      "text": "not just the target's physical condition,",
-      "cps": 17.7,
+      "start_s": 585.392,
+      "end_s": 588.262,
+      "text": "They have established what\nthey want it to change:",
+      "cps": 17.4,
       "n": 190
     },
     {
       "line_id": "P01-M10-002",
-      "start_s": 591.149,
-      "end_s": 595.149,
-      "text": "but the conceptual conditions\nthat let it resist termination.",
-      "cps": 15.2,
+      "start_s": 588.342,
+      "end_s": 590.662,
+      "text": "not just the target's physical condition,",
+      "cps": 17.7,
       "n": 191
     },
     {
       "line_id": "P01-M10-002",
-      "start_s": 595.229,
-      "end_s": 598.639,
+      "start_s": 590.742,
+      "end_s": 594.742,
+      "text": "but the conceptual conditions\nthat let it resist termination.",
+      "cps": 15.2,
+      "n": 192
+    },
+    {
+      "line_id": "P01-M10-002",
+      "start_s": 594.822,
+      "end_s": 598.232,
       "text": "The next document is the proposal\nfor building that weapon.",
       "cps": 17.3,
-      "n": 192
+      "n": 193
     }
   ],
   "exports": {
@@ -2376,23 +2384,23 @@
     "cue 83 (P01-M04-004) reads at 21.8 chars/s",
     "cue 100 (P01-M04-006) reads at 23.0 chars/s",
     "cue 119 (P01-M05-004) reads at 22.6 chars/s",
-    "cue 124 (P01-M05-007) reads at 21.8 chars/s",
+    "cue 124 (P01-M05-007) reads at 25.9 chars/s",
     "cue 126 (P01-M05-009) reads at 26.3 chars/s",
     "cue 127 (P01-M05-010) reads at 26.2 chars/s",
     "cue 129 (P01-M05-012) reads at 26.2 chars/s",
     "cue 141 (P01-M06-002) reads at 25.8 chars/s",
-    "cue 145 (P01-M06-004) reads at 32.5 chars/s",
-    "cue 154 (P01-M07-008) reads at 21.2 chars/s",
-    "cue 156 (P01-M07-009) reads at 23.7 chars/s",
-    "cue 160 (P01-M07-011) reads at 24.8 chars/s",
-    "cue 168 (P01-M08-003) reads at 26.7 chars/s",
-    "cue 170 (P01-M08-004) reads at 27.1 chars/s",
-    "cue 171 (P01-M09-006) reads at 21.3 chars/s",
-    "cue 174 (P01-M09-007) reads at 21.8 chars/s",
-    "cue 182 (P01-M09-005) reads at 23.4 chars/s"
+    "cue 146 (P01-M06-004) reads at 32.5 chars/s",
+    "cue 155 (P01-M07-008) reads at 21.2 chars/s",
+    "cue 157 (P01-M07-009) reads at 23.7 chars/s",
+    "cue 161 (P01-M07-011) reads at 27.7 chars/s",
+    "cue 169 (P01-M08-003) reads at 26.7 chars/s",
+    "cue 171 (P01-M08-004) reads at 27.1 chars/s",
+    "cue 172 (P01-M09-006) reads at 23.5 chars/s",
+    "cue 175 (P01-M09-007) reads at 21.8 chars/s",
+    "cue 183 (P01-M09-005) reads at 23.4 chars/s"
   ],
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-11-30T13:19:00+00:00",
-  "revision": 9
+  "updated_at": "2026-12-02T16:10:59+00:00",
+  "revision": 11
 }

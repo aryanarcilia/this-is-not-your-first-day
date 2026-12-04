@@ -6,16 +6,25 @@
 // {size, md5, drive_id, uploaded_at}. Another machine pulls exactly what the lock lists.
 import { Injectable } from '@nestjs/common';
 import type { FileState, ScopeFile, ScopeStatus } from '@studio/shared';
-import { execFileSync } from 'node:child_process';
+import { execFile, execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { AssetsService } from '../assets/assets.service';
 import { ext, isMedia } from '../assets/media';
 import { RepoService } from '../repo/repo.service';
 import { md5OfFile } from './drive.service';
+import { cleanPatterns, compileExclude, excludedBy, type ExcludeRule } from './exclude';
 import { SyncConfig, readJsonFile, writePrivate } from './sync.config';
 
 export const LOCK_NAME = 'media.lock.json';
+const VIDEO_EXT = new Set(['.mp4', '.mov', '.m4v', '.webm']);
+const EXPORTS_TOOL = 'tools/exports/exports_tool.py';
+
+export interface ExportSuspect {
+  path: string;
+  label: string | null;
+  duration_s: number | null;
+}
 /** Synced besides images/video/audio: archives and layered sources. */
 const EXTRA_EXT = new Set(['.zip', '.psd', '.aep', '.prproj', '.pdf']);
 const SKIP = /(^|\/)(data|node_modules|\.git)(\/|$)|(^|\/)\.|\.part$|\.tmp$/;
@@ -38,6 +47,8 @@ export class SyncStateService {
   private lockCache = new Map<string, { mtime: number; lock: LockDoc }>();
   private hashes: Record<string, { size: number; mtimeMs: number; md5: string }> | null = null;
   private saveTimer: NodeJS.Timeout | null = null;
+  private excludeCache = { key: '', rules: [] as ExcludeRule[] };
+  private exportCache = new Map<string, { key: string; map: Map<string, ExportSuspect> }>();
   readonly hashing = { running: false, done: 0, total: 0, current: null as string | null };
 
   constructor(
@@ -82,6 +93,104 @@ export class SyncStateService {
     const clean = String(name || '').replace(/\/+$/, '');
     const scopes = this.listScopes();
     return scopes.find((s) => s === clean) || scopes.find((s) => s === `production/${clean}`) || null;
+  }
+
+  // ------------------------------------------------------------ exclude
+
+  /** Patterns from studio/media-sync.json → "exclude" (committed: same on every machine). */
+  excludePatterns(): string[] {
+    return cleanPatterns(this.cfg.readRepoConfig().exclude);
+  }
+
+  setExcludePatterns(patterns: unknown): string[] {
+    const clean = cleanPatterns(patterns);
+    this.cfg.writeRepoConfig({ exclude: clean });
+    return clean;
+  }
+
+  private rules(): ExcludeRule[] {
+    const list = this.excludePatterns();
+    const key = list.join('\n');
+    if (key !== this.excludeCache.key) this.excludeCache = { key, rules: compileExclude(list) };
+    return this.excludeCache.rules;
+  }
+
+  /** Pattern that keeps `rel` off Drive (never uploaded, never pulled), or null. */
+  excludedBy(rel: string): string | null {
+    return excludedBy(this.rules(), rel);
+  }
+
+  // ------------------------------------------------------------ finished exports
+
+  private python() {
+    return process.env.STUDIO_PYTHON || 'python3';
+  }
+
+  /**
+   * Unregistered videos that look like a finished export (whole video or a complete
+   * segment): tools/exports/exports_tool.py scan decides (one rule set for CLI and UI).
+   * They are blocked from upload until moved into exports/ or released by the user.
+   * If the tool cannot run, every unregistered, unexcluded video is treated as one
+   * (fail closed: a finished video must not reach Drive by accident).
+   */
+  exportSuspects(scope: string): Map<string, ExportSuspect> {
+    const id = scope.split('/')[1];
+    const videos = this.localCandidates(scope).filter((p) => VIDEO_EXT.has(ext(p)) && !this.excludedBy(p) && !p.startsWith(`${scope}/exports/`));
+    if (!videos.length || !/^SCP-/.test(id)) return new Map();
+    const sig = (rel: string) => {
+      const st = this.stat(rel);
+      return st ? `${st.size}:${st.mtimeMs}` : '-';
+    };
+    const key = [...videos.map((p) => `${p}=${sig(p)}`), sig('studio/media-sync.json'), sig(`${scope}/data/assets.json`), sig(`${scope}/exports/spans.json`)].join('|');
+    const hit = this.exportCache.get(scope);
+    if (hit && hit.key === key) return hit.map;
+    let list: ExportSuspect[];
+    try {
+      const out = execFileSync(this.python(), [path.join(this.repo.root, EXPORTS_TOOL), 'scan', '--episode', id, '--json'], {
+        cwd: this.repo.root,
+        timeout: 120_000,
+        env: { ...process.env, STUDIO_REPO_ROOT: this.repo.root, PYTHONIOENCODING: 'utf-8' },
+        stdio: ['ignore', 'pipe', 'pipe'],
+      });
+      list = JSON.parse(out.toString('utf8').trim().split('\n').pop() || '{}').suspects ?? [];
+    } catch {
+      const registered = new Set(this.registeredPaths(id));
+      list = videos.filter((p) => !registered.has(p)).map((p) => ({ path: p, label: null, duration_s: null }));
+    }
+    const map = new Map(list.map((s) => [s.path, s]));
+    // the scan may record a release in media-sync.json: key on the state after it
+    this.exportCache.set(scope, { key: [...videos.map((p) => `${p}=${sig(p)}`), sig('studio/media-sync.json'), sig(`${scope}/data/assets.json`), sig(`${scope}/exports/spans.json`)].join('|'), map });
+    return map;
+  }
+
+  private registeredPaths(id: string): string[] {
+    try {
+      return this.assets.library(id).registered.map((a) => a.file?.path).filter(Boolean) as string[];
+    } catch {
+      return [];
+    }
+  }
+
+  /** Move suspected exports into <scope>/exports/ as *.production.* (exports_tool sweep --apply). */
+  sweepExports(scope: string): Promise<{ moves: { path: string; to: string; label: string | null }[]; released: { path: string }[] }> {
+    const id = scope.split('/')[1];
+    return new Promise((resolve, reject) => {
+      execFile(
+        this.python(),
+        [path.join(this.repo.root, EXPORTS_TOOL), 'sweep', '--episode', id, '--apply', '--json'],
+        { cwd: this.repo.root, timeout: 600_000, env: { ...process.env, STUDIO_REPO_ROOT: this.repo.root, PYTHONIOENCODING: 'utf-8' } },
+        (err, stdout, stderr) => {
+          this.exportCache.delete(scope);
+          this.tracked.at = 0;
+          if (err) return reject(new Error(`exports_tool sweep lỗi: ${(stderr || err.message).slice(0, 500)}`));
+          try {
+            resolve(JSON.parse(stdout.trim().split('\n').pop() || '{}'));
+          } catch {
+            reject(new Error('exports_tool không trả JSON'));
+          }
+        },
+      );
+    });
   }
 
   // ------------------------------------------------------------ git-tracked
@@ -213,8 +322,15 @@ export class SyncStateService {
    * remote    only on Drive (pull it, or stream it)
    * unchecked in lock and same size, md5 not computed yet
    * lost      referenced by the project data, but neither on this machine nor on Drive
+   * excluded  matches an exclude pattern: never uploaded or pulled (a copy already on
+   *           Drive stays there until removed by hand)
+   * export    unregistered video that looks like a finished export: upload blocked
+   *           until it is moved into exports/ (sweep) or released by the user
    */
   fileState(rel: string, entry = this.lockEntry(rel), st = this.stat(rel)): FileState {
+    if (this.excludedBy(rel)) return 'excluded';
+    const scope = this.scopeOf(rel);
+    if (st && scope && this.exportSuspects(scope).has(rel)) return 'export';
     if (!st) return entry?.drive_id ? 'remote' : 'lost';
     if (!entry?.drive_id) return 'local';
     if (entry.size !== st.size) return 'modified';
@@ -246,6 +362,7 @@ export class SyncStateService {
     const lock = this.readLock(scope);
     const tracked = this.gitTracked();
     const paths = new Set([...this.localCandidates(scope), ...Object.keys(lock.files), ...this.referenced(scope).filter((p) => !tracked.has(p))]);
+    const suspects = this.exportSuspects(scope);
     const files: ScopeFile[] = [...paths].sort().map((p) => {
       const st = this.stat(p);
       const entry = lock.files[p];
@@ -256,6 +373,8 @@ export class SyncStateService {
         local: Boolean(st),
         drive_id: entry?.drive_id ?? null,
         uploaded_at: entry?.uploaded_at ?? null,
+        excluded_by: this.excludedBy(p),
+        export_label: suspects.get(p)?.label ?? null,
       };
     });
     const summary: ScopeStatus['summary'] = {};
@@ -270,7 +389,7 @@ export class SyncStateService {
   /** Hash every unhashed candidate so statuses become exact. Safe to call repeatedly. */
   async hashAll(scopes = this.listScopes()) {
     if (this.hashing.running) return;
-    const todo = scopes.flatMap((s) => this.localCandidates(s)).filter((p) => !this.cachedMd5(p));
+    const todo = scopes.flatMap((s) => this.localCandidates(s)).filter((p) => !this.excludedBy(p) && !this.cachedMd5(p));
     Object.assign(this.hashing, { running: true, done: 0, total: todo.length, current: null });
     try {
       for (const p of todo) {

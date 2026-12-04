@@ -64,6 +64,7 @@ export class SyncController {
       repo_config_file: 'studio/media-sync.json',
       scopes: this.state.listScopes(),
       selected: this.state.selectedScopes(),
+      exclude: this.state.excludePatterns(),
       hashing: { ...this.state.hashing },
       busy: this.jobs.busy(),
     };
@@ -112,6 +113,26 @@ export class SyncController {
   @Post('selection')
   selection(@Body() body: { scopes: string[] }) {
     return wrap(() => ({ selected: this.state.setSelectedScopes(Array.isArray(body?.scopes) ? body.scopes : []) }));
+  }
+
+  /** Replace the exclude patterns (one per line or an array). Refused while a job runs. */
+  @Post('exclude')
+  exclude(@Body() body: { patterns: string[] | string }) {
+    return wrap(() => {
+      if (this.jobs.busy()) throw new SyncError('Đang có job chạy. Đợi xong hoặc dừng job rồi mới đổi danh sách loại trừ.');
+      return { exclude: this.state.setExcludePatterns(body?.patterns) };
+    });
+  }
+
+  /** Move suspected finished exports of one project into exports/ (*.production.*). */
+  @Post('exports/sweep')
+  sweepExports(@Body() body: { scope: string }) {
+    return wrap(async () => {
+      if (this.jobs.busy()) throw new SyncError('Đang có job chạy. Đợi xong rồi mới chuyển file.');
+      const s = this.state.resolveScope(body?.scope);
+      if (!s) throw new SyncError(`Không có phạm vi ${body?.scope}`);
+      return this.state.sweepExports(s);
+    });
   }
 
   @Get('jobs')

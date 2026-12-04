@@ -2,11 +2,1841 @@
   "schema_version": 1,
   "note": "Bản đồ media ↔ Google Drive. Ghi bởi SCP Studio (trang Đồng bộ). Không sửa tay. Commit file này để máy khác pull được.",
   "files": {
+    "production/SCP-6820/assets/license-evidence/MUS-INTRO-ytal-license.png": {
+      "size": 92017,
+      "md5": "6bb917506438514de3d0f2cc80a2b4aa",
+      "drive_id": "1hLu5xoBZJPppB4r0FPkkCC6EB5-gvlhL",
+      "uploaded_at": "2026-12-02T12:58:03.312Z"
+    },
+    "production/SCP-6820/assets/license-evidence/MUS-INTRO-ytal-listing.png": {
+      "size": 39182,
+      "md5": "5123a703007c9e596d423b9aae2a8894",
+      "drive_id": "1NPc1l3vJ228uFs9NjDC2ewEeRcceT2Eo",
+      "uploaded_at": "2026-12-02T12:58:06.870Z"
+    },
+    "production/SCP-6820/assets/music/derived/MUS-INTRO-EDIT.wav": {
+      "size": 7872078,
+      "md5": "4cd7d57a21f60e1251afb834ce8ea8cd",
+      "drive_id": "1r3cXcH2OlCb-GxuBr9Z5zu2WE6UYLPEk",
+      "uploaded_at": "2026-12-02T12:58:39.692Z"
+    },
+    "production/SCP-6820/assets/music/found/MUS-INTRO.mp3": {
+      "size": 4302926,
+      "md5": "a503b2994fd1a1d1a621b2e8a862dacc",
+      "drive_id": "1fc9kKqPnMrUBO9YXg3vFI2kiME-ROXth",
+      "uploaded_at": "2026-12-02T12:58:58.935Z"
+    },
+    "production/SCP-6820/assets/sfx/derived/SFX-INTRO-HEARTBEAT.wav": {
+      "size": 6499278,
+      "md5": "f591017b15ef6e1d919e1e3918ee0fd6",
+      "drive_id": "1xLuVR_aFuBNOelgakUi4NfZOVgkP4zQP",
+      "uploaded_at": "2026-12-02T12:59:33.894Z"
+    },
+    "production/SCP-6820/assets/sfx/derived/SFX-REDACTION-C10-psy-source.wav": {
+      "size": 86060,
+      "md5": "d459604b93d954e22165555e410b32b9",
+      "drive_id": "1Fx23LKnMxAvfHh_sKV-VB2DWaHydzWBy",
+      "uploaded_at": "2026-12-02T12:59:36.659Z"
+    },
+    "production/SCP-6820/assets/sfx/derived/SFX-REDACTION-CUT.wav": {
+      "size": 27502,
+      "md5": "be59e049a92c1afa96f4ee8f6c0fb5ac",
+      "drive_id": "1UVkkc43bkeO9WLWduciQKTAQxxTdnS8j",
+      "uploaded_at": "2026-12-02T12:59:40.319Z"
+    },
+    "production/SCP-6820/assets/sfx/found/SFX-INTRO-HB-A.wav": {
+      "size": 195048,
+      "md5": "f17f83e4ce07eea6ada2299f4281a72c",
+      "drive_id": "1mnwJjpC3sMq5P0Wo0xon4IVlgHlPTh-l",
+      "uploaded_at": "2026-12-02T12:59:45.788Z"
+    },
+    "production/SCP-6820/assets/sfx/found/SFX-INTRO-HB-B-C02.mp3": {
+      "size": 211934,
+      "md5": "83d5b37ab5d6db2d0082c10600f9ab18",
+      "drive_id": "1qap6ZK8JPy3NYPibGQqmgp-oHDaMI_B8",
+      "uploaded_at": "2026-12-02T12:59:49.713Z"
+    },
+    "production/SCP-6820/assets/sfx/found/SFX-INTRO-HB-B.wav": {
+      "size": 318430,
+      "md5": "8256cac5030d1cd6fb93fb25b24dd63d",
+      "drive_id": "160y3wM0zygwAFmLYt9u8hGNNcrXNUOQs",
+      "uploaded_at": "2026-12-02T12:59:53.647Z"
+    },
+    "production/SCP-6820/assets/sfx/found/SFX-INTRO-IDENT.wav": {
+      "size": 2145716,
+      "md5": "930bbdec8f404aec566914ee71e38356",
+      "drive_id": "1IWAPKhDtxnzUTbtGlBZCwkldp5GTqlIg",
+      "uploaded_at": "2026-12-02T13:00:04.212Z"
+    },
+    "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-HIT.wav": {
+      "size": 709338,
+      "md5": "435da8345e6d466273cccdd61a355574",
+      "drive_id": "1hizMKd4EK6FjQo9n0SE12H61oUeBvrga",
+      "uploaded_at": "2026-12-02T13:00:11.814Z"
+    },
+    "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-HIT2.wav": {
+      "size": 612052,
+      "md5": "8233d831e8635ce6a027cce6a8f9c20a",
+      "drive_id": "1jg5QBZ7re7crebF7h4OpiM_NCJQOrpdf",
+      "uploaded_at": "2026-12-02T13:00:17.205Z"
+    },
+    "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-RISE.wav": {
+      "size": 454958,
+      "md5": "0072ef0df31919f643e3c19c5e59b1b9",
+      "drive_id": "13wqNciFLpa0jeSrz50UOx45f0b7qkNVI",
+      "uploaded_at": "2026-12-02T13:00:21.969Z"
+    },
+    "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-RISE2.wav": {
+      "size": 1670842,
+      "md5": "e37f2160b5c7bd54d270d395fa89a861",
+      "drive_id": "1eyomYVao0My9cKpt4c8XAT1daKOR2OoA",
+      "uploaded_at": "2026-12-02T13:00:31.854Z"
+    },
+    "production/SCP-6820/assets/sfx/found/SFX-INTRO-TITLE-ROAR.wav": {
+      "size": 1509008,
+      "md5": "a0ba10c210c39c8226ae081308cf3c5e",
+      "drive_id": "1evg2JZUNEcFJ8IYXj5wysnyBwSUS3hHQ",
+      "uploaded_at": "2026-12-02T13:00:43.388Z"
+    },
+    "production/SCP-6820/assets/sfx/found/SFX-INTRO-WHOOSH.wav": {
+      "size": 235384,
+      "md5": "3e9bcf2a7004d494aecb675be1cc5378",
+      "drive_id": "1P7V_r1n6TlP7CsVso9htoLpmgqlC6HGn",
+      "uploaded_at": "2026-12-02T13:00:48.060Z"
+    },
+    "production/SCP-6820/assets/sfx/found/SFX-REC-BEEP.mp3": {
+      "size": 72110,
+      "md5": "720a788749891d5ec1caec41ac0253c2",
+      "drive_id": "1Ek6jM_XKXmYQZm-q1bfmXgCVardDm5qM",
+      "uploaded_at": "2026-12-02T13:00:51.053Z"
+    },
+    "production/SCP-6820/assets/sfx/found/SFX-REDACTION-C10.wav": {
+      "size": 765296,
+      "md5": "6be6a85093b9cf8bdf4ff1cbc68872c1",
+      "drive_id": "1HM6Wsh77rVFUT1LojA_uTwwPM-qLnqtH",
+      "uploaded_at": "2026-12-02T13:00:58.437Z"
+    },
+    "production/SCP-6820/assets/sfx/found/SFX-REDACTION.wav": {
+      "size": 246244,
+      "md5": "d4553e6c7240d9802e6c8c19f288b13d",
+      "drive_id": "1mB4CfgS7Y3SJdrUq9Z9iB77-uS6SF6ls",
+      "uploaded_at": "2026-12-02T13:01:03.824Z"
+    },
+    "production/SCP-6820/assets/visuals/derived/IMG-M02-02-PNG.png": {
+      "size": 74904,
+      "md5": "adee800cdfcf15dfeacfa10dadcb2d48",
+      "drive_id": "144hEmIqdaX7MqmvAVgvYqr7zkza9oQp5",
+      "uploaded_at": "2026-12-02T13:01:10.054Z"
+    },
+    "production/SCP-6820/assets/visuals/derived/IMG-M02-03-LIGHT.png": {
+      "size": 38171,
+      "md5": "7a37b43927ef7ae0cedb0fe055e8101c",
+      "drive_id": "1D7LJTS1YsEVn3v_ErbSZLAUgkeVD5T6S",
+      "uploaded_at": "2026-12-02T13:01:13.838Z"
+    },
+    "production/SCP-6820/assets/visuals/derived/IMG-M02-03-PNG.png": {
+      "size": 55542,
+      "md5": "fe3f37ec2946a4890493014bb8f79384",
+      "drive_id": "1_STVfIs3WzfaNfCq1f4mYvL7IWgzoGeF",
+      "uploaded_at": "2026-12-02T13:01:17.516Z"
+    },
+    "production/SCP-6820/assets/visuals/derived/IMG-M02-04-LIGHT.png": {
+      "size": 63091,
+      "md5": "de9b0714c5af5cc2353b419a779568d3",
+      "drive_id": "1lyrYKkMSCoKt8DuHSwIU_mtbpszhK0Do",
+      "uploaded_at": "2026-12-02T13:01:21.358Z"
+    },
+    "production/SCP-6820/assets/visuals/derived/IMG-M02-04-PNG.png": {
+      "size": 74136,
+      "md5": "d34f43d17798ff2b907af0aae93fbba7",
+      "drive_id": "1ihJmySxa9u_3f3CRjHY3Wo68GejaxJbU",
+      "uploaded_at": "2026-12-02T13:01:24.871Z"
+    },
+    "production/SCP-6820/assets/visuals/derived/IMG-M02-05-LIGHT.png": {
+      "size": 53753,
+      "md5": "b71fc6c63e5f6f7cf135b18b801455c7",
+      "drive_id": "1i5zao4pUiyq2RhkVl1B5QwqGa5RLLS-v",
+      "uploaded_at": "2026-12-02T13:01:28.329Z"
+    },
+    "production/SCP-6820/assets/visuals/derived/IMG-M02-05-PNG.png": {
+      "size": 65465,
+      "md5": "4db33320fb89c8df216cfbdca1168b1f",
+      "drive_id": "1TM4wM6L7V6NgwYVGthNqsfXyYtHyol28",
+      "uploaded_at": "2026-12-02T13:01:32.002Z"
+    },
+    "production/SCP-6820/assets/visuals/derived/IMG-P00-SCP-LOGO-LIGHT.png": {
+      "size": 143971,
+      "md5": "d5b665dcbbb177e0836923bdc816e38b",
+      "drive_id": "1bJwIZzsbt3QxGV4khQ96pbG3gVK4Qr5G",
+      "uploaded_at": "2026-12-02T13:01:36.082Z"
+    },
+    "production/SCP-6820/assets/visuals/found/IMG-M02-01.jpg": {
+      "size": 2171418,
+      "md5": "908655ba126ec5c42bcdc55801bc6d3a",
+      "drive_id": "1wDjQZkzwaPHnOoMc59eba46cT_eYASyM",
+      "uploaded_at": "2026-12-02T13:01:46.392Z"
+    },
+    "production/SCP-6820/assets/visuals/found/IMG-M03-01.jpg": {
+      "size": 2823090,
+      "md5": "650da46a7fb39454e165169c8c74a40d",
+      "drive_id": "1nPr8Kq0ChLdWSWUZN0AHZo3l5Dsndpwz",
+      "uploaded_at": "2026-12-02T13:01:57.553Z"
+    },
+    "production/SCP-6820/assets/visuals/found/IMG-M04-02.jpg": {
+      "size": 2541473,
+      "md5": "21b8bc3d3e6786d82a905401da2235c7",
+      "drive_id": "1duX7CnaOwTWtJlZq9VNOH39rFXAmBkKb",
+      "uploaded_at": "2026-12-02T13:02:07.649Z"
+    },
+    "production/SCP-6820/assets/visuals/found/IMG-M04-03.jpg": {
+      "size": 1526651,
+      "md5": "79e4d7f8fcf826a1c31a0ad4824493d5",
+      "drive_id": "1AmqPsMfhxi9Y8EnUXYX5OfFAfCH5V0cb",
+      "uploaded_at": "2026-12-02T13:02:14.990Z"
+    },
+    "production/SCP-6820/assets/visuals/found/IMG-M06-01.jpg": {
+      "size": 692861,
+      "md5": "437324808bfe35557c42cbea6eab58a7",
+      "drive_id": "1LTQNBE4jMaSM8yNg0gw2YQu6DjBy8pu5",
+      "uploaded_at": "2026-12-02T13:02:20.231Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-INTRO-01-a02.png": {
+      "size": 1788288,
+      "md5": "b8fd674f7abd51b573f33ecebf24bd83",
+      "drive_id": "1WB3JA1mPAlZEqVg6EsXTW_VLKxAal912",
+      "uploaded_at": "2026-12-02T13:02:29.228Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-INTRO-02-a02.png": {
+      "size": 1924134,
+      "md5": "9996199bd0d5eb37b7632fb26a2ad165",
+      "drive_id": "1MyrLq7SE4UyylDec-rqjWmPnIfu7sfkZ",
+      "uploaded_at": "2026-12-02T13:02:37.546Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-INTRO-03-a02.png": {
+      "size": 1595475,
+      "md5": "7eb2e48a939b580ba87b54cfbf92c381",
+      "drive_id": "1yk8i7dMA3FnjGVxj6PIGzkfSt7CLQXUp",
+      "uploaded_at": "2026-12-02T13:02:44.879Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-INTRO-04-a02.png": {
+      "size": 1678967,
+      "md5": "4a9a31244a8ef11634137275570a20b4",
+      "drive_id": "1A483IWU_3brg7uOPHUF_8YBS30ho_vof",
+      "uploaded_at": "2026-12-02T13:02:52.640Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-INTRO-05-a02.png": {
+      "size": 1752740,
+      "md5": "01a223088119709f82b01c32b1aa6397",
+      "drive_id": "1zGQO5XJJMIt4sCL49yCoTVM6s8kqoSPj",
+      "uploaded_at": "2026-12-02T13:03:01.231Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-M04-01-a01.jpg": {
+      "size": 813080,
+      "md5": "249d609886d166e5ae092a5f1dc31abe",
+      "drive_id": "1aPBPKkgXJD-CN9hb7_9FNCqQ5xYXD77e",
+      "uploaded_at": "2026-12-02T13:03:06.618Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a01.jpg": {
+      "size": 592236,
+      "md5": "1e87b5c959614bdc3c2d7cb77e669f93",
+      "drive_id": "1LP9HboSAKCTKtaWc2O19ESa4PshOY-AF",
+      "uploaded_at": "2026-12-02T13:03:11.370Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a02.jpg": {
+      "size": 611642,
+      "md5": "d9c8725f58eb3e22b5646bd0c3867cd6",
+      "drive_id": "1KvI1uLgYjS_lzb5UWMMetCHfGYEomM6W",
+      "uploaded_at": "2026-12-02T13:03:15.982Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a03.jpg": {
+      "size": 673451,
+      "md5": "41449c216c6b5fd849ac93a41bf8ea86",
+      "drive_id": "1WRsAIO4fWMF4gTQsKDmfOd3yJHGU-cxk",
+      "uploaded_at": "2026-12-02T13:03:21.075Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a04.jpg": {
+      "size": 655057,
+      "md5": "1068d7f40b7dddc23efd25e977ca590f",
+      "drive_id": "1m0tfPc9aNgW2Cl7nqVWLiyHUNZkVrGn0",
+      "uploaded_at": "2026-12-02T13:03:26.175Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a05.jpg": {
+      "size": 588082,
+      "md5": "295474b33263b6b935a3bfcfcaf7cabe",
+      "drive_id": "1V4iGlmXwvCZe0J8C5p29Bmiw1wmEG7kd",
+      "uploaded_at": "2026-12-02T13:03:30.921Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a06.jpg": {
+      "size": 659439,
+      "md5": "99c587e549a20429861c0eba45fb0923",
+      "drive_id": "1f7oh3fXgrRrA1GA2TVmtd8FxRYej6fET",
+      "uploaded_at": "2026-12-02T13:03:35.930Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-M05-01-a07.jpg": {
+      "size": 623228,
+      "md5": "eb6d6109d3056ce4ebf63149fd5e1148",
+      "drive_id": "1TjohPJ4Epk4tvxpH-pP52lGqXQNZQx7p",
+      "uploaded_at": "2026-12-02T13:03:40.810Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-M05-02-a01.jpg": {
+      "size": 592915,
+      "md5": "9a4fffd03161131249fa705357a7066a",
+      "drive_id": "1Fz2j-8JqMrtmnyUugVlaMFsyNxFpLzhg",
+      "uploaded_at": "2026-12-02T13:03:45.821Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-M05-02-a02.png": {
+      "size": 1925447,
+      "md5": "d981385ce714b47c6227c8b0daca035f",
+      "drive_id": "1IC0F24pNEOjFivVVOqiMB17BxkP7VCGZ",
+      "uploaded_at": "2026-12-02T13:03:56.612Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-M05-03-a02.png": {
+      "size": 1794363,
+      "md5": "352387f974b926e55e3dd80a7262df10",
+      "drive_id": "15ReKemV3RxUErHpH1jmF80bC9-GwQLRe",
+      "uploaded_at": "2026-12-02T13:04:04.694Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-M05-03-a03.png": {
+      "size": 1819240,
+      "md5": "487affbb6f1b8cf7a38401176719b174",
+      "drive_id": "1yD_dwIYCuvo0QBN2o_uiSbbiIlcvxNAN",
+      "uploaded_at": "2026-12-02T13:04:12.827Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-M07-01-a02.png": {
+      "size": 1901465,
+      "md5": "bbf6c52a0e4037fe0ad53f7945e10933",
+      "drive_id": "16JczltHTlbhYNgm8BH9qMJuf_yqSP3SJ",
+      "uploaded_at": "2026-12-02T13:04:21.433Z"
+    },
+    "production/SCP-6820/assets/visuals/generated/IMG-M10-01-a01.png": {
+      "size": 1806451,
+      "md5": "833e20ec4a647b96604108baeedaf3bb",
+      "drive_id": "1Cx0O2L7iPUoGmAFH2VTBYO3vF1jwqqnm",
+      "uploaded_at": "2026-12-02T13:04:29.635Z"
+    },
+    "production/SCP-6820/voice/assembled/lines/part01/P01-M05-012.wav": {
+      "size": 599082,
+      "md5": "e8a0c8644839c03bdf0f48b49fe514b2",
+      "drive_id": "1vpVyvtz6KwiobcKWvJYXk20DTKJum26_",
+      "uploaded_at": "2026-12-02T13:04:36.744Z"
+    },
+    "production/SCP-6820/voice/assembled/lines/part01/P01-M07-008.wav": {
+      "size": 245562,
+      "md5": "7fa1ae17b251dcc83e95f8bb1bc16949",
+      "drive_id": "1b6ZjXIHIei8cVwPHBTL4K4EyQQarEYdV",
+      "uploaded_at": "2026-12-02T13:04:40.123Z"
+    },
+    "production/SCP-6820/voice/assembled/lines/part01/P01-M07-010.wav": {
+      "size": 400364,
+      "md5": "ffdda362ea891d41bbb2734a6821762f",
+      "drive_id": "1o7JSIwCotoomDaHGog4D_ee5gZy5j3Z6",
+      "uploaded_at": "2026-12-02T13:04:43.979Z"
+    },
+    "production/SCP-6820/voice/assembled/lines/part01/P01-M08-001.wav": {
+      "size": 521606,
+      "md5": "0b4a289351c69b62991ab2fe083701e0",
+      "drive_id": "1NqyQj6nGC5Pcwt-FqnyUfVEPlxvzDBDC",
+      "uploaded_at": "2026-12-02T13:04:48.190Z"
+    },
+    "production/SCP-6820/voice/assembled/lines/part01/P01-M08-002.wav": {
+      "size": 350444,
+      "md5": "b2cec6954cc4f774b6f2635058e7fdfd",
+      "drive_id": "14Lv-vWDYIbTsv1rpkH9dhH6gmOC9ZB2L",
+      "uploaded_at": "2026-12-02T13:04:51.485Z"
+    },
+    "production/SCP-6820/voice/assembled/lines/part01/P01-M09-006.wav": {
+      "size": 408044,
+      "md5": "2c58c8d5c7ffaaa77403f5f98e560fc0",
+      "drive_id": "116enIYobRaJq-93aE1es0cZN_e1y-wgJ",
+      "uploaded_at": "2026-12-02T13:04:55.666Z"
+    },
+    "production/SCP-6820/voice/assembled/lines/part01/P01-M09-007.wav": {
+      "size": 629804,
+      "md5": "18a1e9a00a011a64f8a518574687b470",
+      "drive_id": "1P5PzO55AFReaqYLBts3hw4rYVvSwLlhA",
+      "uploaded_at": "2026-12-02T13:05:00.013Z"
+    },
+    "production/SCP-6820/voice/assembled/part00.wav": {
+      "size": 1959880,
+      "md5": "fe0a9c212242f2031e4d39017054f389",
+      "drive_id": "1PZSwIzrDKbGCtCFHLiSYLJcRbJGVm7NN",
+      "uploaded_at": "2026-12-02T13:05:08.173Z"
+    },
+    "production/SCP-6820/voice/assembled/part01.wav": {
+      "size": 28740454,
+      "md5": "892d0c1c440582ca69679ee5cccd59d1",
+      "drive_id": "1I6KMPtRZqTnWrP8sYbVqewxncdHYP3QC",
+      "uploaded_at": "2026-12-02T13:06:30.525Z"
+    },
+    "production/SCP-6820/voice/assembled/stems/part00/part00.NARRATOR.wav": {
+      "size": 1959880,
+      "md5": "fe0a9c212242f2031e4d39017054f389",
+      "drive_id": "1o8ntGL6JHVpwtLP7653y5BSG2qcT8H5R",
+      "uploaded_at": "2026-12-02T13:06:40.051Z"
+    },
+    "production/SCP-6820/voice/assembled/stems/part01/part01.NARRATOR.wav": {
+      "size": 28740454,
+      "md5": "e5fe77ea90016ec47036392bb2baa09d",
+      "drive_id": "1wIoN0SKcShSLt9b7K9nVZHyLMrzwwY_T",
+      "uploaded_at": "2026-12-02T13:07:55.313Z"
+    },
+    "production/SCP-6820/voice/assembled/stems/part01/part01.REDACTION.wav": {
+      "size": 28740454,
+      "md5": "f98245407b7f232d8bd8482c501ea401",
+      "drive_id": "12MIssZFFkUpbMXwl1PFHesSIS0Qw1VfC",
+      "uploaded_at": "2026-12-02T13:09:18.924Z"
+    },
+    "production/SCP-6820/voice/assembled/stems/part01/part01.ROLE_GEARS.wav": {
+      "size": 28740454,
+      "md5": "b8b39820202b525e719aa680d21378e3",
+      "drive_id": "1zw1MkgKmr1XErgZPIHsxLo6urIpkV3_c",
+      "uploaded_at": "2026-12-02T13:10:34.027Z"
+    },
+    "production/SCP-6820/voice/assembled/stems/part01/part01.ROLE_GENEVIEVE.wav": {
+      "size": 28740454,
+      "md5": "d74960548d89b43bcb6f67c887c7bd71",
+      "drive_id": "154l_Lon2-U-2TNd05zptWc_zC3JOKoa-",
+      "uploaded_at": "2026-12-02T13:11:53.580Z"
+    },
+    "production/SCP-6820/voice/assembled/stems/part01/part01.ROLE_O5_8.wav": {
+      "size": 28740454,
+      "md5": "84d4f51c33aea280cc14db06b6ec473d",
+      "drive_id": "1EYbOc84O5dg-b-tI9r5oLnouXlzGGkYw",
+      "uploaded_at": "2026-12-02T13:13:11.442Z"
+    },
+    "production/SCP-6820/voice/assembled/stems/part01/part01.ROLE_PHMD.wav": {
+      "size": 28740454,
+      "md5": "771d116e64f1fdfa1217e44002082f65",
+      "drive_id": "1nmcSk6Kkvw6fm78pxgiXmP41sY9pxHB3",
+      "uploaded_at": "2026-12-02T13:14:31.758Z"
+    },
+    "production/SCP-6820/voice/auditions/NARRATOR/NARRATOR-orbit-20261129-194755-915db0ae.aac": {
+      "size": 107173,
+      "md5": "d77d1689a981136d6a5b879f59b466a1",
+      "drive_id": "1prm2F7y0dagD6XjADgP2tQ28Jnt1UdZW",
+      "uploaded_at": "2026-12-02T13:14:35.970Z"
+    },
+    "production/SCP-6820/voice/auditions/NARRATOR/NARRATOR-orbit-20261129-194755-915db0ae.wav": {
+      "size": 942080,
+      "md5": "92770e46c79c185984bf24be37ef0d81",
+      "drive_id": "1VIEba9-weKUwZ_kMGipOBL7z90Nqq7qD",
+      "uploaded_at": "2026-12-02T13:14:40.916Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_GEARS/ROLE_GEARS-cove-20261129-190837-871eece4.aac": {
+      "size": 43987,
+      "md5": "a0d17634b2d2cab8484d7bcb582a9917",
+      "drive_id": "1SmGYum5cHiDAEhXH4bugwM1ehXzPs9xj",
+      "uploaded_at": "2026-12-02T13:14:43.475Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_GEARS/ROLE_GEARS-cove-20261129-190837-871eece4.wav": {
+      "size": 305152,
+      "md5": "40e13b91e13d765266c7fe5579e5d92d",
+      "drive_id": "1Xc_78_xlXDcgT-3O9q4bv9jJkRu157IF",
+      "uploaded_at": "2026-12-02T13:14:46.482Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_GEARS/ROLE_GEARS-fable-20261129-190837-871eece4.aac": {
+      "size": 37468,
+      "md5": "34502fbf453fb7bf9a14b4d244e95e8e",
+      "drive_id": "1P7G486_KxxgttrC4T1RPc_4A1SAZ-3OK",
+      "uploaded_at": "2026-12-02T13:14:48.915Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_GEARS/ROLE_GEARS-fable-20261129-190837-871eece4.wav": {
+      "size": 309248,
+      "md5": "12ad97680e1b4ff7bfff1ff767df2f5b",
+      "drive_id": "1ptvuC00LJC104NJv37BlRzNOn8AfBq7e",
+      "uploaded_at": "2026-12-02T13:14:52.581Z"
+    },
     "production/SCP-6820/voice/auditions/ROLE_GEARS/ROLE_GEARS-fathom-20261128-212810.aac": {
       "size": 20631,
       "md5": "797bba5b080d6c6242467a7542780cfb",
       "drive_id": "1rAMtOBoOttObJZZlOG0izFfdwcft4Vx2",
       "uploaded_at": "2026-11-29T09:53:29.753Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_GEARS/ROLE_GEARS-fathom-20261128-212810.wav": {
+      "size": 157696,
+      "md5": "b01e9bd8857fa96808d1599fc2e48bab",
+      "drive_id": "1PpKuh7FRY8WcBcYeIk8gDn1o4G0bZta4",
+      "uploaded_at": "2026-12-02T13:14:55.382Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_GEARS/ROLE_GEARS-orbit-20261128-212810.aac": {
+      "size": 15899,
+      "md5": "e368701872dca99a96aa7918dddaa5a8",
+      "drive_id": "1jAefdQTaxw8DGH9YykWkizKmA-E5Ol4H",
+      "uploaded_at": "2026-12-02T13:14:57.824Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_GEARS/ROLE_GEARS-orbit-20261128-212810.wav": {
+      "size": 153600,
+      "md5": "bf83e1a3d88fbda34d7c407502062146",
+      "drive_id": "193ww4kVxEMAtXNceZxLXnQBTxGJr5Vso",
+      "uploaded_at": "2026-12-02T13:15:00.710Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_GENEVIEVE/ROLE_GENEVIEVE-juniper-20261129-190440-58e2b895.aac": {
+      "size": 24441,
+      "md5": "d3cadadaf64a1e2573429f02e7a4be90",
+      "drive_id": "14VPDo0cEXxOeDKKyBfoECb_eiCQirenD",
+      "uploaded_at": "2026-12-02T13:15:04.448Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_GENEVIEVE/ROLE_GENEVIEVE-juniper-20261129-190440-58e2b895.wav": {
+      "size": 169984,
+      "md5": "52adcbf0f8f301c95f741fe0eb736894",
+      "drive_id": "1IyNfaoYLDtGbc7JQwrxdrHKKCFs3Vjtt",
+      "uploaded_at": "2026-12-02T13:15:07.486Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_GENEVIEVE/ROLE_GENEVIEVE-maple-20261129-190440-58e2b895.aac": {
+      "size": 25643,
+      "md5": "d96f5112df768297802aec0969614030",
+      "drive_id": "1kVFJILocKgBHr6znQOVDBF83SY1nscfA",
+      "uploaded_at": "2026-12-02T13:15:10.091Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_GENEVIEVE/ROLE_GENEVIEVE-maple-20261129-190440-58e2b895.wav": {
+      "size": 172032,
+      "md5": "3dfef1cef349c6b172a1aed53948fd04",
+      "drive_id": "1AIuAj59u1_L4-y2zftPlzYDfkYl5ahgI",
+      "uploaded_at": "2026-12-02T13:15:13.258Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_GENEVIEVE/ROLE_GENEVIEVE-shimmer-20261129-190440-58e2b895.aac": {
+      "size": 20056,
+      "md5": "3a54f99c8ea004afef69d1360cf78f56",
+      "drive_id": "1Z8Y6cP-yFWvWXvDDxU_NZQdvNHt6ybnF",
+      "uploaded_at": "2026-12-02T13:15:15.914Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_GENEVIEVE/ROLE_GENEVIEVE-shimmer-20261129-190440-58e2b895.wav": {
+      "size": 165888,
+      "md5": "f66ca3bd84538715c68ee9ab58c88fca",
+      "drive_id": "1vlxpd0H1zhbtytBlhUD5GClv6pmNB3Pd",
+      "uploaded_at": "2026-12-02T13:15:19.591Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_O5_8/ROLE_O5_8-cove-20261129-190644-047c5aed.aac": {
+      "size": 43732,
+      "md5": "e9920195662e515c432d5e08d2a4728e",
+      "drive_id": "1VnJomESxJRjfBsd0TKVjTk0o_Kd5DtFq",
+      "uploaded_at": "2026-12-02T13:15:23.412Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_O5_8/ROLE_O5_8-cove-20261129-190644-047c5aed.wav": {
+      "size": 317440,
+      "md5": "98df5e06257e102e7ede5298ce9a2273",
+      "drive_id": "1M1o_w4h_sBpzKee94Sd6xIidvpAkahwE",
+      "uploaded_at": "2026-12-02T13:15:26.747Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_O5_8/ROLE_O5_8-fathom-20261129-190644-047c5aed.aac": {
+      "size": 44498,
+      "md5": "63685b5e2e1c08b733f5225408ff20a0",
+      "drive_id": "1-I7CTaXUoq_uo59bXYAui5Zg881J_gRO",
+      "uploaded_at": "2026-12-02T13:15:29.327Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_O5_8/ROLE_O5_8-fathom-20261129-190644-047c5aed.wav": {
+      "size": 323584,
+      "md5": "710e3184551e8b4a054cb3469d1e0162",
+      "drive_id": "1Qwxby6ODTXzjt2tX6-CUTj4wpJIsyGDx",
+      "uploaded_at": "2026-12-02T13:15:32.466Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_PHMD/ROLE_PHMD-breeze-20261129-190938-f81909e4.aac": {
+      "size": 47343,
+      "md5": "6d3ce332761ea4538cf02cac86ac1f8f",
+      "drive_id": "1Fm8VBEBW9mdKYCWT6_CO4p7T76X87qup",
+      "uploaded_at": "2026-12-02T13:15:36.348Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_PHMD/ROLE_PHMD-breeze-20261129-190938-f81909e4.wav": {
+      "size": 368640,
+      "md5": "c3d5950cda8c811bac8c3cf5f7c1cea3",
+      "drive_id": "1HFLU6SbPBQkbsT8W-MYvYyW2yz3xIMWG",
+      "uploaded_at": "2026-12-02T13:15:39.933Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_PHMD/ROLE_PHMD-ember-20261129-190938-f81909e4.aac": {
+      "size": 59353,
+      "md5": "d6ed0b710f28699f0a51e93837875750",
+      "drive_id": "1WTf6a3iiGr1ElIJPxUGKqMDSECL71B99",
+      "uploaded_at": "2026-12-02T13:15:42.659Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_PHMD/ROLE_PHMD-ember-20261129-190938-f81909e4.wav": {
+      "size": 366592,
+      "md5": "c30ffd0de3ca57d2113875dd9999afe7",
+      "drive_id": "10CVSxLhZKna-CUOQFwrh0qAu7Bv8bGQD",
+      "uploaded_at": "2026-12-02T13:15:45.925Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_PHMD/ROLE_PHMD-orbit-20261129-194818-a8fa0cb8.aac": {
+      "size": 15476,
+      "md5": "36237e59ecec3949a9b84815ace4bbdd",
+      "drive_id": "1JakNGZL-Dfj00NOyzqMWoIpLzFh1y7yy",
+      "uploaded_at": "2026-12-02T13:15:48.450Z"
+    },
+    "production/SCP-6820/voice/auditions/ROLE_PHMD/ROLE_PHMD-orbit-20261129-194818-a8fa0cb8.wav": {
+      "size": 133120,
+      "md5": "d4d931ad9e7092f3905cca68ffc32878",
+      "drive_id": "1IpsM4B9kKrcgGWZrmwqrC6Lnupz4j_U2",
+      "uploaded_at": "2026-12-02T13:15:51.169Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GEARS-P01-M05-005-t01.aac": {
+      "size": 15309,
+      "md5": "c7a9a165a8653f5e50b5e72132168454",
+      "drive_id": "1T7ahRlYckyCrsZM3uKwkWDDb96bSL690",
+      "uploaded_at": "2026-12-02T13:15:54.739Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GEARS-P01-M05-005-t01.wav": {
+      "size": 106496,
+      "md5": "1ffe14579ffb2a4c6e4a46d309422b43",
+      "drive_id": "1GXPINE4j75MKtUiLv1KefeB4NIoRRZT3",
+      "uploaded_at": "2026-12-02T13:15:57.334Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GEARS-P01-M05-005-t02.aac": {
+      "size": 18877,
+      "md5": "6e7c3c4c7bc1071e4085b88c95c2949d",
+      "drive_id": "1pm624pAHbJJ_NVGIU0ZXewhHSTihtTox",
+      "uploaded_at": "2026-12-02T13:16:00.051Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GEARS-P01-M05-005-t02.wav": {
+      "size": 122880,
+      "md5": "a4587451175474a82fb48470babd8454",
+      "drive_id": "16nPD1oHFncDACFtjrcXut_EcRk_V6Wyh",
+      "uploaded_at": "2026-12-02T13:16:03.109Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GEARS-P01-M07-002-t01.aac": {
+      "size": 20033,
+      "md5": "7762e7899dc1cd0d5761c264d4f8e74d",
+      "drive_id": "1_qaVz8dsUNawqRw_YvQl3TV_MmlVVVE9",
+      "uploaded_at": "2026-12-02T13:16:06.147Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GEARS-P01-M07-002-t01.wav": {
+      "size": 147456,
+      "md5": "7292fac3b1bf660d3a154c59c6321f29",
+      "drive_id": "1C2j2K-Nvw-OLKqe-4X45Zrh6RrS1UGG2",
+      "uploaded_at": "2026-12-02T13:16:09.181Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GEARS-P01-M07-008-t01.aac": {
+      "size": 31631,
+      "md5": "1b0268b1d932d9102ff770734b5b4550",
+      "drive_id": "1TGVSeYDD0ly6t08_gB2IuRL6hNUtdcVN",
+      "uploaded_at": "2026-12-02T13:16:11.500Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GEARS-P01-M07-008-t01.wav": {
+      "size": 225280,
+      "md5": "59525c8baeff470230fe82cc5ed0d261",
+      "drive_id": "1Py7b9IN-LbCIlPU0iiHONuCQfAngMQQm",
+      "uploaded_at": "2026-12-02T13:16:14.382Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GEARS-P01-M07-008-t02.aac": {
+      "size": 32746,
+      "md5": "420b3bac3ae11fa8c2133415c20762f2",
+      "drive_id": "1uwZvWeQaoQkUeUn76sPSkCfdInF9d2jm",
+      "uploaded_at": "2026-12-02T13:16:16.847Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GEARS-P01-M07-008-t02.wav": {
+      "size": 247808,
+      "md5": "72476ad8be3351b719a8d177167ed74a",
+      "drive_id": "14Oau-fWsc0A7bM2gp6nwIkyMo6FmhCNY",
+      "uploaded_at": "2026-12-02T13:16:19.874Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GEARS-P01-M08-003-t01.aac": {
+      "size": 42521,
+      "md5": "377f70a44e0458e0266649867205107e",
+      "drive_id": "157SZ_mBrz2tHMjWP2DIHEtWNvi2GlyKV",
+      "uploaded_at": "2026-12-02T13:16:22.447Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GEARS-P01-M08-003-t01.wav": {
+      "size": 309248,
+      "md5": "7e5b1f7d10116839cfbabd3c875c114f",
+      "drive_id": "1tdqqPsxgZQHMH6C4bpV9BDihj0TVg79R",
+      "uploaded_at": "2026-12-02T13:16:25.387Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GEARS-P01-M08-003-t02.aac": {
+      "size": 27746,
+      "md5": "fc8c20e52d483864d2063a627c34a1f9",
+      "drive_id": "1x8nkpyHEsHXjSuyTTsIYRxFp9u0ELEea",
+      "uploaded_at": "2026-12-02T13:16:28.253Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GEARS-P01-M08-003-t02.wav": {
+      "size": 200704,
+      "md5": "c6046af60ff277eaa5c1f3befb6e8440",
+      "drive_id": "12mYvaK3IRvYdIV-JyJEuBgI4Qlh9Lkzy",
+      "uploaded_at": "2026-12-02T13:16:31.312Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-004-t01.aac": {
+      "size": 21662,
+      "md5": "5f251657eadecc3028b53fd48b0ed2b5",
+      "drive_id": "1xJBwDpMawpJC8VjJETuE8r-OQ4gciP2a",
+      "uploaded_at": "2026-12-02T13:16:34.167Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-004-t01.wav": {
+      "size": 151552,
+      "md5": "51b287d9ee25f0899e8ebf703942a9cd",
+      "drive_id": "1VYJ5NDMIr--cF6xKURpT3wLysEP8LiNG",
+      "uploaded_at": "2026-12-02T13:16:36.727Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-004-t02.aac": {
+      "size": 34709,
+      "md5": "0d09890bc13d83ecccea680a4daaab03",
+      "drive_id": "1QyI9Uw5W_w1clpafRHIrbDsKwJcFJbAe",
+      "uploaded_at": "2026-12-02T13:16:45.538Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-004-t02.wav": {
+      "size": 237568,
+      "md5": "d21a5a69d932968881b88aa517f2cf3c",
+      "drive_id": "1sGS2ffmBGkRvKkf-acopo1YhrDErLHIr",
+      "uploaded_at": "2026-12-02T13:16:48.614Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-010-t01.aac": {
+      "size": 12988,
+      "md5": "d243620e4e665fdb07a26a0d3c836b60",
+      "drive_id": "11dsoi3WoTA5wWjDy6L6RqeYX_uMUW84S",
+      "uploaded_at": "2026-12-02T13:16:51.286Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-010-t01.wav": {
+      "size": 102400,
+      "md5": "a7d3516b314f27821f146570c82e06da",
+      "drive_id": "1RFGcAo___NIJAbihUw6avnOUvggjUbRd",
+      "uploaded_at": "2026-12-02T13:16:54.225Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-010-t02.aac": {
+      "size": 10789,
+      "md5": "c9afadb16312d847741f27f4ddc216bc",
+      "drive_id": "1ChfrRLFcDBFtGJmVZ_E5d3npKhqyKYKF",
+      "uploaded_at": "2026-12-02T13:16:56.973Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-010-t02.wav": {
+      "size": 90112,
+      "md5": "4297a13b1a81b3b15553be1e6dd286c2",
+      "drive_id": "1UwC337kgY-pWVqtw1LU2-I8xwF-gsjY9",
+      "uploaded_at": "2026-12-02T13:16:59.992Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-012-t01.aac": {
+      "size": 108869,
+      "md5": "2dd24307afb47efd4e7d835c33afa47c",
+      "drive_id": "1FG6sjO6LlcbZ6dJtlfcv6Hl_3sM9xxeR",
+      "uploaded_at": "2026-12-02T13:17:03.130Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-012-t01.wav": {
+      "size": 706560,
+      "md5": "38e0685992f04f19c7bd60bb65c0cd4d",
+      "drive_id": "14RwAoslh-_wbZmkSlPF4eHAByUQwVszq",
+      "uploaded_at": "2026-12-02T13:17:07.996Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-012-t02.aac": {
+      "size": 97676,
+      "md5": "419281f839d49564aa97cc2cd3c85496",
+      "drive_id": "1cclp5T-xym7zjgs6PtINRxZytkjaEfxV",
+      "uploaded_at": "2026-12-02T13:17:10.875Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-012-t02.wav": {
+      "size": 618496,
+      "md5": "86984229e95a989a93e5205a580fea90",
+      "drive_id": "11Omk27NZBkJBMwQT9ylEt1ZN_CwYy0zU",
+      "uploaded_at": "2026-12-02T13:17:14.847Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-012-t03.aac": {
+      "size": 99893,
+      "md5": "38eb72d3c3901e64548c3105bfb67157",
+      "drive_id": "1t6gLjpt9l2iEJBAzZv-LunvOEG3OsQ1M",
+      "uploaded_at": "2026-12-02T13:17:17.694Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M05-012-t03.wav": {
+      "size": 647168,
+      "md5": "85febfc9360891bf216b27af6b9c007e",
+      "drive_id": "1u2P2vstg_qbEYegWTeN4WuhFOfCr3H-R",
+      "uploaded_at": "2026-12-02T13:17:21.517Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-001-t01.aac": {
+      "size": 125057,
+      "md5": "fa755e0c2a9a4d71aad7a4ed8954fdfd",
+      "drive_id": "1E0HjH3a2DvSxldLHSgcLY8PjO4rIC7UN",
+      "uploaded_at": "2026-12-02T13:17:24.666Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-001-t01.wav": {
+      "size": 825344,
+      "md5": "5fbf23a61258fd88cfaa21bd7900f43f",
+      "drive_id": "1mANQjZljlA5iJZ9lZFYKhw7Igjymjt3X",
+      "uploaded_at": "2026-12-02T13:17:29.173Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-001-t02.aac": {
+      "size": 116639,
+      "md5": "8583e88b9af4c2cbf00ddb3af7d862ef",
+      "drive_id": "1FORvH1s1lusATVPvCx0KbjjM9ei7oi2a",
+      "uploaded_at": "2026-12-02T13:17:33.219Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-001-t02.wav": {
+      "size": 888832,
+      "md5": "dd78e53156d2d3340acb480d0023c039",
+      "drive_id": "1kXHDzPv7UGhDGAWraljHdvLw1brx-2QK",
+      "uploaded_at": "2026-12-02T13:17:37.377Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-002-t01.aac": {
+      "size": 67536,
+      "md5": "d3f9d634e61483b8d158920501e577d1",
+      "drive_id": "1KaNx9KYydZ9TOylqxWJOaCPoCd0qmJ5t",
+      "uploaded_at": "2026-12-02T13:17:40.361Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-002-t01.wav": {
+      "size": 505856,
+      "md5": "1361788ff29c6f3117e01c98a9ce86b1",
+      "drive_id": "1FjHqXr1IZoKOuv2itIIIdY2XHmg7ccxr",
+      "uploaded_at": "2026-12-02T13:17:44.137Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-002-t02.aac": {
+      "size": 88941,
+      "md5": "895184115cbd87b52f830465126a25b5",
+      "drive_id": "1LdDC5sTsmVeWFhb6hkseQTEe_gUl1AlJ",
+      "uploaded_at": "2026-12-02T13:17:47.020Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-002-t02.wav": {
+      "size": 589824,
+      "md5": "00723879ebefd4de7fcf45849eb52f95",
+      "drive_id": "10Xvvq6QR5Nvmi9T-ej9FxxCHQuQvlNxl",
+      "uploaded_at": "2026-12-02T13:17:50.916Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-004-t01.aac": {
+      "size": 74434,
+      "md5": "c6a9eb17c78b6658bc6bc79d0c6c7967",
+      "drive_id": "1UcqonQ0ip2108LoJgr48p8IFAHK-Edt5",
+      "uploaded_at": "2026-12-02T13:17:54.301Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-004-t01.wav": {
+      "size": 546816,
+      "md5": "e6d0e16bdf7de6420f3310a1a78214ba",
+      "drive_id": "1nRA1WioAEg_7nN6R4tub1WOSYWVvBXt_",
+      "uploaded_at": "2026-12-02T13:17:58.505Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-004-t02.aac": {
+      "size": 64875,
+      "md5": "2caf3d0af273152292fb0b110210b0cb",
+      "drive_id": "13fJcbsXA3A78DDk76B7BTSsy6t5afJmP",
+      "uploaded_at": "2026-12-02T13:18:01.341Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M06-004-t02.wav": {
+      "size": 493568,
+      "md5": "de6c57faf4fb4a5742cada02eb50dfab",
+      "drive_id": "1d7bTsyoG2pxzlLTnaytc-CBwR-gR7OMP",
+      "uploaded_at": "2026-12-02T13:18:05.070Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M07-001-t01.aac": {
+      "size": 87687,
+      "md5": "8f743ff046616bc9399fdf8608bc55f1",
+      "drive_id": "17BfU2qiY_iHU2tztUUkrW9I2tjQ9ghNe",
+      "uploaded_at": "2026-12-02T13:18:07.749Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M07-001-t01.wav": {
+      "size": 657408,
+      "md5": "178c5e6a0de253ec9354739a69edda59",
+      "drive_id": "1iX_GEg5G3YL55NqiV8B2zIYi5kEkwQdo",
+      "uploaded_at": "2026-12-02T13:18:11.922Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M07-003-t01.aac": {
+      "size": 3528,
+      "md5": "957c4a32b6ab84347e80979bd95a23fd",
+      "drive_id": "16ETMmvsP158NRBUNpW3D-tGQ93OO1Cbe",
+      "uploaded_at": "2026-12-02T13:18:14.667Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M07-003-t01.wav": {
+      "size": 26624,
+      "md5": "f717dc5d7faedd5623adf8737575b7af",
+      "drive_id": "17lQX667pChjHqj5JwAqw34N5cHkHVVCU",
+      "uploaded_at": "2026-12-02T13:18:17.589Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M07-007-t01.aac": {
+      "size": 108067,
+      "md5": "30ca4dda84ebb24ff1ab1f075b1807b9",
+      "drive_id": "1P0792s09DuRJENSibC3eCdO2uuZmHhVE",
+      "uploaded_at": "2026-12-02T13:18:20.494Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M07-007-t01.wav": {
+      "size": 712704,
+      "md5": "6b519e8b0ddf5dd53515e9419398249a",
+      "drive_id": "1Ju7uQ6EpSuwf86vx4xH15D0Ddt3m02Wj",
+      "uploaded_at": "2026-12-02T13:18:24.952Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M07-009-t01.aac": {
+      "size": 3195,
+      "md5": "4a610e16f4393faf3d4de0f277959f5c",
+      "drive_id": "14EupWioZoAfcqYvAytB1jqUyqmPh5DX9",
+      "uploaded_at": "2026-12-02T13:18:27.697Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M07-009-t01.wav": {
+      "size": 26624,
+      "md5": "5413f83532513927a6aa66baa0f304ee",
+      "drive_id": "1fhI_Xvi8W02m9JQDHeNQqlvDj_HMFDky",
+      "uploaded_at": "2026-12-02T13:18:30.694Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-001-t01.aac": {
+      "size": 70435,
+      "md5": "d26e77330ce8f7a9da5eb31c5ecdc2ef",
+      "drive_id": "1sCv_Dm_dJuZwAvwLniW-9E7R_usAGLI4",
+      "uploaded_at": "2026-12-02T13:18:33.722Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-001-t01.wav": {
+      "size": 524288,
+      "md5": "9d42abaedb667c8e2fa8264cfd131640",
+      "drive_id": "1ckCHxjlD-psUC7zLofMRw0AGEguea58S",
+      "uploaded_at": "2026-12-02T13:18:37.772Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-001-t02.aac": {
+      "size": 55748,
+      "md5": "657564711aded8844c9dd6c27e6f00cd",
+      "drive_id": "1FCFEaDxmcahFGRmzMP5IHTSV8SZ2kxVG",
+      "uploaded_at": "2026-12-02T13:18:40.523Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-001-t02.wav": {
+      "size": 446464,
+      "md5": "f900ebd6895c28aa4b1e80b6dcb0b710",
+      "drive_id": "1hauOd7SqJeQiCDG5CKsYHNvrabPDHiGu",
+      "uploaded_at": "2026-12-02T13:18:44.484Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-001-t03.aac": {
+      "size": 67767,
+      "md5": "12bd0e13521315df67a64fbbaf757c5e",
+      "drive_id": "1aBcb9dFlfJuts98pqBWCstH4dDMFw8go",
+      "uploaded_at": "2026-12-02T13:18:47.339Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-001-t03.wav": {
+      "size": 532480,
+      "md5": "b8cea4653a97f52a5dcadc610d1c2ea5",
+      "drive_id": "1IMwdHFQEFqjLQsA2P3mZu7tPORm_FRuX",
+      "uploaded_at": "2026-12-02T13:18:51.145Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-002-t01.aac": {
+      "size": 55891,
+      "md5": "c5057a205aa14d0807814826d59a0892",
+      "drive_id": "1SQ6tuWPd-iMawlQo7JGfvqo5HYRBLsXW",
+      "uploaded_at": "2026-12-02T13:18:54.943Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-002-t01.wav": {
+      "size": 360448,
+      "md5": "7f770de578eff9bd24651a0a82423b1c",
+      "drive_id": "159UvMIQFDZMZG8yZDcGvNe4_I3HvvHtI",
+      "uploaded_at": "2026-12-02T13:18:58.206Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-002-t02.aac": {
+      "size": 56490,
+      "md5": "ee031890b67fe264ad0a8b2f7b7f005e",
+      "drive_id": "1oOCodcPkNMQi7QasQNy5Ircwb3kZkWz0",
+      "uploaded_at": "2026-12-02T13:19:01.245Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-002-t02.wav": {
+      "size": 370688,
+      "md5": "123541a038ddbce5011fd9d100a73e1a",
+      "drive_id": "1yZ5W6MtkpZ8g7CailYVD4_J2J7FvueeA",
+      "uploaded_at": "2026-12-02T13:19:04.775Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-002-t03.aac": {
+      "size": 61727,
+      "md5": "57b09937dc20e79251be59b607802ee3",
+      "drive_id": "1oSw9IJwixJPhc4Nt_scA8avZGz0quyhA",
+      "uploaded_at": "2026-12-02T13:19:07.584Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-002-t03.wav": {
+      "size": 399360,
+      "md5": "35c6b612323513dd0ba9805a08b7eb1b",
+      "drive_id": "1Rm0ySS35NfQRFQPmOT-xQGXGSCWnzghi",
+      "uploaded_at": "2026-12-02T13:19:11.089Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-004-t01.aac": {
+      "size": 20878,
+      "md5": "904ee875706e6edddb9e3c596247329b",
+      "drive_id": "1xekCnekxVOcfyl4xhL68-vH0QxjwsAcj",
+      "uploaded_at": "2026-12-02T13:19:13.787Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-004-t01.wav": {
+      "size": 149504,
+      "md5": "8130551d1c742fae44ff705b643385bd",
+      "drive_id": "1Gzw7YWFLm2qd1P4Fi-vMmS6sXtZq80Hz",
+      "uploaded_at": "2026-12-02T13:19:16.900Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-004-t02.aac": {
+      "size": 10989,
+      "md5": "bd75458af865687035e3b8e690da8670",
+      "drive_id": "1YuzndJECIEw-33QQ-ae5bMNG0K9hb8Oc",
+      "uploaded_at": "2026-12-02T13:19:19.453Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M08-004-t02.wav": {
+      "size": 79872,
+      "md5": "62442a44e855c76ef1e84cae9252e1e6",
+      "drive_id": "1dleqg1du6qwCMstRYpbHEigYLJb2UreB",
+      "uploaded_at": "2026-12-02T13:19:22.236Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-002-t01.aac": {
+      "size": 68243,
+      "md5": "da0f84bae3c8361c39f5369e7c176635",
+      "drive_id": "1obJgadNktV1qkx52WB23Mo20v4mUC32G",
+      "uploaded_at": "2026-12-02T13:19:25.091Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-002-t01.wav": {
+      "size": 546816,
+      "md5": "2bd1608e705abe01a8a0283926ef8e1b",
+      "drive_id": "1WVjgC-iDMyNgdmoq22GzR0gwrgWrKiFg",
+      "uploaded_at": "2026-12-02T13:19:29.028Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-005-t01.aac": {
+      "size": 17386,
+      "md5": "094f53e6e92c764580c54af0fb97b3bf",
+      "drive_id": "1GeTAPobhO_jW8pWS9LxXFTQAWVm7Ms3K",
+      "uploaded_at": "2026-12-02T13:19:31.599Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-005-t01.wav": {
+      "size": 110592,
+      "md5": "f9884595428b5b220cbee006601c0c61",
+      "drive_id": "1wF38VcOWWcL8-7t1xffS13li_lTABVDe",
+      "uploaded_at": "2026-12-02T13:19:34.725Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-005-t02.aac": {
+      "size": 15159,
+      "md5": "0defbed42f4e3a64278743132ae16ce4",
+      "drive_id": "1Neg1D8Srin4T231mjDtfq6yoFJE5RmfQ",
+      "uploaded_at": "2026-12-02T13:19:38.084Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-005-t02.wav": {
+      "size": 106496,
+      "md5": "50790a341c9017064e0813cddf255f13",
+      "drive_id": "1-eUzaafWMa7Ot39799LBbAl9KCf3jbrP",
+      "uploaded_at": "2026-12-02T13:19:40.970Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-007-t01.aac": {
+      "size": 92002,
+      "md5": "4fcdfa59066d5103a3f716955dadd7cd",
+      "drive_id": "1IArui4_JjO-lzKICFJbcfstnkB-FaGRV",
+      "uploaded_at": "2026-12-02T13:19:43.681Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-007-t01.wav": {
+      "size": 606208,
+      "md5": "5bf2ed38af2456f86801498308bf51ea",
+      "drive_id": "1PK0Jhe_0wppEeQsLCbBOYZfLF-tkMT2K",
+      "uploaded_at": "2026-12-02T13:19:47.417Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-007-t02.aac": {
+      "size": 93784,
+      "md5": "9665f6010e304f6c42388a2a4fb6e859",
+      "drive_id": "1BdHSXg0kEElDPDjm4SZBCx80ZmjmBG09",
+      "uploaded_at": "2026-12-02T13:19:50.391Z"
+    },
+    "production/SCP-6820/voice/raw/VO-GENEVIEVE-P01-M09-007-t02.wav": {
+      "size": 632832,
+      "md5": "8e00d42eb55c43846567ffa0a71465f2",
+      "drive_id": "1YfNuMEsru5Yma-k3TCTXCt_uYB7eLl1O",
+      "uploaded_at": "2026-12-02T13:19:57.422Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-001-t01.aac": {
+      "size": 61985,
+      "md5": "a13c7f65f20a1d1b2342d524508bc1dd",
+      "drive_id": "1LtMfItPqEZ0m697yDCreNSX3Mu3jPjub",
+      "uploaded_at": "2026-12-02T13:20:00.543Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-001-t01.wav": {
+      "size": 546816,
+      "md5": "89d5966bd1d3c53685ebebf137ca6463",
+      "drive_id": "1iNBzVLmcIsppQMLsujPDHJiC2wSN6pX8",
+      "uploaded_at": "2026-12-02T13:20:04.744Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-001-t02.aac": {
+      "size": 26179,
+      "md5": "3326772b6fddcecb6d472d22e745caed",
+      "drive_id": "1koZ4_I7GvUxglZMBc4-WzNa1QSIZX2LT",
+      "uploaded_at": "2026-12-02T13:20:07.706Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-001-t02.wav": {
+      "size": 245760,
+      "md5": "019dd84daf1f6dbf6847274fc33d7b86",
+      "drive_id": "1Lh9L-pavIu2fVNURraZYs-cwonr12SRx",
+      "uploaded_at": "2026-12-02T13:20:11.129Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-002-t01.aac": {
+      "size": 76105,
+      "md5": "b04380dbed26a42d2278c75bd89a048b",
+      "drive_id": "1xQWRZdobtF4PGn1yt1z3fY5qkGUKA4j9",
+      "uploaded_at": "2026-12-02T13:20:14.047Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-002-t01.wav": {
+      "size": 643072,
+      "md5": "9d980ed1ef161c4103ac0cf2d01ea459",
+      "drive_id": "1hQmRV5hC-uZMtgUcG0IS8Yszz2_DHh1W",
+      "uploaded_at": "2026-12-02T13:20:17.990Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-002-t02.aac": {
+      "size": 88030,
+      "md5": "0e5d9e3fa7c0399215a92447d289195a",
+      "drive_id": "1Qdn0vws8HfUxHAajfY-8VF7qFy_lc-3c",
+      "uploaded_at": "2026-12-02T13:20:21.040Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-002-t02.wav": {
+      "size": 735232,
+      "md5": "3a7bc1dbd6a608a3ce657109113e7cc0",
+      "drive_id": "1K2FB88umTB9ASRtsTKK7tvBWtEGSuTfH",
+      "uploaded_at": "2026-12-02T13:20:25.332Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-003-t01.aac": {
+      "size": 109581,
+      "md5": "da60db6e100e8d92e1b7803eff40eafd",
+      "drive_id": "1fscigjbL4FTHACdslF3u8EFvFMCGJEPH",
+      "uploaded_at": "2026-12-02T13:20:28.293Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-003-t01.wav": {
+      "size": 913408,
+      "md5": "041e1c54283bd9a1fc123e51b53c6ca6",
+      "drive_id": "1vrIh8ekXD1YWLJ78P_0ItA6b9UvWOhzh",
+      "uploaded_at": "2026-12-02T13:20:33.620Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-003-t02.aac": {
+      "size": 63667,
+      "md5": "5edbaa91e10dfe2ec2fe8327451abe85",
+      "drive_id": "1qIC8HdhVje5KynwXACykFgXwjzu2lRpi",
+      "uploaded_at": "2026-12-02T13:20:36.562Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-003-t02.wav": {
+      "size": 522240,
+      "md5": "0715c88086e11d0908973520a92e27e9",
+      "drive_id": "1ocfqmswRMdCkilI5lAoELLFkPuwMvpfD",
+      "uploaded_at": "2026-12-02T13:20:40.447Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-004-t01.aac": {
+      "size": 77778,
+      "md5": "26965066382e42516bc4fb6fdf1a44b8",
+      "drive_id": "133Y0iHcpJd9GpCV0LZF-VBeGr7g5SACK",
+      "uploaded_at": "2026-12-02T13:20:43.170Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-004-t01.wav": {
+      "size": 638976,
+      "md5": "42a1abdc1d13258da6ca916194810234",
+      "drive_id": "1nAz2BGvEbeb6lhq997Ba41RYBIRAHyG_",
+      "uploaded_at": "2026-12-02T13:20:47.094Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-004-t02.aac": {
+      "size": 21671,
+      "md5": "ebcc01768a744ecae9a71fc47b71369d",
+      "drive_id": "1_KF6AfeBMuXVRxR-4ANdsSO9p3-EV0k_",
+      "uploaded_at": "2026-12-02T13:20:49.851Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-004-t02.wav": {
+      "size": 198656,
+      "md5": "bca5fd63d5b652b0c955f85b4a656299",
+      "drive_id": "1FlOacNivMWOfWrPAyduodydb4ipFatSL",
+      "uploaded_at": "2026-12-02T13:20:52.802Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-005-t01.aac": {
+      "size": 25516,
+      "md5": "2e1e22271da4dd5c71040cb6442818a2",
+      "drive_id": "1HNOoCIjlLMipnKkpUM6yJInRrY-0f0ob",
+      "uploaded_at": "2026-12-02T13:20:56.318Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-005-t01.wav": {
+      "size": 223232,
+      "md5": "65789ae082782aebade744f180032923",
+      "drive_id": "1iEN_yrbhdoTjJCFY1uRvvH6hMD1dqfJt",
+      "uploaded_at": "2026-12-02T13:20:59.705Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-005-t02.aac": {
+      "size": 24334,
+      "md5": "76ed32d59cafd8351e4f6023bffce495",
+      "drive_id": "1myoQXWxNyZ8MPIhsbeUUHLOF1hs86Z5I",
+      "uploaded_at": "2026-12-02T13:21:02.639Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-005-t02.wav": {
+      "size": 196608,
+      "md5": "ce3ff42d58e99736dc6f51a81dc68eae",
+      "drive_id": "1x0SmRxw7ByJt62nkgBBOaI-WbLUhIcsC",
+      "uploaded_at": "2026-12-02T13:21:05.572Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-005-t03.aac": {
+      "size": 7900,
+      "md5": "ee2bf5105d57d0f7af81d1912ffbb6ea",
+      "drive_id": "1UU8U3HocoKF4ghoqwTXvx12JPDXBlItQ",
+      "uploaded_at": "2026-12-02T13:21:08.350Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-005-t03.wav": {
+      "size": 71680,
+      "md5": "af91ab076c240e40276fec4c10c02191",
+      "drive_id": "10GMAXGRl2MGkB18lWlYcbVICw-epj63D",
+      "uploaded_at": "2026-12-02T13:21:11.239Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-006-t01.aac": {
+      "size": 35696,
+      "md5": "d64d47ae95c04ab3e744bdf5955b0df9",
+      "drive_id": "1_HSPK7Wkb4_xHLBAgXS9rMhb-t8OtOMD",
+      "uploaded_at": "2026-12-02T13:21:13.924Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S00-006-t01.wav": {
+      "size": 294912,
+      "md5": "0378f3e6ffadc64b0d84e88100313bbf",
+      "drive_id": "16IyBi6MwNuiZGdqX49OrB1kp1k47VXI8",
+      "uploaded_at": "2026-12-02T13:21:17.078Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S01-001-t01.aac": {
+      "size": 15827,
+      "md5": "15bcb6c7bd6406b8504739b02eb2b1f5",
+      "drive_id": "1ywBjS8akM3bV8quyPAVrT5cp__6yJB_4",
+      "uploaded_at": "2026-12-02T13:21:20.037Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S01-001-t01.wav": {
+      "size": 126976,
+      "md5": "3392cbc98765ef2e89bb09dfea0a90fd",
+      "drive_id": "1r3pma0mVTTqmKcwl6jyMqh7zP66E0eEF",
+      "uploaded_at": "2026-12-02T13:21:23.221Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S01-001-t02.aac": {
+      "size": 16125,
+      "md5": "7d6ee7402fec6ad6a6a5502befd69447",
+      "drive_id": "1dfqZsR5w3D8RZ5Y6x5bFyn3fQ75v4IO5",
+      "uploaded_at": "2026-12-02T13:21:26.201Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S01-001-t02.wav": {
+      "size": 126976,
+      "md5": "67576eef19d027fae1d969a75c0073ee",
+      "drive_id": "1wUjUJL9pM0n2h22RTfMKQP5M2g6VlmF-",
+      "uploaded_at": "2026-12-02T13:21:29.479Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S01-001-t03.aac": {
+      "size": 16315,
+      "md5": "af9c39034e062696797be03c02f384f2",
+      "drive_id": "16ZhoZC3B9Wq5qZKgwJFdsK_PeU1HjV1z",
+      "uploaded_at": "2026-12-02T13:21:32.260Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S01-001-t03.wav": {
+      "size": 129024,
+      "md5": "cc12b810a097088a21481be228b79ba3",
+      "drive_id": "1jVMwtpoSGsQcaA7gzrOaBFEkuKVwV2rO",
+      "uploaded_at": "2026-12-02T13:21:35.332Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S01-001-t04.aac": {
+      "size": 16690,
+      "md5": "80c14a4a3c7f3f7c83545a3a805ccf2f",
+      "drive_id": "1P_sskhwxuulNhM0cLPyzThhNxYbwS6S0",
+      "uploaded_at": "2026-12-02T13:21:37.983Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P00-S01-001-t04.wav": {
+      "size": 129024,
+      "md5": "976842dffc9b4ca21e498420782bfbbe",
+      "drive_id": "1wj-VR338Y6SwJIjoea3Xf_GWB94wQ0xV",
+      "uploaded_at": "2026-12-02T13:21:41.017Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M01-001-t01.aac": {
+      "size": 108020,
+      "md5": "6d19985e20ee5fcc8ea02e5f3e039a75",
+      "drive_id": "1ZcZPY94rcG8eGYqDQLueuottoal6XZLi",
+      "uploaded_at": "2026-12-02T13:21:44.319Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M01-001-t01.wav": {
+      "size": 948224,
+      "md5": "9a691e432fd93cd0f80f9a6c09edd011",
+      "drive_id": "1YC3BoCJuN0DK1lisn09RoFxOep3fRQu5",
+      "uploaded_at": "2026-12-02T13:21:48.453Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M01-002-t01.aac": {
+      "size": 74208,
+      "md5": "2493a57a27bae6f8fad74667b6bcc75a",
+      "drive_id": "1UnXteAOV_adorhvW8JVidTg68Q1O-Flj",
+      "uploaded_at": "2026-12-02T13:21:51.638Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M01-002-t01.wav": {
+      "size": 649216,
+      "md5": "074b5be0c10c6046dfbe5d4bdbef89cf",
+      "drive_id": "1uNl97cVQKb7IkkQiF4fqIQPFAJ5HGS4g",
+      "uploaded_at": "2026-12-02T13:21:55.692Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M01-002-t02.aac": {
+      "size": 78405,
+      "md5": "8412765d3b9defd14d1e5e0d63fff3fe",
+      "drive_id": "1TPdLcFm810t7s1mqeZuWvqPMBlq_G_TC",
+      "uploaded_at": "2026-12-02T13:21:58.416Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M01-002-t02.wav": {
+      "size": 690176,
+      "md5": "7e984547e7c55151e0d7c9c3ed52f4ed",
+      "drive_id": "1n-wx5n4MeK4rvkgSXBXBFuReUmNFcZu9",
+      "uploaded_at": "2026-12-02T13:22:03.094Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M01-003-t01.aac": {
+      "size": 48669,
+      "md5": "88ed859174f8828270eea7ff29c21d97",
+      "drive_id": "13WJEOjJiAbgw5YHTQ89TxawYT5dMt4y4",
+      "uploaded_at": "2026-12-02T13:22:06.083Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M01-003-t01.wav": {
+      "size": 401408,
+      "md5": "79f2e8da705250de0ceb3f7219538ca6",
+      "drive_id": "1Pt7bQjYyioywSNCRbt96SI0uzBEkoRD4",
+      "uploaded_at": "2026-12-02T13:22:09.911Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M02-001-t01.aac": {
+      "size": 106049,
+      "md5": "829cde68c2e56ece84e155ce3c6b0d92",
+      "drive_id": "1RyRLYDJQMBeRT-huowk7qdaTzIMZ9ajv",
+      "uploaded_at": "2026-12-02T13:22:15.713Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M02-001-t01.wav": {
+      "size": 882688,
+      "md5": "2808443e48c4927331a126d32ff60ca1",
+      "drive_id": "1DPQGO9b90dronq18cHB_wKKmXXEAwXUs",
+      "uploaded_at": "2026-12-02T13:22:19.941Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M02-002-t01.aac": {
+      "size": 92992,
+      "md5": "bfebb047c55f16190aaf28f8506bbae9",
+      "drive_id": "1HLvoFUgZUXj2OeQ289RsG6FmXLevLTQh",
+      "uploaded_at": "2026-12-02T13:22:22.758Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M02-002-t01.wav": {
+      "size": 739328,
+      "md5": "5abf5d2a07808d41b17432a88b3b7e56",
+      "drive_id": "1grfF3riyjpvLmUpeBi2MEoxUg3ikYhhZ",
+      "uploaded_at": "2026-12-02T13:22:26.997Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M02-003-t01.aac": {
+      "size": 102162,
+      "md5": "e180c56fcdbdcb1a82badd780fddeba4",
+      "drive_id": "1l86HuTctJ4v0ga5JUnlVDHiO4GkCt67q",
+      "uploaded_at": "2026-12-02T13:22:29.960Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M02-003-t01.wav": {
+      "size": 847872,
+      "md5": "104ac7f7efc355961a22597e02040a85",
+      "drive_id": "1Y3m6-XM3tg0j4ew6xvpnGiR06yFINCgO",
+      "uploaded_at": "2026-12-02T13:22:34.309Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M02-003-t02.aac": {
+      "size": 102474,
+      "md5": "a6fe5c3b3326636b83e86196d0a240c4",
+      "drive_id": "11e25Wt3atB-j4gus5e3ipUE4gHAdYv4g",
+      "uploaded_at": "2026-12-02T13:22:37.117Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M02-003-t02.wav": {
+      "size": 864256,
+      "md5": "ffa3834df2fa626144813b2692842935",
+      "drive_id": "1N1HS_EYT0URiB2DcUNc58rDOneN5wWXM",
+      "uploaded_at": "2026-12-02T13:22:41.609Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M02-004-t01.aac": {
+      "size": 62863,
+      "md5": "18f6333657a44c2ca9c714342c1814d9",
+      "drive_id": "1oiz30fq1dp7cOzIfGk3Pa-mOAUkLbVrs",
+      "uploaded_at": "2026-12-02T13:22:44.618Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M02-004-t01.wav": {
+      "size": 536576,
+      "md5": "44d781f8151c4d9644ea8e240de9b289",
+      "drive_id": "1eI4NHJ3t1vwkzSsT_u1p8OQETSBS4IZb",
+      "uploaded_at": "2026-12-02T13:22:48.329Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M02-005-t01.aac": {
+      "size": 152255,
+      "md5": "1f493dbd9afb34cf845a6f20b14c1d16",
+      "drive_id": "1y0PdYuXst5ce0Z7F-10u1LMhdXq0lWbL",
+      "uploaded_at": "2026-12-02T13:22:51.293Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M02-005-t01.wav": {
+      "size": 1208320,
+      "md5": "ce6405048b6d74c42da8abdef41ae185",
+      "drive_id": "15M8ydnRBbau14WdmMjOhB3PkOp9tWjqp",
+      "uploaded_at": "2026-12-02T13:22:56.557Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M03-001-t01.aac": {
+      "size": 87783,
+      "md5": "105dda75a5ca4e64ee1687c873ceb9cc",
+      "drive_id": "1dul3GjYbzE1hAr1W3GfOkfXyotgq5kHD",
+      "uploaded_at": "2026-12-02T13:22:59.664Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M03-001-t01.wav": {
+      "size": 743424,
+      "md5": "33f8c9a415b1fa844a1ffc2941505332",
+      "drive_id": "1ZULxtbOyYHiBg9Y8e3uayiBHg_h5hpAM",
+      "uploaded_at": "2026-12-02T13:23:03.755Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M03-002-t01.aac": {
+      "size": 80384,
+      "md5": "bcf6ffe15858b7688282e4b02921a371",
+      "drive_id": "14FBvp4PZT1JKxreB3Qq1HKRc35FRiC5a",
+      "uploaded_at": "2026-12-02T13:23:07.003Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M03-002-t01.wav": {
+      "size": 634880,
+      "md5": "8a625379e816e270aa74dbb6c48a3adf",
+      "drive_id": "1_oVbJPdoHDhEgw_lS25_z6Sj6lurMz8p",
+      "uploaded_at": "2026-12-02T13:23:11.270Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M03-003-t01.aac": {
+      "size": 91308,
+      "md5": "5aa33ffcdc062175c679dcb770e47b17",
+      "drive_id": "1RwI7mXCV563gplPFUc7Om4NkA-KkiHSO",
+      "uploaded_at": "2026-12-02T13:23:14.351Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M03-003-t01.wav": {
+      "size": 759808,
+      "md5": "8b55ae204fb224163802f08a48dfdf9c",
+      "drive_id": "1aRKAemwPOZzS3wBjfOCEIdaqvTEdbL72",
+      "uploaded_at": "2026-12-02T13:23:18.548Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M03-004-t01.aac": {
+      "size": 122169,
+      "md5": "9736239f5b3edbffa23cc9c988efed72",
+      "drive_id": "1fztaQBIvcwa2SHb_3ZsTTd7F-3jNwvL5",
+      "uploaded_at": "2026-12-02T13:23:22.199Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M03-004-t01.wav": {
+      "size": 1011712,
+      "md5": "177567eda603ca183d770929c3ca7a29",
+      "drive_id": "1c892DkbeKm8bEY2gI3FZA-BAe0pO5RKG",
+      "uploaded_at": "2026-12-02T13:23:27.023Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M03-005-t01.aac": {
+      "size": 87594,
+      "md5": "c3f9d12c76314a85e94dcc388e3e71e6",
+      "drive_id": "1XYYbAc0AOAWIr_7mhyxkrDMmgSmzABAg",
+      "uploaded_at": "2026-12-02T13:23:29.861Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M03-005-t01.wav": {
+      "size": 686080,
+      "md5": "62be11a0c753811066ff9d67309e4f9d",
+      "drive_id": "1YJEyQIANbNQQPj78Htj_fDdH3H4n3e8h",
+      "uploaded_at": "2026-12-02T13:23:34.022Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M03-006-t01.aac": {
+      "size": 38451,
+      "md5": "3b3ce3fd3ed325a0a9e3ec6e411ae1e3",
+      "drive_id": "1onEa4p52SvX3hffP4Wx24eJ95XrJXFjW",
+      "uploaded_at": "2026-12-02T13:23:36.638Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M03-006-t01.wav": {
+      "size": 339968,
+      "md5": "310fefde30718a5024714d6df3fb5ec6",
+      "drive_id": "1XCBCtHP8oeh1ZBupoDppgfEisJ9CPTbV",
+      "uploaded_at": "2026-12-02T13:23:40.098Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M04-001-t01.aac": {
+      "size": 97601,
+      "md5": "1ce47faa66cc674a217f3eab6c37b85e",
+      "drive_id": "1vhL9OghM5BcUQ7qt0SNvBk28nNgwOoqL",
+      "uploaded_at": "2026-12-02T13:23:42.879Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M04-001-t01.wav": {
+      "size": 800768,
+      "md5": "390f83db9c97d182ff0e6436da5ef139",
+      "drive_id": "1ObiW4oKP4A2iscl3xh4f1IdaRcOYirNh",
+      "uploaded_at": "2026-12-02T13:23:46.987Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M04-002-t01.aac": {
+      "size": 106442,
+      "md5": "eae8ca5adac7eaa0f6d9a404d87f54c6",
+      "drive_id": "1DMPynAVt8rI3d20V2FSIazxKVM1F1Bcc",
+      "uploaded_at": "2026-12-02T13:23:49.995Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M04-002-t01.wav": {
+      "size": 868352,
+      "md5": "cafa3f3538d5cb6a72b2061e92ace3aa",
+      "drive_id": "1P53euFWwZy0WOSfaWzoRI-XsOZg7EbBf",
+      "uploaded_at": "2026-12-02T13:23:54.462Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M04-003-t01.aac": {
+      "size": 78830,
+      "md5": "fc2185aa5c9abb8924a5e17b8c40885a",
+      "drive_id": "1UUb95Mz2ftTc1AEWxLjKhOy5-aE9qSCa",
+      "uploaded_at": "2026-12-02T13:23:57.868Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M04-003-t01.wav": {
+      "size": 647168,
+      "md5": "d9b51333b1700e09147255b6dbb9c401",
+      "drive_id": "1asdkEIYqaftbln8QNr9BLuJYZ8zmuIYj",
+      "uploaded_at": "2026-12-02T13:24:02.049Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M04-004-t01.aac": {
+      "size": 127408,
+      "md5": "8658dcd4915ee6e9726b9ae4584c7ffc",
+      "drive_id": "10eyOk7dMpzwoDHe9eBhXXj7t-G2PBrzM",
+      "uploaded_at": "2026-12-02T13:24:05.892Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M04-004-t01.wav": {
+      "size": 987136,
+      "md5": "df75346c19ea9daa7a1980d4350e4324",
+      "drive_id": "1Ln9yakTpL7sAb_Ty1FDRSblVNGYfEdA-",
+      "uploaded_at": "2026-12-02T13:24:11.485Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M04-005-t01.aac": {
+      "size": 133251,
+      "md5": "6f74a730097718ac46851330c97c0297",
+      "drive_id": "1dAk2xxeTUl5dX8AFOZpsjxhDGK5kZId5",
+      "uploaded_at": "2026-12-02T13:24:14.270Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M04-005-t01.wav": {
+      "size": 1087488,
+      "md5": "29551c72908c62d04310f0310bee8778",
+      "drive_id": "1AU1lom2XWkjAocNNxWVZ0eHUIJr64w3F",
+      "uploaded_at": "2026-12-02T13:24:18.894Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M04-006-t01.aac": {
+      "size": 119487,
+      "md5": "2a2fc447a743f651505eb42532484028",
+      "drive_id": "1We6ALjWG5MjPNn0Lw6hx8ZfY6brWJjdD",
+      "uploaded_at": "2026-12-02T13:24:21.539Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M04-006-t01.wav": {
+      "size": 993280,
+      "md5": "0e1df0440ef04628d4c7c3cff0985909",
+      "drive_id": "1mtDTaKCtxmzxm-9WOo12AQGQqHRSKYsa",
+      "uploaded_at": "2026-12-02T13:24:26.174Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M04-007-t01.aac": {
+      "size": 75311,
+      "md5": "5f3087529742f0627a011a6c4baed47c",
+      "drive_id": "1uiX7O5sMfWLp-M5QDOkpzt0_QayS6f8Z",
+      "uploaded_at": "2026-12-02T13:24:29.002Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M04-007-t01.wav": {
+      "size": 630784,
+      "md5": "97c5487944d8a7ad4c31d00719b2e6a4",
+      "drive_id": "12SM-49zWbGRzF-k_9XR5fBiXjTytrqf1",
+      "uploaded_at": "2026-12-02T13:24:32.714Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M05-001-t01.aac": {
+      "size": 102375,
+      "md5": "aff7300a062842289a8b3d6df6c1467b",
+      "drive_id": "10XstBKZOorfL8yFyWrSvmtSq9YQvD5W3",
+      "uploaded_at": "2026-12-02T13:24:35.491Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M05-001-t01.wav": {
+      "size": 854016,
+      "md5": "de4ea8dff7d17c94c3319a5c94c2f7bf",
+      "drive_id": "1HjTehW4QQujyZjhmTcIRdAnV0nEhiZvf",
+      "uploaded_at": "2026-12-02T13:24:39.468Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M05-002-t01.aac": {
+      "size": 97079,
+      "md5": "5f56ffaef4191206a1a37c823a0eb1f9",
+      "drive_id": "16UsduIiy4u6PXfj-HSjosMktsFKgELhG",
+      "uploaded_at": "2026-12-02T13:24:42.435Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M05-002-t01.wav": {
+      "size": 788480,
+      "md5": "053945aa51bfa0e9f2c9e661af51396d",
+      "drive_id": "1ORiP5A4BYV_MS1F6ln9xnvyZOZsIBwhA",
+      "uploaded_at": "2026-12-02T13:24:47.173Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M05-008-t01.aac": {
+      "size": 10496,
+      "md5": "350c61cd521fccd14a331e1e67d58113",
+      "drive_id": "1CchIvAfTytr7xlbgED502XTuczjUjog3",
+      "uploaded_at": "2026-12-02T13:24:50.092Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M05-008-t01.wav": {
+      "size": 86016,
+      "md5": "7f974363f03bc31c5813914780812402",
+      "drive_id": "1IUNIZp-sdIajEaSxzZgfh8Md1aQFd0fg",
+      "uploaded_at": "2026-12-02T13:24:52.914Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M05-011-t01.aac": {
+      "size": 9337,
+      "md5": "1ebe07d271e1d4fa24be377e8ce69a2f",
+      "drive_id": "1SU25nkBybRgQgD1nIT7gRbRIOTUVka5s",
+      "uploaded_at": "2026-12-02T13:24:55.859Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M05-011-t01.wav": {
+      "size": 86016,
+      "md5": "e66811260ced986ab7eeb768a021398e",
+      "drive_id": "1NU3LDy0WJk7tvEW2VyT2-m1gsU0sIHko",
+      "uploaded_at": "2026-12-02T13:24:58.577Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M05-013-t01.aac": {
+      "size": 4372,
+      "md5": "78d91520b1c49578772343b1f5e698a6",
+      "drive_id": "1rVLerWSzBU209bU9igSIbh0-WeikVUq3",
+      "uploaded_at": "2026-12-02T13:25:01.860Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M05-013-t01.wav": {
+      "size": 38912,
+      "md5": "0e146b4590c4b883027d047f165f7460",
+      "drive_id": "1ZAtCbWAouQMSIUW32tC_PsZ-5lX8DSIl",
+      "uploaded_at": "2026-12-02T13:25:04.856Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M06-003-t01.aac": {
+      "size": 24475,
+      "md5": "14977335f2986bbe68cc112b8f203b22",
+      "drive_id": "1KqcPir78DNGita5fpDsKAfR0AutCF8CH",
+      "uploaded_at": "2026-12-02T13:25:11.838Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M06-003-t01.wav": {
+      "size": 210944,
+      "md5": "6d09f77d0b9e314aec1d79590b613d58",
+      "drive_id": "1XTj04Tbc0OXWfX204ayNXW7GZ4OUC0KF",
+      "uploaded_at": "2026-12-02T13:25:14.769Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M06-005-t01.aac": {
+      "size": 68964,
+      "md5": "09a8c5f39b3f0233930f09d8767948dc",
+      "drive_id": "1ovfpWMSc0kXwfzxyl7RBzOBy8S_mm5kp",
+      "uploaded_at": "2026-12-02T13:25:17.548Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M06-005-t01.wav": {
+      "size": 587776,
+      "md5": "e608798895df05f8d7e3ce50259cf4ab",
+      "drive_id": "1u_CEDC1BRZF1WAR_xVBSfFuPlPezfF4z",
+      "uploaded_at": "2026-12-02T13:25:21.766Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M07-006-t01.aac": {
+      "size": 23629,
+      "md5": "d6f3f46c069b3b44dc287b5310b11576",
+      "drive_id": "1t5pGdVpB46EjlF30nw-jMNgs94jXX_pW",
+      "uploaded_at": "2026-12-02T13:25:24.503Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M07-006-t01.wav": {
+      "size": 212992,
+      "md5": "94d536908e089e79fd24e6c90ebeae22",
+      "drive_id": "196bafBiCmwdLd4M6-CX6dVmQ6eYAYMMG",
+      "uploaded_at": "2026-12-02T13:25:27.757Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M08-005-t01.aac": {
+      "size": 73566,
+      "md5": "51b635981bf7946dc3e3310d8273b780",
+      "drive_id": "1pCpAcybMeztIvI6O3IVcQn3muEO7EFJH",
+      "uploaded_at": "2026-12-02T13:25:30.520Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M08-005-t01.wav": {
+      "size": 630784,
+      "md5": "6479e81e5c5e20e14768a1c1925302bf",
+      "drive_id": "1KGLy-wCQgb2K41lB7EzorBmeQRTG3PnM",
+      "uploaded_at": "2026-12-02T13:25:35.004Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M09-004-t01.aac": {
+      "size": 33312,
+      "md5": "82ce6daf51ecf2db3ab5e276a6e22beb",
+      "drive_id": "12j6AbFjgrplYYfohVh9-TtFqj8sZQ0oF",
+      "uploaded_at": "2026-12-02T13:25:37.627Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M09-004-t01.wav": {
+      "size": 270336,
+      "md5": "8e48818b8bac9941b7d9de99dce42f92",
+      "drive_id": "1FHTJQrOKKNY9puiwlrxRgSwSvxuNxKZT",
+      "uploaded_at": "2026-12-02T13:25:40.843Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M10-001-t01.aac": {
+      "size": 83104,
+      "md5": "fc155106dde21116c68e9b75bcdcfbb5",
+      "drive_id": "1nPPWKLR6ijIaQUClxk5_2wMyflkCq8bt",
+      "uploaded_at": "2026-12-02T13:25:43.666Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M10-001-t01.wav": {
+      "size": 700416,
+      "md5": "e09cc989f7412ea05adb6c0610627341",
+      "drive_id": "1FFr-zkpvQjksO49urzIXFrMrMoLjfkkV",
+      "uploaded_at": "2026-12-02T13:25:49.007Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M10-002-t01.aac": {
+      "size": 94912,
+      "md5": "5ea851c770045bb31292fea87a36b69b",
+      "drive_id": "1XHdBKQfhW6QjPG7gskVCPfrLmZrSGtAJ",
+      "uploaded_at": "2026-12-02T13:25:51.798Z"
+    },
+    "production/SCP-6820/voice/raw/VO-NARR-P01-M10-002-t01.wav": {
+      "size": 788480,
+      "md5": "7abdc29bf493a1990b179997c502cd07",
+      "drive_id": "1o1UdsHkrbgOnjKvN0rWyr0krjZqV6KLO",
+      "uploaded_at": "2026-12-02T13:25:56.631Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-003-t01.aac": {
+      "size": 44499,
+      "md5": "d51a18f8b3aa7d9b13652dcf51d20f25",
+      "drive_id": "1HLJQVMgSv19WZE-Ryh56T6QaSmPUfGsX",
+      "uploaded_at": "2026-12-02T13:25:59.201Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-003-t01.wav": {
+      "size": 331776,
+      "md5": "aa8763c111374c6ae17aca0c70c82097",
+      "drive_id": "1nB4V2T-PFRryvL8Q0mFzjpTqev72Z5OZ",
+      "uploaded_at": "2026-12-02T13:26:02.510Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-003-t02.aac": {
+      "size": 41701,
+      "md5": "f862c8abb336451bab74af75ce39235f",
+      "drive_id": "15HjMMUC6UoqWNCkRJQtpkpZwcPYQGrQ2",
+      "uploaded_at": "2026-12-02T13:26:04.825Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-003-t02.wav": {
+      "size": 323584,
+      "md5": "2722f55124e1b855b1f3693cf20b5714",
+      "drive_id": "1OL5EpObk0sMLgoJYxEHRbQtTrokxkxZP",
+      "uploaded_at": "2026-12-02T13:26:08.149Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-006-t01.aac": {
+      "size": 55558,
+      "md5": "919e8d9d18e913fc020ad377f9117858",
+      "drive_id": "1lEIPiq7sWMFKLLCymw4HEvsySquUvWF_",
+      "uploaded_at": "2026-12-02T13:26:10.913Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-006-t01.wav": {
+      "size": 397312,
+      "md5": "c9c7fa1520d6e5679fa896a306b1a444",
+      "drive_id": "1cR77pHTloFv4sxg5D3W9KvqVwPKTZX--",
+      "uploaded_at": "2026-12-02T13:26:14.708Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-006-t02.aac": {
+      "size": 40683,
+      "md5": "b382ee051d1884ca889916e535e618f5",
+      "drive_id": "1BAkxafLLnynE221jB9lDkkauKNBt6EmO",
+      "uploaded_at": "2026-12-02T13:26:17.189Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-006-t02.wav": {
+      "size": 278528,
+      "md5": "4ddaa967260bcdcefe0e341b6db58ef0",
+      "drive_id": "1pmzZeGiFotDr7s0t4HoxWrdax2rdnwiy",
+      "uploaded_at": "2026-12-02T13:26:20.193Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-009-t01.aac": {
+      "size": 16298,
+      "md5": "65916faf8be1fd7101e7ca59ab85b879",
+      "drive_id": "1hTssY43zHf2A1e_aJ893uad3odCd9857",
+      "uploaded_at": "2026-12-02T13:26:22.566Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-009-t01.wav": {
+      "size": 110592,
+      "md5": "5c4686cf0ab343b4fb456dc61c9853a9",
+      "drive_id": "1z9iXQqXPsRDB-t90e2FpjzaMM2cqOpdY",
+      "uploaded_at": "2026-12-02T13:26:25.458Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-009-t02.aac": {
+      "size": 9758,
+      "md5": "f226906e19c072f24b58941d2950eaec",
+      "drive_id": "1bSyKN3x3bhloxpXWDvagA7W-Zmtxu2KE",
+      "uploaded_at": "2026-12-02T13:26:27.894Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M05-009-t02.wav": {
+      "size": 77824,
+      "md5": "aad0b35704af487fb29ce254cce2a342",
+      "drive_id": "1XeEU-xl8XtdBE9qs1RsvsXndPqR4a-Vk",
+      "uploaded_at": "2026-12-02T13:26:30.818Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M07-004-t01.aac": {
+      "size": 54522,
+      "md5": "ca5b841dd50524ff4bdea9d511aae88f",
+      "drive_id": "1-vV5u8NnDfcdnK3SeIPOX7QRex1pdINh",
+      "uploaded_at": "2026-12-02T13:26:33.453Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M07-004-t01.wav": {
+      "size": 374784,
+      "md5": "13f3f7ec2da4c963188c136964a9c0b5",
+      "drive_id": "1f6dzXOYNITjpBHMaphufrde6WwgY-w_T",
+      "uploaded_at": "2026-12-02T13:26:37.583Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M07-010-t01.aac": {
+      "size": 58791,
+      "md5": "b47c10105babdf5d78e759772170b894",
+      "drive_id": "12xlfVqNjx786pnmJ3e3zDJSZHMicINtx",
+      "uploaded_at": "2026-12-02T13:26:39.999Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M07-010-t01.wav": {
+      "size": 391168,
+      "md5": "c5424b430e8dd75c80f3c06710bebd39",
+      "drive_id": "1tek0u9XdJ4QXVbxNALOqtW9R1zenbi5h",
+      "uploaded_at": "2026-12-02T13:26:45.987Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M07-010-t02.aac": {
+      "size": 63239,
+      "md5": "b66d5f2da3aab6591ac0e9f6fe94ce7d",
+      "drive_id": "1dOWH285zxiddXRntYB_go7aNZEISMCG8",
+      "uploaded_at": "2026-12-02T13:26:48.998Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M07-010-t02.wav": {
+      "size": 434176,
+      "md5": "cf4c6964497277a769d2f14ab8e9b418",
+      "drive_id": "154x4FZ9kI-g6bsUXVFxb5n8H_rE7CmUM",
+      "uploaded_at": "2026-12-02T13:26:52.448Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M09-003-t01.aac": {
+      "size": 18075,
+      "md5": "53191434d0264aa4ecd7575d3c1499e6",
+      "drive_id": "1Nx_QDk8q8zP1MaZMhnIOLzKpS0sE9bi5",
+      "uploaded_at": "2026-12-02T13:26:54.937Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M09-003-t01.wav": {
+      "size": 137216,
+      "md5": "7a3140843adc0f176f98eaf3aed74ccb",
+      "drive_id": "1tz1-8dRIm1fY_xb8BANgaNulmoc5FJ03",
+      "uploaded_at": "2026-12-02T13:26:57.757Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M09-008-t01.aac": {
+      "size": 18738,
+      "md5": "14d238cf231068ba41dbee5e71250e01",
+      "drive_id": "1MSrgWlpk7e2aoY8HcRRFgBYDmAG97zM5",
+      "uploaded_at": "2026-12-02T13:27:00.338Z"
+    },
+    "production/SCP-6820/voice/raw/VO-O5-8-P01-M09-008-t01.wav": {
+      "size": 143360,
+      "md5": "aa25bc2d45bafbe5427996105b00e4bd",
+      "drive_id": "1iMLgmzRBXX4ci_P-32z4vTlf6HeJBi9T",
+      "uploaded_at": "2026-12-02T13:27:03.032Z"
+    },
+    "production/SCP-6820/voice/raw/VO-PHMD-P01-M05-007-t01.aac": {
+      "size": 15016,
+      "md5": "10997e59f712cb17294f279bc5c0e953",
+      "drive_id": "1CiXpfawMkp-mM6dKNGmDgD-uZTNZWi7N",
+      "uploaded_at": "2026-12-02T13:27:05.551Z"
+    },
+    "production/SCP-6820/voice/raw/VO-PHMD-P01-M05-007-t01.wav": {
+      "size": 131072,
+      "md5": "a6589a3c730e8538a47d084ce3d9716b",
+      "drive_id": "1vQj5ZclygMaylIR99wr8nz5DThHPzYZj",
+      "uploaded_at": "2026-12-02T13:27:08.591Z"
+    },
+    "production/SCP-6820/voice/raw/VO-PHMD-P01-M05-007-t02.aac": {
+      "size": 10094,
+      "md5": "9c6f185a1747d6847c03c9dc88079c84",
+      "drive_id": "1YU4OV4iKLFWLiyrc7z9Myuy8scQvkuSo",
+      "uploaded_at": "2026-12-02T13:27:11.189Z"
+    },
+    "production/SCP-6820/voice/raw/VO-PHMD-P01-M05-007-t02.wav": {
+      "size": 92160,
+      "md5": "1ff1fe42af7b45ad2e2bdfa40ac9c035",
+      "drive_id": "13CQpYEPUErq--BvCjQEhXD4h9T7TVGY9",
+      "uploaded_at": "2026-12-02T13:27:14.303Z"
+    },
+    "production/SCP-6820/voice/raw/VO-PHMD-P01-M07-005-t01.aac": {
+      "size": 19182,
+      "md5": "7b03550470cedadc4311ba3b42be55cc",
+      "drive_id": "1CUzU5u8gOB-_t3f5w4oXHmoruqZPozNI",
+      "uploaded_at": "2026-12-02T13:27:16.962Z"
+    },
+    "production/SCP-6820/voice/raw/VO-PHMD-P01-M07-005-t01.wav": {
+      "size": 165888,
+      "md5": "0f9302783722c15e10afee69899d4ea5",
+      "drive_id": "1mZJPYyqQPRuYKkYqqPdTG54ZLqGNe1KU",
+      "uploaded_at": "2026-12-02T13:27:20.383Z"
+    },
+    "production/SCP-6820/voice/raw/VO-PHMD-P01-M07-011-t01.aac": {
+      "size": 17180,
+      "md5": "8ac4e1cf0f779202236bdb71c5cf2222",
+      "drive_id": "1DY8UTE3Q_-aJAC3iJXBozM-fdS5egEUS",
+      "uploaded_at": "2026-12-02T13:27:23.013Z"
+    },
+    "production/SCP-6820/voice/raw/VO-PHMD-P01-M07-011-t01.wav": {
+      "size": 165888,
+      "md5": "1e3234df94520c3daf1d8986559b7a12",
+      "drive_id": "1-dPkuyqjSgNzPV1zR9gqIFefxqECqHS-",
+      "uploaded_at": "2026-12-02T13:27:26.096Z"
+    },
+    "production/SCP-6820/voice/raw/VO-PHMD-P01-M09-001-t01.aac": {
+      "size": 44588,
+      "md5": "88daa76ccad8d5562636cedf69384d87",
+      "drive_id": "1v57DrK2oOKRvKzdfq1wTQj4xIsNmtE1b",
+      "uploaded_at": "2026-12-02T13:27:28.523Z"
+    },
+    "production/SCP-6820/voice/raw/VO-PHMD-P01-M09-001-t01.wav": {
+      "size": 382976,
+      "md5": "c4ce27c4e447ac9fb5c1c5e6b6903af6",
+      "drive_id": "1I2aoCtMj_KKVM9XOktKPkax-eW7a5aqE",
+      "uploaded_at": "2026-12-02T13:27:32.173Z"
+    },
+    "production/SCP-6820/voice/raw/VO-PHMD-P01-M09-006-t01.aac": {
+      "size": 41535,
+      "md5": "6b75483630c96191e44b7a5fd422065a",
+      "drive_id": "1TATfTDMewUmwhAREC5Ip3N3gYb-6fDEr",
+      "uploaded_at": "2026-12-02T13:27:34.961Z"
+    },
+    "production/SCP-6820/voice/raw/VO-PHMD-P01-M09-006-t01.wav": {
+      "size": 382976,
+      "md5": "11f89b39dd829d422968f45a265b9ee0",
+      "drive_id": "1W7ECmnEJB_JVSMJeDFD0_D97t3N4qUK9",
+      "uploaded_at": "2026-12-02T13:27:38.881Z"
+    },
+    "production/SCP-6820/voice/raw/VO-PHMD-P01-M09-006-t02.aac": {
+      "size": 45842,
+      "md5": "6bcc4b74eaa35ea695c6138a0b3f62bc",
+      "drive_id": "1zoC8F7cbPtU4_2oPQCtZReXvtjz2-zNu",
+      "uploaded_at": "2026-12-02T13:27:41.537Z"
+    },
+    "production/SCP-6820/voice/raw/VO-PHMD-P01-M09-006-t02.wav": {
+      "size": 415744,
+      "md5": "f9d3275389ed8dd0aadaec47af320bf2",
+      "drive_id": "1Oq64tYrAfBhcI8CLdP0p2gY0V4hXsAn0",
+      "uploaded_at": "2026-12-02T13:27:45.272Z"
     }
   }
 }

@@ -1,0 +1,222 @@
+{
+  "title": "SCP-6820 · Duyệt hình và nhạc P02",
+  "rounds": [
+    {
+      "id": "v1",
+      "date": "2026-12-03",
+      "heading": "Phương án P02 · Sơ đồ theo lời, không kéo dài thẻ chữ",
+      "context": "Đây là các đoạn thử để duyệt trước khi dựng. Mẫu 1–2 kiểm cách đọc bản vẽ và tránh lộ vị trí Khu C. Mẫu 3–4 dùng cùng lời và hình ở cuối M19 để chọn có nhạc hay không. Giọng, ảnh M16 và tiếng ngắt M17 đã duyệt không bị đổi.",
+      "feedback": null,
+      "question": "Duyệt hình theo mẫu 1–2 và giữ cách xen ảnh ở mẫu 3–4? Chọn nhạc A hoặc B.",
+      "replies": [],
+      "media": [
+        {
+          "label": "1 · Từ sơ đồ tổng thể sang Khu A",
+          "file": "P02_edit_v1_01_proposal_A.preview.mp4",
+          "note": "Hai hình chiếu được cắt bỏ vùng có hình học C. Bảng bên phải làm nổi chức năng đúng lúc lời gọi tên."
+        },
+        {
+          "label": "2 · Từ nguồn điện E sang hiệu chuẩn F",
+          "file": "P02_edit_v1_02_power_F.preview.mp4",
+          "note": "Dùng lại bản vẽ với điểm nhìn mới thay vì chuyển sang nền thẻ chữ riêng."
+        },
+        {
+          "label": "3 · Nhạc A: không nhạc",
+          "file": "P02_edit_v1_03_music_off.preview.mp4",
+          "note": "M19 đổi góc hồ sơ rồi trở về máy. Chỉ nghe lời Gears và narrator."
+        },
+        {
+          "label": "4 · Nhạc B: nhạc nền ngắn",
+          "file": "P02_edit_v1_04_music_on.preview.mp4",
+          "note": "Cùng hình và lời với mẫu 3; thêm một đoạn intro music rất nhỏ dưới kiến nghị."
+        }
+      ],
+      "at": null,
+      "verdict": "Rút lại, chỉ giữ làm lịch sử"
+    },
+    {
+      "id": "v1-scope",
+      "date": "2026-12-03",
+      "heading": "Đính chính phạm vi: rút yêu cầu duyệt hình v1",
+      "context": "Không cần duyệt mẫu 1–2 ở vòng cũ. Các nhãn và bố cục chưa phải bản định đưa vào CapCut. Hai clip dưới chỉ có thể trả lời câu hỏi về nhạc, không phải đề nghị duyệt cả P02.",
+      "feedback": "Không ghi nhận quyết định mới. Giữ vòng cũ phía dưới để đối chiếu.",
+      "question": "Nếu chọn nhạc M19 sau này: A giữ lời trần, B giữ phần nhạc như mẫu. Không dùng lựa chọn này để chốt hình, chữ, màu hay timeline khác.",
+      "replies": [],
+      "media": [
+        {
+          "label": "A · Không nhạc",
+          "file": "P02_edit_v1_03_music_off.preview.mp4",
+          "note": "Nghe từ giây 4,6 khi Gears đưa ra kiến nghị. Chỉ cân nhắc sức nặng của lời trong khoảng lặng."
+        },
+        {
+          "label": "B · Có nhạc",
+          "file": "P02_edit_v1_04_music_on.preview.mp4",
+          "note": "Cùng hình và voice. Ở cùng câu, cân nhắc liệu nhạc có giúp lời kiến nghị hay làm phân tâm."
+        }
+      ],
+      "at": null,
+      "verdict": "Đã ghi nhận"
+    },
+    {
+      "id": "v2",
+      "date": "2026-12-03",
+      "heading": "Vòng 2 · Nhãn đúng theo lời, nhạc nhỏ hơn",
+      "context": "Hai quyết định độc lập: (1) Chọn cách cắt từ sơ đồ sang cận khu và nhãn tiếng Anh ở mẫu 1–2; đây là đúng hình, màu và chữ dự kiến cho các nhịp đang thấy. (2) Chọn nền nhạc cho đoạn 18 giây cuối M19. Không duyệt cả P02.",
+      "feedback": "Đã bỏ tiêu đề gây hiểu nhầm và các hàng trống. Hai bản có nhạc giữ nguyên hình và giọng của mẫu không nhạc; cả hai nền đã cân bằng nhau và thấp hơn 8 LU so với nền mẫu 4 cũ.",
+      "question": "Trả lời riêng: Hình 1/2: giữ hoặc sửa [mẫu, mốc]; Nhạc M19: 3, 4A hoặc 4B [giữ mức / nhỏ hơn].",
+      "replies": [],
+      "media": [
+        {
+          "label": "1 · Khu A",
+          "file": "P02_edit_v2_01.preview.mp4",
+          "note": "00:06,00: khi narrator nói Section A, hình chuyển sang chi tiết A và nhãn Central Computing Node. Chốt cách cắt và bố cục này hay cần sửa?"
+        },
+        {
+          "label": "2 · Khu E sang F",
+          "file": "P02_edit_v2_02.preview.mp4",
+          "note": "00:06,24: giữ nhãn Dual-Antifusion Reactor qua câu dẫn, đổi thành Calibration Towers lúc lời gọi tên Khu F. Duyệt nghĩa là giữ đúng điểm đổi và chữ này."
+        },
+        {
+          "label": "3 · Không nhạc (đối chứng)",
+          "file": "P02_edit_v1_03_music_off.preview.mp4",
+          "note": "Cùng 18 giây. Nghe lời kiến nghị từ 00:04,60; giữ nguyên volume thiết bị khi chuyển sang 4A/4B."
+        },
+        {
+          "label": "4A · Elegy — Wayne Jones",
+          "file": "P02_edit_v2_4A.preview.mp4",
+          "note": "Nghe từ 00:04,60. Chọn 4A để giữ đoạn nhạc và mức nền này dưới kiến nghị."
+        },
+        {
+          "label": "4B · Impending Doom Film Trailer — Doug Maxwell/Media Right Productions",
+          "file": "P02_edit_v2_4B.preview.mp4",
+          "note": "Cùng điểm vào, fade và độ lớn nền đo được như 4A. Chọn 4B nếu sắc thái hợp hơn; nếu nhạc vẫn lấn lời, ghi rõ muốn nhỏ hơn."
+        }
+      ],
+      "at": null,
+      "verdict": "Thay bằng v3"
+    },
+    {
+      "id": "v3",
+      "date": "2026-12-03",
+      "heading": "Vòng 3 · Toàn sơ đồ, chỉ che Khu C",
+      "context": "Bên trái giữ cả hai hình chiếu và kích thước. Nét gốc của Khu C đã bị xóa trước khi đặt mảng pixel trắng xám đục. Đây là phần thông tin không đọc được trong bản đề xuất; chưa kể trước sự kiện Khu C biến mất ở M17.",
+      "feedback": "Thay crop v2 bằng toàn sơ đồ. Không đổi chữ, điểm chuyển, hình cận bên phải hay audio. M19 đã chốt không nhạc; không cần nghe chọn lại.",
+      "question": "Giữ cách che pixel như vòng 3, hay chỉnh độ sáng, kích thước hoặc hình dạng mảng che? Quyết định này chỉ áp dụng cho phần sơ đồ.",
+      "replies": [],
+      "media": [
+        {
+          "label": "1 · Toàn sơ đồ / Khu A",
+          "file": "P02_edit_v3_01.preview.mp4",
+          "note": "Ở 00:06,00, cận A xuất hiện bên phải. Xem hai mảng che bên trái có đọc như dữ liệu bị mất, thay vì một khối máy mới không."
+        },
+        {
+          "label": "2 · Toàn sơ đồ / Khu E sang F",
+          "file": "P02_edit_v3_02.preview.mp4",
+          "note": "Ở 00:06,24, bên phải đổi sang F. Nhìn vùng cạnh F bên trái: mảng pixel có quá nổi so với khu đang được kể không?"
+        }
+      ],
+      "at": null,
+      "verdict": "M19 không nhạc; sơ đồ đổi sang v4"
+    },
+    {
+      "id": "v4",
+      "date": "2026-12-03",
+      "heading": "Vòng 4 · Làm dịu vùng che Khu C",
+      "context": "Chỉ xét cách che Khu C trên sơ đồ bên trái: làm mờ mép và giảm độ sáng để mắt vẫn theo khu đang nói tới. Không đổi lời, nhịp cắt, nhãn hay quyết định nhạc.",
+      "feedback": "Vòng 3 có cụm pixel sáng và cạnh vuông quá nổi. Vòng này xử lý trên bản đã xóa nét C, không làm mờ sơ đồ gốc để tránh lộ lại hình dạng.",
+      "question": "Giữ mức mờ v4 hay muốn vùng che nhạt hơn nữa?",
+      "replies": [],
+      "media": [
+        {
+          "label": "M1 · Khu A",
+          "file": "P02_edit_v4_01.preview.mp4",
+          "note": "Giây 6: xem khi chuyển sang A, vùng che có còn hút mắt trước nhãn A không."
+        },
+        {
+          "label": "M2 · Khu F",
+          "file": "P02_edit_v4_02.preview.mp4",
+          "note": "Giây 6,24: so vùng mờ cạnh F với chi tiết F bên phải; chỉ chốt mức blur này."
+        }
+      ],
+      "at": null,
+      "verdict": "Giữ mức mờ v4"
+    },
+    {
+      "id": "v5",
+      "date": "2026-12-03",
+      "heading": "M12–M14 · Từ đề xuất xây dựng tới mục C",
+      "context": "Đoạn ráp thử liên tục dài 05:17,53. Dùng voice và tiếng che đã duyệt, không nhạc. Giữ nguyên vùng che v4. Mục cần quyết định: dùng chuỗi hình này cho M12–M14 hay thay hình ở một nhịp cụ thể. Đây là bản xem điểm cắt và nội dung từng khung, không phải bản duyệt chuyển động CapCut hay cả P02.",
+      "feedback": "Mức mờ v4 đã chốt, không hỏi lại. Bổ sung các khu còn lại, hai nhịp hồ sơ và nhãn theo lời.",
+      "question": "Giữ cách xen hồ sơ với sơ đồ và thứ tự các hình trong M12–M14, hay thay một nhịp cụ thể? Chỉ chốt lựa chọn hình của ba cảnh.",
+      "replies": [],
+      "media": [
+        {
+          "label": "M12–M14 · 19 nhịp hình",
+          "file": "P02_edit_v5_M12-M14.preview.mp4",
+          "note": "01:17: rời A sang ảnh hồ sơ; 01:51: trở lại sơ đồ. 02:44: sang B. 04:32–04:54: từ F sang G/H rồi C, không minh họa lối vào. Nếu muốn đổi hình ở đoạn nào, ghi mốc của clip này."
+        }
+      ],
+      "at": 77.0,
+      "verdict": "Thay bằng v6/v7"
+    },
+    {
+      "id": "v6",
+      "date": "2026-12-03",
+      "heading": "Sửa viền chữ nhật · Khu C",
+      "context": "Đoạn M12–M14 giữ nguyên hình cận, chữ và lời đọc. Sửa riêng hai vùng làm mờ bên trái, không còn lớp phủ hình chữ nhật.",
+      "feedback": "Khung hình khoảng giây 11 của vòng 5 có cạnh thẳng rõ, đặc biệt ở hình chiếu dưới. Vòng này dùng mặt nạ mép mềm trên toàn sơ đồ thay cho ô crop.",
+      "question": "Chỉ so cách hòa mép ở 00:11; không yêu cầu duyệt lại nhạc, lời hoặc điểm cắt.",
+      "replies": [],
+      "media": [
+        {
+          "label": "M12–M14 · Bản sửa vùng mờ",
+          "file": "P02_edit_v6_M12-M14.preview.mp4",
+          "note": "Ở 00:11 nhìn hai vùng mờ bên trái: chúng tan vào nền, không có bốn cạnh của tấm phủ."
+        }
+      ],
+      "at": 11.0,
+      "verdict": "Duyệt vùng mờ Khu C (không viền)"
+    },
+    {
+      "id": "v7",
+      "date": "2026-12-03",
+      "heading": "P02 · Từ sơ đồ sang báo cáo Drygioni",
+      "context": "Hai đoạn liên tiếp. M12–M14 chờ chốt cách xen hồ sơ và sơ đồ. M15–M17 là bản thử 03:31,92 với đúng chữ, bố cục và nhịp cắt dự kiến; không dùng footage hoặc mô phỏng chuyển động CapCut. Giữ ảnh minh họa M16, tiếng C06 và khoảng nghỉ đã duyệt.",
+      "feedback": "Giữ nguyên từng khung hình M12–M14 của v6, kể cả vùng mờ Khu C đã chốt. Chỉ giới hạn đỉnh âm thanh trong clip xem thử. Thêm đoạn M15–M17; không đổi take hoặc hỏi lại về nhạc M19.",
+      "question": "Bạn giữ hay muốn đổi nhịp hình nào? Trả lời riêng “M12–M14: giữ/sửa [mốc]” và “M15–M17: giữ/sửa [mốc]”. Đồng ý ở đây chỉ chốt hình, chữ và điểm cắt đã thấy trong từng đoạn, không duyệt cả P02.",
+      "replies": [],
+      "media": [
+        {
+          "label": "M12–M14 · Hình v6",
+          "file": "P02_edit_v7_M12-M14.preview.mp4",
+          "note": "01:17 và 01:51: rời sơ đồ sang hồ sơ rồi quay lại. 04:32–04:54: F → G/H → C. Chỉ xét nhịp xen và thứ tự hình; vùng che C đã chốt."
+        },
+        {
+          "label": "M15–M17 · Bản nối mới",
+          "file": "P02_edit_v7_M15-M17.preview.mp4",
+          "note": "00:30: chuyển sang mốc kích hoạt. 00:50 và 01:06: vào báo cáo và hai con số. 02:32: ảnh lưới chấm đã duyệt. 02:48: danh mục đổi sang No record cùng C06, trước lời xác nhận khoảng 1,11 giây. 03:20: Staff access? là giả thuyết, không minh họa lối vào."
+        }
+      ],
+      "at": null,
+      "verdict": "M15–M17: bỏ concept thẻ chữ trên ảnh → v9"
+    },
+    {
+      "id": "v9",
+      "date": "2026-12-03",
+      "heading": "P02 · M15–M17 dựng lại bằng ảnh mới, style P01",
+      "context": "Cùng đoạn như v7 (03:31,92; voice đã duyệt, C06 và khoảng nghỉ 0,72 giây giữ nguyên, loudness như v7). Thay toàn bộ ảnh làm nền cho thẻ chữ bằng ảnh điện ảnh có chuyển động (zoom/pan) theo lời. 11 ảnh mới đã duyệt; ảnh P01 chỉ còn ở chỗ gọi lại. Chữ chỉ còn: hai thẻ ngày trên nền đen (cách P01 đánh dấu nhảy mốc) và lớp 1/32,768 đã duyệt. Đây là bản xem thử bằng ffmpeg, không phải hiệu ứng CapCut thật.",
+      "feedback": "User không thích concept ảnh có chữ kiểu video học thuật của v7; muốn theo style P01 và bớt lặp ảnh. Đã tạo và duyệt 11 ảnh mới (IMG-M11-01, M11-02, M15-01, M15-02, M16-02, M16-03, M16-04, M17-01, M18-01, M19-01, M19-02). Bỏ thẻ Drygioni, bộ đếm 177/22,406, thẻ Staff access?. v8 bỏ.",
+      "question": "Trả lời: “v9: giữ” hoặc “v9: sửa [mốc] – [ý]”. Riêng hai thẻ ngày: “thẻ ngày: giữ/bỏ”. Đồng ý chỉ chốt thứ tự ảnh và điểm cắt của đoạn M15–M17 này, không duyệt cả P02.",
+      "replies": [],
+      "media": [
+        {
+          "label": "M15–M17 · v9",
+          "file": "P02_edit_v9_M15-M17.preview.mp4",
+          "note": "00:00 đề xuất trên bàn → 00:03,7 thẻ 4 AUGUST 2021 → 00:06,7 buồng quan sát → 00:16,5 hố đào dở (15 năm) → 00:27 tập hồ sơ P01 → 00:30 buồng trụ → 00:41,6 kho hồ sơ → 00:50 thẻ 12 AUGUST 2021 → 00:52,8 Gears → 00:56 bàn họp 2006 → 01:01 lùi ra thấy bức tường hồ sơ (177/22.406) → 01:31 hạt trí quyển (thực thể khái niệm) → 01:39 hồ sơ cháy (body mass) → 01:50,6 Genevieve → 01:55,6 vỏ lõi → 02:10 lõi wiki → 02:32 ảnh quét + 1/32,768 → 02:48,3 C06 cắt đen → 02:49,4 catwalk cụt → 02:53 kho hồ sơ → 02:55,6 đề xuất (self-explanatory) → 03:03,6 đẩy vào chỗ cụt → 03:24 lõi tối."
+        }
+      ],
+      "at": null,
+      "verdict": "Giữ (user 2026-12-03)"
+    }
+  ]
+}

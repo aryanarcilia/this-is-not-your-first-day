@@ -1,5 +1,12 @@
 {
   "drive_root_id": "1i8VYsXP2PD0SxrWD6z0VIwKJgippFPzR",
   "drive_root_name": "NO, THIS IS NOT YOUR FIRST DAY (media)",
-  "note": "Thư mục gốc trên Google Drive cho media của repo. Quản lý bởi SCP Studio (trang Đồng bộ). Commit file này."
+  "note": "Thư mục gốc trên Google Drive cho media của repo. Quản lý bởi SCP Studio (trang Đồng bộ). Commit file này.",
+  "exclude": [
+    "*.production.*",
+    "production/*/exports/",
+    "production/*/capcut/"
+  ],
+  "exclude_note": "Video hoàn chỉnh/export và bản render không lên Drive (user 2026-12-02). Sửa ở trang Đồng bộ → Không đồng bộ.",
+  "sync_scopes": []
 }

@@ -135,7 +135,17 @@
                 "redaction_cuts": {
                   "type": "array",
                   "description": "Hand-set [start_s, end_s] ranges of the raw take replaced by the redaction noise; set by tools/timeline/redaction.py set-cuts. Absent = automatic.",
-                  "items": {"type": "array", "items": {"type": "number", "minimum": 0}}
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "number",
+                      "minimum": 0
+                    }
+                  }
+                },
+                "qc": {
+                  "type": "object",
+                  "description": "Audio check of the WAV (voice_tool audio_qc): rms_db, voiced_s, expected_s, flags [silent|short|unreadable|unchecked_format|number|very_short]"
                 }
               }
             }

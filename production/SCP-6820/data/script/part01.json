@@ -2,8 +2,8 @@
   "part": "P01",
   "source": {
     "path": "scripts-en/SCP-6820/part01-review.md",
-    "sha256": "1dd05cc06d6d3da88091554d33c34209748b3f12b0ffdc3d4ee964c166c0ec9a",
-    "synced_at": "2026-11-30T13:04:58+00:00"
+    "sha256": "87319be081ac802545de76446d62816693ebfe993ebd8a1cf0d73a7e8a560fa5",
+    "synced_at": "2026-12-02T15:47:58+00:00"
   },
   "scenes": [
     {
@@ -455,16 +455,16 @@
       "order": 23,
       "scene": "M05",
       "role": "NARRATOR",
-      "text": "Four people sit at a black desk in the administrative offices. O5-Eight, the project advisor. Director Gears. The master paratechnician listed as Place H., M.D., Ph.D., or PHMD. And Genevieve, director of Essophysics. The recording opens with Eight already objecting.",
-      "text_marked": "Four people sit at a black desk in the administrative offices. O5-Eight, the project advisor. Director Gears. The master paratechnician listed as Place H., M.D., Ph.D., or PHMD. And Genevieve, director of Essophysics. The recording opens with Eight already objecting.",
-      "text_vi": "Bốn người ngồi quanh một bàn đen trong khu văn phòng hành chính: O5-8, cố vấn dự án; Giám đốc Gears; bậc thầy cận kỹ thuật có tên ghi là Place H., M.D., Ph.D., gọi tắt PHMD; và Genevieve, giám đốc Hiện thân học. Khi bản ghi bắt đầu, O5-8 đã đang phản đối.",
-      "source_text": "Four people sit at a black desk in the administrative offices. O5-Eight, the project advisor. Director Gears. The master paratechnician listed as Place H., M.D., Ph.D., or PHMD. And Genevieve, director of Essophysics. The recording opens with Eight already objecting.",
-      "text_hash": "6d98a158f459de6a",
+      "text": "Four people sit at a black desk in the administrative offices. O5-Eight, the project advisor. Director Gears. The master paratechnician, Placeholder, M.D., Ph.D. And Genevieve, director of Essophysics. The recording opens with Eight already objecting.",
+      "text_marked": "Four people sit at a black desk in the administrative offices. O5-Eight, the project advisor. Director Gears. The master paratechnician, Placeholder, M.D., Ph.D. And Genevieve, director of Essophysics. The recording opens with Eight already objecting.",
+      "text_vi": "Bốn người ngồi quanh một bàn đen trong khu văn phòng hành chính: O5-8, cố vấn dự án; Giám đốc Gears; bậc thầy cận kỹ thuật Placeholder, M.D., Ph.D.; và Genevieve, giám đốc Hiện thân học. Khi bản ghi bắt đầu, O5-8 đã đang phản đối.",
+      "source_text": "Four people sit at a black desk in the administrative offices. O5-Eight, the project advisor. Director Gears. The master paratechnician, Placeholder, M.D., Ph.D. And Genevieve, director of Essophysics. The recording opens with Eight already objecting.",
+      "text_hash": "ea31164c706445ca",
       "redactions": 0,
-      "chars": 267,
+      "chars": 251,
       "source_line": 165,
       "first_synced_at": "2026-11-28T14:44:32+00:00",
-      "text_changed_at": null
+      "text_changed_at": "2026-12-02T15:47:58+00:00"
     },
     {
       "id": "P01-M05-003",
@@ -551,16 +551,16 @@
       "order": 29,
       "scene": "M05",
       "role": "NARRATOR",
-      "text": "Eight gestures toward PHMD.",
-      "text_marked": "Eight gestures toward PHMD.",
-      "text_vi": "O5-8 ra hiệu về phía PHMD.",
-      "source_text": "Eight gestures toward PHMD.",
-      "text_hash": "ed372db0e0fa440e",
+      "text": "Eight gestures toward Placeholder.",
+      "text_marked": "Eight gestures toward Placeholder.",
+      "text_vi": "O5-8 ra hiệu về phía Placeholder.",
+      "source_text": "Eight gestures toward Placeholder.",
+      "text_hash": "9683186dcf3e7bd9",
       "redactions": 0,
-      "chars": 27,
+      "chars": 34,
       "source_line": 183,
       "first_synced_at": "2026-11-28T14:44:32+00:00",
-      "text_changed_at": null
+      "text_changed_at": "2026-12-02T15:47:58+00:00"
     },
     {
       "id": "P01-M05-009",
@@ -679,16 +679,16 @@
       "order": 37,
       "scene": "M06",
       "role": "NARRATOR",
-      "text": "PHMD follows along, nodding. Eight and Gears exchange a confused look.",
-      "text_marked": "PHMD follows along, nodding. Eight and Gears exchange a confused look.",
-      "text_vi": "PHMD gật đầu theo phần trình bày. O5-8 và Gears trao nhau một ánh nhìn bối rối.",
-      "source_text": "PHMD follows along, nodding. Eight and Gears exchange a confused look.",
-      "text_hash": "22216b576068528c",
+      "text": "Placeholder follows along, nodding. Eight and Gears exchange a confused look.",
+      "text_marked": "Placeholder follows along, nodding. Eight and Gears exchange a confused look.",
+      "text_vi": "Placeholder gật đầu theo phần trình bày. O5-8 và Gears trao nhau một ánh nhìn bối rối.",
+      "source_text": "Placeholder follows along, nodding. Eight and Gears exchange a confused look.",
+      "text_hash": "33fb1f56029ec907",
       "redactions": 0,
-      "chars": 70,
+      "chars": 77,
       "source_line": 219,
       "first_synced_at": "2026-11-28T14:44:32+00:00",
-      "text_changed_at": null
+      "text_changed_at": "2026-12-02T15:47:58+00:00"
     },
     {
       "id": "P01-M06-004",
@@ -919,16 +919,16 @@
       "order": 52,
       "scene": "M09",
       "role": "NARRATOR",
-      "text": "PHMD and Genevieve exchange a look. The transcript describes it as apparent realization.",
-      "text_marked": "PHMD and Genevieve exchange a look. The transcript describes it as apparent realization.",
-      "text_vi": "PHMD và Genevieve nhìn nhau. Transcript mô tả đó dường như là khoảnh khắc nhận ra.",
-      "source_text": "PHMD and Genevieve exchange a look. The transcript describes it as apparent realization.",
-      "text_hash": "028e29768098b206",
+      "text": "Placeholder and Genevieve exchange a look. The transcript describes it as apparent realization.",
+      "text_marked": "Placeholder and Genevieve exchange a look. The transcript describes it as apparent realization.",
+      "text_vi": "Placeholder và Genevieve nhìn nhau. Transcript mô tả đó dường như là khoảnh khắc nhận ra.",
+      "source_text": "Placeholder and Genevieve exchange a look. The transcript describes it as apparent realization.",
+      "text_hash": "1f3be29bfc65f6ea",
       "redactions": 0,
-      "chars": 88,
+      "chars": 95,
       "source_line": 296,
       "first_synced_at": "2026-11-28T14:44:32+00:00",
-      "text_changed_at": null
+      "text_changed_at": "2026-12-02T15:47:58+00:00"
     },
     {
       "id": "P01-M09-005",
@@ -1153,6 +1153,6 @@
   ],
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-11-30T13:04:58+00:00",
-  "revision": 4
+  "updated_at": "2026-12-02T15:47:58+00:00",
+  "revision": 5
 }

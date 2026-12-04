@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-02T10:58:45+00:00",
+  "updated_at": "2026-12-03T12:19:22+00:00",
   "visual_bible": null,
   "requests": [
     {
@@ -563,7 +563,457 @@
       "notes": "Anchor H3 v1 nguyên văn",
       "created_at": "2026-12-02T06:42:14+00:00",
       "updated_at": "2026-12-02T10:03:18+00:00"
+    },
+    {
+      "id": "IMG-M16-01",
+      "scene_id": "M16",
+      "line_ids": [
+        "P02-M16-011"
+      ],
+      "purpose_vi": "Thay ảnh trình tự chưa rõ quyền bằng một ảnh minh họa quang học hư cấu, có thể ghép tỷ lệ lên bằng lớp chữ riêng.",
+      "search_note": "Wiki Addendum III: có ảnh lưới chấm phù hợp concept nhưng chưa thấy tên tệp trong bảng credit. Tra Wikimedia Commons và stock cho dot-grid: chưa xác minh được ảnh phù hợp có quyền sử dụng. Chỉ mượn ý tưởng lưới chấm, không dùng ảnh gốc làm đầu vào.",
+      "aspect_ratio": "16:9",
+      "prompt": "Straight-on close-up of a fictional laboratory optical scan on a matte glass plate. Sparse cold grey-white pinpoints sit in loose rows; uneven gaps and short clusters break the grid. Use an original, asymmetric arrangement, with the cluster centered slightly high and the lower quarter dark. This is an abstract illustration, not an actual genetic sequence or a reproduction of an existing image. No DNA letters, helix, body, scales, creature silhouettes, colored heat map, or interface. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Straight-on close-up of a fictional laboratory optical scan on a matte glass plate. Sparse cold grey-white pinpoints sit in loose rows; uneven gaps and short clusters break the grid. Use an original, asymmetric arrangement, with the cluster centered slightly high and the lower quarter dark. This is an abstract illustration, not an actual genetic sequence or a reproduction of an existing image. No DNA letters, helix, body, scales, creature silhouettes, colored heat map, or interface. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M16-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M16-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "aa6cb14bb01665f47cb3a64b206d163835c84b5b0260bc9d9a1b074b32a80417",
+          "created_at": "2026-12-03T04:55:40+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User duyệt 2026-12-03: bản A vòng v2, ảnh quét minh họa và tỷ lệ là lớp chữ riêng."
+        }
+      ],
+      "asset_id": "IMG-M16-01",
+      "notes": "",
+      "created_at": "2026-12-03T04:54:43+00:00",
+      "updated_at": "2026-12-03T04:55:40+00:00"
+    },
+    {
+      "id": "IMG-M11-01",
+      "scene_id": "M11",
+      "line_ids": [
+        "P02-M11-001",
+        "P02-M11-002"
+      ],
+      "purpose_vi": "Mở P02: đề xuất 2/8/2006 nằm trên giấy; tay Genevieve (blazer be, tóc nâu sáng ở mép khung) đặt lên tập đề xuất trắng, văn phòng 2006, không lộ mặt",
+      "search_note": "Pexels 2026-12-03: ứng viên (kho hồ sơ, phòng tủ điện, bàn bản vẽ 6615239/6615282/33706880/38217230/3747528/7930489) đều sáng, hiện đại, có nhãn chữ; lệch tông tối điện ảnh của P01, chưa kiểm license từng file. Wiki: không có ảnh. Khác IMG-M05-02 (bàn họp): đây là văn phòng riêng, sau cuộc họp.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal close shot in a small windowless research office, year 2006. Seen from above and slightly behind a woman's right shoulder, framed from the shoulder down so no head or face is visible: the sleeve of a beige blazer over a pale blouse, a strand of light-brown wavy shoulder-length hair at the frame edge, her right hand resting naturally on a thick freshly bound proposal, anatomically correct hand: five fingers of naturally different lengths (middle finger longest, little finger clearly shortest), fingers slightly relaxed and gently curved, not splayed, not stiff, visible knuckles, of plain white pages lying on a dark grey steel desk, a black pen beside it. A green-shaded brass desk lamp casts one cold pool of light on the document; a beige CRT monitor, switched off, sits dark in the background shadow. 50 mm lens, document in sharp focus, background soft, the lower quarter of the frame in shadow. Anatomically correct hands only. The pages are blank, no printed lines, no title, no stamp. No red light source of any kind, no indicator lamps. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal close shot in a small windowless research office, year 2006. Seen from above and slightly behind a woman's right shoulder, framed from the shoulder down so no head or face is visible: the sleeve of a beige blazer over a pale blouse, a strand of light-brown wavy shoulder-length hair at the frame edge, her hand pressing flat on a thick freshly bound proposal of plain white pages lying on a dark grey steel desk, a black pen beside it. A green-shaded brass desk lamp casts one cold pool of light on the document; a beige CRT monitor, switched off, sits dark in the background shadow. 50 mm lens, document in sharp focus, background soft, the lower quarter of the frame in shadow. The pages are blank, no printed lines, no title, no stamp. No red light source of any kind, no indicator lamps. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M11-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M11-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "dd830bd3b5d8049bc78a75533ec9473c8fdce353dd0b1b9a027e430bfd982cf4",
+          "created_at": "2026-12-03T09:51:59+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "User: ngón tay dài bằng nhau, không tự nhiên"
+        },
+        {
+          "n": 2,
+          "prompt": "Cinematic photoreal close shot in a small windowless research office, year 2006. Seen from above and slightly behind a woman's right shoulder, framed from the shoulder down so no head or face is visible: the sleeve of a beige blazer over a pale blouse, a strand of light-brown wavy shoulder-length hair at the frame edge, her right hand resting naturally on a thick freshly bound proposal, anatomically correct hand: five fingers of naturally different lengths (middle finger longest, little finger clearly shortest), fingers slightly relaxed and gently curved, not splayed, not stiff, visible knuckles, of plain white pages lying on a dark grey steel desk, a black pen beside it. A green-shaded brass desk lamp casts one cold pool of light on the document; a beige CRT monitor, switched off, sits dark in the background shadow. 50 mm lens, document in sharp focus, background soft, the lower quarter of the frame in shadow. Anatomically correct hands only. The pages are blank, no printed lines, no title, no stamp. No red light source of any kind, no indicator lamps. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M11-01-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M11-01-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "dd40112045b5a97b92f09a37508a5656a65cb78f3b97c29477620b7a399c182a",
+          "created_at": "2026-12-03T10:01:12+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ a02 2026-12-03 (sửa lỗi a01)"
+        }
+      ],
+      "asset_id": "IMG-M11-01",
+      "notes": "P02 batch 1 (2026-12-03): giảm lặp ảnh P01 theo yêu cầu user; style theo P01; a02: sửa lỗi a01",
+      "created_at": "2026-12-03T09:47:47+00:00",
+      "updated_at": "2026-12-03T10:01:12+00:00"
+    },
+    {
+      "id": "IMG-M11-02",
+      "scene_id": "M11",
+      "line_ids": [
+        "P02-M11-004",
+        "P02-M11-005"
+      ],
+      "purpose_vi": "Nhiều thập kỷ thử tiêu diệt thất bại để lại hồ sơ: lối đi dài giữa kệ thùng hồ sơ cũ chìm vào bóng tối; dùng lại ở M18 khi nói dự án kéo dài gần thế kỷ",
+      "search_note": "Pexels 2026-12-03: ứng viên (kho hồ sơ, phòng tủ điện, bàn bản vẽ 6615239/6615282/33706880/38217230/3747528/7930489) đều sáng, hiện đại, có nhãn chữ; lệch tông tối điện ảnh của P01, chưa kiểm license từng file. Ảnh tủ phiếu IMG-M03-01 đã dùng ở P01, không lặp.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal wide shot down a long narrow aisle in an underground records archive: grey steel shelving on both sides, floor to ceiling, packed with identical plain cardboard archive boxes and bundled folders, the boxes in the foreground aged and yellowed, the aisle receding into darkness. A single caged ceiling lamp lights the first few metres; beyond it the shelves fade into near-black. Concrete floor with faint dust. Eye-level 28 mm lens, strong one-point perspective, vanishing point slightly right of centre, lower quarter of the frame dark floor. Every box is plain with no labels, no tabs, no numbers, no barcodes. No people. No red light source of any kind, no exit sign, no indicator lamps. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal wide shot down a long narrow aisle in an underground records archive: grey steel shelving on both sides, floor to ceiling, packed with identical plain cardboard archive boxes and bundled folders, the boxes in the foreground aged and yellowed, the aisle receding into darkness. A single caged ceiling lamp lights the first few metres; beyond it the shelves fade into near-black. Concrete floor with faint dust. Eye-level 28 mm lens, strong one-point perspective, vanishing point slightly right of centre, lower quarter of the frame dark floor. Every box is plain with no labels, no tabs, no numbers, no barcodes. No people. No red light source of any kind, no exit sign, no indicator lamps. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M11-02-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M11-02-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "93dab55d9ed1b013be05b5f2930753929d44f0c98c3d9e4d4757b2d537d32cf3",
+          "created_at": "2026-12-03T09:52:26+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ 2026-12-03 (lô P02 batch 1, attempt 1)"
+        }
+      ],
+      "asset_id": "IMG-M11-02",
+      "notes": "P02 batch 1 (2026-12-03): giảm lặp ảnh P01 theo yêu cầu user; style theo P01",
+      "created_at": "2026-12-03T09:47:48+00:00",
+      "updated_at": "2026-12-03T09:52:26+00:00"
+    },
+    {
+      "id": "IMG-M15-01",
+      "scene_id": "M15",
+      "line_ids": [
+        "P02-M15-003"
+      ],
+      "purpose_vi": "Mười lăm năm không được kể: hố đào dở của chính buồng H1, chưa có máy, giàn giáo và đèn công trường; cầu nối bản vẽ 2006 → máy thật 2021",
+      "search_note": "Pexels 2026-12-03: ứng viên (kho hồ sơ, phòng tủ điện, bàn bản vẽ 6615239/6615282/33706880/38217230/3747528/7930489) đều sáng, hiện đại, có nhãn chữ; lệch tông tối điện ảnh của P01, chưa kiểm license từng file. Stock hầm mỏ/công trường có người, xe, logo; cần đúng hình buồng trụ H1 ở trạng thái sớm.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal wide shot of the same place years before completion, an excavation still under construction: A colossal vertical cylindrical shaft excavated in dark raw rock, lined with tall curved concrete ribs, encircled by many stacked ring catwalks with steel grating and pipe handrails, vertical service ladders between levels, thick cable bundles running down along the ribs, small rectangular white wall lamps on each ring, the bottom lost in haze with a faint deep red glow. In this earlier state the shaft is unfinished: the lower half is still bare blasted rock with drill holes and loose rubble, only the upper rings have catwalks, temporary steel scaffolding and work ladders cling to the walls, a few portable floodlights on tripods throw cold white light across the rock, dust hangs in the beams. A tiny scaffold platform with a handrail in the foreground for human scale. No machine of any kind in the shaft; the centre is empty air and haze. Low-angle 24 mm wide view from a lower ledge. No people, no vehicles with markings. The faint deep red glow at the bottom is absent: the haze below is dark grey. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal wide shot of the same place years before completion, an excavation still under construction: A colossal vertical cylindrical shaft excavated in dark raw rock, lined with tall curved concrete ribs, encircled by many stacked ring catwalks with steel grating and pipe handrails, vertical service ladders between levels, thick cable bundles running down along the ribs, small rectangular white wall lamps on each ring, the bottom lost in haze with a faint deep red glow. In this earlier state the shaft is unfinished: the lower half is still bare blasted rock with drill holes and loose rubble, only the upper rings have catwalks, temporary steel scaffolding and work ladders cling to the walls, a few portable floodlights on tripods throw cold white light across the rock, dust hangs in the beams. A tiny scaffold platform with a handrail in the foreground for human scale. No machine of any kind in the shaft; the centre is empty air and haze. Low-angle 24 mm wide view from a lower ledge. No people, no vehicles with markings. The faint deep red glow at the bottom is absent: the haze below is dark grey. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M15-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M15-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "9f8340f19e61fcb7419513ba6f460504f685f0fc41262af29edaf93ff17aef1f",
+          "created_at": "2026-12-03T09:52:57+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ 2026-12-03 (lô P02 batch 1, attempt 1)"
+        }
+      ],
+      "asset_id": "IMG-M15-01",
+      "notes": "P02 batch 1 (2026-12-03): giảm lặp ảnh P01 theo yêu cầu user; style theo P01",
+      "created_at": "2026-12-03T09:47:48+00:00",
+      "updated_at": "2026-12-03T09:52:57+00:00"
+    },
+    {
+      "id": "IMG-M15-02",
+      "scene_id": "M15",
+      "line_ids": [
+        "P02-M15-002"
+      ],
+      "purpose_vi": "4/8/2021 mọi hệ thống hoạt động, chờ kích hoạt: buồng quan sát trống trên tháp hiệu chuẩn (khu F), đèn bàn điều khiển sáng đều, nhìn ra buồng ngầm; không dựng cảnh kích hoạt hay nút bấm",
+      "search_note": "Pexels 2026-12-03: ứng viên (kho hồ sơ, phòng tủ điện, bàn bản vẽ 6615239/6615282/33706880/38217230/3747528/7930489) đều sáng, hiện đại, có nhãn chữ; lệch tông tối điện ảnh của P01, chưa kiểm license từng file. IMG-INTRO-04 chỉ có tháp nhìn từ dưới; cần nội thất buồng quan sát cùng thế giới.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal interior of an enclosed observation cabin high on a slender steel calibration tower inside a vast dark underground chamber. View from the back of the cabin, empty: a row of grey control consoles with rows of small square white and amber indicator lamps all lit and steady, dark switched-off screens with no images, a black office chair pushed in, and a wide window of dark tinted glass beyond the consoles looking out into cold blue-grey haze where distant ring catwalks with small white lamps are barely visible; only one tiny faint deep red (#C72E33) glow far below in the haze, no larger than a few lamps, the rest of the view neutral grey and dark. The room is lit only by the console lamps and one cold ceiling strip. 35 mm lens, eye level, consoles across the lower third, window filling the upper two thirds. No red wash, no red tint on the glass, the walls or the frame. Calm, ready, waiting. No people, no hands, no screens with content, no readable labels on any button. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal interior of an enclosed observation cabin high on a slender steel calibration tower inside a vast dark underground chamber. View from the back of the cabin, empty: a row of grey control consoles with rows of small square white and amber indicator lamps all lit and steady, dark switched-off screens with no images, a black office chair pushed in, and a wide window of dark tinted glass beyond the consoles looking out into haze where distant ring catwalks with small white lamps are barely visible. The room is lit only by the console lamps and one cold ceiling strip. 35 mm lens, eye level, consoles across the lower third, window filling the upper two thirds. Calm, ready, waiting. No people, no hands, no screens with content, no readable labels on any button. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M15-02-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M15-02-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "a042d6d1de5a990111ede9b0a376586c7f4271e5b54c311b413f29bdd68ff494",
+          "created_at": "2026-12-03T09:53:40+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "Cửa kính phủ đỏ, quá mức cung màu M15"
+        },
+        {
+          "n": 2,
+          "prompt": "Cinematic photoreal interior of an enclosed observation cabin high on a slender steel calibration tower inside a vast dark underground chamber. View from the back of the cabin, empty: a row of grey control consoles with rows of small square white and amber indicator lamps all lit and steady, dark switched-off screens with no images, a black office chair pushed in, and a wide window of dark tinted glass beyond the consoles looking out into cold blue-grey haze where distant ring catwalks with small white lamps are barely visible; only one tiny faint deep red (#C72E33) glow far below in the haze, no larger than a few lamps, the rest of the view neutral grey and dark. The room is lit only by the console lamps and one cold ceiling strip. 35 mm lens, eye level, consoles across the lower third, window filling the upper two thirds. No red wash, no red tint on the glass, the walls or the frame. Calm, ready, waiting. No people, no hands, no screens with content, no readable labels on any button. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M15-02-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M15-02-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "7586ac40e36523ee78d7c70291f7f1b1049ba779237ca8bf90439cd5ba1cd890",
+          "created_at": "2026-12-03T10:01:54+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ a02 2026-12-03 (sửa lỗi a01)"
+        }
+      ],
+      "asset_id": "IMG-M15-02",
+      "notes": "P02 batch 1 (2026-12-03): giảm lặp ảnh P01 theo yêu cầu user; style theo P01; a02: sửa lỗi a01",
+      "created_at": "2026-12-03T09:47:48+00:00",
+      "updated_at": "2026-12-03T10:01:54+00:00"
+    },
+    {
+      "id": "IMG-M16-02",
+      "scene_id": "M16",
+      "line_ids": [
+        "P02-M16-002",
+        "P02-M16-003"
+      ],
+      "purpose_vi": "Gears (nam, tóc muối tiêu, vest tối, nhìn từ sau-trên, không lộ mặt) ngồi một mình trước bức tường thùng hồ sơ: 177 đã xem, 22.406 còn lại",
+      "search_note": "Pexels 2026-12-03: ứng viên (kho hồ sơ, phòng tủ điện, bàn bản vẽ 6615239/6615282/33706880/38217230/3747528/7930489) đều sáng, hiện đại, có nhãn chữ; lệch tông tối điện ảnh của P01, chưa kiểm license từng file. Chưa có ảnh nào thể hiện quy mô 22.406 hồ sơ.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal high-angle wide shot from behind and above a man seated alone at a small grey steel table in a dim underground records room, year 2021. He is seen only from behind and above: short salt-and-pepper hair on the back of his head, the shoulders of a dark suit, posture upright and very still, both hands flat on the table either side of one small neat stack of opened folders. In front of him, filling the frame, towering grey steel shelving packed with hundreds of identical unopened plain cardboard archive boxes, rising out of the light into darkness. A single overhead lamp lights only the table. 24 mm lens, the man small in the lower left third, the wall of boxes dominating. No face visible, head turned away from camera, no profile. Boxes unlabelled, no text. No red light source of any kind, no indicator lamps. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal high-angle wide shot from behind and above a man seated alone at a small grey steel table in a dim underground records room, year 2021. He is seen only from behind and above: short salt-and-pepper hair on the back of his head, the shoulders of a dark suit, posture upright and very still, both hands flat on the table either side of one small neat stack of opened folders. In front of him, filling the frame, towering grey steel shelving packed with hundreds of identical unopened plain cardboard archive boxes, rising out of the light into darkness. A single overhead lamp lights only the table. 24 mm lens, the man small in the lower left third, the wall of boxes dominating. No face visible, head turned away from camera, no profile. Boxes unlabelled, no text. No red light source of any kind, no indicator lamps. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M16-02-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M16-02-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "d723cb0a8ec3187a7942ba78b9f91192ec70195fc5eb5c2c9b54869688e54c7c",
+          "created_at": "2026-12-03T09:54:05+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ 2026-12-03 (lô P02 batch 1, attempt 1)"
+        }
+      ],
+      "asset_id": "IMG-M16-02",
+      "notes": "P02 batch 1 (2026-12-03): giảm lặp ảnh P01 theo yêu cầu user; style theo P01",
+      "created_at": "2026-12-03T09:47:48+00:00",
+      "updated_at": "2026-12-03T09:54:05+00:00"
+    },
+    {
+      "id": "IMG-M16-03",
+      "scene_id": "M16",
+      "line_ids": [
+        "P02-M16-006"
+      ],
+      "purpose_vi": "Nhật ký tiêu diệt hỏng nặng: thùng hồ sơ cháy xém, ố nước, giấy dính và vụn, không có chữ đọc được",
+      "search_note": "Pexels 2026-12-03: ứng viên (kho hồ sơ, phòng tủ điện, bàn bản vẽ 6615239/6615282/33706880/38217230/3747528/7930489) đều sáng, hiện đại, có nhãn chữ; lệch tông tối điện ảnh của P01, chưa kiểm license từng file. Stock giấy cháy có chữ thật đọc được hoặc ngữ cảnh khác.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal close detail on a plain cardboard archive box standing open on a dark steel table, packed with old paper folders and loose sheets that are heavily damaged: scorched brown edges, water stains, pages fused together and blackened, some sheets crumbling to grey flakes, a few curling outward. The visible paper surfaces show no writing at all, only stains, scorch marks and blank grey smudges. Hard cold side light from one desk lamp at the left raking across the damaged edges, the background falling into black. 85 mm lens, shallow depth of field, the box in the right half of the frame, dark empty table on the left, lower quarter in shadow. No legible text, no letters, no numbers, no symbols. No people, no hands. No red light source of any kind, no fire, no flames. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal close detail on a plain cardboard archive box standing open on a dark steel table, packed with old paper folders and loose sheets that are heavily damaged: scorched brown edges, water stains, pages fused together and blackened, some sheets crumbling to grey flakes, a few curling outward. The visible paper surfaces show no writing at all, only stains, scorch marks and blank grey smudges. Hard cold side light from one desk lamp at the left raking across the damaged edges, the background falling into black. 85 mm lens, shallow depth of field, the box in the right half of the frame, dark empty table on the left, lower quarter in shadow. No legible text, no letters, no numbers, no symbols. No people, no hands. No red light source of any kind, no fire, no flames. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M16-03-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M16-03-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "cd46f0d0de30b050faf98a256722a67a17f86374cad54e606c628a2c7268bd01",
+          "created_at": "2026-12-03T09:54:34+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ 2026-12-03 (lô P02 batch 1, attempt 1)"
+        }
+      ],
+      "asset_id": "IMG-M16-03",
+      "notes": "P02 batch 1 (2026-12-03): giảm lặp ảnh P01 theo yêu cầu user; style theo P01",
+      "created_at": "2026-12-03T09:47:48+00:00",
+      "updated_at": "2026-12-03T09:54:34+00:00"
+    },
+    {
+      "id": "IMG-M16-04",
+      "scene_id": "M16",
+      "line_ids": [
+        "P02-M16-008"
+      ],
+      "purpose_vi": "Điều tra viên vào kiểm tra nút trung tâm: cận mặt vỏ lõi theo đúng ảnh wiki (tấm tam giác, lỗ sáng xanh trắng, cáp đỏ), catwalk và đèn công tác; không vẽ toàn thân lõi, không cửa hay lỗ vào",
+      "search_note": "Wiki IMG-M04-03 chỉ có toàn cảnh 1920×1080, cắt sâu vỡ hình và đã dùng nhiều ở P01/P02. Visual Bible H2 cho phép AI vẽ cận tấm vỏ.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal extreme close detail of the outer shell of a gigantic computing core suspended in a hazy underground chamber, filling the frame: large flat triangular facet panels of dark grey metal and pale frosted grey-green opaque glass meeting in sharp angled seams; the glass panels are milky and fully opaque, nothing visible behind or inside them, no interior structures, no lit windows, no city-like patterns; some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels. A narrow steel inspection catwalk with a handrail runs across the bottom of the frame, a single portable work lamp on a tripod standing on it throwing a hard white beam across the facets. Only a section of the shell is visible, the curve of the whole shape implied but never shown. 50 mm lens, low angle looking up along the curved surface, haze behind. Red only on the cable sheaths; the surrounding haze is cold grey, no red wash. No people, no hatches open, no doorway, no opening of any kind in the shell. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal extreme close detail of the outer shell of a gigantic computing core suspended in a hazy underground chamber, filling the frame: large flat triangular facet panels of dark grey metal and smoky blue-grey translucent glass meeting in sharp angled seams, some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels. A narrow steel inspection catwalk with a handrail runs across the bottom of the frame, a single portable work lamp on a tripod standing on it throwing a hard white beam across the facets. Only a section of the shell is visible, the curve of the whole shape implied but never shown. 50 mm lens, low angle looking up along the curved surface, haze behind. No people, no hatches open, no doorway, no opening of any kind in the shell. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M16-04-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M16-04-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "1d4a5d94dcfca9f4515ac083c9d13e1a515b43ea140be3dcdcd2928867a0b0c1",
+          "created_at": "2026-12-03T09:55:02+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "Bên trong tấm kính trông như nhà cao tầng, lệch ảnh lõi wiki"
+        },
+        {
+          "n": 2,
+          "prompt": "Cinematic photoreal extreme close detail of the outer shell of a gigantic computing core suspended in a hazy underground chamber, filling the frame: large flat triangular facet panels of dark grey metal and pale frosted grey-green opaque glass meeting in sharp angled seams; the glass panels are milky and fully opaque, nothing visible behind or inside them, no interior structures, no lit windows, no city-like patterns; some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels. A narrow steel inspection catwalk with a handrail runs across the bottom of the frame, a single portable work lamp on a tripod standing on it throwing a hard white beam across the facets. Only a section of the shell is visible, the curve of the whole shape implied but never shown. 50 mm lens, low angle looking up along the curved surface, haze behind. Red only on the cable sheaths; the surrounding haze is cold grey, no red wash. No people, no hatches open, no doorway, no opening of any kind in the shell. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M16-04-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M16-04-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "ef35fa3ffbaa004b70c3fd1bb6e19fb6185adcc6736a29b919146c3aa2bc365f",
+          "created_at": "2026-12-03T10:02:22+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ a02 2026-12-03 (sửa lỗi a01)"
+        }
+      ],
+      "asset_id": "IMG-M16-04",
+      "notes": "P02 batch 1 (2026-12-03): giảm lặp ảnh P01 theo yêu cầu user; style theo P01; a02: sửa lỗi a01",
+      "created_at": "2026-12-03T09:47:48+00:00",
+      "updated_at": "2026-12-03T10:02:22+00:00"
+    },
+    {
+      "id": "IMG-M17-01",
+      "scene_id": "M17",
+      "line_ids": [
+        "P02-M17-002",
+        "P02-M17-004"
+      ],
+      "purpose_vi": "Khu C biến mất / không còn lối vào rõ ràng: một catwalk của buồng H1 cụt hẳn vào mảng bê tông trơn, không cửa, không vết; không minh họa lối vào giả thuyết",
+      "search_note": "Pexels 2026-12-03: ứng viên (kho hồ sơ, phòng tủ điện, bàn bản vẽ 6615239/6615282/33706880/38217230/3747528/7930489) đều sáng, hiện đại, có nhãn chữ; lệch tông tối điện ảnh của P01, chưa kiểm license từng file. Cần đúng buồng H1 đã giữ; stock không có.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal medium-wide shot inside a colossal underground shaft: A colossal vertical cylindrical shaft excavated in dark raw rock, lined with tall curved concrete ribs, encircled by many stacked ring catwalks with steel grating and pipe handrails, vertical service ladders between levels, thick cable bundles running down along the ribs, small rectangular white wall lamps on each ring, the bottom lost in haze with a faint deep red glow. A single steel-grated ring catwalk with pipe handrails runs from the foreground toward a section of the concrete wall and simply ends there: the grating and both handrails stop dead against a smooth, seamless, featureless stretch of pale grey concrete, clean-cut, with no door, no frame, no hinge, no seam, no hole, no scar and no sign that anything was ever there. Cold white wall lamps continue on either side of the blank stretch but there is none on it. 35 mm lens, eye level standing on the catwalk, the dead end slightly right of centre, catwalk leading the eye to it, lower quarter of the frame dark grating. No people. Quiet, wrong, ordinary. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal medium-wide shot inside a colossal underground shaft: A colossal vertical cylindrical shaft excavated in dark raw rock, lined with tall curved concrete ribs, encircled by many stacked ring catwalks with steel grating and pipe handrails, vertical service ladders between levels, thick cable bundles running down along the ribs, small rectangular white wall lamps on each ring, the bottom lost in haze with a faint deep red glow. A single steel-grated ring catwalk with pipe handrails runs from the foreground toward a section of the concrete wall and simply ends there: the grating and both handrails stop dead against a smooth, seamless, featureless stretch of pale grey concrete, clean-cut, with no door, no frame, no hinge, no seam, no hole, no scar and no sign that anything was ever there. Cold white wall lamps continue on either side of the blank stretch but there is none on it. 35 mm lens, eye level standing on the catwalk, the dead end slightly right of centre, catwalk leading the eye to it, lower quarter of the frame dark grating. No people. Quiet, wrong, ordinary. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M17-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M17-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "0198748ef01c051825cb051672857cce157a708befe74b283701b6aa5beda289",
+          "created_at": "2026-12-03T09:55:28+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ 2026-12-03 (lô P02 batch 1, attempt 1)"
+        }
+      ],
+      "asset_id": "IMG-M17-01",
+      "notes": "P02 batch 1 (2026-12-03): giảm lặp ảnh P01 theo yêu cầu user; style theo P01",
+      "created_at": "2026-12-03T09:47:49+00:00",
+      "updated_at": "2026-12-03T09:55:28+00:00"
+    },
+    {
+      "id": "IMG-M18-01",
+      "scene_id": "M18",
+      "line_ids": [
+        "P02-M18-002"
+      ],
+      "purpose_vi": "Nguyên tắc của Foundation là quản thúc, không tiêu diệt: cửa hầm quản thúc tròn đóng kín cuối hành lang bê tông, không nhãn, không biểu tượng",
+      "search_note": "Pexels 2026-12-03: ứng viên (kho hồ sơ, phòng tủ điện, bàn bản vẽ 6615239/6615282/33706880/38217230/3747528/7930489) đều sáng, hiện đại, có nhãn chữ; lệch tông tối điện ảnh của P01, chưa kiểm license từng file. Stock cửa két/hầm ngân hàng có logo, biển, sọc cảnh báo.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal wide shot of a heavy circular steel containment vault door, fully closed and sealed, set into a thick concrete wall at the end of a short bare corridor deep underground. Massive locking bolts and a central hand wheel, scuffed grey paint, a recessed frame of steel. Cold grey-white light from two caged ceiling lamps in the corridor is the only light; the side walls are plain grey concrete lit only by that cold light, neutral and colourless, the door slightly lit from above, the corridor floor polished concrete with faint wear marks. Symmetrical framing, 35 mm lens at eye level, the door centred in the upper two thirds, lower quarter dark floor. Plain unpainted surfaces: no hazard stripes, no stencils, no warning plates, no labels. No people. No red or warm tint anywhere on walls, floor or door. No red light source of any kind, no exit sign, no indicator lamps. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal wide shot of a heavy circular steel containment vault door, fully closed and sealed, set into a thick concrete wall at the end of a short bare corridor deep underground. Massive locking bolts and a central hand wheel, scuffed grey paint, a recessed frame of steel. Cold grey-white light from two caged ceiling lamps in the corridor, the door slightly lit from above, the corridor floor polished concrete with faint wear marks. Symmetrical framing, 35 mm lens at eye level, the door centred in the upper two thirds, lower quarter dark floor. Plain unpainted surfaces: no hazard stripes, no stencils, no warning plates, no labels. No people. No red light source of any kind, no exit sign, no indicator lamps. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M18-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M18-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "9e3ad94510d1e969ebb9644e068c7e69b1f2bd24855c14da47b58f568358c77c",
+          "created_at": "2026-12-03T09:55:53+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "Tường đỏ không có nguồn sáng trong cảnh"
+        },
+        {
+          "n": 2,
+          "prompt": "Cinematic photoreal wide shot of a heavy circular steel containment vault door, fully closed and sealed, set into a thick concrete wall at the end of a short bare corridor deep underground. Massive locking bolts and a central hand wheel, scuffed grey paint, a recessed frame of steel. Cold grey-white light from two caged ceiling lamps in the corridor is the only light; the side walls are plain grey concrete lit only by that cold light, neutral and colourless, the door slightly lit from above, the corridor floor polished concrete with faint wear marks. Symmetrical framing, 35 mm lens at eye level, the door centred in the upper two thirds, lower quarter dark floor. Plain unpainted surfaces: no hazard stripes, no stencils, no warning plates, no labels. No people. No red or warm tint anywhere on walls, floor or door. No red light source of any kind, no exit sign, no indicator lamps. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M18-01-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M18-01-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "04c6050312fa43f7739cf364d545bbf22095c81f29a19ff0b70655d6c47be1f1",
+          "created_at": "2026-12-03T10:02:50+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ a02 2026-12-03 (sửa lỗi a01)"
+        }
+      ],
+      "asset_id": "IMG-M18-01",
+      "notes": "P02 batch 1 (2026-12-03): giảm lặp ảnh P01 theo yêu cầu user; style theo P01; a02: sửa lỗi a01",
+      "created_at": "2026-12-03T09:47:49+00:00",
+      "updated_at": "2026-12-03T10:02:50+00:00"
+    },
+    {
+      "id": "IMG-M19-01",
+      "scene_id": "M19",
+      "line_ids": [
+        "P02-M19-001",
+        "P02-M19-002",
+        "P02-M19-003",
+        "P02-M19-004",
+        "P02-M19-005",
+        "P02-M19-006"
+      ],
+      "purpose_vi": "Ghi chú ngôi thứ nhất của Gears: tay ông (cổ tay vest tối, sơ mi trắng) cầm bút máy trên trang giấy trắng, đêm, đèn bàn lạnh; không đầu, không mặt",
+      "search_note": "Pexels 2026-12-03: ứng viên (kho hồ sơ, phòng tủ điện, bàn bản vẽ 6615239/6615282/33706880/38217230/3747528/7930489) đều sáng, hiện đại, có nhãn chữ; lệch tông tối điện ảnh của P01, chưa kiểm license từng file. Khác IMG-M10-01 (bàn họp sau cuộc họp): bàn làm việc riêng năm 2021.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal close high-angle shot of an older man's hands writing alone at night: the dark grey cuffs of a suit jacket with white shirt cuffs, steady hands, a black fountain pen held over a single sheet of plain white paper on a bare black desk in a small dark office. One cold desk lamp from the upper left, the rest of the room black. Framed from the forearms down; no head, no face, no shoulders in frame. Beside the sheet, a closed plain manila folder and a cooling cup of black coffee. 85 mm lens, the pen tip in sharp focus at the frame's centre-right, the page surface blank with only the start of an unreadable pen stroke, no writing, no letters. Lower quarter of the frame dark desk. No red light source of any kind, no indicator lamps, no screens. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal close high-angle shot of an older man's hands writing alone at night: the dark grey cuffs of a suit jacket with white shirt cuffs, steady hands, a black fountain pen held over a single sheet of plain white paper on a bare black desk in a small dark office. One cold desk lamp from the upper left, the rest of the room black. Framed from the forearms down; no head, no face, no shoulders in frame. Beside the sheet, a closed plain manila folder and a cooling cup of black coffee. 85 mm lens, the pen tip in sharp focus at the frame's centre-right, the page surface blank with only the start of an unreadable pen stroke, no writing, no letters. Lower quarter of the frame dark desk. No red light source of any kind, no indicator lamps, no screens. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M19-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M19-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "e112a46b1b0ff01879ea30b8fdca059d8c3ba740b1da2a2240b5dbe77675f611",
+          "created_at": "2026-12-03T09:56:15+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ 2026-12-03 (lô P02 batch 1, attempt 1)"
+        }
+      ],
+      "asset_id": "IMG-M19-01",
+      "notes": "P02 batch 1 (2026-12-03): giảm lặp ảnh P01 theo yêu cầu user; style theo P01",
+      "created_at": "2026-12-03T09:47:49+00:00",
+      "updated_at": "2026-12-03T09:56:15+00:00"
+    },
+    {
+      "id": "IMG-M19-02",
+      "scene_id": "M19",
+      "line_ids": [
+        "P02-M19-010",
+        "P02-M19-012"
+      ],
+      "purpose_vi": "Vũ khí nằm dưới trụ sở trung ương: hành lang hành chính trống ban đêm, ánh đỏ mờ hắt lên qua tấm lưới thông gió dưới sàn; dùng khi Gears kiến nghị hủy cỗ máy",
+      "search_note": "Pexels 2026-12-03: ứng viên (kho hồ sơ, phòng tủ điện, bàn bản vẽ 6615239/6615282/33706880/38217230/3747528/7930489) đều sáng, hiện đại, có nhãn chữ; lệch tông tối điện ảnh của P01, chưa kiểm license từng file. Không có ảnh nối mặt đất Site-01 với buồng ngầm.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal low-angle shot in a quiet empty administrative corridor at night, deep inside a secure headquarters building: polished grey stone floor, plain closed office doors with no signs, the ceiling lights switched off except one distant fixture. In the foreground floor, a large square steel ventilation grate set flush into the stone, and from far below through its slats rises a faint deep red (#C72E33) glow and a thin wisp of haze, lighting the underside edges of the slats. The grate is the only source of red in the image. 24 mm lens placed near floor level, the grate filling the lower centre, the corridor receding to the vanishing point above it. No people, no text on doors, no signage, no exit sign. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal low-angle shot in a quiet empty administrative corridor at night, deep inside a secure headquarters building: polished grey stone floor, plain closed office doors with no signs, the ceiling lights switched off except one distant fixture. In the foreground floor, a large square steel ventilation grate set flush into the stone, and from far below through its slats rises a faint deep red (#C72E33) glow and a thin wisp of haze, lighting the underside edges of the slats. The grate is the only source of red in the image. 24 mm lens placed near floor level, the grate filling the lower centre, the corridor receding to the vanishing point above it. No people, no text on doors, no signage, no exit sign. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M19-02-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M19-02-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "27d3121df7891eac2246404a3e812cadd8610fba1156205cab7113929284b46a",
+          "created_at": "2026-12-03T09:56:38+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ 2026-12-03 (lô P02 batch 1, attempt 1)"
+        }
+      ],
+      "asset_id": "IMG-M19-02",
+      "notes": "P02 batch 1 (2026-12-03): giảm lặp ảnh P01 theo yêu cầu user; style theo P01",
+      "created_at": "2026-12-03T09:47:49+00:00",
+      "updated_at": "2026-12-03T09:56:38+00:00"
     }
   ],
-  "revision": 77
+  "revision": 128
 }

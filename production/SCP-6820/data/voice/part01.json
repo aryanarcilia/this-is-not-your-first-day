@@ -16,7 +16,15 @@
           "created_at": "2026-11-29T13:09:48+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.5,
+            "voiced_s": 14.1,
+            "expected_s": 18.46
+          }
         }
       ],
       "review": {
@@ -51,7 +59,13 @@
           "created_at": "2026-11-29T13:10:09+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.6,
+            "voiced_s": 9.38,
+            "expected_s": 15.0
+          }
         },
         {
           "take": 2,
@@ -66,7 +80,13 @@
           "created_at": "2026-11-29T14:47:07+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.7,
+            "voiced_s": 9.88,
+            "expected_s": 15.0
+          }
         }
       ],
       "review": {
@@ -101,7 +121,15 @@
           "created_at": "2026-11-29T13:10:34+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.5,
+            "voiced_s": 5.36,
+            "expected_s": 9.62
+          }
         }
       ],
       "review": {
@@ -136,7 +164,13 @@
           "created_at": "2026-11-29T13:10:55+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.9,
+            "voiced_s": 13.14,
+            "expected_s": 16.54
+          }
         }
       ],
       "review": {
@@ -171,7 +205,13 @@
           "created_at": "2026-11-29T13:11:29+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.9,
+            "voiced_s": 10.7,
+            "expected_s": 15.0
+          }
         }
       ],
       "review": {
@@ -206,7 +246,13 @@
           "created_at": "2026-11-29T13:11:50+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.7,
+            "voiced_s": 12.56,
+            "expected_s": 18.46
+          }
         },
         {
           "take": 2,
@@ -221,7 +267,13 @@
           "created_at": "2026-11-29T14:47:45+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.8,
+            "voiced_s": 12.82,
+            "expected_s": 18.46
+          }
         }
       ],
       "review": {
@@ -256,7 +308,13 @@
           "created_at": "2026-11-29T13:12:24+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.0,
+            "voiced_s": 8.06,
+            "expected_s": 11.54
+          }
         }
       ],
       "review": {
@@ -291,7 +349,15 @@
           "created_at": "2026-11-29T13:12:46+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -25.0,
+            "voiced_s": 17.46,
+            "expected_s": 20.38
+          }
         }
       ],
       "review": {
@@ -326,7 +392,13 @@
           "created_at": "2026-11-29T13:13:19+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.0,
+            "voiced_s": 10.6,
+            "expected_s": 13.08
+          }
         }
       ],
       "review": {
@@ -361,7 +433,15 @@
           "created_at": "2026-11-29T13:13:41+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.2,
+            "voiced_s": 9.02,
+            "expected_s": 15.38
+          }
         }
       ],
       "review": {
@@ -396,7 +476,13 @@
           "created_at": "2026-11-29T13:14:14+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.0,
+            "voiced_s": 11.14,
+            "expected_s": 15.38
+          }
         }
       ],
       "review": {
@@ -431,7 +517,13 @@
           "created_at": "2026-11-29T13:14:35+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.8,
+            "voiced_s": 14.1,
+            "expected_s": 21.15
+          }
         }
       ],
       "review": {
@@ -466,7 +558,15 @@
           "created_at": "2026-11-29T13:15:11+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.6,
+            "voiced_s": 10.2,
+            "expected_s": 13.46
+          }
         }
       ],
       "review": {
@@ -501,7 +601,13 @@
           "created_at": "2026-11-29T13:15:30+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.1,
+            "voiced_s": 5.18,
+            "expected_s": 8.46
+          }
         }
       ],
       "review": {
@@ -536,7 +642,15 @@
           "created_at": "2026-11-29T13:16:04+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.5,
+            "voiced_s": 12.54,
+            "expected_s": 14.62
+          }
         }
       ],
       "review": {
@@ -571,7 +685,15 @@
           "created_at": "2026-11-29T13:16:24+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.8,
+            "voiced_s": 12.14,
+            "expected_s": 16.92
+          }
         }
       ],
       "review": {
@@ -606,7 +728,15 @@
           "created_at": "2026-11-29T13:16:59+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.3,
+            "voiced_s": 8.94,
+            "expected_s": 12.31
+          }
         }
       ],
       "review": {
@@ -641,7 +771,15 @@
           "created_at": "2026-11-29T13:17:20+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.7,
+            "voiced_s": 14.4,
+            "expected_s": 19.23
+          }
         }
       ],
       "review": {
@@ -676,7 +814,13 @@
           "created_at": "2026-11-29T13:17:53+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.5,
+            "voiced_s": 15.36,
+            "expected_s": 22.69
+          }
         }
       ],
       "review": {
@@ -711,7 +855,15 @@
           "created_at": "2026-11-29T13:18:13+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.7,
+            "voiced_s": 14.7,
+            "expected_s": 20.38
+          }
         }
       ],
       "review": {
@@ -746,7 +898,13 @@
           "created_at": "2026-11-29T13:18:47+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.2,
+            "voiced_s": 8.56,
+            "expected_s": 14.23
+          }
         }
       ],
       "review": {
@@ -781,7 +939,15 @@
           "created_at": "2026-11-29T13:19:07+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.8,
+            "voiced_s": 11.88,
+            "expected_s": 18.46
+          }
         }
       ],
       "review": {
@@ -814,16 +980,70 @@
           "text_match": 1.0,
           "chunks": 1,
           "created_at": "2026-11-29T13:19:41+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.4,
+            "voiced_s": 11.06,
+            "expected_s": 14.62
+          }
+        },
+        {
+          "take": 2,
+          "voice": "orbit",
+          "text_hash": "ea31164c706445ca",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M05-002-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M05-002-t02.wav",
+          "duration_s": 15.445,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T15:48:18+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.9,
+            "voiced_s": 10.08,
+            "expected_s": 14.62
+          }
+        },
+        {
+          "take": 3,
+          "voice": "orbit",
+          "text_hash": "ea31164c706445ca",
+          "spoken_text": "Four people sit at a black desk in the administrative offices. O5-Eight, the project advisor. Director Gears. The master paratechnician, Placeholder. And Genevieve, director of Essophysics. The recording opens with Eight already objecting.",
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M05-002-t03.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M05-002-t03.wav",
+          "duration_s": 14.805,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T16:10:15+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.8,
+            "voiced_s": 9.46,
+            "expected_s": 13.08
+          }
         }
       ],
       "review": {
         "status": "approved",
-        "chosen_take": 1,
-        "notes": "Duyệt nhanh theo nhóm",
-        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "chosen_take": 3,
+        "notes": "User duyệt 2026-12-02 (Placeholder; M05-002 chỉ đọc 'Placeholder')",
+        "reviewed_at": "2026-12-02T16:14:07+00:00",
         "actor": "user"
       },
       "review_history": [
@@ -832,6 +1052,20 @@
           "chosen_take": 1,
           "notes": "Duyệt nhanh theo nhóm",
           "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "approved",
+          "chosen_take": 3,
+          "notes": "User duyệt 2026-12-02 (Placeholder; M05-002 chỉ đọc 'Placeholder')",
+          "reviewed_at": "2026-12-02T16:14:07+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "approved",
+          "chosen_take": 3,
+          "notes": "User duyệt 2026-12-02 (Placeholder; M05-002 chỉ đọc 'Placeholder')",
+          "reviewed_at": "2026-12-02T16:14:07+00:00",
           "actor": "user"
         }
       ]
@@ -851,7 +1085,13 @@
           "created_at": "2026-11-29T13:20:01+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.9,
+            "voiced_s": 4.86,
+            "expected_s": 7.31
+          }
         },
         {
           "take": 2,
@@ -866,7 +1106,13 @@
           "created_at": "2026-11-29T14:34:55+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -27.6,
+            "voiced_s": 4.78,
+            "expected_s": 7.31
+          }
         }
       ],
       "review": {
@@ -901,7 +1147,13 @@
           "created_at": "2026-11-29T13:20:32+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.3,
+            "voiced_s": 2.48,
+            "expected_s": 5.77
+          }
         },
         {
           "take": 2,
@@ -916,7 +1168,13 @@
           "created_at": "2026-11-29T14:35:22+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.8,
+            "voiced_s": 3.6,
+            "expected_s": 5.77
+          }
         }
       ],
       "review": {
@@ -951,7 +1209,13 @@
           "created_at": "2026-11-29T13:20:52+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -29.1,
+            "voiced_s": 1.54,
+            "expected_s": 1.92
+          }
         },
         {
           "take": 2,
@@ -966,7 +1230,13 @@
           "created_at": "2026-11-29T14:35:42+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -28.9,
+            "voiced_s": 1.52,
+            "expected_s": 1.92
+          }
         }
       ],
       "review": {
@@ -1001,7 +1271,13 @@
           "created_at": "2026-11-29T13:21:27+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -27.0,
+            "voiced_s": 5.94,
+            "expected_s": 5.77
+          }
         },
         {
           "take": 2,
@@ -1016,7 +1292,13 @@
           "created_at": "2026-11-29T14:36:14+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -26.4,
+            "voiced_s": 4.56,
+            "expected_s": 5.77
+          }
         }
       ],
       "review": {
@@ -1051,7 +1333,13 @@
           "created_at": "2026-11-29T13:21:47+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.4,
+            "voiced_s": 1.7,
+            "expected_s": 1.54
+          }
         },
         {
           "take": 2,
@@ -1066,7 +1354,13 @@
           "created_at": "2026-11-29T14:36:36+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -22.8,
+            "voiced_s": 1.38,
+            "expected_s": 1.54
+          }
         }
       ],
       "review": {
@@ -1099,16 +1393,43 @@
           "text_match": 1.0,
           "chunks": 1,
           "created_at": "2026-11-29T13:22:18+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.8,
+            "voiced_s": 1.36,
+            "expected_s": 1.54
+          }
+        },
+        {
+          "take": 2,
+          "voice": "orbit",
+          "text_hash": "9683186dcf3e7bd9",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M05-008-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M05-008-t02.wav",
+          "duration_s": 2.048,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T15:48:37+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.7,
+            "voiced_s": 1.6,
+            "expected_s": 1.54
+          }
         }
       ],
       "review": {
         "status": "approved",
-        "chosen_take": 1,
-        "notes": "",
-        "reviewed_at": "2026-11-29T14:50:02+00:00",
+        "chosen_take": 2,
+        "notes": "User duyệt 2026-12-02 (Placeholder; M05-002 chỉ đọc 'Placeholder')",
+        "reviewed_at": "2026-12-02T16:14:08+00:00",
         "actor": "user"
       },
       "review_history": [
@@ -1117,6 +1438,20 @@
           "chosen_take": 1,
           "notes": "",
           "reviewed_at": "2026-11-29T14:50:02+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "User duyệt 2026-12-02 (Placeholder; M05-002 chỉ đọc 'Placeholder')",
+          "reviewed_at": "2026-12-02T16:14:08+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "User duyệt 2026-12-02 (Placeholder; M05-002 chỉ đọc 'Placeholder')",
+          "reviewed_at": "2026-12-02T16:14:08+00:00",
           "actor": "user"
         }
       ]
@@ -1136,7 +1471,13 @@
           "created_at": "2026-11-29T13:22:37+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -26.1,
+            "voiced_s": 1.78,
+            "expected_s": 2.31
+          }
         },
         {
           "take": 2,
@@ -1151,7 +1492,13 @@
           "created_at": "2026-11-29T14:37:02+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.3,
+            "voiced_s": 1.1,
+            "expected_s": 2.31
+          }
         }
       ],
       "review": {
@@ -1186,7 +1533,13 @@
           "created_at": "2026-11-29T13:23:10+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.9,
+            "voiced_s": 1.66,
+            "expected_s": 2.69
+          }
         },
         {
           "take": 2,
@@ -1201,7 +1554,13 @@
           "created_at": "2026-11-29T14:37:23+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -26.1,
+            "voiced_s": 1.58,
+            "expected_s": 2.69
+          }
         }
       ],
       "review": {
@@ -1236,7 +1595,13 @@
           "created_at": "2026-11-29T13:23:30+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.0,
+            "voiced_s": 1.22,
+            "expected_s": 1.54
+          }
         }
       ],
       "review": {
@@ -1271,7 +1636,13 @@
           "created_at": "2026-11-29T13:24:04+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.0,
+            "voiced_s": 10.1,
+            "expected_s": 13.85
+          }
         },
         {
           "take": 2,
@@ -1286,7 +1657,13 @@
           "created_at": "2026-11-29T14:37:49+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.8,
+            "voiced_s": 8.66,
+            "expected_s": 13.85
+          }
         },
         {
           "take": 3,
@@ -1307,7 +1684,13 @@
               5.945,
               7.0
             ]
-          ]
+          ],
+          "qc": {
+            "flags": [],
+            "rms_db": -24.5,
+            "voiced_s": 9.48,
+            "expected_s": 13.85
+          }
         }
       ],
       "review": {
@@ -1342,7 +1725,15 @@
           "created_at": "2026-11-29T13:24:24+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -24.2,
+            "voiced_s": 0.42,
+            "expected_s": 0.77
+          }
         }
       ],
       "review": {
@@ -1377,7 +1768,13 @@
           "created_at": "2026-11-29T13:24:56+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.6,
+            "voiced_s": 12.28,
+            "expected_s": 16.92
+          }
         },
         {
           "take": 2,
@@ -1392,7 +1789,13 @@
           "created_at": "2026-11-29T14:38:09+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -26.7,
+            "voiced_s": 14.48,
+            "expected_s": 16.92
+          }
         }
       ],
       "review": {
@@ -1427,7 +1830,13 @@
           "created_at": "2026-11-29T13:25:19+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -26.7,
+            "voiced_s": 8.06,
+            "expected_s": 12.31
+          }
         },
         {
           "take": 2,
@@ -1442,7 +1851,13 @@
           "created_at": "2026-11-29T14:38:38+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.3,
+            "voiced_s": 9.36,
+            "expected_s": 12.31
+          }
         }
       ],
       "review": {
@@ -1475,16 +1890,43 @@
           "text_match": 1.0,
           "chunks": 1,
           "created_at": "2026-11-29T13:25:50+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.4,
+            "voiced_s": 3.1,
+            "expected_s": 4.23
+          }
+        },
+        {
+          "take": 2,
+          "voice": "orbit",
+          "text_hash": "33fb1f56029ec907",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M06-003-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M06-003-t02.wav",
+          "duration_s": 4.693,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T15:48:59+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.8,
+            "voiced_s": 3.38,
+            "expected_s": 4.23
+          }
         }
       ],
       "review": {
         "status": "approved",
-        "chosen_take": 1,
-        "notes": "",
-        "reviewed_at": "2026-11-30T13:33:27+00:00",
+        "chosen_take": 2,
+        "notes": "User duyệt 2026-12-02 (Placeholder; M05-002 chỉ đọc 'Placeholder')",
+        "reviewed_at": "2026-12-02T16:14:08+00:00",
         "actor": "user"
       },
       "review_history": [
@@ -1500,6 +1942,20 @@
           "chosen_take": 1,
           "notes": "",
           "reviewed_at": "2026-11-30T13:33:27+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "User duyệt 2026-12-02 (Placeholder; M05-002 chỉ đọc 'Placeholder')",
+          "reviewed_at": "2026-12-02T16:14:08+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "User duyệt 2026-12-02 (Placeholder; M05-002 chỉ đọc 'Placeholder')",
+          "reviewed_at": "2026-12-02T16:14:08+00:00",
           "actor": "user"
         }
       ]
@@ -1519,7 +1975,13 @@
           "created_at": "2026-11-29T13:26:10+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -27.2,
+            "voiced_s": 8.22,
+            "expected_s": 10.77
+          }
         },
         {
           "take": 2,
@@ -1534,7 +1996,13 @@
           "created_at": "2026-11-29T14:38:58+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -26.3,
+            "voiced_s": 8.12,
+            "expected_s": 10.77
+          }
         }
       ],
       "review": {
@@ -1569,7 +2037,15 @@
           "created_at": "2026-11-29T13:26:46+00:00",
           "status": "generated",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -24.9,
+            "voiced_s": 8.16,
+            "expected_s": 0.0
+          }
         }
       ],
       "review": {
@@ -1595,7 +2071,15 @@
           "created_at": "2026-11-29T13:27:09+00:00",
           "status": "generated",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -26.9,
+            "voiced_s": 10.68,
+            "expected_s": 0.0
+          }
         }
       ],
       "review": {
@@ -1621,7 +2105,15 @@
           "created_at": "2026-11-29T13:27:42+00:00",
           "status": "generated",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -29.1,
+            "voiced_s": 2.1,
+            "expected_s": 0.0
+          }
         }
       ],
       "review": {
@@ -1647,7 +2139,15 @@
           "created_at": "2026-11-29T13:28:04+00:00",
           "status": "generated",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -27.1,
+            "voiced_s": 0.34,
+            "expected_s": 0.0
+          }
         }
       ],
       "review": {
@@ -1673,7 +2173,15 @@
           "created_at": "2026-11-29T13:28:42+00:00",
           "status": "generated",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -25.9,
+            "voiced_s": 5.86,
+            "expected_s": 0.0
+          }
         }
       ],
       "review": {
@@ -1699,7 +2207,15 @@
           "created_at": "2026-11-29T13:29:01+00:00",
           "status": "generated",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -24.4,
+            "voiced_s": 2.36,
+            "expected_s": 0.0
+          }
         }
       ],
       "review": {
@@ -1725,7 +2241,13 @@
           "created_at": "2026-11-29T13:29:34+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.6,
+            "voiced_s": 3.1,
+            "expected_s": 5.0
+          }
         }
       ],
       "review": {
@@ -1760,7 +2282,13 @@
           "created_at": "2026-11-29T13:29:53+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -27.8,
+            "voiced_s": 8.08,
+            "expected_s": 8.85
+          }
         },
         {
           "take": 2,
@@ -1775,7 +2303,13 @@
           "created_at": "2026-11-29T14:41:13+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -27.3,
+            "voiced_s": 6.68,
+            "expected_s": 8.85
+          }
         },
         {
           "take": 3,
@@ -1804,7 +2338,13 @@
               3.645,
               4.17
             ]
-          ]
+          ],
+          "qc": {
+            "flags": [],
+            "rms_db": -26.0,
+            "voiced_s": 8.36,
+            "expected_s": 8.85
+          }
         }
       ],
       "review": {
@@ -1846,7 +2386,13 @@
           "created_at": "2026-11-29T13:30:26+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.1,
+            "voiced_s": 5.36,
+            "expected_s": 8.08
+          }
         },
         {
           "take": 2,
@@ -1861,7 +2407,13 @@
           "created_at": "2026-11-29T14:41:37+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.2,
+            "voiced_s": 6.0,
+            "expected_s": 8.08
+          }
         },
         {
           "take": 3,
@@ -1882,7 +2434,13 @@
               1.18,
               2.18
             ]
-          ]
+          ],
+          "qc": {
+            "flags": [],
+            "rms_db": -24.5,
+            "voiced_s": 5.84,
+            "expected_s": 8.08
+          }
         }
       ],
       "review": {
@@ -1924,7 +2482,13 @@
           "created_at": "2026-11-29T13:30:47+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -28.4,
+            "voiced_s": 4.38,
+            "expected_s": 5.38
+          }
         },
         {
           "take": 2,
@@ -1939,7 +2503,13 @@
           "created_at": "2026-11-29T14:41:57+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -29.8,
+            "voiced_s": 2.7,
+            "expected_s": 5.38
+          }
         }
       ],
       "review": {
@@ -1974,7 +2544,13 @@
           "created_at": "2026-11-29T13:31:19+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.0,
+            "voiced_s": 2.4,
+            "expected_s": 2.31
+          }
         },
         {
           "take": 2,
@@ -1989,7 +2565,13 @@
           "created_at": "2026-11-29T14:42:21+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.7,
+            "voiced_s": 1.28,
+            "expected_s": 2.31
+          }
         }
       ],
       "review": {
@@ -2024,7 +2606,15 @@
           "created_at": "2026-11-29T13:31:42+00:00",
           "status": "generated",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -24.2,
+            "voiced_s": 9.22,
+            "expected_s": 0.0
+          }
         }
       ],
       "review": {
@@ -2050,7 +2640,15 @@
           "created_at": "2026-11-29T13:32:40+00:00",
           "status": "generated",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -24.2,
+            "voiced_s": 4.38,
+            "expected_s": 0.0
+          }
         }
       ],
       "review": {
@@ -2076,7 +2674,15 @@
           "created_at": "2026-11-29T13:33:01+00:00",
           "status": "generated",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -26.9,
+            "voiced_s": 7.78,
+            "expected_s": 0.0
+          }
         }
       ],
       "review": {
@@ -2102,7 +2708,15 @@
           "created_at": "2026-11-29T13:33:39+00:00",
           "status": "generated",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -28.4,
+            "voiced_s": 1.9,
+            "expected_s": 0.0
+          }
         }
       ],
       "review": {
@@ -2126,16 +2740,43 @@
           "text_match": 1.0,
           "chunks": 1,
           "created_at": "2026-11-29T13:33:59+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.6,
+            "voiced_s": 4.34,
+            "expected_s": 5.0
+          }
+        },
+        {
+          "take": 2,
+          "voice": "orbit",
+          "text_hash": "1f3be29bfc65f6ea",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P01-M09-004-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P01-M09-004-t02.wav",
+          "duration_s": 5.931,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-02T15:49:22+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.8,
+            "voiced_s": 4.48,
+            "expected_s": 5.0
+          }
         }
       ],
       "review": {
         "status": "approved",
-        "chosen_take": 1,
-        "notes": "Duyệt nhanh theo nhóm",
-        "reviewed_at": "2026-11-30T13:43:31+00:00",
+        "chosen_take": 2,
+        "notes": "User duyệt 2026-12-02 (Placeholder; M05-002 chỉ đọc 'Placeholder')",
+        "reviewed_at": "2026-12-02T16:14:09+00:00",
         "actor": "user"
       },
       "review_history": [
@@ -2144,6 +2785,20 @@
           "chosen_take": 1,
           "notes": "Duyệt nhanh theo nhóm",
           "reviewed_at": "2026-11-30T13:43:31+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "User duyệt 2026-12-02 (Placeholder; M05-002 chỉ đọc 'Placeholder')",
+          "reviewed_at": "2026-12-02T16:14:09+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "User duyệt 2026-12-02 (Placeholder; M05-002 chỉ đọc 'Placeholder')",
+          "reviewed_at": "2026-12-02T16:14:09+00:00",
           "actor": "user"
         }
       ]
@@ -2163,7 +2818,13 @@
           "created_at": "2026-11-29T13:34:30+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.7,
+            "voiced_s": 1.24,
+            "expected_s": 1.92
+          }
         },
         {
           "take": 2,
@@ -2178,7 +2839,13 @@
           "created_at": "2026-11-29T14:43:46+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.3,
+            "voiced_s": 1.34,
+            "expected_s": 1.92
+          }
         }
       ],
       "review": {
@@ -2213,7 +2880,13 @@
           "created_at": "2026-11-29T13:34:49+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.7,
+            "voiced_s": 10.54,
+            "expected_s": 13.46
+          }
         }
       ],
       "review": {
@@ -2248,7 +2921,13 @@
           "created_at": "2026-11-29T13:35:21+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.4,
+            "voiced_s": 11.04,
+            "expected_s": 16.15
+          }
         }
       ],
       "review": {
@@ -2283,7 +2962,13 @@
           "created_at": "2026-11-29T14:39:22+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.0,
+            "voiced_s": 11.44,
+            "expected_s": 15.0
+          }
         }
       ],
       "review": {
@@ -2318,7 +3003,13 @@
           "created_at": "2026-11-29T14:39:45+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -29.4,
+            "voiced_s": 3.32,
+            "expected_s": 5.0
+          }
         },
         {
           "take": 2,
@@ -2333,7 +3024,13 @@
           "created_at": "2026-11-30T13:05:27+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -29.5,
+            "voiced_s": 4.4,
+            "expected_s": 5.0
+          }
         }
       ],
       "review": {
@@ -2368,7 +3065,15 @@
           "created_at": "2026-11-29T14:40:07+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -24.5,
+            "voiced_s": 0.28,
+            "expected_s": 0.38
+          }
         }
       ],
       "review": {
@@ -2403,7 +3108,13 @@
           "created_at": "2026-11-29T14:40:26+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.6,
+            "voiced_s": 5.94,
+            "expected_s": 10.0
+          }
         },
         {
           "take": 2,
@@ -2418,7 +3129,13 @@
           "created_at": "2026-11-30T13:05:58+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -26.5,
+            "voiced_s": 6.7,
+            "expected_s": 10.0
+          }
         }
       ],
       "review": {
@@ -2453,7 +3170,13 @@
           "created_at": "2026-11-29T14:40:54+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.0,
+            "voiced_s": 1.96,
+            "expected_s": 3.85
+          }
         }
       ],
       "review": {
@@ -2488,7 +3211,13 @@
           "created_at": "2026-11-29T14:42:40+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.3,
+            "voiced_s": 5.28,
+            "expected_s": 8.08
+          }
         },
         {
           "take": 2,
@@ -2509,7 +3238,13 @@
               2.55,
               3.1
             ]
-          ]
+          ],
+          "qc": {
+            "flags": [],
+            "rms_db": -24.6,
+            "voiced_s": 5.62,
+            "expected_s": 8.08
+          }
         }
       ],
       "review": {
@@ -2544,7 +3279,13 @@
           "created_at": "2026-11-29T14:43:04+00:00",
           "status": "rejected",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.1,
+            "voiced_s": 8.68,
+            "expected_s": 13.46
+          }
         },
         {
           "take": 2,
@@ -2559,7 +3300,13 @@
           "created_at": "2026-11-30T13:07:45+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.3,
+            "voiced_s": 9.34,
+            "expected_s": 13.46
+          }
         }
       ],
       "review": {
@@ -2594,7 +3341,13 @@
           "created_at": "2026-11-29T14:43:24+00:00",
           "status": "chosen",
           "error": null,
-          "notes": ""
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.5,
+            "voiced_s": 2.22,
+            "expected_s": 2.69
+          }
         }
       ],
       "review": {
@@ -2617,6 +3370,6 @@
   },
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-11-30T13:45:20+00:00",
-  "revision": 128
+  "updated_at": "2026-12-02T16:14:09+00:00",
+  "revision": 143
 }

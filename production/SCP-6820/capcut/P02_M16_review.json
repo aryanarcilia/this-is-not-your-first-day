@@ -1,0 +1,46 @@
+{
+  "title": "SCP-6820 · Duyệt thẻ M16",
+  "rounds": [
+    {
+      "id": "v1",
+      "date": "2026-12-03",
+      "heading": "M16 · Báo cáo Drygioni",
+      "context": "Đoạn cuối M16, khoảng 08:59–09:12 trên timeline P02, ngay trước cảnh Khu C biến mất. Xem từ đầu để nghe lời dẫn, hoặc nhảy tới 00:04,84 khi thẻ xuất hiện.",
+      "feedback": null,
+      "question": "Duyệt thẻ này thay cho ảnh trình tự, hay cần sửa chữ, bố cục hoặc thời điểm hiện?",
+      "replies": [],
+      "media": [
+        {
+          "label": "Bản thử · Thẻ tỷ lệ",
+          "file": "P02_M16_ratio-card.preview.mp4",
+          "note": "Chuyển từ ảnh lõi sang thẻ 1/32,768 theo lời đọc đã duyệt. Không dùng ảnh trình tự chưa rõ quyền. Đây là bản thử, chưa phải cảnh CapCut."
+        }
+      ],
+      "at": 4.84,
+      "verdict": "Thay bằng v2"
+    },
+    {
+      "id": "v2",
+      "date": "2026-12-03",
+      "heading": "M16 · Ảnh lưới chấm minh họa",
+      "context": "Hai bản giữ nguyên lời đọc và điểm cắt. Tới khoảng 00:04,84, ảnh lõi chuyển sang phần minh họa tỷ lệ.",
+      "feedback": "Theo đề xuất của bạn, bản mới dùng ảnh lưới chấm do AI tạo với bố cục riêng, thay vì chỉ dùng thẻ chữ. Tỷ lệ vẫn là lớp chữ riêng.",
+      "question": "Giữ A để dựng M16, quay lại B, hay cần sửa ảnh?",
+      "replies": [],
+      "media": [
+        {
+          "label": "A · Ảnh minh họa + tỷ lệ",
+          "file": "P02_M16_ai-scan.preview.mp4",
+          "note": "Mẫu quét hư cấu, không dùng ảnh trình tự gốc."
+        },
+        {
+          "label": "B · Chỉ thẻ tỷ lệ",
+          "file": "P02_M16_ratio-card.preview.mp4",
+          "note": "Giữ lại bản trước để đối chiếu."
+        }
+      ],
+      "at": 4.84,
+      "verdict": "Chọn A — IMG-M16-01"
+    }
+  ]
+}

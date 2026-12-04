@@ -390,6 +390,30 @@ def cmd_asset(args):
     print(f"{args.id}: {asset['status']} ({asset['path']})")
 
 
+def cmd_asset_bulk_clear(args):
+    ids = args.ids
+    if not 1 <= len(ids) <= 500 or len(ids) != len(set(ids)):
+        raise store.DataError("Danh sách phải có 1–500 ID không trùng.")
+    doc = store.load(args.episode, "assets", default=store.empty("assets", args.episode))
+    if (doc.get("revision") or 0) != args.revision:
+        raise store.ConflictError("Danh sách asset đã thay đổi. Hãy tải lại và chọn lại.")
+    by_id = {asset["id"]: asset for asset in doc["assets"]}
+    for asset_id in ids:
+        asset = by_id.get(asset_id)
+        if not asset:
+            raise store.DataError(f"Không tìm thấy asset {asset_id}.")
+        license_info = asset["license"]
+        if (asset["status"] not in {"downloaded", "generated", "inspected"}
+                or not asset["path"]
+                or license_info["class"] not in {"ok", "sharealike", "generated"}
+                or not (license_info["name"] or "").strip()):
+            raise store.DataError(f"{asset_id} không đủ điều kiện duyệt nhanh quyền.")
+    now = store.now()
+    for asset_id in ids:
+        by_id[asset_id].update(status="cleared", updated_at=now)
+    store.save(args.episode, "assets", doc)
+    print(f"Đã xác nhận quyền cho {len(ids)} asset.")
+
 # ---------------------------------------------------------------- checks
 
 def cmd_validate(args):
@@ -485,6 +509,10 @@ def main():
     p.add_argument("--note")
     p.add_argument("--revision", type=int, help="revision of assets.json the edit is based on (optimistic lock)")
     p.add_argument("--existing", action="store_true", help="fail instead of creating a new asset (web app edits)")
+    p = sub.add_parser("asset-bulk-clear", help="confirm usage rights for selected assets")
+    p.add_argument("--episode", required=True)
+    p.add_argument("--revision", type=int, required=True)
+    p.add_argument("--ids", nargs="+", required=True)
     p = sub.add_parser("validate")
     p.add_argument("--episode")
     p = sub.add_parser("voice-review", help="record a user's voice verdict via voice_tool")
@@ -512,7 +540,7 @@ def main():
         p.add_argument("--episode", required=True)
     args = parser.parse_args()
     command = {"init": cmd_init, "stage": cmd_stage, "part": cmd_part, "video": cmd_video,
-               "sync-script": cmd_sync_script, "asset": cmd_asset,
+               "sync-script": cmd_sync_script, "asset": cmd_asset, "asset-bulk-clear": cmd_asset_bulk_clear,
                "validate": cmd_validate, "index": cmd_index, "show": cmd_show,
                "voice-review": cmd_voice_review, "voice-bulk-review": cmd_voice_bulk_review,
                "voice-casting": cmd_voice_casting}[args.command]

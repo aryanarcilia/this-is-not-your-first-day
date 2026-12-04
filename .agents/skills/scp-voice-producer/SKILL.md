@@ -88,13 +88,39 @@ session or on rate limiting; the user then signs in or waits, and a re-run
 continues from there. Files are written to `voice/raw/VO-<ROLE>-<line ID>-tNN.aac`
 plus a `.wav` copy, and each take is recorded in the part JSON.
 
-After each batch, run `report` and give the user a Vietnamese listening list:
+After each batch, run `report` and give the user a Vietnamese listening list.
+`text_match` comes from the gateway and is NOT an audio check (a silent take
+scored 1.0, 2026-12-02): every take also gets `qc` from the WAV. Retake any
+`QC silent/short` take right away (the user asked for this rule), then list:
+- every `QC very_short` and `QC number` line first (fragile: dropped numbers,
+  silent one-word lines; `references/TTS_NOTES.md` of scp-english-narration);
 - takes with `text_match` < 1;
 - every line with `redactions` > 0 (the take says "redacted"; the build replaces it);
 - the first line of each role;
 - the scene openings.
 
+`voice_tool.py qc --episode SCP-XXXX --part N` re-runs the audio check on
+existing takes (after a tool update or if files changed).
+
 ## 4. Review verdicts (the user listens; you record)
+
+### Bàn giao sau mỗi báo cáo tiến độ
+
+- Nếu batch còn chạy và không vướng gì: nói **Bạn chưa cần làm gì**, nêu
+  tác vụ nào thực sự đang chạy và bước nào sẽ chạy tiếp. Nếu bị chặn,
+  chỉ rõ việc cần người dùng làm (ví dụ đăng nhập lại gateway), rồi nói
+  mình sẽ tiếp tục từ các câu còn thiếu sau khi họ xác nhận.
+- Nếu mọi câu đã có take hiện hành và không còn lỗi QC cần xử lý, tự build
+  hoặc kiểm tra timeline theo mục 6 trước khi bàn giao. Không bắt người
+  dùng nhắc lại một bước đã được giao; không bỏ qua cổng duyệt hiện có.
+- Khi đến lượt người dùng nghe, nói rõ **cần nghe bao nhiêu take chưa duyệt,
+  mở ở đâu, nghe gì trước và gửi kết quả thế nào**. Dẫn đến danh sách nghe
+  hoặc Studio **Assets → Voice**. Chỉ dùng danh sách ưu tiên để chọn thứ tự
+  nghe, không xem đó là duyệt các câu còn lại. Cho mẫu phản hồi:
+  `Duyệt toàn bộ N take chờ nghe của Pxx` (nếu đã nghe hết), hoặc
+  `Pxx-Myy-zzz — render lại: lý do`. Nêu mình sẽ ghi đúng các verdict đã
+  nhận, xử lý take cần làm lại theo phạm vi được yêu cầu, cập nhật timeline
+  nếu take thay đổi và chuyển sang bước chuẩn bị asset khi voice đã duyệt đủ.
 
 Studio: **Assets → Voice** có chọn/nghe từng take, ghi chú, xác nhận đã nghe
 và duyệt hoặc đánh dấu cần retake (không tự render). Ghi qua
@@ -121,6 +147,11 @@ Fixes, by type:
   `--role X --retake`.
 
 Never mark anything `approved` that the user has not listened to and approved.
+
+After each review round, log lines that rendered badly (dropped words, wrong
+stress, clipped one-word lines, colon/dash pauses) or notably well, with the fix
+and whether it worked, in `.agents/skills/scp-english-narration/references/TTS_NOTES.md`
+(that skill's learning loop, §4.5).
 
 ## 5. Script revised after rendering
 

@@ -77,6 +77,12 @@ Present the shortlist to the user in Vietnamese, 2-4 candidates per cue. For
 each, give the cue, why the candidate might fit, its duration, source and
 license class, and the `preview_url` to listen to.
 
+For an in-context audio or video comparison created locally, use
+`scp-media-review`: one playable HTML page with separate A/B players and the
+moment to compare. Keep the page and append a new round after feedback.
+A preview comparison does not select a candidate or authorize downloading
+the full asset.
+
 When the fit is similar, rank in this order:
 1. `ok` licenses (Mixkit, Commons CC0/PD/CC BY);
 2. TiếngĐộng `unverified`;

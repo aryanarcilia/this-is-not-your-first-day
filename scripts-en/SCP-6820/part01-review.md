@@ -1,6 +1,6 @@
 # SCP-6820 — Bản review lời kể phần 1
 
-Ngày: 28/11/2026, Asia/Ho_Chi_Minh. **Bản thảo để review nội dung; chưa duyệt, không phải đầu vào Aryice Voice.** Sửa 29/11/2026: đưa thoại M05–M09 về nguyên văn, bỏ hai câu người dẫn ở M06 và M08; bản trước ở `scripts-en/SCP-6820/archive/part01-review-before-verbatim-2026-11-29.md`.
+Ngày: 28/11/2026, Asia/Ho_Chi_Minh. **Bản thảo để review nội dung; chưa duyệt, không phải đầu vào Aryice Voice.** Sửa 02/12/2026: nhân vật nguồn ghi "Place H. MD. PhD." / "PHMD" được viết và đọc là **Placeholder** (quyết định user, áp toàn dự án); 4 câu narrator đổi, thoại nguyên văn không đổi; bản trước ở `archive/part01-review-before-placeholder-2026-12-02.md`. Sửa 29/11/2026: đưa thoại M05–M09 về nguyên văn, bỏ hai câu người dẫn ở M06 và M08; bản trước ở `scripts-en/SCP-6820/archive/part01-review-before-verbatim-2026-11-29.md`.
 
 ## Header — phạm vi, nguồn và craft
 
@@ -162,8 +162,8 @@ Không dùng B8 lần nữa trong thân bài: B8 thuộc lời dẫn series trư
 **NARRATOR:** We are going back to June the sixth, two thousand six, more than fifteen years before activation. Addendum One records an informal conference at Site Nineteen, after the day's ANTIKILL work. Director Genevieve has called it to present an idea and find out whether it might be feasible.
 > Chúng ta quay về ngày 6/6/2006, hơn mười lăm năm trước lần kích hoạt. Addendum I ghi một hội nghị không chính thức tại Site-19, sau công việc ANTIKILL trong ngày. Giám đốc Genevieve triệu tập để trình bày ý tưởng và xem nó có khả thi hay không.
 
-**NARRATOR:** Four people sit at a black desk in the administrative offices. O5-Eight, the project advisor. Director Gears. The master paratechnician listed as Place H., M.D., Ph.D., or PHMD. And Genevieve, director of Essophysics. The recording opens with Eight already objecting.
-> Bốn người ngồi quanh một bàn đen trong khu văn phòng hành chính: O5-8, cố vấn dự án; Giám đốc Gears; bậc thầy cận kỹ thuật có tên ghi là Place H., M.D., Ph.D., gọi tắt PHMD; và Genevieve, giám đốc Hiện thân học. Khi bản ghi bắt đầu, O5-8 đã đang phản đối.
+**NARRATOR:** Four people sit at a black desk in the administrative offices. O5-Eight, the project advisor. Director Gears. The master paratechnician, Placeholder, M.D., Ph.D. And Genevieve, director of Essophysics. The recording opens with Eight already objecting.
+> Bốn người ngồi quanh một bàn đen trong khu văn phòng hành chính: O5-8, cố vấn dự án; Giám đốc Gears; bậc thầy cận kỹ thuật Placeholder, M.D., Ph.D.; và Genevieve, giám đốc Hiện thân học. Khi bản ghi bắt đầu, O5-8 đã đang phản đối.
 
 **ROLE_O5_8:** — and you didn't think to notify the scheduling algorithm? I'm sure you're aware I have other projects to oversee.
 > — thế mọi người không nghĩ tới việc báo cho thuật toán xếp lịch sao? Chắc mọi người biết tôi còn các dự án khác phải giám sát.
@@ -180,8 +180,8 @@ Không dùng B8 lần nữa trong thân bài: B8 thuộc lời dẫn series trư
 **ROLE_PHMD:** Whew, Eight's optimistic today.
 > Chà, hôm nay Eight lạc quan ghê.
 
-**NARRATOR:** Eight gestures toward PHMD.
-> O5-8 ra hiệu về phía PHMD.
+**NARRATOR:** Eight gestures toward Placeholder.
+> O5-8 ra hiệu về phía Placeholder.
 
 **ROLE_O5_8:** Does he need to be here?
 > Anh ta có cần phải ở đây không?
@@ -216,8 +216,8 @@ Không dùng B8 lần nữa trong thân bài: B8 thuộc lời dẫn series trư
 **ROLE_GENEVIEVE:** This is a simplified method of conceptualizing what's actually going on here; a tangible object or entity embodies a memetic structure within the Noösphere by conforming to its idealistic ideatic shape.
 > Đây là cách hình dung đã đơn giản hóa; một vật thể hay thực thể hữu hình hiện thân cho một cấu trúc memetic trong trí quyển bằng cách khớp theo hình dạng ý niệm lý tưởng của nó.
 
-**NARRATOR:** PHMD follows along, nodding. Eight and Gears exchange a confused look.
-> PHMD gật đầu theo phần trình bày. O5-8 và Gears trao nhau một ánh nhìn bối rối.
+**NARRATOR:** Placeholder follows along, nodding. Eight and Gears exchange a confused look.
+> Placeholder gật đầu theo phần trình bày. O5-8 và Gears trao nhau một ánh nhìn bối rối.
 
 **ROLE_GENEVIEVE:** Simply put, an embodiment is a physical item that's shaped like an idea. And, given the progression of human intelligence and development, over time, that shape can change.
 > Nói đơn giản, hiện thân là một vật chất có hình dạng của một ý tưởng. Và theo đà phát triển trí tuệ của con người, hình dạng ấy có thể thay đổi theo thời gian.
@@ -293,8 +293,8 @@ Không dùng B8 lần nữa trong thân bài: B8 thuộc lời dẫn series trư
 **ROLE_O5_8:** Meaning what, exactly? They become non-Anomalous?
 > Cụ thể nghĩa là gì? Chúng thành phi dị thường?
 
-**NARRATOR:** PHMD and Genevieve exchange a look. The transcript describes it as apparent realization.
-> PHMD và Genevieve nhìn nhau. Transcript mô tả đó dường như là khoảnh khắc nhận ra.
+**NARRATOR:** Placeholder and Genevieve exchange a look. The transcript describes it as apparent realization.
+> Placeholder và Genevieve nhìn nhau. Transcript mô tả đó dường như là khoảnh khắc nhận ra.
 
 **ROLE_GENEVIEVE:** Better yet — they become killable.
 > Còn hơn thế: chúng trở nên giết được.

@@ -12,6 +12,8 @@ const STATE_LABEL: Record<FileState, string> = {
   remote: 'Chỉ trên Drive',
   unchecked: 'Chưa kiểm',
   lost: 'Mất',
+  excluded: 'Loại trừ',
+  export: 'Nghi là export',
 };
 const STATE_TONE: Record<FileState, string> = {
   synced: 'done',
@@ -20,6 +22,8 @@ const STATE_TONE: Record<FileState, string> = {
   remote: 'in_progress',
   unchecked: 'info',
   lost: 'blocker',
+  excluded: 'draft',
+  export: 'review',
 };
 const JOB_LABEL: Record<SyncJob['status'], string> = {
   queued: 'Đang chờ',
@@ -130,7 +134,7 @@ function Account({ s }: { s: SyncState }) {
 // ------------------------------------------------------------ scopes
 
 function Summary({ s }: { s: ScopeStatus }) {
-  const order: FileState[] = ['lost', 'modified', 'local', 'unchecked', 'remote', 'synced'];
+  const order: FileState[] = ['lost', 'modified', 'local', 'unchecked', 'remote', 'synced', 'export', 'excluded'];
   const present = order.filter((k) => s.summary[k]);
   if (!present.length) return <span className="text-xs text-ink-500">Không có file media nào ngoài git.</span>;
   return (
@@ -172,7 +176,20 @@ function ScopeFiles({ scope, busy }: { scope: string; busy: boolean }) {
                 <td className="w-28 py-1.5 pr-2">
                   <Badge tone={STATE_TONE[f.state]}>{STATE_LABEL[f.state]}</Badge>
                 </td>
-                <td className="py-1.5 pr-2 font-mono text-[11px] text-ink-300">{f.path.replace(`${scope}/`, '')}</td>
+                <td className="py-1.5 pr-2 font-mono text-[11px] text-ink-300">
+                  {f.path.replace(`${scope}/`, '')}
+                  {f.state === 'export' && (
+                    <span className="ml-2 font-sans text-[10px] text-amber-300/80">
+                      {f.export_label ? `khớp độ dài ${f.export_label}` : 'video chưa đăng ký'} · không upload được
+                    </span>
+                  )}
+                  {f.excluded_by && (
+                    <span className="ml-2 font-sans text-[10px] text-ink-500">
+                      mẫu <span className="font-mono">{f.excluded_by}</span>
+                      {f.drive_id ? ' · bản cũ vẫn còn trên Drive, Studio không xoá' : ''}
+                    </span>
+                  )}
+                </td>
                 <td className="w-20 py-1.5 pr-2 text-right text-ink-500">{formatBytes(f.size)}</td>
                 <td className="w-24 py-1.5 text-right">
                   {['local', 'modified', 'unchecked'].includes(f.state) && (
@@ -232,6 +249,7 @@ function Scopes({ s, busy }: { s: SyncState; busy: boolean }) {
       <ul className="divide-y divide-ink-800">
         {data?.map((st) => {
           const lost = count(st, 'lost');
+          const exports = count(st, 'export');
           return (
             <li key={st.scope} className="py-3">
               <div className="flex flex-wrap items-center justify-between gap-3">
@@ -265,6 +283,23 @@ function Scopes({ s, busy }: { s: SyncState; busy: boolean }) {
               <div className="mt-2">
                 <Summary s={st} />
               </div>
+              {exports > 0 && (
+                <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-amber-300">
+                  <span>
+                    {exports} file trông như video export (cả video hoặc một đoạn hoàn chỉnh), chưa nằm trong <span className="font-mono">exports/</span>. Không upload
+                    được cho tới khi chuyển vào.
+                  </span>
+                  <button
+                    className={`${btn} border-amber-500/50 text-amber-200`}
+                    disabled={act.isPending || busy}
+                    onClick={() => act.mutate(() => syncApi.sweepExports(st.scope))}
+                    title="Chuyển (không xoá) vào exports/<VIDEO>[-ĐOẠN].production.<ext>; ghi lại trong exports/EXPORTS.json"
+                  >
+                    Đưa vào exports/
+                  </button>
+                  <span className="text-[11px] text-ink-500">Muốn đưa một file lên Drive: sau đó đổi tên bỏ ".production." hoặc chuyển ra ngoài exports/.</span>
+                </div>
+              )}
               {lost > 0 && (
                 <div className="mt-2 text-xs text-red-300">
                   {lost} file được data nhắc tới nhưng không có trên máy này, cũng không có trên Drive. Tìm lại file gốc, hoặc nếu file nằm trên máy khác thì upload từ máy đó.
@@ -275,6 +310,56 @@ function Scopes({ s, busy }: { s: SyncState; busy: boolean }) {
           );
         })}
       </ul>
+      {act.error && <div className="mt-2"><ErrorBox error={act.error} /></div>}
+    </Card>
+  );
+}
+
+// ------------------------------------------------------------ exclude
+
+function Exclude({ s, busy }: { s: SyncState; busy: boolean }) {
+  const act = useAction();
+  const saved = s.exclude.join('\n');
+  const [text, setText] = useState(saved);
+  useEffect(() => setText(saved), [saved]);
+  const dirty = text.trim() !== saved.trim();
+  const save = () => act.mutate(() => syncApi.exclude(text.split(/\r?\n/)));
+  return (
+    <Card
+      title="Không đồng bộ (loại trừ)"
+      actions={
+        <button className={btn} disabled={!dirty || act.isPending || busy} onClick={save} title={busy ? 'Đang có job chạy' : undefined}>
+          Lưu
+        </button>
+      }
+    >
+      <p className="mb-2 text-xs text-ink-500">
+        File khớp một mẫu sẽ <span className="text-ink-300">không bao giờ được upload hoặc tải về</span>. Dùng cho video đã export, bản render, bản xem trước, tức
+        những thứ không cần để dựng lại trên máy khác. Mỗi dòng một mẫu, tính theo đường dẫn trong repo:
+      </p>
+      <ul className="mb-2 space-y-0.5 text-[11px] text-ink-500">
+        <li>
+          <span className="font-mono text-ink-300">*.production.*</span>: tên file, ở mọi thư mục
+        </li>
+        <li>
+          <span className="font-mono text-ink-300">production/*/exports/</span>: cả thư mục đó và mọi thứ bên trong
+        </li>
+        <li>
+          <span className="font-mono text-ink-300">production/SCP-6820/capcut/**/*.mp4</span>: theo đường dẫn đầy đủ.{' '}
+          <span className="font-mono">*</span> trong một thư mục, <span className="font-mono">**</span> qua nhiều thư mục, <span className="font-mono">#</span> là ghi chú
+        </li>
+      </ul>
+      <textarea
+        className="h-28 w-full rounded border border-ink-700 bg-ink-850 p-2 font-mono text-xs"
+        value={text}
+        onChange={(e) => setText(e.target.value)}
+        spellCheck={false}
+        placeholder="*.production.*"
+      />
+      <p className="mt-1 text-[11px] text-ink-500">
+        Lưu vào <span className="font-mono">{s.repo_config_file}</span>, nhớ commit để máy khác dùng cùng danh sách. File đã upload trước khi thêm mẫu vẫn nằm trên
+        Drive (Studio không xoá), xoá tay trên Drive nếu cần.
+      </p>
       {act.error && <div className="mt-2"><ErrorBox error={act.error} /></div>}
     </Card>
   );
@@ -390,6 +475,7 @@ export function SyncPage() {
         </p>
       </div>
       <Account s={s} />
+      <Exclude s={s} busy={busy} />
       <Scopes s={s} busy={busy} />
       <Jobs jobs={jobsQ.data?.jobs ?? []} />
       <p className="text-[11px] text-ink-500">

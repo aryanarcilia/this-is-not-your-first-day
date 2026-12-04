@@ -1,0 +1,51 @@
+{
+  "title": "SCP-6820 · Khu C biến mất",
+  "rounds": [
+    {
+      "id": "v1",
+      "date": "2026-12-03",
+      "heading": "A/B: Có cần tiếng ngắt khi Khu C biến mất?",
+      "context": "Ngay sau khi báo cáo phân tích được công bố, thực tại bị tái cấu trúc. Dòng Khu C biến mất khỏi sổ hồ sơ; lời narrator tiếp đó xác nhận khu này và hồ sơ về nó đều không còn. Hai bản dùng cùng hình, lời đọc và khoảng nghỉ, không có nhạc nền. Hãy nghe quanh 00:07.1, giữa hai câu.",
+      "feedback": null,
+      "question": "Bạn chọn A (giữ im lặng), B (giữ C06), hay muốn đổi độ lớn hoặc thời điểm của tiếng ngắt?",
+      "replies": [],
+      "media": [
+        {
+          "label": "A · Chỉ lời đọc",
+          "file": "P02_M17_A_voice-only.preview.mp4",
+          "note": "Bản đối chiếu: khoảng nghỉ không có hiệu ứng."
+        },
+        {
+          "label": "B · Lời đọc + C06",
+          "file": "P02_M17_B_voice-C06.preview.mp4",
+          "note": "Thêm 0,38 giây tiếng ngắt tín hiệu khi dòng AKF-A-C biến mất. Đây là điểm nhấn của bản dựng, không phải âm thanh phát ra từ Khu C."
+        }
+      ],
+      "at": 6.5,
+      "verdict": "Chọn B — C06"
+    },
+    {
+      "id": "v2",
+      "date": "2026-12-03",
+      "heading": "Nhịp nghỉ trước “Section C”",
+      "context": "Hai bản đều thêm 0,72 giây trước câu “Section C of ANTIKILL Facility A no longer exists”. Lời mới bắt đầu khoảng 00:08,28.",
+      "feedback": "Bạn muốn có một khoảng nghỉ trước “Section C”. Bản này lùi câu sau, không cắt hay render lại lời đọc.",
+      "question": "Nhịp nghỉ đã vừa chưa? Bạn muốn A (chỉ khoảng lặng) hay B (C06 rồi mới tới lời)?",
+      "replies": [],
+      "media": [
+        {
+          "label": "A · Khoảng lặng",
+          "file": "P02_M17_v2_A_voice-only.preview.mp4",
+          "note": "Không SFX."
+        },
+        {
+          "label": "B · C06 rồi nghỉ",
+          "file": "P02_M17_v2_B_voice-C06.preview.mp4",
+          "note": "Giữ tiếng ngắt ở điểm cũ, rồi chờ trước khi narrator xác nhận."
+        }
+      ],
+      "at": 6.5,
+      "verdict": "Giữ nghỉ 0,72 giây"
+    }
+  ]
+}

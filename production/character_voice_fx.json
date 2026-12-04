@@ -30,7 +30,27 @@
       "clip_gain_db": 0.0,
       "order": "after a voice character (CapCut stacks: David [Voice characters] + Lo-Fi [Voice filters] on one clip)",
       "loudness_note": "CapCut applies it at playback: the mix with it cannot be measured before export. Gain by ear: +10 (v9) -> +6 (v11, Lo-Fi was not running then) -> 0 dB final with Lo-Fi audible (user 2026-12-02).",
-      "approved": "user 2026-12-02, SCP-6820 P01 v9 (all role clips)"
+      "approved": "user 2026-12-02, SCP-6820 P01 v9 (all role clips)",
+      "status": "superseded by capcut-lofi-40 (user 2026-12-04); kept for history"
+    },
+    "capcut-lofi-40": {
+      "label_vi": "CapCut Lo-Fi, strength 40 (thay rec-room-E cho thoại trong bản ghi)",
+      "kind": "capcut_voice_filter",
+      "use_when": "Lời nhân vật nằm trong một bản ghi/transcript. Narrator không bao giờ qua filter này.",
+      "capcut": {
+        "name": "Lo-Fi",
+        "group": "Voice filters",
+        "resource_id": "7025484400313766402",
+        "template": "tools/capcut/templates.json -> voice_filters.Lo-Fi",
+        "params": {
+          "change_voice_param_strength": 0.4
+        }
+      },
+      "input": "plain role stem at role_lufs (-13.5), no ffmpeg filter",
+      "clip_gain_db": 0.0,
+      "order": "after a voice character (CapCut stacks: David [Voice characters] + Lo-Fi [Voice filters] on one clip)",
+      "loudness_note": "CapCut applies it at playback: the mix with it cannot be measured before export. Gain by ear: +10 (v9) -> +6 (v11, Lo-Fi was not running then) -> 0 dB final with Lo-Fi audible (user 2026-12-02). Strength 40 from 2026-12-04, gains unchanged.",
+      "approved": "user 2026-12-04, SCP-6820 V01-r11 (nghe Gears P02): hạ 50 -> 40 cho mọi thoại vai trong bản ghi, cả P01 và P02"
     }
   },
   "loudness": {
@@ -42,7 +62,7 @@
   },
   "characters": {
     "PHMD": {
-      "canon_name": "Place H., M.D., Ph.D. (PHMD)",
+      "canon_name": "Placeholder (source label: Place H., M.D., Ph.D. / PHMD)",
       "role_ids": {
         "SCP-6820": "ROLE_PHMD"
       },
@@ -58,14 +78,16 @@
       },
       "reason": "PHMD shares the narrator voice 'orbit'; David separates them.",
       "approved": "user 2026-12-01, SCP-6820 P01",
-      "reminder_vi": "PHMD = orbit + David (Voice characters) + Lo-Fi 50 (Voice filters), hai hiệu ứng chồng được trên cùng clip. Builder tự gắn cả hai, volume clip +8 dB. CapCut tự render David khi mở draft (đã thấy ở v9). Chỉ gắn lên clip theo câu, không lên clip dài có im lặng.",
+      "reminder_vi": "PHMD = orbit + David (Voice characters) + Lo-Fi 40 (Voice filters), hai hiệu ứng chồng được trên cùng clip. Builder tự gắn cả hai, volume clip +8 dB. CapCut tự render David khi mở draft (đã thấy ở v9). Chỉ gắn lên clip theo câu, không lên clip dài có im lặng.",
       "clip_gain_db": {
-        "capcut-lofi-50": 8.0
+        "capcut-lofi-50": 8.0,
+        "capcut-lofi-40": 8.0
       },
-      "clip_gain_note": "David makes the voice quieter: PHMD +8 dB over other roles (user 2026-12-02, final P01; history +14.6/+10 while Lo-Fi was not running, then +4)."
+      "clip_gain_note": "David makes the voice quieter: PHMD +8 dB over other roles (user 2026-12-02, final P01; history +14.6/+10 while Lo-Fi was not running, then +4).",
+      "display_name": "Placeholder"
     }
   },
   "context_defaults": {
-    "recorded_dialogue": "capcut-lofi-50"
+    "recorded_dialogue": "capcut-lofi-40"
   }
 }

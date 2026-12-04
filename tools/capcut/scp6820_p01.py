@@ -12,6 +12,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageOps
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import capcut_draft as cc
 import timeline_guard
+from timeline_times import Times
 from cards import Layer
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -26,16 +27,39 @@ W, H = 1920, 1080
 # Recording-start pause (user, 2026-12-01): narration ends 06:15.70, then
 # 1 s silence, a beep slot, 1 s silence, then the meeting transcript. Every
 # time >= SHIFT_AT moves later by SHIFT. The WAV/SRT stay as rendered.
-SHIFT_AT = 375.9          # 06:15.9, inside the original gap 06:15.70-06:16.15
-SHIFT = 2.42              # new transcript start 06:18.57 (1 s after the 0.87 s beep)
-BEEP_AT = 376.70          # SFX-REC-BEEP at 06:16.70 (shifted timeline; 1 s after narration)
+# Hand-set times below were written against the P01 timeline of 2026-11-30
+# (scp6820_p01_ref_timeline.json). remap() carries them onto the current
+# timeline when takes change (e.g. the Placeholder rename, 2026-12-02): inside a
+# line it interpolates between the line's old and new start/end; in a gap it
+# keeps the distance from the previous line's end.
+_REF = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "scp6820_p01_ref_timeline.json")))["lines"]
+_NOW = {l["line_id"]: l for l in json.load(open(os.path.join(EP, "data/timeline/part01.json")))["lines"]}
+_ANCH = [(r["start_s"], r["end_s"], _NOW[r["line_id"]]["start_s"], _NOW[r["line_id"]]["end_s"])
+         for r in _REF if r["line_id"] in _NOW]
+
+
+def remap(x):
+    """Seconds on the 2026-11-30 P01 timeline -> seconds on the current one."""
+    prev = None
+    for os_, oe, ns, ne in _ANCH:
+        if x < os_:
+            break
+        if x <= oe:
+            return ns + (x - os_) * ((ne - ns) / (oe - os_) if oe > os_ else 1.0)
+        prev = (oe, ne)
+    return x + (prev[1] - prev[0]) if prev else x
+
+
+SHIFT_AT = remap(375.9)   # 06:15.9 old, inside the gap after the last pre-meeting narration
+SHIFT = 2.42              # new transcript start = narration end + 1 s + 0.87 s beep + 1 s (gap was 0.45 s)
+BEEP_AT = remap(375.70) + 1.0   # SFX-REC-BEEP 1 s after narration ends (shifted timeline)
 # Recording-end pause (user, 2026-12-02), mirror of the start: last role line
-# (Genevieve) ends 09:27.28 original, ~1 s room tone, the same beep (room tone
+# (Genevieve) ends 09:27.28 old, ~1 s room tone, the same beep (room tone
 # stops with it), 1 s silence, then narration "That closes the conference
-# transcript." (was 09:28.61 original, now 1 s after the beep).
-SHIFT2_AT = 567.9         # 09:27.9 original, inside the gap 09:27.28-09:28.61
+# transcript." (was 09:28.61 old, now 1 s after the beep).
+SHIFT2_AT = remap(567.9)  # 09:27.9 old, inside the gap 09:27.28-09:28.61
 SHIFT2 = 1.54             # 1.0 + 0.87 + 1.0 - 1.33 original gap
-END_BEEP_AT = 567.28 + SHIFT + 1.0   # 09:30.70 on the shifted timeline
+END_BEEP_AT = remap(567.28) + SHIFT + 1.0
 SHIFTS = [(SHIFT_AT, SHIFT), (SHIFT2_AT, SHIFT2)]
 
 # Recorded-meeting voice treatment "E" (user pick 2026-12-01): small-room
@@ -59,9 +83,9 @@ def sh(x):
 
 
 def t(s):
-    """'mm:ss.s' (original timeline) -> seconds on the shifted timeline."""
+    """'mm:ss.s' (2026-11-30 timeline) -> seconds on the current, shifted timeline."""
     m, x = s.split(":")
-    return sh(int(m) * 60 + float(x))
+    return sh(remap(int(m) * 60 + float(x)))
 
 
 # ---------------------------------------------------------------- images
@@ -557,11 +581,16 @@ def build(name, stage, dry=False, into=None, offset=0.0, lead=0.0):
     lay("C8", "05:35.0", "05:42.1").text("06.06.2006", 960, 470, 140)
 
     # C9 role names (S15, over the meeting room), ~3 s each
-    for i, (s_, at) in enumerate([("O5-8 · Special Projects Advisor", "06:03.3"),
-                                  ("Dir. Gears", "06:04.8"),
-                                  ("PHMD · Place H., M.D., Ph.D.", "06:06.2"),
-                                  ("Dir. Genevieve · Essophysics", "06:10.4")]):
-        lay(f"C9-{i}", at, t(at) + 3.0, fade_in=0.4, fade_out=0.5, shadow=True).text(
+    # name cards follow the subtitle cue that says each name (timeline_times; the
+    # line was re-rendered for the Placeholder rename 2026-12-02)
+    TT = Times("SCP-6820", 1)
+    o58 = TT.phrase("P01-M05-002", "O5-Eight, the project advisor")
+    cards9 = [("O5-8 · Special Projects Advisor", o58),
+              ("Dir. Gears", o58 + 1.5),          # same cue, second sentence (old spacing)
+              ("Placeholder · M.D., Ph.D.", TT.phrase("P01-M05-002", "Placeholder, M.D., Ph.D.")),
+              ("Dir. Genevieve · Essophysics", TT.phrase("P01-M05-002", "And Genevieve, director"))]
+    for i, (s_, at) in enumerate(cards9):
+        lay(f"C9-{i}", sh(at), sh(at) + 3.0, fade_in=0.4, fade_out=0.5, shadow=True).text(
             s_, 110, 560 + i * 55, 36, anchor="l")
 
     ldir = os.path.join(stage, "layers")
@@ -582,7 +611,7 @@ def build(name, stage, dry=False, into=None, offset=0.0, lead=0.0):
     by_role = {c["role_ids"].get("SCP-6820"): (k, c) for k, c in fx["characters"].items()}
     for role, label in [("NARRATOR", "NARRATOR"), ("REDACTION", "REDACTION noise"),
                         ("ROLE_O5_8", "O5-8"), ("ROLE_GENEVIEVE", "GENEVIEVE"),
-                        ("ROLE_GEARS", "GEARS"), ("ROLE_PHMD", "PHMD")]:
+                        ("ROLE_GEARS", "GEARS"), ("ROLE_PHMD", "PLACEHOLDER")]:
         raw = os.path.join(sd, f"part01.{role}.wav")
         lane = len([k for k in D.tracks if k[0] == "audio"])
         if not role.startswith("ROLE_"):

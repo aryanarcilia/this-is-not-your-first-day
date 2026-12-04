@@ -57,9 +57,13 @@ hướng dẫn của wiki.
 1. research/SCP-XXXX/notes.md: phạm vi đã đọc; bản đồ từng đơn vị nguồn (ngày trong truyện, thứ tự trình bày,
    nhân vật, hành động, kết quả, độ chắc chắn); nhận định của nguồn cộng đồng ghi dạng "cần kiểm/đã kiểm",
    không chép câu chữ, ví dụ, biệt danh hay thứ tự đi bài của họ.
+1b. research/SCP-XXXX/SOURCE_DIGEST.md theo templates/SOURCE_DIGEST_TEMPLATE.md: bản đủ ý của hồ sơ,
+   CHỈ từ bài gốc (không lẫn nội dung nguồn cộng đồng), có số dòng, hai trục thời gian, bảng gieo/trả.
+   Mọi phiên viết sau dựa vào file này để nắm trọn SCP.
 2. production/SCP-XXXX/EPISODE_BRIEF.md: khối quyết định + spoiler ceiling cho INTRO + reveal plan +
    danh sách manh mối cần gieo và nơi trả.
-3. scripts-en/SCP-XXXX/outline.md: phần/cảnh theo nguồn, chỗ dừng tự nhiên, BẢNG PHÂN LOẠI THOẠI
+3. scripts-en/SCP-XXXX/outline.md: phần/cảnh, bố cục chọn theo production/STRUCTURE_DESIGN.md (không mặc
+   định theo thứ tự hồ sơ; có bảng điểm và bản đồ thứ tự trình bày), chỗ dừng tự nhiên, BẢNG PHÂN LOẠI THOẠI
    (mọi đoạn hội thoại: vị trí nguồn, loại 1/2, lý do, ranh giới nếu tách); chưa có lời kể.
    Trình bảng này cho user duyệt; chưa duyệt thì chưa sang phiên 3.
 Trả lời user bằng tiếng Việt.
@@ -92,5 +96,9 @@ Viết kịch bản review phần NN của SCP-XXXX bằng skill scp-script-writ
 (.agents/skills/scp-script-writer/SKILL.md), đi đúng từng bước.
 [dán khối QUYẾT ĐỊNH]
 
+Bắt buộc trước khi viết (bước 1 của skill): đọc TRỌN bài gốc, hoặc đọc TRỌN
+research/SCP-XXXX/SOURCE_DIGEST.md rồi đọc nguồn gốc của đoạn part này và mọi chỗ gieo/trả liên quan;
+ghi đường đọc và phần tự tóm "SCP này là gì" vào header. Sau đó thiết kế bố cục part (bước 2) và
+phân loại thoại (bước 3), trình user duyệt rồi mới viết.
 CẤM mở: research/SCP-XXXX/inbox/, mọi declass/giải thích cộng đồng. Trả lời user bằng tiếng Việt.
 ```

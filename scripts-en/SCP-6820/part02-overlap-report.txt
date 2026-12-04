@@ -1,0 +1,35 @@
+SCP-6820 part02 review - lexical check (after style pass, 2026-12-02)
+Date: 2026-12-02 (Asia/Ho_Chi_Minh)
+Command: check_overlap.py part02-review.md <primary txt> notes.md SOURCE_DIGEST.md NARRATOR_MOVES_EN.md EXEMPLARS.md inbox/*.md sources/reddit/*.md
+Earlier runs: first draft exit 1 (project frame reworded), then exit 0 twice.
+extracted English words: 2424  (~16.2 min at 150 wpm)
+     203 words | cum   1.4 min | M11 — Ngày 2/8/2006: bản đề xuất của Genevieve
+     166 words | cum   2.5 min | M12 — Đào một căn buồng dưới Site-01
+     466 words | cum   5.6 min | M13 — Bộ óc của cỗ máy (khu A, khu D) và đôi tay c
+     247 words | cum   7.2 min | M14 — Nguồn điện, đôi mắt, phần có sẵn, và một khu
+     132 words | cum   8.1 min | M15 — Ngày 4/8/2021: hoàn tất
+     312 words | cum  10.2 min | M16 — Ngày 12/8/2021: 177 hồ sơ, và một trình tự g
+     132 words | cum  11.1 min | M17 — Khu C biến mất
+     246 words | cum  12.7 min | M18 — Vì sao họ dồn sức đến thế, và vì sao họ ghét
+     471 words | cum  15.8 min | M19 — Ghi chú của Gears
+research/SCP-6820/notes.md: 0 secondary-only 5-grams
+research/SCP-6820/SOURCE_DIGEST.md: 0 secondary-only 5-grams
+knowledge/NARRATOR_MOVES_EN.md: 7 secondary-only 5-grams
+    a mind can only find
+    but a mind can only
+    can only find the target
+    foundation's own seat of power
+    main observation and diagnostic facilities
+    mind can only find the
+    the foundation's own seat of
+research/SCP-6820/inbox/01-reddit-18uc3h4.md: 0 secondary-only 5-grams
+research/SCP-6820/sources/reddit/18uc3h4-retrieval-log.md: 0 secondary-only 5-grams
+research/SCP-6820/sources/reddit/R1-notes.md: 0 secondary-only 5-grams
+NOTE: lexical check only; ideas/structure need a separate review.
+Exit code: 1
+
+Review of this run (2026-12-02): all 7 hits are in knowledge/NARRATOR_MOVES_EN.md Part E (E1 rule 1 and table E2),
+where P02's own lines ("But a mind can only find the target", "the Foundation's own seat of power",
+"main observation and diagnostic facilities") were quoted as examples after the style pass. Circular match
+with an internal project document, not with an outside or secondary source. 0 hits in inbox/ and sources/reddit/.
+Verified with grep on NARRATOR_MOVES_EN.md (the "a mind can only find" phrase is line-wrapped in E1 rule 3). No rewrite needed.

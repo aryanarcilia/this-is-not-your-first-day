@@ -1,5 +1,16 @@
 # Project instructions
 
+## Skill check for each request
+
+Before doing the work, identify any applicable skills from the current
+catalog. If no clear match appears for a project workflow, check
+`.agents/skills/` on disk rather than assuming no skill exists. Read the
+matching `SKILL.md` before proceeding; reread the file if it was edited in
+the current thread. Follow only the relevant skills and keep their approval
+gates. In the first substantive update or final reply for the request,
+briefly name the skill(s) actually applied. If no skill fits, proceed
+normally without inventing one.
+
 Read `production/EDITORIAL_CONTRACT.md` before researching, outlining, writing
 or reviewing an episode. It governs narrative scope; older essay templates
 and sample scripts do not override it.
@@ -17,6 +28,32 @@ and sample scripts do not override it.
   may be retold by the narrator. The outline classifies every exchange and the
   user approves it before drafting. User-facing scene explanations and review
   guidance: clear Vietnamese.
+- Character naming decisions apply project-wide (user, 2026-12-02): SCP-6820's
+  "Place H. MD. PhD." / "PHMD" is **Placeholder**. Spoken: just
+  "Placeholder" (titles like M.D., Ph.D. are not read). Written (script,
+  subtitles, on-screen cards) may give the full form, e.g. "Placeholder,
+  M.D., Ph.D."; use a `voice_cast.json` pronunciation for the spoken form.
+  Role ID stays `ROLE_PHMD`.
+- **Every reply to the user is in clear Vietnamese** (user, 2026-12-02): chat
+  answers, progress updates, build/check reports, summaries and questions,
+  even in English-heavy technical work. English stays only where the content
+  itself is English: spoken script lines, quoted source text, code, commands,
+  file names and technical terms (explain a term in Vietnamese when needed).
+- **Make the next step explicit in progress reports and handoffs.** Do the
+  remaining in-scope work that does not need the user's input, then say what
+  the user needs to do (if anything), where to do it, and what will follow.
+  Give a concrete reply format when a decision is needed. If the user can
+  do nothing for now, say so; never imply background follow-up is active
+  unless it has actually been set up. Keep existing approval gates.
+- When handing off a local file in chat, give its own clickable inline-code
+  path, not just its name or the folder that contains it. For audio/video
+  review, prefer a verified Studio playback link per file; see
+  `.agents/skills/scp-studio-data/SKILL.md`.
+- For a media comparison or a revised comparison after feedback, use
+  `.agents/skills/scp-media-review/SKILL.md`: hand off one local HTML page
+  with a player per variant, and append rounds to that same page.
+  A single file (one video, audio or image) gets no review page: link it in
+  chat and say what to review (user, 2026-12-03).
 - Preserve the old channel's narrator craft as well as detail. Before drafting,
   follow `knowledge/README.md` → `knowledge/STYLE_SYNTHESIS.md` →
   `knowledge/CORPUS_REGISTER.md` and the relevant episode dossiers. Inspect
@@ -28,7 +65,13 @@ and sample scripts do not override it.
   project-wide guidance when it is supported across the corpus and exceptions
   are recorded.
 - Main-body script (write or revise): use
-  `.agents/skills/scp-script-writer/SKILL.md`. `.claude/skills` is a link to
+  `.agents/skills/scp-script-writer/SKILL.md`. Every writing session first
+  knows the whole SCP (full primary read, or `research/SCP-XXXX/SOURCE_DIGEST.md`
+  + the part's primary spans) and designs the part's structure per
+  `production/STRUCTURE_DESIGN.md` (not automatically document order); both are
+  gates (user, 2026-12-02; from SCP-6820 P02 on). English narration craft:
+  `.agents/skills/scp-english-narration/SKILL.md` (house exemplars, TTS notes,
+  cited sources); it is upgraded after every approved part and voice review. `.claude/skills` is a link to
   `.agents/skills`; edit skills in `.agents/skills`.
 - INTRO: atmospheric, topic-specific and spoiler-controlled; use
   `.agents/skills/scp-teaser-director/SKILL.md`. It does not write the main story.
@@ -68,6 +111,10 @@ and sample scripts do not override it.
   (one draft per video, parts appended; subtitles = separate SRT for YouTube, not
   burned in; `production/SCP-XXXX/CREDITS.md` updated whenever an asset is used,
   user 2026-12-02).
+  A production build requires the approved per-part edit handoff first
+  (`templates/CAPCUT_EDIT_TEMPLATE.md`); check actual picture/video, voice,
+  SFX, music and effects against it before saving. An unresolved placeholder
+  is not coverage (user, 2026-12-03).
 - Active workflow: `production/WORKFLOW.md`. Aryice Voice, then whole-episode
   visual/VFX/SFX preparation, then CapCut. Never imply media has been made.
 - `progress/CURRENT_STATE.md` records decisions and actual completion.

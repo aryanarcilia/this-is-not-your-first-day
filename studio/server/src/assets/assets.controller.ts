@@ -1,5 +1,5 @@
 import { Body, Controller, Get, NotFoundException, Param, Put, Query, Req, Res } from '@nestjs/common';
-import type { AssetUpdate, VoiceReviewUpdate, VoiceBulkReview, CastingUpdate } from '@studio/shared';
+import type { AssetBulkClear, AssetUpdate, VoiceReviewUpdate, VoiceBulkReview, CastingUpdate } from '@studio/shared';
 import type { Request, Response } from 'express';
 import fs from 'node:fs';
 import { AuthService } from '../sync/auth.service';
@@ -20,6 +20,11 @@ export class AssetsController {
   @Get('assets')
   library(@Param('id') id: string) {
     return this.assets.library(id);
+  }
+
+  @Put('assets/bulk-clear')
+  bulkClear(@Param('id') id: string, @Body() body: AssetBulkClear) {
+    return this.assets.bulkClear(id, body);
   }
 
   @Put('assets/:assetId')

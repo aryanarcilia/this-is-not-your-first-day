@@ -55,7 +55,9 @@ chỉ trỏ tới ảnh nằm trong thư mục tập cũ trên Google Drive
   Đây là anchor cho các tập sau.
 - **Hình cộng đồng:** chưa tìm. Muốn dùng phải kiểm license từng file.
 
-## PHMD — Dir. Place H., M.D., Ph.D. ("Placeholder")
+## Placeholder (PHMD) — Dir. Place H., M.D., Ph.D.
+
+Tên nhân vật (user 2026-12-02, áp toàn dự án): nguồn ghi "Master Paratechnician Place H. MD. PhD." và nhãn thoại "PHMD"; kịch bản, phụ đề và thẻ chữ **viết và đọc là Placeholder**. ID vai giữ `ROLE_PHMD` (mã nội bộ, không đọc).
 
 - **Xuất hiện:** SCP-6747 (Giám đốc Pataphysics, người đề xuất giả thuyết);
   SCP-6659 ("CH. Place H. McD", chỉ huy dự án); SCP-6820 (bậc thầy

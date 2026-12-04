@@ -270,3 +270,75 @@ when to use it, when not to, and English frames. Quotes are trimmed.
 - [ ] Silences and SFX placed before the narrator names them.
 - [ ] Read aloud; no sentence needs a second breath; no cliché; no unchecked claim.
 - [ ] `tools/originality/check_overlap.py` run; secondary sources were closed while writing.
+- [ ] Style pass (Part E) done: no flagged line left without a reason.
+
+---
+
+## Part E: Cinematic body narration (user direction, 2026-12-02)
+
+Applied through `.agents/skills/scp-english-narration/SKILL.md`, which keeps
+the exemplar library, TTS notes and sources, and promotes new rules here after
+each approved part (its learning loop).
+
+Why this part exists: SCP-6820 P02's first draft was accurate but read like a
+dossier recited aloud, with editor's asides ("Rather than go letter by letter,
+let's take them by what they do."). The user wants the body narration to feel
+cinematic: the listener should see the place, feel the scale, and be carried
+by the story, not by the narrator describing his own method. Parts A–D gave
+moves but no standard for this; the archive is itself flat at comparable
+moments (e.g. SCP-6488 script P0052, "chia làm 5 khu nhỏ… bao gồm"), so
+copying the corpus is not enough here. This is a project standard from user
+direction plus the ear-writing sources in Part A, not a claim about the old
+channel's measured style.
+
+### E1. Rules
+
+1. **Put the listener somewhere.** When a place, object or event first matters,
+   give its position, scale and one concrete physical detail, using only what
+   the source supplies (captions, measurements, locations, the dossier's own
+   words). "A chamber under the Foundation's own seat of power" beats
+   "the facility is located beneath Site-01".
+2. **Images from the source, comparisons labelled.** Sensory or visual detail
+   must come from the text or its captions. A narrator comparison ("big enough
+   to swallow a small town") is allowed if it is plainly the narrator's and is
+   logged in the scene's review notes as ĐC. Never invent sounds, light,
+   weather, gestures or feelings as facts.
+3. **Transitions live inside the story.** Move to the next part by its content
+   or by a question it raises ("Start with its mind." / "But a mind can only
+   find the target."), never by describing the script ("let's take them by
+   what they do", "in this section we'll look at", "moving on to").
+4. **Verbs and agents, not filing language.** Replace "gets a name", "will
+   house", "is listed", "the document states that" with who does what to what.
+   The document can still be named as a document ("the proposal says") when
+   whose claim it is matters.
+5. **Rhythm carries weight.** Long sentences open space and build; short ones
+   land. Put the key fact last in its sentence, and the key sentence last in
+   its paragraph. One-word or three-word lines are allowed for a turn
+   ("Reptiles."), sparingly.
+6. **End each beat on an image or a turn**, not on a summary. A paragraph that
+   ends "…as described above" or "so that's how it works" has lost its ending.
+7. **One idea per sentence still applies** (Part A). Cinematic does not mean
+   ornate: no stacked adjectives, no "chilling", "eerie", "little did they
+   know", no purple metaphor that the listener must decode.
+8. **Accuracy wins every conflict.** Planned design stays planned ("would",
+   "is meant to"); hypotheses stay hypotheses. If an image would overstate
+   certainty, cut the image, not the qualifier.
+
+### E2. Lines to flag in the style pass
+
+| Pattern | Example (flag) | Better direction |
+|---|---|---|
+| Meta / editor's aside | "Rather than go letter by letter, let's take them by what they do." | "Start with its mind." |
+| Filing language | "The chamber gets a name… and it will hold every mechanism." | Who builds what, where, how big |
+| Dossier recited in order | "Section F is the Calibration Towers: the weapon's main observation and diagnostic facilities." | Lead with what it does or what it means for the machine, then the name |
+| Summary ending | "So, to put it together, that's the design." | End on the image or the open question |
+| Empty intensifier | "staggering", "incredible", "terrifying" alone | Let the fact carry it ("read the entire universe") |
+| Repeated frame | "Notice…" three times in a scene | Vary or cut |
+
+### E3. Style pass procedure (skill `scp-script-writer` step 5)
+
+Read every NARRATOR line aloud in order. Mark each line OK or flag it with an
+E2 pattern or an E1 rule number. For each flagged line, write a before/after in
+a table with the reason and the source support for any new image. Show the
+table to the user before editing an existing part; for a first draft, fix
+before handoff and list what changed.

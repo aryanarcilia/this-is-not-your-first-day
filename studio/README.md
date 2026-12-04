@@ -48,6 +48,7 @@ Server chỉ nghe ở `127.0.0.1`.
 | PUT | `/api/projects/:id/stages/:stage` | `{status, note_vi?, revision}` |
 | PUT | `/api/projects/:id/parts/:part` | `{status, note_vi?, revision}` |
 | GET | `/api/projects/:id/assets` | thư viện asset: đã đăng ký, ảnh AI, cue âm thanh, voice theo line, audition, timeline/SRT, tài liệu, file media chưa đăng ký |
+| PUT | `/api/projects/:id/assets/bulk-clear` | `{revision, ids}` xác nhận quyền cho các asset được chọn trong một lần ghi |
 | PUT | `/api/projects/:id/assets/:assetId` | `{revision, status?, license_class?, license?, credit?, note?}` qua `studio.py asset --existing` |
 | PUT | `/api/projects/:id/voice/:part/:line/review` | `{revision, script_revision, status, choose?, note?}` qua `studio.py voice-review`; part dạng `P01` |
 | PUT | `/api/projects/:id/casting` | `{action, role, revision, script_revisions, ...}` qua `studio.py voice-casting` |
@@ -79,6 +80,27 @@ sang [server/src/sync/](server/src/sync/).
 - **Phạm vi:** mỗi project `production/SCP-XXXX` là một phạm vi. Mọi file media
   (ảnh/video/audio, zip/psd/pdf) mà git không theo dõi đều được sync, dù đã
   đăng ký hay chưa.
+- **Loại trừ (không đồng bộ):** `studio/media-sync.json` → `exclude`, sửa ở
+  thẻ *Không đồng bộ* trên trang Đồng bộ. File khớp mẫu hiện trạng thái
+  `Loại trừ`, không bao giờ được upload hay tải về, kể cả khi bấm theo từng file
+  hoặc khi job chạy tiếp. Mặc định (user 2026-12-02): video hoàn chỉnh/export
+  không lên Drive: `*.production.*`, `production/*/exports/`,
+  `production/*/capcut/`. Cú pháp giống gitignore: không có `/` thì so theo tên
+  file ở mọi thư mục; `/` ở cuối là cả thư mục; có `/` thì so cả đường dẫn;
+  `*` trong một thư mục, `**` qua nhiều thư mục; không phân biệt hoa thường. File
+  đã upload trước khi thêm mẫu vẫn nằm trên Drive, Studio không xoá.
+- **Video export (cả video hoặc một đoạn hoàn chỉnh) không lên Drive** (user
+  2026-12-02). Video `.mp4/.mov/.m4v/.webm` dài từ 10 s, không đăng ký trong
+  `assets.json`, chưa bị loại trừ thì hiện là `Nghi là export` và **bị chặn
+  upload**, kể cả khi bấm theo từng file. Nút *Đưa vào exports/* chạy
+  `tools/exports/exports_tool.py sweep --apply`: **chuyển** (không xoá, không
+  ghi đè) vào `production/SCP-XXXX/exports/<VIDEO>[-ĐOẠN].production.<ext>`.
+  Nhãn đoạn lấy từ `exports/spans.json` do builder CapCut ghi. Mỗi lần chuyển
+  được ghi vào `exports/EXPORTS.json`. Muốn đưa một file lên Drive: đổi tên bỏ
+  `.production.` hoặc chuyển ra ngoài `exports/`. Lần quét sau ghi md5 của file
+  đó vào `studio/media-sync.json` → `export_released` (commit file này), và từ
+  đó không gom lại file đó nữa. Nếu không chạy được Python thì Studio chặn mọi
+  video chưa đăng ký.
 - **Lưu trên Drive:** thư mục gốc "NO, THIS IS NOT YOUR FIRST DAY (media)".
   Bên dưới giữ nguyên đường dẫn của repo, và mỗi file mang `appProperties`
   `{rp: sha1(path), repo: no-this-is-not-your-first-day}`, nên không lẫn với

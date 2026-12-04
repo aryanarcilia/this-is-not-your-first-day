@@ -73,9 +73,21 @@ Quoted source lines are SCP material: keep attribution and share-alike terms
 ## Sequence and reveals
 
 Track two orders: dates within the fiction and the dossier's presentation.
-Default to the source's meaningful discovery order, with clearly signposted
-flashbacks and date changes. Do not mechanically sort dates and expose a
-concealed identity or explanation before its intended discovery.
+The telling order is designed per SCP and per part (user, 2026-12-02; method
+and criteria in `production/STRUCTURE_DESIGN.md`). The dossier's discovery
+order is one option, not an automatic default: choose the presentation that
+best keeps the story complete, causal, easy to follow by ear and suspenseful,
+and get it approved. Hard limits: no material unit lost (keep a
+presentation-order map), no reveal earlier than intended, nothing hidden that
+the dossier already states, and each character's knowledge kept at its time.
+Signpost every flashback, date change and document change. Do not
+mechanically sort dates and expose a concealed identity or explanation before
+its intended discovery.
+
+The writer always knows the whole SCP before writing any part: each writing
+session reads the whole primary text, or the episode's complete primary-only
+source digest plus the primary spans it needs
+(`templates/SOURCE_DIGEST_TEMPLATE.md`; user, 2026-12-02).
 
 For SCP-6820, after the INTRO orient the listener to Project ANTIKILL, its
 purpose, the weapon SCP-6820 and its target designation SCP-6820-A. Then develop

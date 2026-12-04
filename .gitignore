@@ -46,3 +46,13 @@ studio/**/*.tsbuildinfo
 # Drive sync: partial downloads and lock temp files
 production/**/*.part
 production/**/media.lock.json.tmp
+
+# Finished videos / exports: neither in git nor on Drive (studio/media-sync.json → exclude)
+production/*/exports/
+*.production.*
+production/*/capcut/**/*.mp4
+production/*/capcut/**/*.mov
+
+
+#tmp
+.tmp/*

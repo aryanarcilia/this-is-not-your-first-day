@@ -1,5 +1,6 @@
 import { BadRequestException, Injectable, NotFoundException } from '@nestjs/common';
 import type {
+  AssetBulkClear,
   AssetItem,
   AssetLibrary,
   AssetUpdate,
@@ -200,6 +201,7 @@ export class AssetsService {
               file: this.ref(t.file || t.wav, known),
               duration_s: t.duration_s,
               text_match: t.text_match,
+              qc_flags: t.qc?.flags ?? [],
               current: cur?.take === t.take,
               matches_text: t.text_hash === l.text_hash,
               matches_cast: takeMatches(l.text_hash, t, l, cast),
@@ -313,6 +315,18 @@ export class AssetsService {
     if (body.note !== undefined) args.push('--note', String(body.note));
     if (args.length === base) throw new BadRequestException('Không có thay đổi nào');
     await this.python.write(args);
+    return this.library(id);
+  }
+
+  async bulkClear(id: string, body: AssetBulkClear): Promise<AssetLibrary> {
+    this.check(id);
+    if (!Number.isSafeInteger(body?.revision) || body.revision < 0 ||
+        !Array.isArray(body.ids) || !body.ids.length || body.ids.length > 500 ||
+        new Set(body.ids).size !== body.ids.length ||
+        !body.ids.every((assetId) => typeof assetId === 'string' && /^(IMG|CLIP|SFX|AMB|MUS)-[A-Za-z0-9]+(-[A-Za-z0-9]+)*$/.test(assetId))) {
+      throw new BadRequestException('Revision hoặc danh sách ID asset không hợp lệ.');
+    }
+    await this.python.write(['asset-bulk-clear', '--episode', id, '--revision', String(body.revision), '--ids', ...body.ids]);
     return this.library(id);
   }
 

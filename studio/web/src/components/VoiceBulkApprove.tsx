@@ -5,10 +5,22 @@ import { api, keys } from '../lib/api';
 import { roleName } from '../lib/labels';
 import { ErrorBox, button, primaryButton } from './ui';
 
-/** Why a waiting line must still be reviewed one by one (the Python writer enforces the same rules). */
-function singleOnly(line: VoiceLineView): string | null {
+const QC_REASON: Record<string, string> = {
+  silent: 'take bị báo im lặng',
+  short: 'take có thể thiếu tiếng',
+  unreadable: 'không kiểm tra được file âm thanh',
+  number: 'có số, cần nghe lại',
+  very_short: 'câu rất ngắn, cần nghe lại',
+};
+
+/** Match the eligibility checks in voice_tool.py; Python still enforces the write. */
+export function voiceIndividualReason(line: VoiceLineView): string | null {
+  if (line.state !== 'rendered') return null;
   if (line.text.includes('█')) return 'có vạch ẩn';
-  if (line.takes.find((t) => t.current)?.text_match !== 1) return 'khớp chữ dưới 100%';
+  const take = line.takes.find((t) => t.current);
+  if (take?.text_match !== 1) return 'khớp chữ dưới 100%';
+  const flags = (take.qc_flags ?? []).filter((flag) => Object.hasOwn(QC_REASON, flag));
+  if (flags.length) return flags.map((flag) => QC_REASON[flag]).join(' · ');
   if (line.review.notes) return 'có ghi chú';
   return null;
 }
@@ -17,10 +29,10 @@ function singleOnly(line: VoiceLineView): string | null {
 export function VoiceBulkApprove({ project, part, lines }: { project: string; part: VoicePartView; lines: VoiceLineView[] }) {
   const qc = useQueryClient();
   // Frozen when the panel opens, so a background change gives a conflict instead of approving unseen lines.
-  const [batch, setBatch] = useState<{ request: VoiceBulkReview; part: string; lines: VoiceLineView[]; held: string[] } | null>(null);
+  const [batch, setBatch] = useState<{ request: VoiceBulkReview; part: string; lines: VoiceLineView[] } | null>(null);
   const [skipped, setSkipped] = useState<Set<string>>(new Set());
   const waiting = lines.filter((l) => l.state === 'rendered');
-  const eligible = waiting.filter((l) => !singleOnly(l));
+  const eligible = waiting.filter((l) => !voiceIndividualReason(l));
   const write = useMutation({
     mutationFn: (v: { part: string; body: VoiceBulkReview }) => api.bulkReviewVoice(project, v.part, v.body),
     onSuccess: (next) => {
@@ -38,7 +50,6 @@ export function VoiceBulkApprove({ project, part, lines }: { project: string; pa
       part: part.part,
       request: { revision: part.revision, script_revision: part.script_revision, cast_revision: part.cast_revision, lines: [] },
       lines: eligible,
-      held: waiting.filter(singleOnly).map((l) => `${l.id} (${singleOnly(l)})`),
     });
   };
 
@@ -67,7 +78,9 @@ export function VoiceBulkApprove({ project, part, lines }: { project: string; pa
           </label>
         ))}
       </div>
-      {batch.held.length > 0 && <p className="text-xs text-amber-300">Không gộp, cần duyệt riêng: {batch.held.join(', ')}</p>}
+      {waiting.length > eligible.length && <p className="text-xs text-amber-300">
+        {waiting.length - eligible.length} câu cần nghe riêng không có trong lượt duyệt này. Xem các dòng tô vàng trong danh sách Voice.
+      </p>}
       <div className="flex flex-wrap items-center gap-2">
         <button className={primaryButton} disabled={!picked.length || changed || write.isPending}
           onClick={() => write.mutate({ part: batch.part, body: { ...batch.request, lines: picked.map((l) => l.id) } })}>

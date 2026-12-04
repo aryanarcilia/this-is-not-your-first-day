@@ -147,7 +147,7 @@ export class SyncConfig {
     }
   }
 
-  readRepoConfig(): { drive_root_id?: string; drive_root_name?: string; sync_scopes?: string[]; note?: string } {
+  readRepoConfig(): { drive_root_id?: string; drive_root_name?: string; sync_scopes?: string[]; exclude?: string[]; note?: string } {
     return readJsonFile(this.repoConfigFile) || {};
   }
 
