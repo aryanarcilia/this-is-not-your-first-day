@@ -14,6 +14,7 @@ import capcut_draft as cc
 import timeline_guard
 from timeline_times import Times
 from cards import Layer
+import project_title
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 EP = os.path.join(REPO, "production", "SCP-6820")
@@ -61,6 +62,14 @@ SHIFT2_AT = remap(567.9)  # 09:27.9 old, inside the gap 09:27.28-09:28.61
 SHIFT2 = 1.54             # 1.0 + 0.87 + 1.0 - 1.33 original gap
 END_BEEP_AT = remap(567.28) + SHIFT + 1.0
 SHIFTS = [(SHIFT_AT, SHIFT), (SHIFT2_AT, SHIFT2)]
+
+# S09b (user v2 2026-12-04): cut to the ANTIKILL card on the word "ANTIKILL"
+# (speech 242.94 after "Project" 241.60-242.19; same on the 2026-11-30 timeline),
+# with SFX-P01-ANTIKILL-HIT: impact 0.13 s into the file, lowpass 700 Hz, gain as
+# heard in P03_overkill_review v2 "B" (-6.5 LU against the narrator).
+ANTIKILL_AT = "04:02.92"
+ANTIKILL_HIT_IMPACT = 0.13
+ANTIKILL_HIT_LU = -6.5
 
 # Recorded-meeting voice treatment "E" (user pick 2026-12-01): small-room
 # recorder. Applied to the four role stems only; narrator stays clean. Each
@@ -408,6 +417,7 @@ def build(name, stage, dry=False, into=None, offset=0.0, lead=0.0):
     i_m0201 = M(prep(stage, "S04-M02-01.jpg", f"{FOUND}/IMG-M02-01.jpg", bright=-20))
     i_m0301 = M(prep(stage, "S05-M03-01.jpg", f"{FOUND}/IMG-M03-01.jpg", bright=-35, sat=-40))
     i_m0401w = M(prep(stage, "S08-M04-01.jpg", f"{GEN}/IMG-M04-01-a01.jpg"))
+    i_antikill = M(project_title.antikill_card(f"{FOUND}/IMG-M04-03.jpg", os.path.join(stage, "S09b-antikill.jpg")))
     i_core = M(prep(stage, "S11-M04-03-crop.jpg", f"{FOUND}/IMG-M04-03.jpg", cx=0.40, cy=0.30,
                     zoom=1.65, bright=-30))
     i_dust = M(prep(stage, "S12-M04-02.jpg", f"{FOUND}/IMG-M04-02.jpg"))
@@ -438,7 +448,8 @@ def build(name, stage, dry=False, into=None, offset=0.0, lead=0.0):
         ("01:45.3", "02:11.3", i_m0201, "Zoom In"),       # S04
         ("02:11.3", "03:37.5", i_m0301, "Pan Right"),     # S05-S07
         ("03:37.5", "03:54.2", i_m0401w, "Zoom Out"),     # S08
-        ("03:54.2", "04:11.8", bg, None),                 # S09 C6
+        ("03:54.2", ANTIKILL_AT, bg, None),               # S09 C6 (two boxes)
+        (ANTIKILL_AT, "04:11.8", i_antikill, None),       # S09b full-frame ANTIKILL card (v2)
         ("04:11.8", "04:25.2", bg, None),                 # S10 C7
         ("04:25.2", "04:45.4", i_core, "Zoom In"),        # S11
         ("04:45.4", "05:07.2", i_dust, "Zoom Out"),       # S12
@@ -557,15 +568,13 @@ def build(name, stage, dry=False, into=None, offset=0.0, lead=0.0):
     lay("C5-5red", "03:23.6", e, fade_in=0, shadow=True).text(
         [("5. Why was ", WHITE), ("hatred", RED), (" of it universal?", WHITE)], 960, y5, 48)
 
-    # C6 three-box diagram (S09)
-    e = "04:11.8"
+    # C6 two-box diagram (S09), then the full-frame ANTIKILL card (S09b; user v2 2026-12-04)
+    e = ANTIKILL_AT
     (lay("C6-1", "03:54.2", e).rect((380, 420, 860, 590))
      .text("SCP-6820", 620, 480, 56, maxw=440).text("the weapon", 620, 548, 36))
     (lay("C6-2", "03:58.5", e).arrow(880, 505, 1080, 505).text("neutralizes", 980, 470, 32, maxw=190)
      .rect((1100, 420, 1580, 590), width=2).text("SCP-6820-A", 1340, 380, 46))
-    (lay("C6-3", "04:01.6", e).rect((380, 180, 860, 280)).text("PROJECT ANTIKILL", 620, 230, 44, maxw=440)
-     .arrow(620, 285, 620, 410).text("built", 645, 348, 32, anchor="l"))
-    lay("C6-4", "04:06.7", e).text([("irreversible · universal", RED)], 960, 700, 52)
+    lay("C6-4", "04:06.7", "04:11.8").text([("irreversible · universal", RED)], 960, 720, 56)
 
     # C7 dates (S10)
     e = "04:25.2"
@@ -667,6 +676,19 @@ def build(name, stage, dry=False, into=None, offset=0.0, lead=0.0):
     bl = len([k for k in D.tracks if k[0] == "audio"])
     D.audio(M(beep), BEEP_AT, 0.87, track_name="BEEP", lane=bl)
     D.audio(M(beep), END_BEEP_AT, 0.87, lane=bl)   # same file at the end of the recording
+
+    # S09b ANTIKILL hit (user v2 2026-12-04)
+    hit_src = os.path.join(EP, "assets/sfx/found/SFX-P01-ANTIKILL-HIT.wav")
+    hit = os.path.join(stage, "voice", "SFX-P01-ANTIKILL-HIT.st.wav")
+    if not os.path.exists(hit):
+        os.makedirs(os.path.dirname(hit), exist_ok=True)
+        g = NARR_LUFS + ANTIKILL_HIT_LU - lufs(hit_src)
+        subprocess.run([FFMPEG, "-v", "error", "-y", "-i", hit_src, "-af",
+                        f"aresample=48000,aformat=channel_layouts=stereo,volume={g:.2f}dB,lowpass=f=700",
+                        "-ar", "48000", hit], check=True)
+    hl = len([k for k in D.tracks if k[0] == "audio"])
+    hd = wave.open(hit); hdur = hd.getnframes() / hd.getframerate(); hd.close()
+    D.audio(M(hit), t(ANTIKILL_AT) - ANTIKILL_HIT_IMPACT, hdur, track_name="SFX ANTIKILL", lane=hl)
 
     if dry:
         from cards import preview

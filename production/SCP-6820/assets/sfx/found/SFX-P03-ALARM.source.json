@@ -1,0 +1,20 @@
+{
+  "asset_id": "SFX-P03-ALARM",
+  "cue_id": "P03-ALARM",
+  "candidate_id": "C01",
+  "title": "Tiếng Còi báo động Hạt nhân kêu",
+  "source": "tiengdong",
+  "source_page": "https://tiengdong.com/tieng-coi-bao-dong-hat-nhan-keu",
+  "source_audio_url": "https://tiengdong.com/wp-content/uploads/Tieng-coi-bao-dong-hat-nhan-keu-www_tiengdong_com.mp3",
+  "original_url": "https://tiengdong.com/wp-content/uploads/Tieng-coi-bao-dong-hat-nhan-keu-www_tiengdong_com.mp3",
+  "conversion_note": "",
+  "license": "TiengDong.com terms (no explicit license; credit requested)",
+  "license_class": "unverified",
+  "creator": "TiengDong.com",
+  "credit_text": "Download hiệu ứng âm thanh miễn phí: https://TiengDong.com",
+  "content_type": "audio/mpeg",
+  "size_bytes": 1399012,
+  "downloaded_at_utc": "2026-12-04T04:50:26+00:00",
+  "rights_status": "unverified: site has no explicit license; check YouTube copyright checks at upload",
+  "music": false
+}

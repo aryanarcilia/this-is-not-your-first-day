@@ -1805,6 +1805,39 @@
    "is_vc_clone_tone": false,
    "vc_type": "none",
    "is_ugc": false
+  },
+  "Glitchy": {
+   "id": "",
+   "constant_material_id": "",
+   "type": "audio_effect",
+   "name": "Glitchy",
+   "path": "~/Library/Containers/com.lemon.lvoverseas/Data/Movies/CapCut/User Data/Cache/effect/7665993783284190471/9fbbe210e46b94e90b6987853fb169e1",
+   "production_path": "",
+   "sub_type": 1,
+   "time_range": {
+    "start": 0,
+    "duration": 0
+   },
+   "speaker_id": "",
+   "resource_id": "7665993783284190471",
+   "third_resource_id": "",
+   "source_platform": 0,
+   "category_id": "sound_effect",
+   "category_name": "Voice filters",
+   "audio_adjust_params": [
+    {
+     "value": 1.0,
+     "default_value": 1.0,
+     "parameterIndex": 0,
+     "portIndex": 0,
+     "name": "strength",
+     "min_value": 0.0,
+     "max_value": 1.0
+    }
+   ],
+   "is_vc_clone_tone": false,
+   "vc_type": "none",
+   "is_ugc": false
   }
  }
 }

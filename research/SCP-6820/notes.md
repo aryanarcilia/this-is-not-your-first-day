@@ -277,6 +277,10 @@ chèn footnote diễn ra sau khi người đọc đã thấy H01–H06: giữ th
 | A11 | `admo-6820-bg.webp`, CSS H683 | Chỉ nhận diện URL, chưa xem riêng | Chưa thấy hàng tên này trong box; **chưa xác minh** | Không dùng thay ảnh lõi đã kiểm |
 | A12 | Code chữ ẩn và Basalt | Đọc note license | Croquembouche/SCP-5251; Basalt Liryn/Placeholder McD; không phải stock footage | Credit/quy ước khi áp dụng, không phải nội dung kể |
 
+Cập nhật media File 2 (2026-12-04): đã tải `smvXny9.mp4` (960×540, 24 fps, 12,4 s, không tiếng; hình nét trắng PH-GOS Mk II tách rời rồi lắp lại) và `IecPtNC.mp4` (960×540, 25 fps, 4,8 s, không tiếng; lõi wiki trong đỏ, sét đỏ, khói hồng) vào `sources/scp-wiki/media/`; box ghi đúng hai tên này (syuzhet, CC BY-SA 3.0) → đăng ký `CLIP-M21-01`, `CLIP-M22-01` (inspected, chờ user clear). `682meme.jpg` đã tải và xem (976×977, nét RGB lệch trên đen, không có sinh vật); box vẫn không có hàng → **chưa dùng**; tên file lộ 682, không hiện tên ra video.
+
+**Sửa (2026-12-04, kiểm khung hình khi dựng P03):** tên file và nội dung ở đoạn trên đúng (`smvXny9.mp4` = PH-GOS nét trắng, `IecPtNC.mp4` = lõi đỏ RAGE-STATE), nhưng thời lượng/fps bị ghi đổi: `smvXny9.mp4` thật là 4,8 s/25 fps, `IecPtNC.mp4` là 12,4 s/24 fps. Trong ngày tôi đã đổi nhầm hai file theo thời lượng rồi hoàn lại; `CLIP-M21-01` = smvXny9 (PH-GOS), `CLIP-M22-01` = IecPtNC (RAGE-STATE) như ban đầu. Bản r13 dùng nhầm hai clip (PH-GOS ở chỗ RAGE-STATE và ngược lại); sửa ở r14.
+
 Đã kiểm box T1743–1848/H6400–6457: Antikill; office; AKF-A; hai drygioni;
 Erasure với ghi chú derivative; nhóm ball.png và hai MP4. Không thêm license
 cho các file thiếu hàng bằng cách suy từ chúng cùng nằm trên wiki.

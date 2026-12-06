@@ -19,7 +19,9 @@ các thẻ chữ, mục D là danh sách kiểm tra trước khi xuất.
 1. **Project:** 16:9, 1920×1080, 30 fps.
 2. **Âm thanh:** kéo `voice/assembled/part01.wav` vào track audio, đặt ở
    **00:00.0**. File này đã có đủ mọi giọng và tiếng nhiễu vạch ẩn. Không thêm
-   tiếng nhiễu nào khác.
+   tiếng nhiễu nào khác. **Ngoại lệ (v2, user 2026-12-04):** một tiếng dội trầm
+   nhẹ `assets/sfx/found/SFX-P01-ANTIKILL-HIT.wav` (Mixkit #780) ở **04:02.9**,
+   đúng chữ "ANTIKILL" (xem S09 / C6).
 3. **Phụ đề (đổi 2026-12-02, user):** **không dựng phụ đề vào hình.** Phụ đề là file
    SRT riêng cho cả video, upload lên YouTube (Subtitles → Add language → Upload file),
    để sau này thêm nhiều ngôn ngữ. File: `subtitles/V01.en.srt`, xuất bởi
@@ -64,7 +66,8 @@ trên track riêng. Thời gian dạng phút:giây.
 | S06 | 02:26.1 – 03:29.7 | Giữ IMG-M03-01, **kéo dài clip S05** | (tiếp Pan, rất chậm) | **THẺ C5** năm câu hỏi; lớp đen 60% + Blur nhẹ trên ảnh | 03:23.6 ("Hatred."): chữ câu 5 đổi đỏ `#C72E33`. Không glitch |
 | S07 | 03:29.7 – 03:37.5 | Giữ như S06 | — | Giữ C5 | Black Fade ra, kết thúc ở 03:37.5 |
 | S08 | 03:37.5 – 03:54.2 | `assets/visuals/generated/IMG-M04-01-a01.jpg` (buồng ngầm), **khung rộng** | Zoom Out | — | Black Fade vào |
-| S09 | 03:54.2 – 04:11.8 | Nền đen | — | **THẺ C6** sơ đồ 3 ô | Cắt thẳng |
+| S09 | 03:54.2 – 04:02.9 | Nền đen | — | **THẺ C6** sơ đồ **2 ô** (SCP-6820 → SCP-6820-A) | Cắt thẳng |
+| S09b | 04:02.9 – 04:11.8 | `assets/visuals/found/IMG-M04-03.jpg` (cỗ máy cầu lúc bình thường), tối + lạnh | — (đứng yên, như thẻ) | **THẺ C6b** `PROJECT ANTIKILL` toàn màn hình | Cắt thẳng đúng chữ "ANTIKILL" + `SFX-P01-ANTIKILL-HIT` (lọc trầm ~700 Hz, nhỏ: ≈ narrator −6,5 LU tích hợp cả file, như bản nghe thử B). Không nhạc |
 | S10 | 04:11.8 – 04:25.2 | Nền đen | — | **THẺ C7** `1968 ——— 05.08.2021` | Black Fade vào/ra |
 | S11 | 04:25.2 – 04:45.4 | `assets/visuals/found/IMG-M04-03.jpg` (lõi máy) | Zoom In | — | **Cắt cận:** scale khoảng 165%, tâm ở 40% ngang, 30% dọc. Chỉ thấy nửa trên lõi và vòng treo; đáy ảnh (bình khí, lan can sáng) ra ngoài khung. Brightness −30. **Chromatic ≤0,3 s ở 04:42.6** (chữ "erased") |
 | S12 | 04:45.4 – 05:07.2 | `assets/visuals/found/IMG-M04-02.jpg` (hạt bụi) | Zoom Out | — | Cắt thẳng |
@@ -175,7 +178,7 @@ Dòng đầu `FIVE QUESTIONS` (đỏ) hiện ở 02:26.1. Sau đó:
 | 03:15.5 | `5. Why was hatred of it universal?` |
 | 03:23.6 | Chữ **hatred** trong câu 5 đổi sang đỏ `#C72E33` (tách "hatred" thành text riêng để đổi màu) |
 
-### C6 — Sơ đồ 3 ô (S09)
+### C6 — Sơ đồ 2 ô (S09) và thẻ ANTIKILL (S09b) — v2, user duyệt 2026-12-04 ("1. OK")
 
 Nét trắng-xám, mũi tên mảnh.
 
@@ -183,8 +186,8 @@ Nét trắng-xám, mũi tên mảnh.
 |---|---|
 | 03:54.2 | Ô `SCP-6820` / `the weapon` |
 | 03:58.5 | Mũi tên `neutralizes →` tới ô `SCP-6820-A`. Ô này **để trống bên trong**, viền mảnh, không hình gì |
-| 04:01.6 | Ô `PROJECT ANTIKILL` phía trên, mũi tên `built →` xuống ô SCP-6820 |
-| 04:06.7 | Dòng dưới: `irreversible · universal` (đỏ) |
+| 04:02.9 | **Tắt sơ đồ**, cắt sang thẻ toàn màn hình: nền `IMG-M04-03` (cỗ máy cầu bình thường — đối xứng với footage RAGE-STATE khi lộ OVERKILL ở P03), Saturation −55, Brightness −58, vignette; chữ `PROJECT` nhỏ giãn chữ trên `ANTIKILL` lớn giãn chữ, giữa khung (cùng kiểu tên OVERKILL; mẫu `capcut/P03_overkill_preview/P01-antikill-v2-B.mp4`, trang `P03_overkill_review.html` v2). Hiện đúng chữ "ANTIKILL" (sau khoảng ngắt sau "Project"), không trước. Ô ANTIKILL và mũi tên `built →` trong sơ đồ **bỏ** |
+| 04:06.7 | Trên thẻ ANTIKILL, dòng dưới: `irreversible · universal` (đỏ), fade vào 0,4 s |
 
 ### C7 — Mốc thời gian (S10)
 

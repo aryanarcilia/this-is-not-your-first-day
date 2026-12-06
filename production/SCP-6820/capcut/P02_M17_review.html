@@ -51,6 +51,13 @@ details[open] > summary::before { content:"▾"; }
 .replies { margin-top:10px; display:flex; flex-wrap:wrap; gap:8px; }
 .reply { font:inherit; font-size:.9rem; color:var(--ink); background:#3a321e; border:1px solid #6b5a2e; border-radius:6px; padding:4px 10px; cursor:pointer; }
 .reply.copied { border-color:var(--ok); color:var(--ok); }
+.gnav { position:sticky; top:0; z-index:2; display:flex; flex-wrap:wrap; gap:6px; margin-top:18px; padding:10px 0; background:var(--panel, #111); }
+.gnav a { font-size:.85rem; color:var(--ink); text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:2px 10px; }
+.group { margin-top:34px; padding:18px 18px 6px; border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; scroll-margin-top:64px; }
+.gtitle { font-size:1.25rem; display:flex; gap:12px; align-items:baseline; }
+.gnum { font-size:.8rem; color:var(--dim); font-weight:600; }
+.gtext { margin-top:8px; }
+.group article { margin-top:14px; }
 article { margin-top:18px; padding:16px; border-radius:8px; background:var(--panel2); }
 article h3 { font-size:1.05rem; margin-bottom:10px; }
 video, audio, img { display:block; width:100%; border-radius:6px; background:#000; }

@@ -52,6 +52,7 @@ inside CapCut, so the order is:
 
 | ID | Use when | Chain / level | Approved |
 |---|---|---|---|
+| capcut-glitchy-100 (**default** for red notes, user 2026-12-04) | Chữ đỏ: lời SCP-6820-A chen vào (Suffer, Anguish, Witness, Despair, Mutual). Mỗi chữ một clip trên track riêng | CapCut Voice filters → **Glitchy**, strength 100, resource 7665993783284190471; clip gain đưa mỗi chữ về −13.5 LUFS trước filter (user đặt tay H01 +3,0 dB, H03 +1,05 dB). Builder P03 áp cho cả 5 chữ | user 2026-12-04, SCP-6820 V01-r16 (làm trên P03-H01-suffer) |
 | capcut-lofi-40 (**default** for recordings, user 2026-12-04) | Character lines inside a recording/transcript. Never on narrator | CapCut Voice filters → **Lo-Fi**, strength 40, resource 7025484400313766402; plain stem −13.5 LUFS + clip volume 0 dB (PHMD +8). Stacks with David on the same clip. Builder applies it to every role clip in P01 and P02 | user 2026-12-04, SCP-6820 V01-r11 (lowered from 50 after hearing Gears) |
 | capcut-lofi-50 (superseded 2026-12-04 by capcut-lofi-40) | Character lines inside a recording/transcript. Never on narrator | CapCut Voice filters → **Lo-Fi**, strength 50, resource 7025484400313766402; plain stem −13.5 LUFS + clip volume 0 dB (PHMD +8), user 2026-12-02 final P01. Stacks with David on the same clip | user 2026-12-02, SCP-6820 P01 v9 |
 | rec-room-E | Character lines inside a recording/transcript. Never on narrator | `character_voice_fx.json` → `filters.rec-room-E`; roles −13.5 LUFS, narrator −14 | user 2026-12-01, SCP-6820 P01 (picked from samples A–G) |

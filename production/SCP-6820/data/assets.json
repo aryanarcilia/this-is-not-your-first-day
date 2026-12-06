@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-03T12:19:22+00:00",
+  "updated_at": "2026-12-04T09:43:15+00:00",
   "assets": [
     {
       "created_at": "2026-11-30T12:15:18+00:00",
@@ -521,7 +521,7 @@
     },
     {
       "created_at": "2026-11-30T23:54:18+00:00",
-      "updated_at": "2026-12-03T01:36:05+00:00",
+      "updated_at": "2026-12-04T09:43:15+00:00",
       "id": "IMG-M04-03",
       "type": "image",
       "origin": "found",
@@ -553,6 +553,20 @@
             "P01-M04-004"
           ],
           "note": "S11 cắt cận nửa trên + vòng treo, trong bóng (cắt trong CapCut); toàn thân lõi để tới M16"
+        },
+        {
+          "scene_id": "M04",
+          "line_ids": [
+            "P01-M04-002"
+          ],
+          "note": "Nền thẻ PROJECT ANTIKILL toàn màn hình (cỗ máy cầu bình thường, user 2026-12-04)"
+        },
+        {
+          "scene_id": "M21",
+          "line_ids": [
+            "P03-M21-003"
+          ],
+          "note": "Nền thẻ ANTIKILL + DEPRECATED trước khi lộ OVERKILL"
         }
       ],
       "notes": "Trùng byte với bản research. License box ghi admo-6820-ball.png; user chấp nhận 2026-11-30, chưa đối chiếu tên file."
@@ -1427,7 +1441,7 @@
     },
     {
       "created_at": "2026-12-02T04:19:46+00:00",
-      "updated_at": "2026-12-03T01:36:05+00:00",
+      "updated_at": "2026-12-04T09:43:13+00:00",
       "id": "MUS-INTRO",
       "type": "music",
       "origin": "found",
@@ -1457,6 +1471,14 @@
           "scene_id": "INTRO",
           "line_ids": [],
           "note": ""
+        },
+        {
+          "scene_id": "M21",
+          "line_ids": [
+            "P03-M21-003",
+            "P03-M21-011"
+          ],
+          "note": "Cú lộ OVERKILL: đoạn từ ~27,2 s, nhịp nện đúng chữ OVERKILL (user chọn M1 2026-12-04)"
         }
       ],
       "notes": "User tự tải (YouTube Audio Library), nguồn của MUS-INTRO-EDIT"
@@ -2580,7 +2602,1186 @@
         }
       ],
       "notes": "User giữ a02 2026-12-03 (sửa lỗi a01)"
+    },
+    {
+      "created_at": "2026-12-04T03:18:12+00:00",
+      "updated_at": "2026-12-04T06:49:48+00:00",
+      "id": "CLIP-M21-01",
+      "type": "clip",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/CLIP-M21-01.mp4",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "SCP Wiki",
+        "page_url": "https://scp-wiki.wikidot.com/scp-6820",
+        "file_url": null,
+        "creator": "syuzhet"
+      },
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/CLIP-M21-01.md",
+        "credit_text": "PH-GOS Mk. II animation by syuzhet, from SCP-6820 (scp-wiki.wikidot.com/scp-6820), CC BY-SA 3.0; upscaled, colour-graded"
+      },
+      "tech": {
+        "bytes": 1875394,
+        "sha256": "123d160cd771ddd86c0ab190774133e50cd75d8145b82a74bee542176a3c5286"
+      },
+      "status": "cleared",
+      "uses": [
+        {
+          "scene_id": "M21",
+          "line_ids": [
+            "P03-M21-006"
+          ],
+          "note": "Clip PH-GOS Mk II đúng câu 'The file shows one of them'"
+        }
+      ],
+      "notes": "Licence box ghi đúng tên smvXny9.mp4 (PH-GOS, 4,8 s). 2026-12-04: đã kiểm khung hình; một lần đổi nhầm file trong ngày đã hoàn lại."
+    },
+    {
+      "created_at": "2026-12-04T03:18:13+00:00",
+      "updated_at": "2026-12-04T09:42:38+00:00",
+      "id": "CLIP-M22-01",
+      "type": "clip",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/CLIP-M22-01.mp4",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "SCP Wiki",
+        "page_url": "https://scp-wiki.wikidot.com/scp-6820",
+        "file_url": null,
+        "creator": "syuzhet"
+      },
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/CLIP-M22-01.md",
+        "credit_text": "SCP-6820 RAGE-STATE footage by syuzhet, from SCP-6820 (scp-wiki.wikidot.com/scp-6820), CC BY-SA 3.0; upscaled, slowed, colour-graded"
+      },
+      "tech": {
+        "bytes": 4705290,
+        "sha256": "797caa09cafb7c8b86990128d543e5b9947d68089d19be35dfd8599b52f1e35f"
+      },
+      "status": "cleared",
+      "uses": [
+        {
+          "scene_id": "M22",
+          "line_ids": [
+            "P03-M22-009",
+            "P03-M22-010"
+          ],
+          "note": "Đoạn phim RAGE-STATE của Section A theo caption"
+        },
+        {
+          "scene_id": "M21",
+          "line_ids": [
+            "P03-M21-003",
+            "P03-M21-011"
+          ],
+          "note": "Nền footage khi lộ tên OVERKILL (user 2026-12-04)"
+        }
+      ],
+      "notes": "Licence box ghi đúng tên IecPtNC.mp4 (lõi đỏ RAGE-STATE, 12,4 s). Không dùng cho INTRO. 2026-12-04: đã kiểm khung hình; một lần đổi nhầm file trong ngày đã hoàn lại."
+    },
+    {
+      "created_at": "2026-12-04T03:54:12+00:00",
+      "updated_at": "2026-12-04T03:54:12+00:00",
+      "id": "IMG-M20-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M20-01-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M20-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M20-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M20-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "58ffc56a6414be270a2af460baf696c5e3eab8a181872a7c5d16212fc577c154",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M20",
+          "line_ids": [
+            "P03-M20-001",
+            "P03-M20-002"
+          ],
+          "note": "Mở File 2: một tập hồ sơ mỏng bìa đen, không ngày, không tác giả, nằm một mình dưới đèn; nối từ IMG-M10-01 (hồ sơ File 1 đã đóng)"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết', 2026-12-04)"
+    },
+    {
+      "created_at": "2026-12-04T03:54:12+00:00",
+      "updated_at": "2026-12-04T03:54:12+00:00",
+      "id": "IMG-M21-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M21-01-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M21-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M21-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M21-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "04df9a577f059923b6e4536cae25690fbb2fbb37033950c38283e75272668968",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M21",
+          "line_ids": [
+            "P03-M21-005",
+            "P03-M22-001",
+            "P03-M24-012"
+          ],
+          "note": "Dãy 13 sink PH-GOS bên ngoài buồng (hero H3, ảnh rộng): bức tường phòng thủ của Foundation; dùng lại khi Sink hỏng (M22-001) và ở M24-012"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết', 2026-12-04)"
+    },
+    {
+      "created_at": "2026-12-04T03:54:13+00:00",
+      "updated_at": "2026-12-04T03:54:13+00:00",
+      "id": "IMG-M21-02",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M21-02-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M21-02-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M21-02"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M21-02-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "f14447537d853c0ded61965acadf5d0ed3c74f54ca63aebf8910df8016acdb86",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M21",
+          "line_ids": [
+            "P03-M21-007",
+            "P03-M22-005"
+          ],
+          "note": "Đội OVERKILL sửa sink tại chỗ (không lộ mặt); dùng lại ở M22-005 khi dựng lại Sink trong khoảng ngập axit"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết', 2026-12-04)"
+    },
+    {
+      "created_at": "2026-12-04T03:54:14+00:00",
+      "updated_at": "2026-12-04T03:54:14+00:00",
+      "id": "IMG-M22-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M22-01-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M22-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M22-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M22-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "c723dc443e0e5f22abceb86c4fe9d7981ba19b1364cf8597d55296f74fcf4a4f",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M22",
+          "line_ids": [
+            "P03-M22-002"
+          ],
+          "note": "Bỏ buồng: catwalk H1 vừa bị bỏ lại, dụng cụ rơi, đèn xoay đỏ"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết', 2026-12-04)"
+    },
+    {
+      "created_at": "2026-12-04T03:54:15+00:00",
+      "updated_at": "2026-12-04T03:54:15+00:00",
+      "id": "IMG-M22-02",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M22-02-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M22-02-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M22-02"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M22-02-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "1a43402f40aef6d27f3566c3ff3cdab66143cd0c681135620da66dac6943778f",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M22",
+          "line_ids": [
+            "P03-M22-004"
+          ],
+          "note": "Xoay van: tay đeo găng xoay bánh van cụm ống, chuyển dòng chảy vào nút trung tâm"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết', 2026-12-04)"
+    },
+    {
+      "created_at": "2026-12-04T03:54:16+00:00",
+      "updated_at": "2026-12-04T03:54:16+00:00",
+      "id": "IMG-M22-03",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M22-03-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M22-03-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M22-03"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M22-03-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "11613438bee307a29697003ee7c9d267446b8fe0436117c665e7762c7abc9284",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M22",
+          "line_ids": [
+            "P03-M22-004",
+            "P03-M22-006",
+            "P03-M23-015"
+          ],
+          "note": "Ngập axit HCl quanh tấm vỏ lõi (Bible: axit mở từ M22); chỉ thấy một phần vỏ, không vẽ toàn lõi (H2)"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết', 2026-12-04)"
+    },
+    {
+      "created_at": "2026-12-04T03:54:16+00:00",
+      "updated_at": "2026-12-04T03:54:16+00:00",
+      "id": "IMG-M23-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M23-01-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M23-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M23-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M23-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "780a707b5bbd59f93a11b6a326fcdc31423828a07e5d86156b8175439e550f71",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M23",
+          "line_ids": [
+            "P03-M23-002"
+          ],
+          "note": "Cơ sở tự vận hành: tay robot, cần cẩu, drone sửa chữa trong buồng H1, không người"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết', 2026-12-04)"
+    },
+    {
+      "created_at": "2026-12-04T03:54:17+00:00",
+      "updated_at": "2026-12-04T03:54:17+00:00",
+      "id": "IMG-M23-02",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M23-02-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M23-02-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M23-02"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M23-02-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "22ffa62c07a17d4676d1658b7972d82129271cb607a2009a5152cd04ecdd0d03",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M23",
+          "line_ids": [
+            "P03-M23-009",
+            "P03-M23-010"
+          ],
+          "note": "Thay ảnh 'visualization of memeplex' của bài (682meme.jpg chưa xác minh quyền): đám hạt sáng nén chặt với lát cắt mỏng = 'mặt cắt lớn nhất con người hiểu được'; nối motif trí quyển = hạt rời (Bible §6)"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết', 2026-12-04)"
+    },
+    {
+      "created_at": "2026-12-04T03:54:18+00:00",
+      "updated_at": "2026-12-04T03:54:18+00:00",
+      "id": "IMG-M24-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M24-01-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M24-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M24-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M24-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "e79d840a8f1b26ab21f4e761c4cfededcaa3b05fd85eec92a124c169fad149ba",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M24",
+          "line_ids": [
+            "P03-M24-006"
+          ],
+          "note": "Máy chịu tải tính toán: bó cáp ở cực trên lõi nóng, đèn đỏ nháy, khói mỏng; chỉ thấy mép vỏ"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết', 2026-12-04)"
+    },
+    {
+      "created_at": "2026-12-04T03:54:18+00:00",
+      "updated_at": "2026-12-04T03:54:18+00:00",
+      "id": "IMG-M24-02",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M24-02-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M24-02-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M24-02"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M24-02-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "33d2cb0f10d9e5b4caa29fe59b6e691aa63947aa79ca6b672a84f7434eaf18e2",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M24",
+          "line_ids": [
+            "P03-M24-010"
+          ],
+          "note": "Máy viết lại thực tại quanh nó: lưới sàn, lan can, gân bê tông uốn cong bất khả, vẫn là kim loại, không hữu cơ (không tua: tua mở từ M26)"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết', 2026-12-04)"
+    },
+    {
+      "created_at": "2026-12-04T04:50:24+00:00",
+      "updated_at": "2026-12-04T05:30:22+00:00",
+      "id": "SFX-P03-REDNOTE",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P03-REDNOTE.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P03-REDNOTE.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P03-REDNOTE"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/glitch/#sfx-1033",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/1033/1033.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P03-REDNOTE.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 190812,
+        "sha256": "51f39ea80f5a34e07def96bf45382074d15d3066ac657195b05f67678d4759b7",
+        "width": null,
+        "height": null,
+        "duration_s": 1.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M22",
+          "line_ids": [
+            "P03-M22-003",
+            "P03-M22-007",
+            "P03-M22-010",
+            "P03-M24-009",
+            "P03-M24-017"
+          ],
+          "note": "Sting chữ đỏ: nhiễu số/glitch ngắn 0,4–1 s có lực trầm, khác hẳn tiếng che vạch ẩn; dùng lại cho mọi ghi chú đỏ tới hết tập. Không giọng, không nhạc"
+        }
+      ],
+      "notes": "license text not machine-read; confirm Sound Effects Free License once in a browser"
+    },
+    {
+      "created_at": "2026-12-04T04:50:26+00:00",
+      "updated_at": "2026-12-04T05:30:23+00:00",
+      "id": "SFX-P03-ALARM",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P03-ALARM.mp3",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P03-ALARM.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P03-ALARM"
+      },
+      "source": {
+        "site": "tiengdong",
+        "page_url": "https://tiengdong.com/tieng-coi-bao-dong-hat-nhan-keu",
+        "file_url": "https://tiengdong.com/wp-content/uploads/Tieng-coi-bao-dong-hat-nhan-keu-www_tiengdong_com.mp3",
+        "creator": "TiengDong.com"
+      },
+      "license": {
+        "name": "TiengDong.com terms (no explicit license; credit requested)",
+        "class": "unverified",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P03-ALARM.source.json",
+        "credit_text": "Download hiệu ứng âm thanh miễn phí: https://TiengDong.com"
+      },
+      "tech": {
+        "mime": "audio/mpeg",
+        "bytes": 1399012,
+        "sha256": "47f08fa17c5d13f2906e7deccb06bed7b02bb22a139b355aa785912a147824a6",
+        "width": null,
+        "height": null,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M22",
+          "line_ids": [
+            "P03-M22-002"
+          ],
+          "note": "Còi báo động công nghiệp ở xa, vang trong buồng ngầm lớn; có thể lặp ~10 s; không giọng loa thông báo"
+        }
+      ],
+      "notes": "unverified: site has no explicit license; check YouTube copyright checks at upload"
+    },
+    {
+      "created_at": "2026-12-04T04:50:28+00:00",
+      "updated_at": "2026-12-04T09:42:38+00:00",
+      "id": "SFX-P03-ARC",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P03-ARC.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P03-ARC.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P03-ARC"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/electricity/#sfx-2599",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/2599/2599.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P03-ARC.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 1759406,
+        "sha256": "e4b4a658a77136544978137b3760ea1b6c959c455641142466edc7d146ca61c4",
+        "width": null,
+        "height": null,
+        "duration_s": 6.0
+      },
+      "status": "rejected",
+      "uses": [
+        {
+          "scene_id": "M22",
+          "line_ids": [
+            "P03-M22-009",
+            "P03-M22-010"
+          ],
+          "note": "(rejected) điện phóng dưới clip RAGE-STATE"
+        }
+      ],
+      "notes": "Thay bằng AMB-P03-M22-BED (user 2026-12-04: đổi tiếng điện thành nền trầm)."
+    },
+    {
+      "created_at": "2026-12-04T04:50:30+00:00",
+      "updated_at": "2026-12-04T05:07:43+00:00",
+      "id": "SFX-P03-SUBHIT",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P03-SUBHIT.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P03-SUBHIT.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P03-SUBHIT"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/boom/#sfx-2902",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/2902/2902.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P03-SUBHIT.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 1057320,
+        "sha256": "fa492598b602668dc8bf34e992c425a5e560fff6dbb9b718e48b3032de1f170b",
+        "width": null,
+        "height": null,
+        "duration_s": 5.0
+      },
+      "status": "rejected",
+      "uses": [
+        {
+          "scene_id": "M24",
+          "line_ids": [
+            "P03-M24-017"
+          ],
+          "note": "Một nhát trầm (sub hit/boom) khi chữ Mutual hiện rồi tắt về đen; không gầm"
+        }
+      ],
+      "notes": "User 2026-12-04: bỏ, chỗ Mutual không cần nhấn (SFX trang trí, không mang ẩn dụ); file giữ lại làm lịch sử, không dùng"
+    },
+    {
+      "created_at": "2026-12-04T04:50:33+00:00",
+      "updated_at": "2026-12-04T05:30:24+00:00",
+      "id": "AMB-P03-MACHINE",
+      "type": "ambience",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/ambience/found/AMB-P03-MACHINE.wav",
+      "sidecar": "production/SCP-6820/assets/ambience/found/AMB-P03-MACHINE.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P03-MACHINE"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/machine-hum/#sfx-2504",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/2504/2504.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/ambience/found/AMB-P03-MACHINE.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 8820730,
+        "sha256": "50a2f16809aaabe82290906e85e2725b31ff719cef13fd7fe9fc756899ba83af",
+        "width": null,
+        "height": null,
+        "duration_s": 50.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M21",
+          "line_ids": [
+            "P03-M21-005",
+            "P03-M23-002"
+          ],
+          "note": "Nền máy trầm/hum công nghiệp lớn, vang buồng ngầm, lặp được ≥30 s; dùng M21–M24, rất nhỏ dưới giọng"
+        }
+      ],
+      "notes": "license text not machine-read; confirm Sound Effects Free License once in a browser"
+    },
+    {
+      "created_at": "2026-12-04T06:23:04+00:00",
+      "updated_at": "2026-12-04T06:23:04+00:00",
+      "id": "IMG-M02-06",
+      "type": "image",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/IMG-M02-06.svg",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "SCP Wiki",
+        "page_url": "https://scp-wiki.wikidot.com/scp-6820",
+        "file_url": null,
+        "creator": "SCP Wiki (file on fragment:scp-5618-offset-0)"
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (site default)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-06.md",
+        "credit_text": "Apollyon icon, SCP Wiki (scp-wiki.wikidot.com/scp-5618), CC BY-SA 3.0"
+      },
+      "tech": {
+        "bytes": 5753,
+        "sha256": "1aa64a641fa49541f9c5a5f668a941a67d5cb51865c124080c6e1febbeb889a4"
+      },
+      "status": "cleared",
+      "uses": [
+        {
+          "scene_id": "M20",
+          "line_ids": [
+            "P03-M20-004",
+            "P03-M20-005",
+            "P03-M20-006"
+          ],
+          "note": "icon nhãn mới trên thẻ phân loại P03"
+        }
+      ],
+      "notes": "User yêu cầu icon cho nhãn mới (2026-12-04)."
+    },
+    {
+      "created_at": "2026-12-04T06:23:05+00:00",
+      "updated_at": "2026-12-04T06:23:05+00:00",
+      "id": "IMG-M02-06-PNG",
+      "type": "image",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/visuals/derived/IMG-M02-06-PNG.png",
+      "sidecar": null,
+      "parent_id": "IMG-M02-06",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (site default)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-06.md",
+        "credit_text": "Apollyon icon, SCP Wiki (scp-wiki.wikidot.com/scp-5618), CC BY-SA 3.0; rasterised"
+      },
+      "tech": {
+        "bytes": 31636,
+        "sha256": "e9de00be4455d5857263c4ef5cb0e2787bc9d5c54c9e42afdb73c9803cbdb24a"
+      },
+      "status": "cleared",
+      "uses": [],
+      "notes": ""
+    },
+    {
+      "created_at": "2026-12-04T06:23:05+00:00",
+      "updated_at": "2026-12-04T06:23:05+00:00",
+      "id": "IMG-M02-07",
+      "type": "image",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/IMG-M02-07.svg",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "SCP Wiki",
+        "page_url": "https://scp-wiki.wikidot.com/component:anomaly-class-bar",
+        "file_url": null,
+        "creator": "Woedenaz et al. (ACS component)"
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (site default)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-07.md",
+        "credit_text": "Amida icon, Anomaly Classification System (Woedenaz et al.), SCP Wiki, CC BY-SA 3.0"
+      },
+      "tech": {
+        "bytes": 10443,
+        "sha256": "e010238ddb5ed7c3ca6eaea449891567d2d28f89a64421f27d29ea3fa890436d"
+      },
+      "status": "cleared",
+      "uses": [
+        {
+          "scene_id": "M20",
+          "line_ids": [
+            "P03-M20-004",
+            "P03-M20-005",
+            "P03-M20-006"
+          ],
+          "note": "icon nhãn mới trên thẻ phân loại P03"
+        }
+      ],
+      "notes": "User yêu cầu icon cho nhãn mới (2026-12-04)."
+    },
+    {
+      "created_at": "2026-12-04T06:23:05+00:00",
+      "updated_at": "2026-12-04T06:23:05+00:00",
+      "id": "IMG-M02-07-PNG",
+      "type": "image",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/visuals/derived/IMG-M02-07-PNG.png",
+      "sidecar": null,
+      "parent_id": "IMG-M02-07",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (site default)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-07.md",
+        "credit_text": "Amida icon, Anomaly Classification System (Woedenaz et al.), SCP Wiki, CC BY-SA 3.0; rasterised"
+      },
+      "tech": {
+        "bytes": 73292,
+        "sha256": "d4072e3e75f3f306ee4aa18f3254cda789ddbb4b104d144ca1a9eab567b94583"
+      },
+      "status": "cleared",
+      "uses": [],
+      "notes": ""
+    },
+    {
+      "created_at": "2026-12-04T06:23:05+00:00",
+      "updated_at": "2026-12-04T06:23:05+00:00",
+      "id": "IMG-M02-07-LIGHT",
+      "type": "image",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/visuals/derived/IMG-M02-07-LIGHT.png",
+      "sidecar": null,
+      "parent_id": "IMG-M02-07",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (site default)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-07.md",
+        "credit_text": "Amida icon, Anomaly Classification System (Woedenaz et al.), SCP Wiki, CC BY-SA 3.0; rasterised and colour-inverted"
+      },
+      "tech": {
+        "bytes": 72013,
+        "sha256": "d9ef39dcfee6b7e6394dfb9c751bb81aa5e887239d8371b7ea8d94a9b381932a"
+      },
+      "status": "cleared",
+      "uses": [],
+      "notes": ""
+    },
+    {
+      "created_at": "2026-12-04T06:23:05+00:00",
+      "updated_at": "2026-12-04T06:23:05+00:00",
+      "id": "IMG-M02-08",
+      "type": "image",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/IMG-M02-08.svg",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "SCP Wiki",
+        "page_url": "https://scp-wiki.wikidot.com/component:anomaly-class-bar",
+        "file_url": null,
+        "creator": "Woedenaz et al. (ACS component)"
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (site default)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-08.md",
+        "credit_text": "Critical icon, Anomaly Classification System (Woedenaz et al.), SCP Wiki, CC BY-SA 3.0"
+      },
+      "tech": {
+        "bytes": 3132,
+        "sha256": "25e3facdbb8e3f85419a0f45a7d434242952ac955a0a7d873164cffbc3e40882"
+      },
+      "status": "cleared",
+      "uses": [
+        {
+          "scene_id": "M20",
+          "line_ids": [
+            "P03-M20-004",
+            "P03-M20-005",
+            "P03-M20-006"
+          ],
+          "note": "icon nhãn mới trên thẻ phân loại P03"
+        }
+      ],
+      "notes": "User yêu cầu icon cho nhãn mới (2026-12-04)."
+    },
+    {
+      "created_at": "2026-12-04T06:23:06+00:00",
+      "updated_at": "2026-12-04T06:23:06+00:00",
+      "id": "IMG-M02-08-PNG",
+      "type": "image",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/visuals/derived/IMG-M02-08-PNG.png",
+      "sidecar": null,
+      "parent_id": "IMG-M02-08",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (site default)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-08.md",
+        "credit_text": "Critical icon, Anomaly Classification System (Woedenaz et al.), SCP Wiki, CC BY-SA 3.0; rasterised"
+      },
+      "tech": {
+        "bytes": 63762,
+        "sha256": "5eec465469bd6a59c275fbb7072769f9692ed81830b1db116aa2e18113da9d29"
+      },
+      "status": "cleared",
+      "uses": [],
+      "notes": ""
+    },
+    {
+      "created_at": "2026-12-04T06:23:06+00:00",
+      "updated_at": "2026-12-04T06:23:06+00:00",
+      "id": "IMG-M02-08-LIGHT",
+      "type": "image",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/visuals/derived/IMG-M02-08-LIGHT.png",
+      "sidecar": null,
+      "parent_id": "IMG-M02-08",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (site default)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M02-08.md",
+        "credit_text": "Critical icon, Anomaly Classification System (Woedenaz et al.), SCP Wiki, CC BY-SA 3.0; rasterised and colour-inverted"
+      },
+      "tech": {
+        "bytes": 62807,
+        "sha256": "150cabe492a6a39a74cfe1ee402c320577b9f7da6239539e1f021f602fcd77d2"
+      },
+      "status": "cleared",
+      "uses": [],
+      "notes": ""
+    },
+    {
+      "created_at": "2026-12-04T06:50:10+00:00",
+      "updated_at": "2026-12-04T09:42:39+00:00",
+      "id": "AMB-P03-M22-BED",
+      "type": "ambience",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/ambience/found/AMB-P03-M22-BED.wav",
+      "sidecar": "production/SCP-6820/assets/ambience/found/AMB-P03-M22-BED.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P03-M22-BED"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/drone/#sfx-2749",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/2749/2749.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/ambience/found/AMB-P03-M22-BED.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 23772800,
+        "sha256": "a18ef86d7c11da063ae956cf721f0abd1725fc03e37b96f45515043c5c8236c3",
+        "width": null,
+        "height": null,
+        "duration_s": 89.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M22",
+          "line_ids": [
+            "P03-M22-009",
+            "P03-M22-010"
+          ],
+          "note": "Nền trầm nhẹ dưới footage RAGE-STATE (C14, thay ARC)"
+        }
+      ],
+      "notes": "User chọn C14 trên P03_bed_review v1 (2026-12-04), thay SFX-P03-ARC dưới footage M22."
+    },
+    {
+      "created_at": "2026-12-04T09:39:58+00:00",
+      "updated_at": "2026-12-04T09:42:40+00:00",
+      "id": "SFX-P01-ANTIKILL-HIT",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P01-ANTIKILL-HIT.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P01-ANTIKILL-HIT.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P01-ANTIKILL-HIT"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/cinematic-impact/#sfx-780",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/780/780.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P01-ANTIKILL-HIT.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 2047286,
+        "sha256": "d2d3643f1932645ea3c7d724def147825eaaba1279a4494bf438e3855142953f",
+        "width": null,
+        "height": null,
+        "duration_s": 7.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M04",
+          "line_ids": [
+            "P01-M04-002"
+          ],
+          "note": "Dội trầm nhẹ đúng chữ ANTIKILL khi cắt sang thẻ toàn màn hình (lọc 700 Hz, ~−31 LUFS)"
+        }
+      ],
+      "notes": "license text not machine-read; confirm Sound Effects Free License once in a browser"
+    },
+    {
+      "created_at": "2026-12-04T09:41:11+00:00",
+      "updated_at": "2026-12-04T09:42:40+00:00",
+      "id": "SFX-P03-OVERKILL-HIT",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P03-OVERKILL-HIT.mp3",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P03-OVERKILL-HIT.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P03-OVERKILL-HIT"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/cinematic-impact/#sfx-788",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/788/788-preview.mp3",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P03-OVERKILL-HIT.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/mpeg",
+        "bytes": 225505,
+        "sha256": "1d4fbce38a2a680eabc21a889d79afe87ac90be9274001c2b7c27c6ad327a680",
+        "width": null,
+        "height": null,
+        "duration_s": 7.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M21",
+          "line_ids": [
+            "P03-M21-003"
+          ],
+          "note": "Cú nện lớn (impact/boom cinematic) đúng lúc tên OVERKILL chiếm khung; dài 2–4 s, đuôi vang trầm"
+        }
+      ],
+      "notes": "User nghe trong P03_overkill_review v1/v2, chọn X2: nhỏ ~−36 LUFS, impact đúng chữ OVERKILL"
     }
   ],
-  "revision": 91
+  "revision": 142
 }

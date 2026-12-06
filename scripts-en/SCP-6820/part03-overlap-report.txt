@@ -1,0 +1,12 @@
+extracted English words: 1487  (~9.9 min at 150 wpm)
+     171 words | cum   1.1 min | M20 — Tài liệu thứ hai: bốn nhãn, ba nhãn đã đổi
+     308 words | cum   3.2 min | M21 — OVERKILL và mười ba bàn tay chống lại khu B
+     212 words | cum   4.6 min | M22 — Khi các Sink sụp: ngập axit
+     420 words | cum   7.4 min | M23 — Thứ đang sống dưới Site-01, và SCP-6820-A là
+     332 words | cum   9.6 min | M24 — Không sống, không chết; và một câu không giố
+research/SCP-6820/notes.md: 0 secondary-only 5-grams
+research/SCP-6820/SOURCE_DIGEST.md: 0 secondary-only 5-grams
+research/SCP-6820/inbox/01-reddit-18uc3h4.md: 0 secondary-only 5-grams
+research/SCP-6820/sources/reddit/18uc3h4-retrieval-log.md: 0 secondary-only 5-grams
+research/SCP-6820/sources/reddit/R1-notes.md: 0 secondary-only 5-grams
+NOTE: lexical check only; ideas/structure need a separate review.

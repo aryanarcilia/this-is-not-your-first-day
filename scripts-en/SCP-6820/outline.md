@@ -31,7 +31,10 @@ Các phần dưới là đơn vị soạn/review/thu âm, không mặc định c
 | Addendum II, đề xuất #13225 + UPDATE 2021/08/04 (TXT L832–915) | M11–M15 (P02) | Không phải hội thoại | Văn bản đề xuất/bản cập nhật, không có lượt nói. NARRATOR kể lại đủ ý từng phân khu A–H. Chỉ trích ngắn có ghi rõ là nguyên văn các cụm có giá trị: "ontokinetic webcrawler", "Self-explanatory.", "Pre-existing structures." Không đọc ba mã phép thử trong abstract (quyết định user trước đó) | **User duyệt 2026-12-02** (P02 = M11–M19) |
 | Addendum III, phần kết quả điều tra (TXT L922–995) | M16–M18 (P02) | Không phải hội thoại | Báo cáo của Gears gồm 3 mục và mục INCONCLUSIVE. NARRATOR diễn nghĩa chi tiết, giữ 177/22.406, chú thích ảnh 1/215 và mức chắc chắn ("suggests", "hypothesized", "unlikely") | **User duyệt 2026-12-02** (P02 = M11–M19) |
 | Addendum III, NOTES ngôi thứ nhất của Gears (TXT L999–1007) | M19 (P02) | **1** (ROLE_GEARS nguyên văn) | Không phải trao đổi qua lại, nhưng là lời tự thuật mang mâu thuẫn chính (nghi máy thao túng, "cannot trust") và manh mối (máy có thể tự tạo -A cùng ký ức; xoá lối vào ngay sau công bố). Đạt tiêu chí loại 1, khi phân vân chọn loại 1. ROLE_GEARS đọc **nguyên văn trọn khối** L999–1007, kể cả dòng kiến nghị; giữ các từ trong ngoặc kép; NARRATOR chỉ dẫn vào/ra, không chen giữa. Phương án khác: NARRATOR kể lại (loại 2) | **User duyệt 2026-12-02** (P02 = M11–M19) |
-| Mọi đoạn hội thoại khác (File 2 trở đi, gồm Addendum V, log cuối) | | chưa phân loại | Phải đọc lại nguồn, lập bảng và được user duyệt trước khi viết phần chứa đoạn đó | Chờ |
+| File 2: header, thủ tục, mô tả (TXT L1021–1198) | M20–M24 (P03) | Không phải hội thoại | NARRATOR kể lại đủ ý; trích ngắn có báo nguyên văn các cụm giá trị. Chi tiết: `scripts-en/SCP-6820/part03-structure.md` mục 5 | **User duyệt 2026-12-04** |
+| File 2: 5 ghi chú đỏ H01–H05 (suffer, anguish, witness, despair, mutual) | M22, M24 (P03) | **1** (từng chữ, đúng vị trí) | Không có người nói được ghi; manh mối trả ở IV02. Ai đọc: quyết định 1 trong part03-structure (đề xuất B: giọng xâm nhập không tên, ID `ROLE_ENTITY`) | **User duyệt 2026-12-04** |
+| File 2: câu lạ "When perceived at the correct angle…" + "It must be destroyed." (L1193–1198) | M24 (P03) | **1** | NARRATOR đọc nguyên văn như trích dẫn; không gán giọng thực thể vì nội dung là đòi huỷ -A | **User duyệt 2026-12-04** |
+| Mọi đoạn hội thoại khác (Addendum IV trở đi, gồm Addendum V, log cuối) | | chưa phân loại | Phải đọc lại nguồn, lập bảng và được user duyệt trước khi viết phần chứa đoạn đó | Chờ |
 
 | ID vai | Cảnh dùng | Chức năng và kiểm soát |
 |---|---|---|
@@ -211,6 +214,8 @@ Nguồn I01–I06; M05–M09 diễn cả bốn vai; narrator chỉ dẫn hành �
 
 ## 7. Phần E — File 2 và cơ chế thất bại
 
+Bố cục P03: phương án 1, user duyệt 2026-12-04 (thứ tự hồ sơ; M23 = máy + định nghĩa memeplex, M24 = cơ chế + "It must be destroyed."), `scripts-en/SCP-6820/part03-structure.md`. QĐ: ghi chú đỏ do NARRATOR đọc thành dòng riêng sau chữ RAGE-STATE, xử lý hiệu ứng giọng CapCut + glitch đỏ kèm chữ; giữ 682 tới tệp cuối; không nhắc header File 2 thiếu người phụ trách; kể gọn phần hành chính, trích nguyên văn chỗ quan trọng.
+
 Chuyển hồ sơ rõ ràng; **File 2 không ghi ngày**. Không nói ngày kế tiếp, không
 suy ngày soạn từ dự báo 18 tuần. Nguồn F2H/P/D, NARRATOR là chính.
 
@@ -265,6 +270,7 @@ Không chuyển thành catalogue chỉ đọc tên SCP rồi kết luận máy t
 - 30 s → mây đen/vocalization hơi bò sát/nhiễu; khoảng 4 h bất đáp; bốn sink bị kéo xuống; tác nhân bị đẩy ra có sợi đen bám rồi demanifest.
 - Kết quả tăng ảnh hưởng lên media bằng lời, metadata/footnote/highlight; tua không tái diễn.
 - H07 tại rage-state. Đây là chỗ nhận lại note đã thấy từ File 2, không giả chúng mới xuất hiện lần đầu.
+- **Tiếng gầm (user duyệt 2026-12-04, theo đề xuất P03):** tiếng gầm/dư ảnh từ INTRO quay lại **ở đây**, gắn với "several vaguely-reptilian vocalizations" của nguồn; P03 không dùng tiếng gầm ở các chữ đỏ. Ghi chú đỏ (H06 trở đi) tiếp tục: narrator đọc, dòng riêng, hiệu ứng giọng CapCut + glitch đỏ kèm chữ.
 - Không thêm lời nói/dụng ý cho tác nhân được mô tả bằng biểu tượng.
 
 ### M27 — Inside không còn ở bên trong

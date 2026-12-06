@@ -25,6 +25,22 @@ IMAGE = {".jpg", ".jpeg", ".png", ".webp"}
 TIME = re.compile(r"^\s*(\d{1,2}):(\d{2})(?:[,.](\d+))?")
 
 
+class GroupAction(argparse.Action):
+    """--group TITLE TEXT: the --media items after it belong to this group."""
+    def __call__(self, parser, ns, values, option_string=None):
+        groups = getattr(ns, "groups", None) or []
+        groups.append({"title": values[0], "text": values[1]})
+        ns.groups = groups
+
+
+class MediaAction(argparse.Action):
+    def __call__(self, parser, ns, values, option_string=None):
+        media = getattr(ns, "media", None) or []
+        groups = getattr(ns, "groups", None) or []
+        media.append([*values, len(groups) - 1 if groups else None])
+        ns.media = media
+
+
 def sidecar(page):
     return page.with_suffix(".json")
 
@@ -122,6 +138,22 @@ def player(item, at):
             f'<a class="open" href="{url}">Mở file riêng</a></article>')
 
 
+def render_media(r):
+    groups = r.get("groups") or []
+    if not groups:
+        return "".join(player(m, r.get("at")) for m in r["media"])
+    rid = escape(r["id"])
+    nav = "".join(f'<a href="#g-{rid}-{i}">{escape(g["title"])}</a>' for i, g in enumerate(groups))
+    out = [f'<nav class="gnav">{nav}</nav>']
+    for i, g in enumerate(groups):
+        items = "".join(player(m, r.get("at")) for m in r["media"] if m.get("group") == i)
+        out.append(f'<section class="group" id="g-{rid}-{i}"><h2 class="gtitle">'
+                   f'<span class="gnum">{i + 1}/{len(groups)}</span>{escape(g["title"])}</h2>'
+                   f'<div class="text gtext">{paragraphs(g["text"])}</div>{items}</section>')
+    rest = "".join(player(m, r.get("at")) for m in r["media"] if m.get("group") is None)
+    return "".join(out) + rest
+
+
 def render_round(r, latest):
     verdict = (f'<span class="verdict">Đã chốt: {escape(r["verdict"])}</span>' if r.get("verdict")
                else ('<span class="verdict wait">Chờ trả lời</span>' if latest else ""))
@@ -133,7 +165,7 @@ def render_round(r, latest):
     title = "Câu hỏi của vòng này" if r.get("verdict") else "Cần bạn trả lời"
     ask = (f'<div class="{asked}"><div class="label">{title}</div><p>{escape(r["question"])}</p>'
            + (f'<div class="replies">{replies}</div>' if replies else "") + "</div>") if r.get("question") else ""
-    media = "".join(player(m, r.get("at")) for m in r["media"])
+    media = render_media(r)
     return (f'<details id="round-{r["id"]}"{" open" if latest else ""}><summary>'
             f'<span class="rid">{escape(r["id"])}</span><span class="date">{r["date"]}</span>'
             f'<span class="htitle">{escape(r["heading"])}</span>{verdict}</summary><div class="body">'
@@ -190,14 +222,17 @@ def add_round(page, data, args):
     if any(r["id"] == args.round for r in data["rounds"]):
         raise ValueError(f"Round already exists: {args.round}")
     media = []
-    for label, source, note in args.media:
+    for label, source, note, group in args.media:
         file = Path(source).resolve(strict=True)
         if not file.is_file() or file.suffix.lower() not in VIDEO | AUDIO | IMAGE:
             raise ValueError(f"Not a supported audio/video/image file: {source}")
-        media.append({"label": label, "file": Path(os.path.relpath(file, page.parent)).as_posix(), "note": note})
+        item = {"label": label, "file": Path(os.path.relpath(file, page.parent)).as_posix(), "note": note}
+        if group is not None:
+            item["group"] = group
+        media.append(item)
     data["rounds"].append({"id": args.round, "date": args.date.isoformat(), "heading": args.heading,
                            "context": args.context, "feedback": args.feedback, "question": args.question,
-                           "replies": args.reply or [], "media": media, "at": args.at, "verdict": None})
+                           "replies": args.reply or [], "groups": args.groups or [], "media": media, "at": args.at, "verdict": None})
     return data
 
 
@@ -212,7 +247,9 @@ def main():
     parser.add_argument("--feedback")
     parser.add_argument("--question")
     parser.add_argument("--reply", action="append", help="ready-to-copy answer; repeat per option")
-    parser.add_argument("--media", nargs=3, action="append", metavar=("LABEL", "FILE", "NOTE"))
+    parser.add_argument("--group", nargs=2, action=GroupAction, dest="groups", metavar=("TITLE", "TEXT"),
+                        help="start a group; the --media items after it belong to it (heading + context box)")
+    parser.add_argument("--media", nargs=3, action=MediaAction, metavar=("LABEL", "FILE", "NOTE"))
     parser.add_argument("--at", type=float)
     parser.add_argument("--verdict", nargs=2, metavar=("ROUND", "TEXT"), help="record the user's decision on a round")
     parser.add_argument("--rebuild", action="store_true", help="re-render from the sidecar with the current template")

@@ -92,6 +92,11 @@ class Layer:
         self.items.append(("icon", path, x, y, size))
         return self
 
+    def image(self, im, x, y):
+        """Paste a pre-rendered RGBA image centred at (x, y) (e.g. project_title)."""
+        self.items.append(("image", im, x, y))
+        return self
+
     def render(self, out_dir):
         p = os.path.join(out_dir, f"{self.name}.png")
         im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -115,6 +120,9 @@ class Layer:
                 else:
                     s = 1 if x1 > x0 else -1
                     d.polygon([(x1, y1), (x1 - 20 * s, y1 - 12), (x1 - 20 * s, y1 + 12)], fill=c)
+            elif k == "image":
+                _, img, x, y = it
+                im.alpha_composite(img, (int(x - img.width / 2), int(y - img.height / 2)))
             elif k == "icon":
                 _, path, x, y, size = it
                 ic = Image.open(path).convert("RGBA").resize((size, size), Image.LANCZOS)

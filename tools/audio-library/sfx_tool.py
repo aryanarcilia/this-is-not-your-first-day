@@ -482,7 +482,15 @@ def download_one(cue, cand, ep_dir):
         url, note = commons_playable_url(url)
     if not valid_url(cand["source"], url):
         raise ValueError(f"Resolved URL not allowed: {url}")
-    data, ctype = fetch_bytes(url, browser=cand["source"] != "commons")
+    try:
+        data, ctype = fetch_bytes(url, browser=cand["source"] != "commons")
+    except urllib.error.HTTPError as exc:
+        # Some Mixkit items serve no WAV (403); the preview MP3 is the file the user auditioned.
+        prev = cand.get("preview_url") or ""
+        if cand["source"] != "mixkit" or exc.code != 403 or not valid_url("mixkit", prev):
+            raise
+        url, note = prev, "Mixkit WAV returned 403; downloaded the preview MP3 the user auditioned"
+        data, ctype = fetch_bytes(url, browser=True)
     ext = audio_extension(data)
     target_dir.mkdir(parents=True, exist_ok=True)
     audio_path = target_dir / f"{asset_id}{ext}"

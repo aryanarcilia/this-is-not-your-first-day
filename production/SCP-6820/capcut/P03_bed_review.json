@@ -1,0 +1,104 @@
+{
+  "title": "SCP-6820 P03 · Nền trầm dưới footage RAGE-STATE (M22-009…011)",
+  "rounds": [
+    {
+      "id": "v1",
+      "date": "2026-12-04",
+      "heading": "P03 · Thay tiếng điện bằng nền trầm dưới footage",
+      "context": "User 2026-12-04: giữ footage \"Section A in RAGE-STATE\" ở M22 nhưng đổi tiếng điện thành âm trầm nhẹ như nhạc nền, narrator vẫn rõ.\n- Mọi bản: cùng giọng, cùng sting + \"Witness.\", cùng tiếng máy nền −42 LUFS như r13; chỉ đổi lớp nền mới.\n- Nền mới đặt khoảng −30 LUFS dưới lời, lên ~+6 dB trong 2,5 s lặng, fade vào/ra 1 s. Mức chỉnh tiếp được sau khi chọn.\n- Video là clip đã render cho r13 (chưa có chú thích chữ), 720p cho nhẹ.\n- File ứng viên là bản preview của trang nguồn; chọn xong mới tải bản đầy đủ.",
+      "feedback": null,
+      "question": "Chọn 1 nền cho footage M22, và giữ hay bỏ 2,5 s lặng sau Witness. OK sẽ đưa nền đó vào bản dựng r14 thay SFX-P03-ARC.",
+      "replies": [
+        "v1: nền <mã> | lặng: giữ",
+        "v1: nền <mã> | lặng: bỏ",
+        "v1: chưa ưng – <ý>"
+      ],
+      "groups": [
+        {
+          "title": "1 · Nền trầm",
+          "text": "Khi nào: P03-M22-009 \"Below the procedures, the file attaches a recording…\" tới hết P03-M22-011 \"Recent footage, the caption ends.\" (V01 r13 ~30:09–30:20).\nHình: footage lõi SCP-6820 đỏ, sét đỏ (CLIP-M22-01, chậm 70%).\nMục đích: một nền trầm, u ám, nhẹ như nhạc nền; không lấn narrator; không còn tiếng điện tách tách."
+        },
+        {
+          "title": "2 · Khoảng lặng sau Witness",
+          "text": "Khi nào: giữa \"Witness.\" (P03-M22-010) và \"Recent footage…\" (P03-M22-011).\nHình: footage chạy tiếp, chữ ghi chú đỏ \"witness\" trên chú thích.\nMục đích: khoảng lặng 2,5 s vốn để tiếng điện chạy một mình; với nền trầm nhẹ có thể không cần. Cùng nền M, chỉ khác có/không lặng."
+        }
+      ],
+      "media": [
+        {
+          "label": "REF · r13 hiện tại (tiếng điện ARC)",
+          "file": "P03_bed_review/v1/REF-arc.mp4",
+          "note": "00:01,5 footage RAGE-STATE vào (nền vào 1 s)\n00:07,0 sting + \"Witness.\"\n00:07,6 khoảng lặng 2,5 s: nền lên ~+6 dB\n00:10,1 \"Recent footage, the caption ends.\" nền về mức cũ\n00:12,2 hết footage, nền tắt\nGhi chú: trong r13 tiếng điện gần như mất ở khoảng lặng (file lặp lại từ đoạn im). Chỉ để so.",
+          "group": 0
+        },
+        {
+          "label": "M · tiếng máy nền sẵn có, lọc trầm",
+          "file": "P03_bed_review/v1/M-machine-low.mp4",
+          "note": "00:01,5 footage RAGE-STATE vào (nền vào 1 s)\n00:07,0 sting + \"Witness.\"\n00:07,6 khoảng lặng 2,5 s: nền lên ~+6 dB\n00:10,1 \"Recent footage, the caption ends.\" nền về mức cũ\n00:12,2 hết footage, nền tắt\nAMB-P03-MACHINE (Mixkit #2504, đã tải) qua lọc thấp 260 Hz; không cần tải thêm.",
+          "group": 0
+        },
+        {
+          "label": "C13 · Low drone engine hum",
+          "file": "P03_bed_review/v1/C13.mp4",
+          "note": "00:01,5 footage RAGE-STATE vào (nền vào 1 s)\n00:07,0 sting + \"Witness.\"\n00:07,6 khoảng lặng 2,5 s: nền lên ~+6 dB\n00:10,1 \"Recent footage, the caption ends.\" nền về mức cũ\n00:12,2 hết footage, nền tắt\nMixkit #2745 · Mixkit SFX Free License",
+          "group": 0
+        },
+        {
+          "label": "C14 · Drone terror ambience",
+          "file": "P03_bed_review/v1/C14.mp4",
+          "note": "00:01,5 footage RAGE-STATE vào (nền vào 1 s)\n00:07,0 sting + \"Witness.\"\n00:07,6 khoảng lặng 2,5 s: nền lên ~+6 dB\n00:10,1 \"Recent footage, the caption ends.\" nền về mức cũ\n00:12,2 hết footage, nền tắt\nMixkit #2749 · Mixkit SFX Free License",
+          "group": 0
+        },
+        {
+          "label": "C16 · Creepy organ drone",
+          "file": "P03_bed_review/v1/C16.mp4",
+          "note": "00:01,5 footage RAGE-STATE vào (nền vào 1 s)\n00:07,0 sting + \"Witness.\"\n00:07,6 khoảng lặng 2,5 s: nền lên ~+6 dB\n00:10,1 \"Recent footage, the caption ends.\" nền về mức cũ\n00:12,2 hết footage, nền tắt\nMixkit #2746 · Mixkit SFX Free License",
+          "group": 0
+        },
+        {
+          "label": "C21 · Suspense mystery bass",
+          "file": "P03_bed_review/v1/C21.mp4",
+          "note": "00:01,5 footage RAGE-STATE vào (nền vào 1 s)\n00:07,0 sting + \"Witness.\"\n00:07,6 khoảng lặng 2,5 s: nền lên ~+6 dB\n00:10,1 \"Recent footage, the caption ends.\" nền về mức cũ\n00:12,2 hết footage, nền tắt\nMixkit #685 · Mixkit SFX Free License",
+          "group": 0
+        },
+        {
+          "label": "C27 · Cinematic suspense ambience",
+          "file": "P03_bed_review/v1/C27.mp4",
+          "note": "00:01,5 footage RAGE-STATE vào (nền vào 1 s)\n00:07,0 sting + \"Witness.\"\n00:07,6 khoảng lặng 2,5 s: nền lên ~+6 dB\n00:10,1 \"Recent footage, the caption ends.\" nền về mức cũ\n00:12,2 hết footage, nền tắt\nMixkit #2510 · Mixkit SFX Free License",
+          "group": 0
+        },
+        {
+          "label": "C30 · Deep cinematic wind hum",
+          "file": "P03_bed_review/v1/C30.mp4",
+          "note": "00:01,5 footage RAGE-STATE vào (nền vào 1 s)\n00:07,0 sting + \"Witness.\"\n00:07,6 khoảng lặng 2,5 s: nền lên ~+6 dB\n00:10,1 \"Recent footage, the caption ends.\" nền về mức cũ\n00:12,2 hết footage, nền tắt\nMixkit #1177 · Mixkit SFX Free License",
+          "group": 0
+        },
+        {
+          "label": "C33 · Nhạc nền Kinh dị, Đáng sợ",
+          "file": "P03_bed_review/v1/C33.mp4",
+          "note": "00:01,5 footage RAGE-STATE vào (nền vào 1 s)\n00:07,0 sting + \"Witness.\"\n00:07,6 khoảng lặng 2,5 s: nền lên ~+6 dB\n00:10,1 \"Recent footage, the caption ends.\" nền về mức cũ\n00:12,2 hết footage, nền tắt\nTiếngĐộng · không có license rõ, cần ghi công",
+          "group": 0
+        },
+        {
+          "label": "C36 · Nhạc nền Kể Chuyện Ma kinh dị",
+          "file": "P03_bed_review/v1/C36.mp4",
+          "note": "00:01,5 footage RAGE-STATE vào (nền vào 1 s)\n00:07,0 sting + \"Witness.\"\n00:07,6 khoảng lặng 2,5 s: nền lên ~+6 dB\n00:10,1 \"Recent footage, the caption ends.\" nền về mức cũ\n00:12,2 hết footage, nền tắt\nTiếngĐộng · không có license rõ, cần ghi công",
+          "group": 0
+        },
+        {
+          "label": "Giữ 2,5 s lặng (nền M)",
+          "file": "P03_bed_review/v1/M-machine-low.mp4",
+          "note": "00:07,0 \"Witness.\"\n00:10,1 \"Recent footage…\" sau 2,5 s",
+          "group": 1
+        },
+        {
+          "label": "Bỏ lặng, nối như kịch bản (nền M)",
+          "file": "P03_bed_review/v1/M-machine-low-norest.mp4",
+          "note": "00:07,0 \"Witness.\"\n00:07,9 \"Recent footage…\" ngay sau (0,3 s)",
+          "group": 1
+        }
+      ],
+      "at": null,
+      "verdict": null
+    }
+  ]
+}

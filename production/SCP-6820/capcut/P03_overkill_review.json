@@ -1,0 +1,214 @@
+{
+  "title": "SCP-6820 · OVERKILL reveal (P03) + ANTIKILL (P01)",
+  "rounds": [
+    {
+      "id": "v1",
+      "date": "2026-12-04",
+      "heading": "Nhạc + hit cho OVERKILL, thẻ ANTIKILL P01",
+      "context": "Hình theo hướng đã duyệt: tiêu đề OVERKILL (P03-overkill-title), footage RAGE-STATE CLIP-M22-01, giọng M21-003 t02 + M21-011 t01 đã duyệt.\n- Mới: thẻ ANTIKILL + dấu DEPRECATED trước khi lộ OVERKILL; khoảng lặng 1,8 s chèn sau \"OVERKILL.\" để tiêu đề đứng một mình với nhạc.\n- Bản preview dựng bằng ffmpeg: tiêu đề chưa có hiệu ứng punch-in/rung (CapCut làm khi dựng thật).\n- Nhạc Mixkit chỉ để nghe thử, chưa tải vào dự án; license nhạc Mixkit chưa xác minh trực tiếp.",
+      "feedback": null,
+      "question": "Chọn 1 nhạc cho OVERKILL, 1 hit, và âm cho thẻ ANTIKILL P01. OK sẽ đưa lựa chọn vào edit plan P03/P01 để bạn duyệt lại trước khi dựng.",
+      "replies": [
+        "Nhạc: M_ | Hit: H_ | P01: A/B/C",
+        "Nhạc: không cái nào, tìm thêm theo hướng [mô tả]"
+      ],
+      "groups": [
+        {
+          "title": "1 · Nhạc OVERKILL",
+          "text": "Khi nào: 00:08,6 · cuối P03-M21-003 \"…given a new name. OVERKILL.\"\nHình: thẻ ANTIKILL bị DEPRECATED → cắt sang RAGE-STATE + PROJECT OVERKILL\nMục đích: dự án mới ra mắt hoành tráng, đe dọa; nhạc nổi trong khoảng lặng rồi lùi xuống dưới giọng ở M21-011. Tránh nhạc vui/anh hùng."
+        },
+        {
+          "title": "2 · Hit tại chữ OVERKILL",
+          "text": "Khi nào: 00:08,6 · chữ \"OVERKILL.\"\nHình: cắt sang footage + tiêu đề (chớp trắng 0,12 s)\nMục đích: một cú nện đóng dấu cái tên; H1, H8 có đoạn whoosh dồn lên trước cú nện (chạy dưới \"a new name\")."
+        },
+        {
+          "title": "3 · P01 · thẻ ANTIKILL toàn màn hình",
+          "text": "Khi nào: P01 04:01,6 · P01-M04-002 \"Project ANTIKILL is the operation that produced it…\"\nHình: sơ đồ chỉ còn SCP-6820 → SCP-6820-A; rồi tắt, thẻ PROJECT ANTIKILL trên nền buồng AKF-A (IMG-M04-01, xám lạnh)\nMục đích: có âm đánh dấu nhưng nhỏ hơn hẳn OVERKILL; P01 không có nhạc."
+        }
+      ],
+      "media": [
+        {
+          "label": "M1 · MUS-INTRO (Final Boss, Myuu — đã có trong dự án)",
+          "file": "P03_overkill_preview/P03-overkill-v1-M1.mp4",
+          "note": "00:00 thẻ PROJECT ANTIKILL (nền buồng AKF-A)\n00:04,2 dấu DEPRECATED\n00:07,6 thẻ tối dần sau \"a new name\"\n00:08,6 \"OVERKILL.\" → cắt sang footage RAGE-STATE + tiêu đề + hit\n00:11,4 M21-011 bắt đầu, nhạc hạ xuống dưới giọng\n00:12,2 tiêu đề mờ đi, footage chạy tiếp\nHit cố định C07 cho cả 6 bản, chỉ nhạc khác nhau",
+          "group": 0
+        },
+        {
+          "label": "M2 · Epical Drums 01 — Grigoriy Nuzhny (Mixkit)",
+          "file": "P03_overkill_preview/P03-overkill-v1-M2.mp4",
+          "note": "00:00 thẻ PROJECT ANTIKILL (nền buồng AKF-A)\n00:04,2 dấu DEPRECATED\n00:07,6 thẻ tối dần sau \"a new name\"\n00:08,6 \"OVERKILL.\" → cắt sang footage RAGE-STATE + tiêu đề + hit\n00:11,4 M21-011 bắt đầu, nhạc hạ xuống dưới giọng\n00:12,2 tiêu đề mờ đi, footage chạy tiếp\nHit cố định C07 cho cả 6 bản, chỉ nhạc khác nhau",
+          "group": 0
+        },
+        {
+          "label": "M3 · Epical Drums 05 — Grigoriy Nuzhny (Mixkit)",
+          "file": "P03_overkill_preview/P03-overkill-v1-M3.mp4",
+          "note": "00:00 thẻ PROJECT ANTIKILL (nền buồng AKF-A)\n00:04,2 dấu DEPRECATED\n00:07,6 thẻ tối dần sau \"a new name\"\n00:08,6 \"OVERKILL.\" → cắt sang footage RAGE-STATE + tiêu đề + hit\n00:11,4 M21-011 bắt đầu, nhạc hạ xuống dưới giọng\n00:12,2 tiêu đề mờ đi, footage chạy tiếp\nHit cố định C07 cho cả 6 bản, chỉ nhạc khác nhau",
+          "group": 0
+        },
+        {
+          "label": "M4 · Fright Night — Michael Ramir C. (Mixkit)",
+          "file": "P03_overkill_preview/P03-overkill-v1-M4.mp4",
+          "note": "00:00 thẻ PROJECT ANTIKILL (nền buồng AKF-A)\n00:04,2 dấu DEPRECATED\n00:07,6 thẻ tối dần sau \"a new name\"\n00:08,6 \"OVERKILL.\" → cắt sang footage RAGE-STATE + tiêu đề + hit\n00:11,4 M21-011 bắt đầu, nhạc hạ xuống dưới giọng\n00:12,2 tiêu đề mờ đi, footage chạy tiếp\nHit cố định C07 cho cả 6 bản, chỉ nhạc khác nhau",
+          "group": 0
+        },
+        {
+          "label": "M5 · Silent Descent — Eugenio Mininni (Mixkit)",
+          "file": "P03_overkill_preview/P03-overkill-v1-M5.mp4",
+          "note": "00:00 thẻ PROJECT ANTIKILL (nền buồng AKF-A)\n00:04,2 dấu DEPRECATED\n00:07,6 thẻ tối dần sau \"a new name\"\n00:08,6 \"OVERKILL.\" → cắt sang footage RAGE-STATE + tiêu đề + hit\n00:11,4 M21-011 bắt đầu, nhạc hạ xuống dưới giọng\n00:12,2 tiêu đề mờ đi, footage chạy tiếp\nHit cố định C07 cho cả 6 bản, chỉ nhạc khác nhau",
+          "group": 0
+        },
+        {
+          "label": "M6 · I Won't surrender — Michael Ramir C. (Mixkit)",
+          "file": "P03_overkill_preview/P03-overkill-v1-M6.mp4",
+          "note": "00:00 thẻ PROJECT ANTIKILL (nền buồng AKF-A)\n00:04,2 dấu DEPRECATED\n00:07,6 thẻ tối dần sau \"a new name\"\n00:08,6 \"OVERKILL.\" → cắt sang footage RAGE-STATE + tiêu đề + hit\n00:11,4 M21-011 bắt đầu, nhạc hạ xuống dưới giọng\n00:12,2 tiêu đề mờ đi, footage chạy tiếp\nHit cố định C07 cho cả 6 bản, chỉ nhạc khác nhau",
+          "group": 0
+        },
+        {
+          "label": "H1 · C01 Big cinematic impact (#788)",
+          "file": "P03_overkill_preview/P03-overkill-v1-H1.mp4",
+          "note": "00:00 thẻ PROJECT ANTIKILL (nền buồng AKF-A)\n00:04,2 dấu DEPRECATED\n00:07,6 thẻ tối dần sau \"a new name\"\n00:08,6 \"OVERKILL.\" → cắt sang footage RAGE-STATE + tiêu đề + hit\nKhông nhạc, để nghe riêng tiếng hit (Mixkit SFX)",
+          "group": 1
+        },
+        {
+          "label": "H2 · C02 Cinematic impact waves (#781)",
+          "file": "P03_overkill_preview/P03-overkill-v1-H2.mp4",
+          "note": "00:00 thẻ PROJECT ANTIKILL (nền buồng AKF-A)\n00:04,2 dấu DEPRECATED\n00:07,6 thẻ tối dần sau \"a new name\"\n00:08,6 \"OVERKILL.\" → cắt sang footage RAGE-STATE + tiêu đề + hit\nKhông nhạc, để nghe riêng tiếng hit (Mixkit SFX)",
+          "group": 1
+        },
+        {
+          "label": "H3 · C03 Cinematic impact thunder (#1286)",
+          "file": "P03_overkill_preview/P03-overkill-v1-H3.mp4",
+          "note": "00:00 thẻ PROJECT ANTIKILL (nền buồng AKF-A)\n00:04,2 dấu DEPRECATED\n00:07,6 thẻ tối dần sau \"a new name\"\n00:08,6 \"OVERKILL.\" → cắt sang footage RAGE-STATE + tiêu đề + hit\nKhông nhạc, để nghe riêng tiếng hit (Mixkit SFX)",
+          "group": 1
+        },
+        {
+          "label": "H4 · C04 Cinematic impact echo (#780)",
+          "file": "P03_overkill_preview/P03-overkill-v1-H4.mp4",
+          "note": "00:00 thẻ PROJECT ANTIKILL (nền buồng AKF-A)\n00:04,2 dấu DEPRECATED\n00:07,6 thẻ tối dần sau \"a new name\"\n00:08,6 \"OVERKILL.\" → cắt sang footage RAGE-STATE + tiêu đề + hit\nKhông nhạc, để nghe riêng tiếng hit (Mixkit SFX)",
+          "group": 1
+        },
+        {
+          "label": "H5 · C05 Cinematic impact whip echo (#1510)",
+          "file": "P03_overkill_preview/P03-overkill-v1-H5.mp4",
+          "note": "00:00 thẻ PROJECT ANTIKILL (nền buồng AKF-A)\n00:04,2 dấu DEPRECATED\n00:07,6 thẻ tối dần sau \"a new name\"\n00:08,6 \"OVERKILL.\" → cắt sang footage RAGE-STATE + tiêu đề + hit\nKhông nhạc, để nghe riêng tiếng hit (Mixkit SFX)",
+          "group": 1
+        },
+        {
+          "label": "H6 · C06 Cinematic whoosh deep impact (#1143)",
+          "file": "P03_overkill_preview/P03-overkill-v1-H6.mp4",
+          "note": "00:00 thẻ PROJECT ANTIKILL (nền buồng AKF-A)\n00:04,2 dấu DEPRECATED\n00:07,6 thẻ tối dần sau \"a new name\"\n00:08,6 \"OVERKILL.\" → cắt sang footage RAGE-STATE + tiêu đề + hit\nKhông nhạc, để nghe riêng tiếng hit (Mixkit SFX)",
+          "group": 1
+        },
+        {
+          "label": "H7 · C07 Cinematic mystery trailer drum hit (#546)",
+          "file": "P03_overkill_preview/P03-overkill-v1-H7.mp4",
+          "note": "00:00 thẻ PROJECT ANTIKILL (nền buồng AKF-A)\n00:04,2 dấu DEPRECATED\n00:07,6 thẻ tối dần sau \"a new name\"\n00:08,6 \"OVERKILL.\" → cắt sang footage RAGE-STATE + tiêu đề + hit\nKhông nhạc, để nghe riêng tiếng hit (Mixkit SFX)",
+          "group": 1
+        },
+        {
+          "label": "H8 · C08 Movie trailer whoosh hit (#2919)",
+          "file": "P03_overkill_preview/P03-overkill-v1-H8.mp4",
+          "note": "00:00 thẻ PROJECT ANTIKILL (nền buồng AKF-A)\n00:04,2 dấu DEPRECATED\n00:07,6 thẻ tối dần sau \"a new name\"\n00:08,6 \"OVERKILL.\" → cắt sang footage RAGE-STATE + tiêu đề + hit\nKhông nhạc, để nghe riêng tiếng hit (Mixkit SFX)",
+          "group": 1
+        },
+        {
+          "label": "A · whoosh nhẹ",
+          "file": "P03_overkill_preview/P01-antikill-v1-A.mp4",
+          "note": "00:04,2 ô SCP-6820 / the weapon\n00:08,5 mũi tên + ô SCP-6820-A (không còn ô ANTIKILL)\n00:11,5 \"Project ANTIKILL…\" → cắt sang thẻ ANTIKILL toàn màn hình + âm\n00:16,7 hiện irreversible · universal\n00:21,8 sang thẻ 1968 (chỉ để có điểm dừng)\nSFX-INTRO-WHOOSH (đã có), rất nhỏ",
+          "group": 2
+        },
+        {
+          "label": "B · dội trầm nhẹ",
+          "file": "P03_overkill_preview/P01-antikill-v1-B.mp4",
+          "note": "00:04,2 ô SCP-6820 / the weapon\n00:08,5 mũi tên + ô SCP-6820-A (không còn ô ANTIKILL)\n00:11,5 \"Project ANTIKILL…\" → cắt sang thẻ ANTIKILL toàn màn hình + âm\n00:16,7 hiện irreversible · universal\n00:21,8 sang thẻ 1968 (chỉ để có điểm dừng)\nC04 impact echo lọc trầm, nhỏ",
+          "group": 2
+        },
+        {
+          "label": "C · dội trầm + drone rất nhỏ",
+          "file": "P03_overkill_preview/P01-antikill-v1-C.mp4",
+          "note": "00:04,2 ô SCP-6820 / the weapon\n00:08,5 mũi tên + ô SCP-6820-A (không còn ô ANTIKILL)\n00:11,5 \"Project ANTIKILL…\" → cắt sang thẻ ANTIKILL toàn màn hình + âm\n00:16,7 hiện irreversible · universal\n00:21,8 sang thẻ 1968 (chỉ để có điểm dừng)\nB + Echoes (Andrew Ev, Mixkit) rất nhỏ dưới thẻ",
+          "group": 2
+        }
+      ],
+      "at": null,
+      "verdict": "Nhạc M1, vị trí ok; H1 ok nhưng sợ át giọng; P01 lệch → v2 (user 2026-12-04)"
+    },
+    {
+      "id": "v2",
+      "date": "2026-12-04",
+      "heading": "M1 + mức hit, nền cầu cho ANTIKILL, P01 vào đúng chữ",
+      "context": "Cùng hình cho X1–X3, chỉ khác tiếng ở chữ \"OVERKILL.\" (00:08,6–00:09,2). Nền dưới giọng trong chữ: X1 −32 dB, X2 −31,5 dB, X3 −36 dB (giọng −24 dB) → cả ba để giọng nổi rõ.",
+      "feedback": "Bạn chọn M1, vị trí ổn; H1 ok nhưng sợ át narrator; P01 ANTIKILL hiện từ lúc \"neutralize\"; muốn nền ANTIKILL là cỗ máy cầu lúc bình thường (cả P01); hỏi DEPRECATED đè lên tên.\n- Nguyên nhân át giọng: bản v1 mỗi nhạc đều kèm hit C07 khá to. Đo trong chữ \"OVERKILL.\": giọng −24 dB, nền v1 to hơn giọng.\n- P01: mốc cũ cắt ngay sau \"neutralize\", trước chữ \"Project\"; giờ cắt đúng chữ \"ANTIKILL\" (sau khoảng ngắt của narrator).\n- Nền ANTIKILL (P01 + P03) đổi sang IMG-M04-03, cùng dáng cầu với footage RAGE-STATE.",
+      "question": "Chọn 1 bản tiếng cho OVERKILL, 1 âm cho P01, và cách đặt DEPRECATED. OK sẽ vào edit plan P01/P03 để bạn duyệt trước khi dựng.",
+      "replies": [
+        "OVERKILL: X_ | P01: A/B/C | DEPRECATED: đè / dưới"
+      ],
+      "groups": [
+        {
+          "title": "1 · OVERKILL: M1 + hit",
+          "text": "Khi nào: 00:08,6 · \"…given a new name. OVERKILL.\"\nHình: thẻ ANTIKILL DEPRECATED → RAGE-STATE + PROJECT OVERKILL\nMục đích: cú vào hoành tráng nhưng chữ OVERKILL của narrator vẫn nghe rõ."
+        },
+        {
+          "title": "2 · P01 · thẻ ANTIKILL đúng chữ",
+          "text": "Khi nào: P01 04:02,9 · P01-M04-002 \"Project ANTIKILL is the operation that produced it…\"\nHình: sơ đồ 2 ô → thẻ PROJECT ANTIKILL trên nền cỗ máy cầu bình thường\nMục đích: âm nhỏ, hiện cùng chữ \"ANTIKILL\"; thua hẳn OVERKILL."
+        },
+        {
+          "title": "3 · DEPRECATED: đè hay dưới",
+          "text": "Khi nào: P03 \"The file calls it deprecated.\"\nHình: tên ANTIKILL đã hiện rõ ~2,5 s trước khi bị đóng dấu\nMục đích: đọc ra là dự án bị khai tử."
+        }
+      ],
+      "media": [
+        {
+          "label": "X1 · chỉ M1, không hit",
+          "file": "P03_overkill_preview/P03-overkill-v2-X1.mp4",
+          "note": "00:00 thẻ ANTIKILL trên nền cỗ máy cầu bình thường (IMG-M04-03)\n00:04,2 \"deprecated\" → dấu DEPRECATED đè lên tên\n00:08,6 \"OVERKILL.\" → footage RAGE-STATE + tiêu đề, nhạc M1 vào\n00:11,4 M21-011, nhạc hạ\nNhịp nện của M1 là điểm nhấn duy nhất",
+          "group": 0
+        },
+        {
+          "label": "X2 · M1 + H1 nhỏ, nhạc nhường chữ",
+          "file": "P03_overkill_preview/P03-overkill-v2-X2.mp4",
+          "note": "00:00 thẻ ANTIKILL trên nền cỗ máy cầu bình thường (IMG-M04-03)\n00:04,2 \"deprecated\" → dấu DEPRECATED đè lên tên\n00:08,6 \"OVERKILL.\" → footage RAGE-STATE + tiêu đề, nhạc M1 vào\n00:11,4 M21-011, nhạc hạ\nH1 hạ ~17 dB so với v1; nhạc lùi 6 dB trong chữ OVERKILL rồi lên lại",
+          "group": 0
+        },
+        {
+          "label": "X3 · M1 + chỉ phần whoosh dồn của H1",
+          "file": "P03_overkill_preview/P03-overkill-v2-X3.mp4",
+          "note": "00:00 thẻ ANTIKILL trên nền cỗ máy cầu bình thường (IMG-M04-03)\n00:04,2 \"deprecated\" → dấu DEPRECATED đè lên tên\n00:08,6 \"OVERKILL.\" → footage RAGE-STATE + tiêu đề, nhạc M1 vào\n00:11,4 M21-011, nhạc hạ\n00:06,4 whoosh H1 dồn lên dưới \"a new name\", dừng ngay lúc cắt; cú nện để M1 lo",
+          "group": 0
+        },
+        {
+          "label": "A · whoosh nhẹ",
+          "file": "P03_overkill_preview/P01-antikill-v2-A.mp4",
+          "note": "00:08,5 ô SCP-6820-A (\"…built to neutralize.\")\n00:11,6 \"Project…\" (sơ đồ vẫn giữ)\n00:12,9 đúng chữ \"ANTIKILL\" → thẻ toàn màn hình + âm\n00:16,7 irreversible · universal\nwhoosh đỉnh đúng 00:12,9",
+          "group": 1
+        },
+        {
+          "label": "B · dội trầm nhẹ",
+          "file": "P03_overkill_preview/P01-antikill-v2-B.mp4",
+          "note": "00:08,5 ô SCP-6820-A (\"…built to neutralize.\")\n00:11,6 \"Project…\" (sơ đồ vẫn giữ)\n00:12,9 đúng chữ \"ANTIKILL\" → thẻ toàn màn hình + âm\n00:16,7 irreversible · universal",
+          "group": 1
+        },
+        {
+          "label": "C · dội trầm + drone rất nhỏ",
+          "file": "P03_overkill_preview/P01-antikill-v2-C.mp4",
+          "note": "00:08,5 ô SCP-6820-A (\"…built to neutralize.\")\n00:11,6 \"Project…\" (sơ đồ vẫn giữ)\n00:12,9 đúng chữ \"ANTIKILL\" → thẻ toàn màn hình + âm\n00:16,7 irreversible · universal",
+          "group": 1
+        },
+        {
+          "label": "Đè lên tên (đang dùng trong X1–X3)",
+          "file": "P03_overkill_preview/P03-antikill-deprecated-v2-over.jpg",
+          "note": "Tên mờ còn 50 %, dấu nền tối đè chéo",
+          "group": 2
+        },
+        {
+          "label": "Dưới tên",
+          "file": "P03_overkill_preview/P03-antikill-deprecated-v2-below.jpg",
+          "note": "Tên rõ, dấu nằm dưới",
+          "group": 2
+        }
+      ],
+      "at": null,
+      "verdict": "X2 · P01 B · DEPRECATED đè (user 2026-12-04)"
+    }
+  ]
+}

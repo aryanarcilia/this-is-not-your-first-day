@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-03T12:19:22+00:00",
+  "updated_at": "2026-12-04T09:47:52+00:00",
   "videos": [
     {
       "id": "V01",
@@ -10,7 +10,8 @@
       "parts": [
         "P00",
         "P01",
-        "P02"
+        "P02",
+        "P03"
       ],
       "implicit": true
     }
@@ -54,6 +55,17 @@
           "NARRATOR",
           "ROLE_GEARS"
         ]
+      },
+      {
+        "part": "P03",
+        "file": "production/SCP-6820/data/script/part03.json",
+        "source": "scripts-en/SCP-6820/part03-review.md",
+        "scenes": 5,
+        "lines": 66,
+        "chars": 8380,
+        "roles": [
+          "NARRATOR"
+        ]
       }
     ]
   },
@@ -82,6 +94,13 @@
           "approved": 73
         },
         "rendered_duration_s": 874.4
+      },
+      {
+        "part": "P03",
+        "states": {
+          "approved": 66
+        },
+        "rendered_duration_s": 528.4
       }
     ]
   },
@@ -110,32 +129,44 @@
         "duration_s": 878.222,
         "subtitles": 286,
         "stale": false
+      },
+      {
+        "part": "P03",
+        "built_at": "2026-12-04T09:47:52+00:00",
+        "provisional": false,
+        "duration_s": 536.396,
+        "subtitles": 172,
+        "stale": false
       }
     ]
   },
   "images": {
     "requests": {
-      "kept": 23
+      "kept": 33
     }
   },
   "sounds": {
     "cues": {
-      "fulfilled": 10
+      "fulfilled": 19,
+      "gap": 5,
+      "manual": 1
     },
-    "candidates": 323
+    "candidates": 616
   },
   "assets": {
     "by_type": {
-      "sfx": 16,
-      "image": 41,
-      "music": 4
+      "sfx": 22,
+      "image": 59,
+      "music": 4,
+      "clip": 2,
+      "ambience": 2
     },
     "by_status": {
-      "rejected": 5,
-      "cleared": 39,
-      "inspected": 15,
+      "rejected": 7,
+      "cleared": 49,
+      "inspected": 31,
       "candidate": 2
     }
   },
-  "revision": 818
+  "revision": 1098
 }

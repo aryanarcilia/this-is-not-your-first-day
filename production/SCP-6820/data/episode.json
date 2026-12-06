@@ -27,6 +27,12 @@
       "script_path": "scripts-en/SCP-6820/part02-review.md",
       "status": "approved",
       "note_vi": "User duyệt toàn bản 2026-12-02 (bố cục PA2 + rà chất văn)"
+    },
+    {
+      "part": "P03",
+      "script_path": "scripts-en/SCP-6820/part03-review.md",
+      "status": "approved",
+      "note_vi": "User duyệt 2026-12-04 (chat: P03 duyệt theo bạn đề xuất)"
     }
   ],
   "stages": {
@@ -78,6 +84,6 @@
   },
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-03T01:22:55+00:00",
-  "revision": 15
+  "updated_at": "2026-12-04T02:22:28+00:00",
+  "revision": 17
 }

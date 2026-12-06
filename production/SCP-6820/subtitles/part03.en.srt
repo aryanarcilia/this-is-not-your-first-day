@@ -1,0 +1,803 @@
+1
+00:00:00,000 --> 00:00:02,920
+The second file has no date,
+and no author.
+
+2
+00:00:03,000 --> 00:00:06,040
+It opens the way the first one did,
+with a row of labels.
+
+3
+00:00:06,120 --> 00:00:08,200
+Almost every one of them has changed.
+
+4
+00:00:08,620 --> 00:00:11,170
+The first file asked
+for Level Four clearance.
+
+5
+00:00:11,250 --> 00:00:13,020
+This one asks for Level Six.
+
+6
+00:00:13,440 --> 00:00:15,460
+The containment class is still Thaumiel:
+
+7
+00:00:15,540 --> 00:00:18,010
+an anomaly the Foundation uses as a tool.
+
+8
+00:00:18,090 --> 00:00:19,360
+That label stayed.
+
+9
+00:00:19,780 --> 00:00:21,380
+The one beside it did not.
+
+10
+00:00:21,460 --> 00:00:24,080
+Drygioni, the mark of an open
+investigation, is gone.
+
+11
+00:00:24,160 --> 00:00:26,271
+In its place stands Apollyon:
+
+12
+00:00:26,351 --> 00:00:29,950
+the class for something
+the Foundation cannot contain,
+
+13
+00:00:30,030 --> 00:00:32,000
+or expects to break loose at any moment.
+
+14
+00:00:32,420 --> 00:00:36,395
+Disruption was Ekhi. Now it is Amida:
+a threat to the world as it stands,
+
+15
+00:00:36,475 --> 00:00:38,230
+one that demands every measure available,
+
+16
+00:00:38,310 --> 00:00:43,180
+with effects that could reach
+the whole planet, and possibly beyond.
+
+17
+00:00:43,600 --> 00:00:47,400
+And risk was Caution,
+a mild danger to whoever stood nearby.
+
+18
+00:00:47,480 --> 00:00:51,360
+Now it is Critical: harm that comes fast,
+or comes hard, with no way back.
+
+19
+00:00:51,780 --> 00:00:53,810
+So the file still calls it a tool.
+
+20
+00:00:53,890 --> 00:00:56,340
+It also calls it
+something no one can hold.
+
+21
+00:00:57,660 --> 00:00:59,400
+The procedures don't ease into it.
+
+22
+00:00:59,480 --> 00:01:04,540
+SCP-6820 is to be shut down, or destroyed,
+or both, as soon as possible.
+
+23
+00:01:04,960 --> 00:01:07,630
+And in the same breath,
+they admit they can't.
+
+24
+00:01:07,710 --> 00:01:11,860
+Nothing the Foundation has can
+switch it off, or even slow it down.
+
+25
+00:01:11,940 --> 00:01:16,020
+All they can do is damage its structure,
+and the damage never lasts.
+
+26
+00:01:16,440 --> 00:01:19,790
+Project ANTIKILL is over.
+The file calls it deprecated.
+
+27
+00:01:19,870 --> 00:01:23,110
+In its place, a new project is founded,
+and given a new name.
+
+28
+00:01:23,190 --> 00:01:23,990
+OVERKILL.
+
+29
+00:01:24,430 --> 00:01:26,110
+Its staff come from ANTIKILL,
+
+30
+00:01:26,190 --> 00:01:29,630
+and it now runs every attempt
+to neutralize the weapon.
+
+31
+00:01:29,710 --> 00:01:33,150
+Administration puts virtually
+unlimited resources behind it.
+
+32
+00:01:33,570 --> 00:01:36,480
+But almost no one may
+know OVERKILL exists.
+
+33
+00:01:36,560 --> 00:01:38,180
+Only those who need to.
+
+34
+00:01:38,260 --> 00:01:41,790
+The fewer minds that hold it,
+the less it crosses into the Noosphere.
+
+35
+00:01:42,210 --> 00:01:43,550
+Then comes the defense.
+
+36
+00:01:43,630 --> 00:01:48,310
+Outside the chamber, the Foundation
+has set up thirteen PH-GOS units,
+
+37
+00:01:48,390 --> 00:01:52,280
+the same kind of reality anchor
+that forms the weapon's own Section B.
+
+38
+00:01:52,360 --> 00:01:55,760
+Their job is to limit how far
+the weapon can reach into reality,
+
+39
+00:01:55,840 --> 00:01:57,490
+and to fight Section B itself.
+
+40
+00:01:57,910 --> 00:02:02,280
+Section B was the weapon's hands,
+the part built to rewrite reality.
+
+41
+00:02:02,360 --> 00:02:05,810
+Now the Foundation has built thirteen
+more, to push back against it.
+
+42
+00:02:05,890 --> 00:02:09,130
+The file shows one of them:
+PH-GOS, Mark Two.
+
+43
+00:02:09,550 --> 00:02:11,920
+The array has to be watched
+without a break.
+
+44
+00:02:12,000 --> 00:02:15,750
+A dedicated OVERKILL team repairs
+and adjusts it on the spot,
+
+45
+00:02:15,830 --> 00:02:18,620
+hardware or software,
+whenever it's needed.
+
+46
+00:02:18,700 --> 00:02:22,930
+Every malfunction, every interference
+with the Sinks, is written down.
+
+47
+00:02:23,350 --> 00:02:26,280
+And every document about SCP-6820,
+and about both projects,
+
+48
+00:02:26,360 --> 00:02:29,725
+is uploaded to a backup
+outside this universe:
+
+49
+00:02:29,805 --> 00:02:32,462
+Extra-Universal Backup Mechanism Delta.
+
+50
+00:02:32,542 --> 00:02:36,910
+The reason given is short.
+To avoid further risk of information loss.
+
+51
+00:02:37,330 --> 00:02:39,710
+Further.
+Information has already been lost.
+
+52
+00:02:40,130 --> 00:02:41,807
+On the side, they are to chase any
+
+53
+00:02:41,887 --> 00:02:44,700
+improvement to reality
+anchors they can find.
+
+54
+00:02:44,780 --> 00:02:47,380
+Because without one, the file predicts,
+
+55
+00:02:47,460 --> 00:02:50,890
+the weapon's central systems will
+mutate beyond any containment.
+
+56
+00:02:50,970 --> 00:02:53,710
+The limit it gives is eighteen weeks,
+at most.
+
+57
+00:02:55,030 --> 00:02:58,910
+And if the Sinks fail? The procedures
+have an answer for that too.
+
+58
+00:02:59,330 --> 00:03:00,630
+If most of them go critical,
+
+59
+00:03:00,710 --> 00:03:04,480
+or stop working, at the same time,
+everyone abandons the chamber.
+
+60
+00:03:04,560 --> 00:03:07,890
+Every termination effort
+in progress stops at once.
+
+61
+00:03:07,970 --> 00:03:12,090
+They must not provoke the weapon,
+or suffer the effects of its RAGE-STATE.
+
+62
+00:03:12,510 --> 00:03:13,242
+Suffer.
+
+63
+00:03:13,322 --> 00:03:15,342
+Then the valves are turned.
+
+64
+00:03:15,422 --> 00:03:19,102
+Every fluid line is redirected
+into the central computing node,
+
+65
+00:03:19,182 --> 00:03:21,762
+and the node is flooded
+with hydrochloric acid,
+
+66
+00:03:21,842 --> 00:03:25,722
+until its main computing systems
+are under, and can no longer work.
+
+67
+00:03:26,142 --> 00:03:27,832
+That buys a short window.
+
+68
+00:03:27,912 --> 00:03:31,192
+While the weapon is busy taking
+the new material into itself,
+
+69
+00:03:31,272 --> 00:03:32,822
+the team rebuilds the Sinks.
+
+70
+00:03:33,242 --> 00:03:36,730
+And they can't do it often.
+The file says to use it sparingly,
+
+71
+00:03:36,810 --> 00:03:40,312
+so that whatever the weapon has
+adapted for the moment is lost again
+
+72
+00:03:40,392 --> 00:03:42,702
+before the next RAGE-STATE.
+
+73
+00:03:43,122 --> 00:03:43,922
+Anguish.
+
+74
+00:03:44,062 --> 00:03:47,142
+Use the acid too often,
+and the weapon keeps what it learns.
+
+75
+00:03:47,562 --> 00:03:50,882
+Below the procedures, the file
+attaches a piece of recent footage.
+
+76
+00:03:50,962 --> 00:03:53,782
+Its caption reads:
+Section A, in RAGE-STATE.
+
+77
+00:03:54,202 --> 00:03:54,977
+Witness.
+
+78
+00:03:55,057 --> 00:03:58,587
+Three times now, the procedures
+have used that word, RAGE-STATE,
+
+79
+00:03:58,667 --> 00:04:00,757
+and not once have they said what it is.
+
+80
+00:04:00,837 --> 00:04:05,907
+And each time, beside it, a footnote
+has appeared, a single word in red.
+
+81
+00:04:05,987 --> 00:04:08,057
+Nothing here says who put them there.
+
+82
+00:04:09,427 --> 00:04:12,507
+Then the file describes what
+is living under Site One now.
+
+83
+00:04:12,927 --> 00:04:17,447
+SCP-6820 is, in its words, a
+superintelligent, autonomous eigenweapon.
+
+84
+00:04:17,527 --> 00:04:20,607
+It inhabits a colossal facility
+that keeps itself running,
+
+85
+00:04:20,687 --> 00:04:23,887
+beneath Secure Administration Site One.
+
+86
+00:04:24,307 --> 00:04:28,267
+It has a PH-GOS of its own,
+its own way to rewrite reality,
+
+87
+00:04:28,347 --> 00:04:31,367
+and that alone ranks it
+as a Class Nine reality-bender.
+
+88
+00:04:31,787 --> 00:04:35,282
+It was built to run forever:
+to keep SCP-6820-A from existing,
+
+89
+00:04:35,362 --> 00:04:37,196
+by inventing creative solutions
+
+90
+00:04:37,276 --> 00:04:40,437
+and adaptations to any
+threat from outside.
+
+91
+00:04:40,517 --> 00:04:43,957
+Creativity simulations
+were already on Section D's list,
+
+92
+00:04:44,037 --> 00:04:45,427
+back in two thousand six.
+
+93
+00:04:45,847 --> 00:04:48,807
+Its computing power
+exceeds the human brain.
+
+94
+00:04:48,887 --> 00:04:51,487
+So part of it is stored
+outside the Noosphere,
+
+95
+00:04:51,567 --> 00:04:54,967
+outside the set of ideas human
+beings are capable of having.
+
+96
+00:04:55,387 --> 00:04:58,863
+And that, the file says,
+has left it partly corrupted.
+
+97
+00:04:58,943 --> 00:05:00,087
+By SCP-6820-A.
+
+98
+00:05:00,507 --> 00:05:05,047
+Go back to that first meeting.
+Genevieve said the concept was so large
+
+99
+00:05:05,127 --> 00:05:08,067
+that it only partly overlapped
+with human thought.
+
+100
+00:05:08,147 --> 00:05:11,767
+Take it out of human thought,
+said Gears, and there's no risk.
+
+101
+00:05:11,847 --> 00:05:15,007
+Her answer was careful.
+As far as we understand it.
+
+102
+00:05:15,427 --> 00:05:19,290
+Which brings back the first
+question the first file asked.
+
+103
+00:05:19,370 --> 00:05:22,507
+What was SCP-6820-A?
+This time, the file answers.
+
+104
+00:05:22,927 --> 00:05:24,767
+It shows it first as a picture.
+
+105
+00:05:24,847 --> 00:05:28,912
+The caption calls it a visualization
+of SCP-6820-A's memeplex:
+
+106
+00:05:28,992 --> 00:05:32,387
+the largest cross-section
+a human can comprehend.
+
+107
+00:05:32,807 --> 00:05:37,117
+Then in words. SCP-6820-A is "an extremely
+dense thought." A memeplex,
+
+108
+00:05:37,197 --> 00:05:41,337
+a tightly bound web of ideas,
+built around hatred, and hyper-logical.
+
+109
+00:05:41,417 --> 00:05:42,777
+Roughly, the file says,
+
+110
+00:05:42,857 --> 00:05:47,007
+it can be described as "the difference
+between life and death."
+
+111
+00:05:47,427 --> 00:05:49,157
+And it means that precisely.
+
+112
+00:05:49,237 --> 00:05:52,354
+SCP-6820-A is an exact
+description of what it takes
+
+113
+00:05:52,434 --> 00:05:55,907
+for any arrangement
+of particles to count as alive.
+
+114
+00:05:55,987 --> 00:05:58,747
+And, on the other side,
+as dead, or inanimate.
+
+115
+00:05:59,167 --> 00:06:01,837
+Inside that description sit smaller ideas.
+
+116
+00:06:01,917 --> 00:06:05,027
+The file names five, and warns
+the list is not complete.
+
+117
+00:06:05,447 --> 00:06:08,487
+A process, in theory,
+for reversing entropy,
+
+118
+00:06:08,567 --> 00:06:12,367
+the slide of everything toward disorder,
+on a large scale, in one place.
+
+119
+00:06:12,787 --> 00:06:15,227
+The particular physical
+properties of hatred.
+
+120
+00:06:15,647 --> 00:06:18,227
+The molecular structure
+of hydrochloric acid.
+
+121
+00:06:18,307 --> 00:06:21,507
+The same acid the procedures
+pour into the weapon's core.
+
+122
+00:06:21,927 --> 00:06:23,247
+The quality of "adaptiveness."
+
+123
+00:06:23,667 --> 00:06:25,847
+And the state of being
+"vaguely-reptilian."
+
+124
+00:06:26,267 --> 00:06:27,847
+A week after the activation,
+
+125
+00:06:27,927 --> 00:06:32,077
+the pattern pulled from the weapon's
+core looked most like a reptile.
+
+126
+00:06:32,157 --> 00:06:34,987
+Now the word is written
+into the concept itself.
+
+127
+00:06:35,407 --> 00:06:38,787
+And hatred. The first file listed
+universal hatred of SCP-6820-A
+
+128
+00:06:38,867 --> 00:06:44,047
+as something to investigate.
+Gears marked it inconclusive.
+
+129
+00:06:44,127 --> 00:06:47,265
+Here, hatred is one of the things
+SCP-6820-A is made of.
+
+130
+00:06:47,345 --> 00:06:51,547
+Whether that is why everyone hated it,
+the file does not say.
+
+131
+00:06:52,917 --> 00:06:56,473
+For much of known history,
+the file says, SCP-6820-A had a body:
+
+132
+00:06:56,553 --> 00:06:58,321
+an essophysical embodiment,
+
+133
+00:06:58,401 --> 00:07:01,817
+an idea given a physical shape,
+out in the real world.
+
+134
+00:07:02,237 --> 00:07:05,357
+And nothing could end it,
+because it was neither alive nor dead.
+
+135
+00:07:05,437 --> 00:07:08,397
+How do you kill the line between the two?
+
+136
+00:07:08,867 --> 00:07:12,247
+That lasted until the day the weapon
+tore it out of the Noosphere.
+
+137
+00:07:12,667 --> 00:07:14,927
+Since then, the weapon's
+core has kept advancing,
+
+138
+00:07:15,007 --> 00:07:17,837
+until its "mental" capacity
+far exceeds a human's.
+
+139
+00:07:17,917 --> 00:07:20,507
+And that, the file says, has made it prey.
+
+140
+00:07:20,927 --> 00:07:23,237
+Prey to what the file calls "foreign
+
+141
+00:07:23,317 --> 00:07:25,747
+ideatic predators."
+Predators made of ideas,
+
+142
+00:07:25,827 --> 00:07:29,847
+from outside human thought.
+SCP-6820-A is one of them.
+
+143
+00:07:30,267 --> 00:07:33,217
+And SCP-6820-A does not hold still.
+
+144
+00:07:33,297 --> 00:07:35,483
+Its conceptual fabric adapts,
+and mutates fast,
+
+145
+00:07:35,563 --> 00:07:40,007
+and every change puts the machine
+under heavy computational strain.
+
+146
+00:07:40,427 --> 00:07:43,367
+Left unchecked,
+that strain opens a weak moment.
+
+147
+00:07:43,447 --> 00:07:45,810
+In that moment, SCP-6820-A can corrupt
+
+148
+00:07:45,890 --> 00:07:48,717
+the part of the machine's intelligence
+
+149
+00:07:48,797 --> 00:07:50,527
+that thinks beyond human ideas.
+
+150
+00:07:50,946 --> 00:07:53,726
+When that happens,
+the central node sends out an error.
+
+151
+00:07:53,806 --> 00:07:56,646
+The file gives its name: RAGE-STATE EVENT.
+
+152
+00:07:57,066 --> 00:07:57,866
+Despair.
+
+153
+00:07:57,964 --> 00:08:01,154
+Then the machine begins
+rewriting reality around itself.
+
+154
+00:08:01,234 --> 00:08:04,124
+The changes adapt,
+and, in the file's words,
+
+155
+00:08:04,204 --> 00:08:06,724
+they are "directly prejudicial
+to life." It is the same
+
+156
+00:08:06,804 --> 00:08:11,004
+phrase Gears used for the thing
+he could no longer remember.
+
+157
+00:08:11,424 --> 00:08:12,704
+And at the same moments,
+
+158
+00:08:12,784 --> 00:08:16,574
+Site One's secure database is corrupted,
+beyond repair.
+
+159
+00:08:16,654 --> 00:08:20,164
+The archive that sat in the weapon's
+own blueprint, as Section G.
+
+160
+00:08:20,584 --> 00:08:22,544
+That is what the Sinks are holding back.
+
+161
+00:08:22,624 --> 00:08:24,344
+That is what the acid is for.
+
+162
+00:08:24,764 --> 00:08:28,074
+Then the paragraph goes on,
+and something changes.
+
+163
+00:08:28,154 --> 00:08:32,614
+The spacing breaks apart. Some
+of the words switch to a different type,
+
+164
+00:08:32,694 --> 00:08:34,724
+as if someone else were at the keyboard.
+
+165
+00:08:35,144 --> 00:08:36,914
+When perceived at the correct angle,
+
+166
+00:08:36,994 --> 00:08:40,884
+SCP-6820-A is loathsome,
+disgusting, and malevolent.
+
+167
+00:08:41,304 --> 00:08:45,204
+And beneath it, pushed to the right
+edge of the page, one more line.
+
+168
+00:08:45,624 --> 00:08:46,684
+It must be destroyed.
+
+169
+00:08:47,104 --> 00:08:47,836
+Mutual.
+
+170
+00:08:47,916 --> 00:08:50,916
+The weapon was built
+to destroy SCP-6820-A.
+
+171
+00:08:50,996 --> 00:08:53,616
+Now the weapon itself must be destroyed.
+
+172
+00:08:53,696 --> 00:08:56,276
+The pages that follow
+record how they tried.
+

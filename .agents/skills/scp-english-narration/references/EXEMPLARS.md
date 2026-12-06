@@ -61,3 +61,42 @@ pass the user has not finally approved yet. Rule tags refer to
 |---|---|---|---|
 | "Notice what Gears has done. He has put two explanations on the table. Maybe the machine invented its own target. Or maybe it is just doing its job. He admits the evidence doesn't settle it. What he's sure of is how he feels about something he can no longer remember." | P02 M19 | approved | Reflection only after the performed notes; keeps both hypotheses; ends on the human turn |
 | "An idea with a body. Which is exactly what Genevieve described in that meeting." | P02 M16 | approved | Short callback ties new evidence to an earlier scene without overclaiming |
+
+## 8. Document change and labels side by side (B7, E1.3) — SCP-6820 P03, approved 2026-12-04
+
+| Line | Where | Status | Why it works |
+|---|---|---|---|
+| "The second file has no date, and no author. It opens the way the first one did, with a row of labels. Almost every one of them has changed." | P03 M20 | approved | Document change signposted by what the listener can compare, not by filing language |
+| "So the file still calls it a tool. It also calls it something no one can hold." | P03 M20 | approved | Ends a label list on the contradiction inside it (Thaumiel + Apollyon), not a summary |
+
+## 9. Quoting inside the narration, not beside it (user direction 2026-12-04)
+
+User (P03): long dossier passages should be told compactly where they are administrative, with verbatim quotes kept for the important points, **woven into the narration** so it never feels like "one paragraph written, one paragraph copied". First occurrence; not yet a rule.
+
+| Line | Where | Status | Why it works |
+|---|---|---|---|
+| "Then in words. SCP-6820-A is \"an extremely dense thought.\" … Roughly, the file says, it can be described as \"the difference between life and death.\"" | P03 M23 | approved | The quote sits inside a narrator sentence with its attribution ("the file says"), so the register does not jump |
+| "The reason given is short. To avoid further risk of information loss." / "Further. Information has already been lost." | P03 M21 | approved | A compact procedure line, then one source word picked out (B4) |
+| "Then the paragraph goes on, and something changes. The spacing breaks apart. Some of the words switch to a different type, as if someone else were at the keyboard." | P03 M24 | approved | Sets up a verbatim intrusive line by describing its form (ĐC comparison labelled), then lets it land unexplained |
+| "They must not provoke the weapon, or suffer the effects of its RAGE-STATE." → [processed] "Suffer." | P03 M22 | approved | Intrusive footnote as its own line right after the trigger word, so the edit can treat it separately (user design) |
+
+## 10. Labels go on screen; the voice follows a person (E1.9) — catch-up run 2026-12-05
+
+Evidence for rule E1.9. Before texts come from `scripts-en/SCP-6820/archive/part02-review-before-m16-handoff-2026-12-03.md` and `…-before-list-cadence-2026-12-03.md`.
+
+| Before (flag) | After | Where | Status | Reason |
+|---|---|---|---|---|
+| "August the twelfth, two thousand twenty-one. An investigation opens. Drygioni Protocol. Investigation 6820-A. Initial findings." | "On August the twelfth, two thousand twenty-one, Director Charles Gears records his initial findings." | P02 M16-001 | user-fixed (user chose this direction 2026-12-03: the protocol name and investigation code go on the card and are not read aloud) | A header recited as fragments; now a person doing something, with the labels on screen |
+| "Drygioni, remember, marks something the Overseers are investigating. And the man writing this report is Director Charles Gears. Project ANTIKILL's director. The same Gears who sat at that table in two thousand six. Now he's investigating his own project." | "Gears was at that table in two thousand six. He led Project ANTIKILL. Now, with the Overseers investigating the project, he's going through its records." | P02 M16-002 | user-fixed (same decision) | Callback first, then the turn; the label gloss is gone |
+| "A formal sub-proposal, ANTIKILL number thirteen thousand two hundred twenty-five, signed by Director Harlow Genevieve of the Essophysics Department. The woman who called that meeting is now asking the Foundation to build something." | "Director Harlow Genevieve, the woman who called that meeting, is now asking the Foundation to build a weapon. The proposal comes from her Essophysics Department." | P02 M11-002 | approved (my follow-up pass on the same principle, 2026-12-03; the user approved the new takes) | Document number dropped from the voice; the person and the ask lead |
+| "Section D, Secondary Computing: extra server power for side tasks. The proposal predicts what those functions will be. Self-optimization. Heuristic and metaheuristic analysis, which means … Creativity simulations. And one more item, blacked out." | "Section D gives the central node extra computing power. The proposal expects it to help the system improve itself, solve problems using rules of thumb, choose which rules to apply, and even simulate creativity. One more function is blacked out." | P02 M13-006 | approved (same pass) | A recited field list turned into what the section does |
+| "At the top, two numbers. Documents reviewed: one hundred seventy-seven. Documents remaining: twenty-two thousand, four hundred and six. So everything that follows comes from less than one percent of the paperwork." | "Gears has reviewed one hundred seventy-seven documents. He still has twenty-two thousand, four hundred and six to go. Less than one percent of the paperwork has been reviewed." | P02 M16-003 | approved (same pass) | Form fields ("Documents reviewed:") read aloud → the investigator's progress |
+
+Note (do not copy blindly): the new M16-003 ends on "has been reviewed", which is a passive summary. The earlier "So everything that follows comes from less than one percent of the paperwork" ended on a turn (E1.6). Next time, keep the agent version **and** the turn.
+
+## 11. Corrections after approval — SCP-6820 P03, 2026-12-04 (catch-up run 2026-12-05)
+
+| Before | After | Where | Status | Reason |
+|---|---|---|---|---|
+| (wording not preserved: the old line had OVERKILL inside one sentence together with the staffing fact; `sync-script` did not keep old text then; it does now) | "Project ANTIKILL is over. The file calls it deprecated. In its place, a new project is founded, and given a new name. OVERKILL." + new line "Its staff come from ANTIKILL, and it now runs every attempt to neutralize the weapon. …" | P03 M21-003, M21-011 | user-fixed (user chose option K2, 2026-12-04) | Split in two so the name lands last, alone (E1.5); the staffing fact moves to the next line. The edit then gave "OVERKILL." a title card and 1.8 s of silence |
+| "Below the procedures, the file attaches a recording. Its caption reads: Section A, in RAGE-STATE." … "Witness." … "Recent footage, the caption ends." | "Below the procedures, the file attaches a piece of recent footage. Its caption reads: Section A, in RAGE-STATE." … "Witness." (line removed) | P03 M22-009, M22-011 removed | user-fixed (user chose option W1, 2026-12-04; reason not quoted in the record) | The tail of the caption was read on its own line after the footage. Folding "recent footage" into the set-up removed a line and a 2.5 s pause; the footage and the intrusive "Witness." end the beat |

@@ -60,6 +60,25 @@ Established on SCP-6820 (2026-12-01/02). Tools live in `tools/capcut/`.
 An approved video clip must be placed as playable footage. If the builder
 only supports stills for that beat, implement/verify real video placement or
 stop; a frame grab is not a substitute unless the user approved it.
+`capcut_draft.Draft.video()` places real footage (SCP-6820 P03, 2026-12-04):
+pre-render the clip with ffmpeg to its exact edit length, 1080p, grade and
+speed baked in (ping-pong when it must run longer), so the segment keeps
+speed 1.0 and the editor needs no CapCut speed curve. A clip named in
+consecutive beats is placed once across them (see `scp6820_p03.py`). The same
+clip in beats that are *not* consecutive is a separate run: render one file at
+the longest run's length (the placement guard matches the edit-plan file name)
+and place each run from the file's start. A union across all its beats would
+cover everything in between (SCP-6820 P03 v2: RAGE-STATE at M21 and M22).
+Word-level cuts that a subtitle cue cannot express (red notes, a title on one
+word) are energy-measured, stored relative to their line, and pinned to the
+take they were measured on, so a retake elsewhere does not invalidate them.
+A word the user wants to restyle/animate in CapCut is a CapCut text layer, not
+a PNG: write it in the edit plan as `text:<the text>` (the placement guard
+matches it by its text) and harvest the user's later styling back into the
+builder (SCP-6820 P03 r16: "RAGE STATE", Typewriter). A voice filter the user
+applies by hand is harvested the same day into `templates.json` +
+`character_voice_fx.json` (with any clip gain they set) and applied by the
+builder to every matching clip (P03 r17: Glitchy 100 on all red notes).
 
 Every part builder starts with `timeline_guard.require_fresh(EPISODE, part)`.
 It stops the build when the timeline is STALE or PROVISIONAL (user 2026-12-02).
@@ -194,3 +213,21 @@ voice work point here). Build the list from `data/assets.json` (non-rejected
 assets actually used), not from memory. Never mark a licence verified that was
 not read; e.g. Mixkit SFX licence text needs the user to confirm it in a
 browser once, TiếngĐộng has no explicit licence.
+
+## 8. Learning loop: automatic after the draft is approved (user, 2026-12-05)
+
+The project improves across parts only through files. Read
+`production/EDIT_LESSONS.md` before writing an edit plan.
+
+**Trigger: the user approves the CapCut draft that contains a part.** In the
+same turn, without being asked, run the part's full learning pass:
+1. `python3 tools/learning/learning_audit.py digest --project SCP-XXXX --part N`.
+2. Script + voice: `scp-english-narration` §4 (exemplars, user corrections,
+   promote/demote rules, TTS notes).
+3. Edit: add what the user kept, changed or rejected across the part's
+   review rounds and drafts (picture, text, sound, timing) to
+   `EDIT_LESSONS.md` with date and evidence; effect values as in §5.
+4. One `record` per phase: `learning_audit.py record --project SCP-XXXX
+   --part N --phase script|voice|edit --summary "<Vietnamese>"`.
+5. `learning_audit.py audit` must show the part `OK` with 0 open signals;
+   include a short Vietnamese summary of what was learned in the reply.

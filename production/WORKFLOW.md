@@ -98,6 +98,10 @@ draft placements against that handoff before saving a production draft.
 Don't use a rough assembly with missing tracks or stand-ins as the production
 handoff. See `templates/CAPCUT_EDIT_TEMPLATE.md`.
 
+**When the user approves the draft containing a part, run that part's
+learning pass automatically** (script + voice + edit;
+`.agents/skills/scp-capcut-builder/SKILL.md` §8). No separate request needed.
+
 Follow actual voice and designed sound timing, not an old sample timeline.
 Keep speech, atmosphere, SFX and music separable. Check audio-only comprehension.
 Do not claim app testing, playback, generated assets or rendering without doing it.

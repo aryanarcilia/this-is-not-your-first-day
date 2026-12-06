@@ -52,8 +52,19 @@ reason and source for any new image), shown to the user before editing.
 
 ## 4. Learning loop: upgrade this skill after every part
 
-Run when the user **approves a part** (script), and again when its **voice
-takes are reviewed**. Record everything in the changelog below.
+**Trigger (user, 2026-12-05): run automatically, without being asked, when
+the user approves the CapCut draft that contains the part.** One pass then
+covers the part's script corrections, voice review and edit decisions
+(edit side: `scp-capcut-builder` §8). Do not run separate passes at script
+or voice approval; the data (`text_history`, takes, review notes) keeps
+everything until then. Record everything in the changelog below.
+
+0. **Start from the data, not from memory.** Run
+   `python3 tools/learning/learning_audit.py digest --project SCP-XXXX --part N`.
+   It lists every revised line with its earlier wording (`sync-script` keeps
+   `text_history` since 2026-12-05; whether the change came after approval),
+   removed lines, same-text retakes, QC problems and the user's review notes,
+   each marked `MỚI` or `đã có`.
 
 1. **Harvest.** From the approved script, pick lines that clearly meet a rule
    and add them to `references/EXEMPLARS.md` with: line, part/scene, which
@@ -73,7 +84,17 @@ takes are reviewed**. Record everything in the changelog below.
 6. **Sources.** Add a new external source to `references/SOURCES.md` only after
    reading it directly (URL, date read, what was taken). Search snippets are
    not sources.
-7. Report in Vietnamese what was added, promoted or changed.
+7. **Record the pass**, even when nothing was promoted:
+   `python3 tools/learning/learning_audit.py record --project SCP-XXXX --part N
+   --phase script|voice --summary "<Vietnamese>" [--covered <IDs reviewed but
+   not harvested>]`. A record covers every signal up to its time; later
+   changes show up again in `audit`.
+8. Report in Vietnamese what was added, promoted or changed.
+
+`python3 tools/learning/learning_audit.py audit` lists, per part, approved
+milestones (script, voice, edit) without a record (`CHƯA HỌC`) and correction
+signals not yet in any lesson file. Run it at the start of a new part and
+before closing an episode.
 
 ## Changelog
 
@@ -82,3 +103,7 @@ takes are reviewed**. Record everything in the changelog below.
 | 2026-12-02 | Skill created; Part E in NARRATOR_MOVES_EN; seeds: SOURCES (7 read sources), EXEMPLARS (P01 approved lines, P02 style-pass pairs), TTS_NOTES (P00 number-drop) | User criticism of P02 M12 line; P02 style pass (20 flags) |
 | 2026-12-02 | Learning loop run 1 (SCP-6820 P02 approved): 6 new approved exemplars (sections 2, 3, 7); 10 P02 style-pass pairs moved from proposed to approved. No rule promoted: the only user correction so far (editor's aside, M12) appears in one part; promote if it recurs. TTS items still untested (P02 not voiced) | P02 approval 2026-12-02 |
 | 2026-12-02 | TTS rules 1–4 added (silent one-word take, text_match unreliable, listen-first short/number lines, attach-to-neighbour fallback); `audio_qc` in voice_tool | User: P02 M16-010 silent; P00 dropped number |
+| 2026-12-04 | Learning loop run 2 (SCP-6820 P03 approved): 6 approved exemplars (new sections 8–9). User direction recorded in §9: compress administrative text, keep verbatim quotes at key points woven into narrator sentences. Not promoted (first occurrence). New TTS watch items: five one-word note lines (Suffer./Anguish./Witness./Despair./Mutual.) and "RAGE-STATE" in caps; record results at voice review | P03 approval 2026-12-04 |
+| 2026-12-04 | Voice review SCP-6820 P03 (66/66 approved by user in Studio): TTS rule 3 gains a first fallback (spoken-only trailing ellipsis for a one-word line silent twice; worked on "Anguish.", "Despair."); "RAGE-STATE"→"rage state" pronunciation confirmed | TTS_NOTES 2026-12-04 rows |
+| 2026-12-05 | Learning loop made checkable: `tools/learning/learning_audit.py` (audit/digest/record, log in `knowledge/learning_log.json`), `sync-script` keeps `text_history`; edit lessons in `production/EDIT_LESSONS.md`. Catch-up run over SCP-6820 P00–P03: EXEMPLARS §10–11 (P02 M16 label handoff + follow-up pass, P03 K2/W1); **rule E1.9 promoted** (labels on screen, voice follows a person) with E2 flag row; TTS rows PH-GOS and gateway TEXT_MISMATCH retake | User 2026-12-05 "Hãy làm cơ chế này"; evidence in EXEMPLARS §9–10 across P02 and P03 |
+| 2026-12-05 | Trigger fixed: one automatic pass per part when the user approves the CapCut draft containing it (script + voice + edit); no separate passes at script/voice approval | User 2026-12-05 chose "Sau khi dựng xong part" |

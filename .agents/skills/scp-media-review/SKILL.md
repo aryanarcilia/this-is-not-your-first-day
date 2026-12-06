@@ -118,3 +118,12 @@ For a revision, use the same page, omit `--title`, pass a new `--round`
 cue to every player; use it only when the same time means the same thing in
 all variants. Images (`.jpg/.png/.webp`) are allowed as media for picture
 comparisons.
+
+**Several decisions on one page (e.g. a SFX shortlist with many cues):** put
+`--group "<CUE-ID> · <short name>" "<context>"` before each cue's `--media`
+items (argument order matters). Each group renders as its own numbered box
+with a sticky jump bar. Give the group context three lines: *Khi nào*
+(time · line ID · the spoken line), *Hình* (what is on screen), *Mục đích*
+(what the sound must make the listener understand, what to avoid). Keep the
+per-player note short: entry time plus source/license. Added after the user
+could not tell cues apart on a flat 38-player page (2026-12-04).

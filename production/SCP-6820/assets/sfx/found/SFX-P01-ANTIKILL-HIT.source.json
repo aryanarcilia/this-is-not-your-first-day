@@ -1,0 +1,20 @@
+{
+  "asset_id": "SFX-P01-ANTIKILL-HIT",
+  "cue_id": "P01-ANTIKILL-HIT",
+  "candidate_id": "C04",
+  "title": "Cinematic impact echo",
+  "source": "mixkit",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/cinematic-impact/#sfx-780",
+  "source_audio_url": "https://assets.mixkit.co/active_storage/sfx/780/780.wav",
+  "original_url": "https://assets.mixkit.co/active_storage/sfx/780/780.wav",
+  "conversion_note": "",
+  "license": "Mixkit Sound Effects Free License",
+  "license_class": "ok",
+  "creator": "Mixkit",
+  "credit_text": null,
+  "content_type": "audio/wav",
+  "size_bytes": 2047286,
+  "downloaded_at_utc": "2026-12-04T09:39:58+00:00",
+  "rights_status": "license text not machine-read; confirm Sound Effects Free License once in a browser",
+  "music": false
+}

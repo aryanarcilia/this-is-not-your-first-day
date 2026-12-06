@@ -1,0 +1,2182 @@
+{
+  "part": "P03",
+  "built_at": "2026-12-04T09:47:52+00:00",
+  "provisional": false,
+  "inputs_hash": "cae46449eab37269",
+  "settings": {
+    "gap_same_speaker_s": 0.3,
+    "gap_speaker_change_s": 0.45,
+    "gap_scene_s": 1.2,
+    "aligner": "proportional+pauses",
+    "max_line_chars": 42,
+    "max_lines": 2,
+    "min_cue_s": 0.8,
+    "max_cue_s": 7.0,
+    "redaction_text": "█████",
+    "speaker_labels": true,
+    "estimate_cps": 15.0,
+    "trim_head_pad_s": 0.05,
+    "trim_tail_pad_s": 0.12
+  },
+  "audio": {
+    "file": "production/SCP-6820/voice/assembled/part03.wav",
+    "sample_rate": 24000,
+    "duration_s": 536.396,
+    "sha256": "d2aee2d0e728531c351b6146efa650862492b7571f6c6785c9f6e1bdf048eadd",
+    "stems": [
+      {
+        "role": "NARRATOR",
+        "file": "production/SCP-6820/voice/assembled/stems/part03/part03.NARRATOR.wav",
+        "sha256": "d2aee2d0e728531c351b6146efa650862492b7571f6c6785c9f6e1bdf048eadd"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "line_id": "P03-M20-001",
+      "scene": "M20",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 0.0,
+      "end_s": 8.32,
+      "speech_start_s": 0.0,
+      "speech_end_s": 8.2
+    },
+    {
+      "line_id": "P03-M20-002",
+      "scene": "M20",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 8.62,
+      "end_s": 13.14,
+      "speech_start_s": 8.62,
+      "speech_end_s": 13.02
+    },
+    {
+      "line_id": "P03-M20-003",
+      "scene": "M20",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 13.44,
+      "end_s": 19.48,
+      "speech_start_s": 13.44,
+      "speech_end_s": 19.36
+    },
+    {
+      "line_id": "P03-M20-004",
+      "scene": "M20",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 19.78,
+      "end_s": 32.12,
+      "speech_start_s": 19.78,
+      "speech_end_s": 32.0
+    },
+    {
+      "line_id": "P03-M20-005",
+      "scene": "M20",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 32.42,
+      "end_s": 43.3,
+      "speech_start_s": 32.42,
+      "speech_end_s": 43.18
+    },
+    {
+      "line_id": "P03-M20-006",
+      "scene": "M20",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 43.6,
+      "end_s": 51.48,
+      "speech_start_s": 43.6,
+      "speech_end_s": 51.36
+    },
+    {
+      "line_id": "P03-M20-007",
+      "scene": "M20",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 51.78,
+      "end_s": 56.46,
+      "speech_start_s": 51.78,
+      "speech_end_s": 56.34
+    },
+    {
+      "line_id": "P03-M21-001",
+      "scene": "M21",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 57.66,
+      "end_s": 64.66,
+      "speech_start_s": 57.66,
+      "speech_end_s": 64.54
+    },
+    {
+      "line_id": "P03-M21-002",
+      "scene": "M21",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 64.96,
+      "end_s": 76.14,
+      "speech_start_s": 64.96,
+      "speech_end_s": 76.02
+    },
+    {
+      "line_id": "P03-M21-003",
+      "scene": "M21",
+      "role": "NARRATOR",
+      "take": 2,
+      "estimated": false,
+      "start_s": 76.44,
+      "end_s": 84.08,
+      "speech_start_s": 76.44,
+      "speech_end_s": 83.96
+    },
+    {
+      "line_id": "P03-M21-011",
+      "scene": "M21",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 84.38,
+      "end_s": 93.27,
+      "speech_start_s": 84.43,
+      "speech_end_s": 93.15
+    },
+    {
+      "line_id": "P03-M21-004",
+      "scene": "M21",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 93.57,
+      "end_s": 101.91,
+      "speech_start_s": 93.57,
+      "speech_end_s": 101.79
+    },
+    {
+      "line_id": "P03-M21-005",
+      "scene": "M21",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 102.21,
+      "end_s": 117.61,
+      "speech_start_s": 102.21,
+      "speech_end_s": 117.49
+    },
+    {
+      "line_id": "P03-M21-006",
+      "scene": "M21",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 117.91,
+      "end_s": 129.25,
+      "speech_start_s": 117.91,
+      "speech_end_s": 129.13
+    },
+    {
+      "line_id": "P03-M21-007",
+      "scene": "M21",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 129.55,
+      "end_s": 143.05,
+      "speech_start_s": 129.55,
+      "speech_end_s": 142.93
+    },
+    {
+      "line_id": "P03-M21-008",
+      "scene": "M21",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 143.35,
+      "end_s": 157.03,
+      "speech_start_s": 143.35,
+      "speech_end_s": 156.91
+    },
+    {
+      "line_id": "P03-M21-009",
+      "scene": "M21",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 157.33,
+      "end_s": 159.83,
+      "speech_start_s": 157.33,
+      "speech_end_s": 159.71
+    },
+    {
+      "line_id": "P03-M21-010",
+      "scene": "M21",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 160.13,
+      "end_s": 173.83,
+      "speech_start_s": 160.13,
+      "speech_end_s": 173.71
+    },
+    {
+      "line_id": "P03-M22-001",
+      "scene": "M22",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 175.03,
+      "end_s": 179.03,
+      "speech_start_s": 175.03,
+      "speech_end_s": 178.91
+    },
+    {
+      "line_id": "P03-M22-002",
+      "scene": "M22",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 179.33,
+      "end_s": 192.21,
+      "speech_start_s": 179.33,
+      "speech_end_s": 192.09
+    },
+    {
+      "line_id": "P03-M22-003",
+      "scene": "M22",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 192.51,
+      "end_s": 193.022,
+      "speech_start_s": 192.51,
+      "speech_end_s": 192.91
+    },
+    {
+      "line_id": "P03-M22-004",
+      "scene": "M22",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 193.322,
+      "end_s": 205.842,
+      "speech_start_s": 193.322,
+      "speech_end_s": 205.722
+    },
+    {
+      "line_id": "P03-M22-005",
+      "scene": "M22",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 206.142,
+      "end_s": 212.942,
+      "speech_start_s": 206.142,
+      "speech_end_s": 212.822
+    },
+    {
+      "line_id": "P03-M22-006",
+      "scene": "M22",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 213.242,
+      "end_s": 222.822,
+      "speech_start_s": 213.242,
+      "speech_end_s": 222.702
+    },
+    {
+      "line_id": "P03-M22-007",
+      "scene": "M22",
+      "role": "NARRATOR",
+      "take": 3,
+      "estimated": false,
+      "start_s": 223.122,
+      "end_s": 223.762,
+      "speech_start_s": 223.122,
+      "speech_end_s": 223.762
+    },
+    {
+      "line_id": "P03-M22-008",
+      "scene": "M22",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 224.062,
+      "end_s": 227.262,
+      "speech_start_s": 224.062,
+      "speech_end_s": 227.142
+    },
+    {
+      "line_id": "P03-M22-009",
+      "scene": "M22",
+      "role": "NARRATOR",
+      "take": 2,
+      "estimated": false,
+      "start_s": 227.562,
+      "end_s": 233.902,
+      "speech_start_s": 227.562,
+      "speech_end_s": 233.782
+    },
+    {
+      "line_id": "P03-M22-010",
+      "scene": "M22",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 234.202,
+      "end_s": 234.757,
+      "speech_start_s": 234.202,
+      "speech_end_s": 234.757
+    },
+    {
+      "line_id": "P03-M22-012",
+      "scene": "M22",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 235.057,
+      "end_s": 248.177,
+      "speech_start_s": 235.057,
+      "speech_end_s": 248.057
+    },
+    {
+      "line_id": "P03-M23-001",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 249.377,
+      "end_s": 252.627,
+      "speech_start_s": 249.427,
+      "speech_end_s": 252.507
+    },
+    {
+      "line_id": "P03-M23-002",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 252.927,
+      "end_s": 264.007,
+      "speech_start_s": 252.927,
+      "speech_end_s": 263.887
+    },
+    {
+      "line_id": "P03-M23-003",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 264.307,
+      "end_s": 271.487,
+      "speech_start_s": 264.307,
+      "speech_end_s": 271.367
+    },
+    {
+      "line_id": "P03-M23-004",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 271.787,
+      "end_s": 285.547,
+      "speech_start_s": 271.787,
+      "speech_end_s": 285.427
+    },
+    {
+      "line_id": "P03-M23-005",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 285.847,
+      "end_s": 295.087,
+      "speech_start_s": 285.847,
+      "speech_end_s": 294.967
+    },
+    {
+      "line_id": "P03-M23-006",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 295.387,
+      "end_s": 300.207,
+      "speech_start_s": 295.387,
+      "speech_end_s": 300.087
+    },
+    {
+      "line_id": "P03-M23-007",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 300.507,
+      "end_s": 315.127,
+      "speech_start_s": 300.507,
+      "speech_end_s": 315.007
+    },
+    {
+      "line_id": "P03-M23-008",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 315.427,
+      "end_s": 322.627,
+      "speech_start_s": 315.427,
+      "speech_end_s": 322.507
+    },
+    {
+      "line_id": "P03-M23-009",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 322.927,
+      "end_s": 332.507,
+      "speech_start_s": 322.927,
+      "speech_end_s": 332.387
+    },
+    {
+      "line_id": "P03-M23-010",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 332.807,
+      "end_s": 347.127,
+      "speech_start_s": 332.807,
+      "speech_end_s": 347.007
+    },
+    {
+      "line_id": "P03-M23-011",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 347.427,
+      "end_s": 358.867,
+      "speech_start_s": 347.427,
+      "speech_end_s": 358.747
+    },
+    {
+      "line_id": "P03-M23-012",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 359.167,
+      "end_s": 365.147,
+      "speech_start_s": 359.167,
+      "speech_end_s": 365.027
+    },
+    {
+      "line_id": "P03-M23-013",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 365.447,
+      "end_s": 372.487,
+      "speech_start_s": 365.447,
+      "speech_end_s": 372.367
+    },
+    {
+      "line_id": "P03-M23-014",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 372.787,
+      "end_s": 375.347,
+      "speech_start_s": 372.787,
+      "speech_end_s": 375.227
+    },
+    {
+      "line_id": "P03-M23-015",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 375.647,
+      "end_s": 381.627,
+      "speech_start_s": 375.647,
+      "speech_end_s": 381.507
+    },
+    {
+      "line_id": "P03-M23-016",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 381.927,
+      "end_s": 383.367,
+      "speech_start_s": 381.927,
+      "speech_end_s": 383.247
+    },
+    {
+      "line_id": "P03-M23-017",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 383.667,
+      "end_s": 385.967,
+      "speech_start_s": 383.667,
+      "speech_end_s": 385.847
+    },
+    {
+      "line_id": "P03-M23-018",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 386.267,
+      "end_s": 395.107,
+      "speech_start_s": 386.267,
+      "speech_end_s": 394.987
+    },
+    {
+      "line_id": "P03-M23-019",
+      "scene": "M23",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 395.407,
+      "end_s": 411.667,
+      "speech_start_s": 395.407,
+      "speech_end_s": 411.547
+    },
+    {
+      "line_id": "P03-M24-001",
+      "scene": "M24",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 412.867,
+      "end_s": 421.937,
+      "speech_start_s": 412.917,
+      "speech_end_s": 421.817
+    },
+    {
+      "line_id": "P03-M24-002",
+      "scene": "M24",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 422.237,
+      "end_s": 428.517,
+      "speech_start_s": 422.237,
+      "speech_end_s": 428.397
+    },
+    {
+      "line_id": "P03-M24-003",
+      "scene": "M24",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 428.817,
+      "end_s": 432.367,
+      "speech_start_s": 428.867,
+      "speech_end_s": 432.247
+    },
+    {
+      "line_id": "P03-M24-004",
+      "scene": "M24",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 432.667,
+      "end_s": 440.627,
+      "speech_start_s": 432.667,
+      "speech_end_s": 440.507
+    },
+    {
+      "line_id": "P03-M24-005",
+      "scene": "M24",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 440.927,
+      "end_s": 449.967,
+      "speech_start_s": 440.927,
+      "speech_end_s": 449.847
+    },
+    {
+      "line_id": "P03-M24-006",
+      "scene": "M24",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 450.267,
+      "end_s": 460.127,
+      "speech_start_s": 450.267,
+      "speech_end_s": 460.007
+    },
+    {
+      "line_id": "P03-M24-007",
+      "scene": "M24",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 460.427,
+      "end_s": 470.646,
+      "speech_start_s": 460.427,
+      "speech_end_s": 470.527
+    },
+    {
+      "line_id": "P03-M24-008",
+      "scene": "M24",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 470.946,
+      "end_s": 476.766,
+      "speech_start_s": 470.946,
+      "speech_end_s": 476.646
+    },
+    {
+      "line_id": "P03-M24-009",
+      "scene": "M24",
+      "role": "NARRATOR",
+      "take": 3,
+      "estimated": false,
+      "start_s": 477.066,
+      "end_s": 477.664,
+      "speech_start_s": 477.066,
+      "speech_end_s": 477.664
+    },
+    {
+      "line_id": "P03-M24-010",
+      "scene": "M24",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 477.964,
+      "end_s": 491.124,
+      "speech_start_s": 477.964,
+      "speech_end_s": 491.004
+    },
+    {
+      "line_id": "P03-M24-011",
+      "scene": "M24",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 491.424,
+      "end_s": 500.284,
+      "speech_start_s": 491.424,
+      "speech_end_s": 500.164
+    },
+    {
+      "line_id": "P03-M24-012",
+      "scene": "M24",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 500.584,
+      "end_s": 504.464,
+      "speech_start_s": 500.584,
+      "speech_end_s": 504.344
+    },
+    {
+      "line_id": "P03-M24-013",
+      "scene": "M24",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 504.764,
+      "end_s": 514.844,
+      "speech_start_s": 504.764,
+      "speech_end_s": 514.724
+    },
+    {
+      "line_id": "P03-M24-014",
+      "scene": "M24",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 515.144,
+      "end_s": 521.004,
+      "speech_start_s": 515.144,
+      "speech_end_s": 520.884
+    },
+    {
+      "line_id": "P03-M24-015",
+      "scene": "M24",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 521.304,
+      "end_s": 525.324,
+      "speech_start_s": 521.304,
+      "speech_end_s": 525.204
+    },
+    {
+      "line_id": "P03-M24-016",
+      "scene": "M24",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 525.624,
+      "end_s": 526.804,
+      "speech_start_s": 525.624,
+      "speech_end_s": 526.684
+    },
+    {
+      "line_id": "P03-M24-017",
+      "scene": "M24",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 527.104,
+      "end_s": 527.616,
+      "speech_start_s": 527.104,
+      "speech_end_s": 527.616
+    },
+    {
+      "line_id": "P03-M24-018",
+      "scene": "M24",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 527.916,
+      "end_s": 536.396,
+      "speech_start_s": 527.916,
+      "speech_end_s": 536.276
+    }
+  ],
+  "gaps": [
+    {
+      "kind": "scene_break",
+      "label": "M20→M21",
+      "start_s": 56.46,
+      "end_s": 57.66
+    },
+    {
+      "kind": "scene_break",
+      "label": "M21→M22",
+      "start_s": 173.83,
+      "end_s": 175.03
+    },
+    {
+      "kind": "scene_break",
+      "label": "M22→M23",
+      "start_s": 248.177,
+      "end_s": 249.377
+    },
+    {
+      "kind": "scene_break",
+      "label": "M23→M24",
+      "start_s": 411.667,
+      "end_s": 412.867
+    }
+  ],
+  "subtitles": [
+    {
+      "line_id": "P03-M20-001",
+      "start_s": 0.0,
+      "end_s": 2.92,
+      "text": "The second file has no date,\nand no author.",
+      "cps": 14.7,
+      "n": 1
+    },
+    {
+      "line_id": "P03-M20-001",
+      "start_s": 3.0,
+      "end_s": 6.04,
+      "text": "It opens the way the first one did,\nwith a row of labels.",
+      "cps": 18.8,
+      "n": 2
+    },
+    {
+      "line_id": "P03-M20-001",
+      "start_s": 6.12,
+      "end_s": 8.2,
+      "text": "Almost every one of them has changed.",
+      "cps": 17.8,
+      "n": 3
+    },
+    {
+      "line_id": "P03-M20-002",
+      "start_s": 8.62,
+      "end_s": 11.17,
+      "text": "The first file asked\nfor Level Four clearance.",
+      "cps": 18.0,
+      "n": 4
+    },
+    {
+      "line_id": "P03-M20-002",
+      "start_s": 11.25,
+      "end_s": 13.02,
+      "text": "This one asks for Level Six.",
+      "cps": 15.8,
+      "n": 5
+    },
+    {
+      "line_id": "P03-M20-003",
+      "start_s": 13.44,
+      "end_s": 15.46,
+      "text": "The containment class is still Thaumiel:",
+      "cps": 19.8,
+      "n": 6
+    },
+    {
+      "line_id": "P03-M20-003",
+      "start_s": 15.54,
+      "end_s": 18.01,
+      "text": "an anomaly the Foundation uses as a tool.",
+      "cps": 16.6,
+      "n": 7
+    },
+    {
+      "line_id": "P03-M20-003",
+      "start_s": 18.09,
+      "end_s": 19.36,
+      "text": "That label stayed.",
+      "cps": 14.2,
+      "n": 8
+    },
+    {
+      "line_id": "P03-M20-004",
+      "start_s": 19.78,
+      "end_s": 21.38,
+      "text": "The one beside it did not.",
+      "cps": 16.2,
+      "n": 9
+    },
+    {
+      "line_id": "P03-M20-004",
+      "start_s": 21.46,
+      "end_s": 24.08,
+      "text": "Drygioni, the mark of an open\ninvestigation, is gone.",
+      "cps": 20.2,
+      "n": 10
+    },
+    {
+      "line_id": "P03-M20-004",
+      "start_s": 24.16,
+      "end_s": 26.271,
+      "text": "In its place stands Apollyon:",
+      "cps": 13.7,
+      "n": 11
+    },
+    {
+      "line_id": "P03-M20-004",
+      "start_s": 26.351,
+      "end_s": 29.95,
+      "text": "the class for something\nthe Foundation cannot contain,",
+      "cps": 15.0,
+      "n": 12
+    },
+    {
+      "line_id": "P03-M20-004",
+      "start_s": 30.03,
+      "end_s": 32.0,
+      "text": "or expects to break loose at any moment.",
+      "cps": 20.3,
+      "n": 13
+    },
+    {
+      "line_id": "P03-M20-005",
+      "start_s": 32.42,
+      "end_s": 36.395,
+      "text": "Disruption was Ekhi. Now it is Amida:\na threat to the world as it stands,",
+      "cps": 18.4,
+      "n": 14
+    },
+    {
+      "line_id": "P03-M20-005",
+      "start_s": 36.475,
+      "end_s": 38.23,
+      "text": "one that demands every measure available,",
+      "cps": 23.4,
+      "n": 15
+    },
+    {
+      "line_id": "P03-M20-005",
+      "start_s": 38.31,
+      "end_s": 43.18,
+      "text": "with effects that could reach\nthe whole planet, and possibly beyond.",
+      "cps": 14.0,
+      "n": 16
+    },
+    {
+      "line_id": "P03-M20-006",
+      "start_s": 43.6,
+      "end_s": 47.4,
+      "text": "And risk was Caution,\na mild danger to whoever stood nearby.",
+      "cps": 15.8,
+      "n": 17
+    },
+    {
+      "line_id": "P03-M20-006",
+      "start_s": 47.48,
+      "end_s": 51.36,
+      "text": "Now it is Critical: harm that comes fast,\nor comes hard, with no way back.",
+      "cps": 19.1,
+      "n": 18
+    },
+    {
+      "line_id": "P03-M20-007",
+      "start_s": 51.78,
+      "end_s": 53.81,
+      "text": "So the file still calls it a tool.",
+      "cps": 16.7,
+      "n": 19
+    },
+    {
+      "line_id": "P03-M20-007",
+      "start_s": 53.89,
+      "end_s": 56.34,
+      "text": "It also calls it\nsomething no one can hold.",
+      "cps": 17.6,
+      "n": 20
+    },
+    {
+      "line_id": "P03-M21-001",
+      "start_s": 57.66,
+      "end_s": 59.4,
+      "text": "The procedures don't ease into it.",
+      "cps": 19.5,
+      "n": 21
+    },
+    {
+      "line_id": "P03-M21-001",
+      "start_s": 59.48,
+      "end_s": 64.54,
+      "text": "SCP-6820 is to be shut down, or destroyed,\nor both, as soon as possible.",
+      "cps": 14.2,
+      "n": 22
+    },
+    {
+      "line_id": "P03-M21-002",
+      "start_s": 64.96,
+      "end_s": 67.63,
+      "text": "And in the same breath,\nthey admit they can't.",
+      "cps": 17.2,
+      "n": 23
+    },
+    {
+      "line_id": "P03-M21-002",
+      "start_s": 67.71,
+      "end_s": 71.86,
+      "text": "Nothing the Foundation has can\nswitch it off, or even slow it down.",
+      "cps": 16.1,
+      "n": 24
+    },
+    {
+      "line_id": "P03-M21-002",
+      "start_s": 71.94,
+      "end_s": 76.02,
+      "text": "All they can do is damage its structure,\nand the damage never lasts.",
+      "cps": 16.7,
+      "n": 25
+    },
+    {
+      "line_id": "P03-M21-003",
+      "start_s": 76.44,
+      "end_s": 79.79,
+      "text": "Project ANTIKILL is over.\nThe file calls it deprecated.",
+      "cps": 16.4,
+      "n": 26
+    },
+    {
+      "line_id": "P03-M21-003",
+      "start_s": 79.87,
+      "end_s": 83.11,
+      "text": "In its place, a new project is founded,\nand given a new name.",
+      "cps": 18.8,
+      "n": 27
+    },
+    {
+      "line_id": "P03-M21-003",
+      "start_s": 83.19,
+      "end_s": 83.99,
+      "text": "OVERKILL.",
+      "cps": 11.3,
+      "n": 28
+    },
+    {
+      "line_id": "P03-M21-011",
+      "start_s": 84.43,
+      "end_s": 86.11,
+      "text": "Its staff come from ANTIKILL,",
+      "cps": 17.3,
+      "n": 29
+    },
+    {
+      "line_id": "P03-M21-011",
+      "start_s": 86.19,
+      "end_s": 89.63,
+      "text": "and it now runs every attempt\nto neutralize the weapon.",
+      "cps": 16.0,
+      "n": 30
+    },
+    {
+      "line_id": "P03-M21-011",
+      "start_s": 89.71,
+      "end_s": 93.15,
+      "text": "Administration puts virtually\nunlimited resources behind it.",
+      "cps": 17.4,
+      "n": 31
+    },
+    {
+      "line_id": "P03-M21-004",
+      "start_s": 93.57,
+      "end_s": 96.48,
+      "text": "But almost no one may\nknow OVERKILL exists.",
+      "cps": 14.8,
+      "n": 32
+    },
+    {
+      "line_id": "P03-M21-004",
+      "start_s": 96.56,
+      "end_s": 98.18,
+      "text": "Only those who need to.",
+      "cps": 14.2,
+      "n": 33
+    },
+    {
+      "line_id": "P03-M21-004",
+      "start_s": 98.26,
+      "end_s": 101.79,
+      "text": "The fewer minds that hold it,\nthe less it crosses into the Noosphere.",
+      "cps": 19.5,
+      "n": 34
+    },
+    {
+      "line_id": "P03-M21-005",
+      "start_s": 102.21,
+      "end_s": 103.55,
+      "text": "Then comes the defense.",
+      "cps": 17.2,
+      "n": 35
+    },
+    {
+      "line_id": "P03-M21-005",
+      "start_s": 103.63,
+      "end_s": 108.31,
+      "text": "Outside the chamber, the Foundation\nhas set up thirteen PH-GOS units,",
+      "cps": 14.7,
+      "n": 36
+    },
+    {
+      "line_id": "P03-M21-005",
+      "start_s": 108.39,
+      "end_s": 112.28,
+      "text": "the same kind of reality anchor\nthat forms the weapon's own Section B.",
+      "cps": 18.0,
+      "n": 37
+    },
+    {
+      "line_id": "P03-M21-005",
+      "start_s": 112.36,
+      "end_s": 115.76,
+      "text": "Their job is to limit how far\nthe weapon can reach into reality,",
+      "cps": 18.8,
+      "n": 38
+    },
+    {
+      "line_id": "P03-M21-005",
+      "start_s": 115.84,
+      "end_s": 117.49,
+      "text": "and to fight Section B itself.",
+      "cps": 18.2,
+      "n": 39
+    },
+    {
+      "line_id": "P03-M21-006",
+      "start_s": 117.91,
+      "end_s": 122.28,
+      "text": "Section B was the weapon's hands,\nthe part built to rewrite reality.",
+      "cps": 15.6,
+      "n": 40
+    },
+    {
+      "line_id": "P03-M21-006",
+      "start_s": 122.36,
+      "end_s": 125.81,
+      "text": "Now the Foundation has built thirteen\nmore, to push back against it.",
+      "cps": 19.7,
+      "n": 41
+    },
+    {
+      "line_id": "P03-M21-006",
+      "start_s": 125.89,
+      "end_s": 129.13,
+      "text": "The file shows one of them:\nPH-GOS, Mark Two.",
+      "cps": 13.9,
+      "n": 42
+    },
+    {
+      "line_id": "P03-M21-007",
+      "start_s": 129.55,
+      "end_s": 131.92,
+      "text": "The array has to be watched\nwithout a break.",
+      "cps": 18.6,
+      "n": 43
+    },
+    {
+      "line_id": "P03-M21-007",
+      "start_s": 132.0,
+      "end_s": 135.75,
+      "text": "A dedicated OVERKILL team repairs\nand adjusts it on the spot,",
+      "cps": 16.3,
+      "n": 44
+    },
+    {
+      "line_id": "P03-M21-007",
+      "start_s": 135.83,
+      "end_s": 138.62,
+      "text": "hardware or software,\nwhenever it's needed.",
+      "cps": 15.4,
+      "n": 45
+    },
+    {
+      "line_id": "P03-M21-007",
+      "start_s": 138.7,
+      "end_s": 142.93,
+      "text": "Every malfunction, every interference\nwith the Sinks, is written down.",
+      "cps": 16.5,
+      "n": 46
+    },
+    {
+      "line_id": "P03-M21-008",
+      "start_s": 143.35,
+      "end_s": 146.28,
+      "text": "And every document about SCP-6820,\nand about both projects,",
+      "cps": 20.1,
+      "n": 47
+    },
+    {
+      "line_id": "P03-M21-008",
+      "start_s": 146.36,
+      "end_s": 149.725,
+      "text": "is uploaded to a backup\noutside this universe:",
+      "cps": 13.7,
+      "n": 48
+    },
+    {
+      "line_id": "P03-M21-008",
+      "start_s": 149.805,
+      "end_s": 152.462,
+      "text": "Extra-Universal Backup Mechanism Delta.",
+      "cps": 14.7,
+      "n": 49
+    },
+    {
+      "line_id": "P03-M21-008",
+      "start_s": 152.542,
+      "end_s": 156.91,
+      "text": "The reason given is short.\nTo avoid further risk of information loss.",
+      "cps": 15.8,
+      "n": 50
+    },
+    {
+      "line_id": "P03-M21-009",
+      "start_s": 157.33,
+      "end_s": 159.71,
+      "text": "Further.\nInformation has already been lost.",
+      "cps": 18.1,
+      "n": 51
+    },
+    {
+      "line_id": "P03-M21-010",
+      "start_s": 160.13,
+      "end_s": 161.807,
+      "text": "On the side, they are to chase any",
+      "cps": 20.3,
+      "n": 52
+    },
+    {
+      "line_id": "P03-M21-010",
+      "start_s": 161.887,
+      "end_s": 164.7,
+      "text": "improvement to reality\nanchors they can find.",
+      "cps": 16.0,
+      "n": 53
+    },
+    {
+      "line_id": "P03-M21-010",
+      "start_s": 164.78,
+      "end_s": 167.38,
+      "text": "Because without one, the file predicts,",
+      "cps": 15.0,
+      "n": 54
+    },
+    {
+      "line_id": "P03-M21-010",
+      "start_s": 167.46,
+      "end_s": 170.89,
+      "text": "the weapon's central systems will\nmutate beyond any containment.",
+      "cps": 18.7,
+      "n": 55
+    },
+    {
+      "line_id": "P03-M21-010",
+      "start_s": 170.97,
+      "end_s": 173.71,
+      "text": "The limit it gives is eighteen weeks,\nat most.",
+      "cps": 16.8,
+      "n": 56
+    },
+    {
+      "line_id": "P03-M22-001",
+      "start_s": 175.03,
+      "end_s": 178.91,
+      "text": "And if the Sinks fail? The procedures\nhave an answer for that too.",
+      "cps": 17.0,
+      "n": 57
+    },
+    {
+      "line_id": "P03-M22-002",
+      "start_s": 179.33,
+      "end_s": 180.63,
+      "text": "If most of them go critical,",
+      "cps": 21.5,
+      "n": 58
+    },
+    {
+      "line_id": "P03-M22-002",
+      "start_s": 180.71,
+      "end_s": 184.48,
+      "text": "or stop working, at the same time,\neveryone abandons the chamber.",
+      "cps": 17.2,
+      "n": 59
+    },
+    {
+      "line_id": "P03-M22-002",
+      "start_s": 184.56,
+      "end_s": 187.89,
+      "text": "Every termination effort\nin progress stops at once.",
+      "cps": 15.3,
+      "n": 60
+    },
+    {
+      "line_id": "P03-M22-002",
+      "start_s": 187.97,
+      "end_s": 192.09,
+      "text": "They must not provoke the weapon,\nor suffer the effects of its RAGE-STATE.",
+      "cps": 18.0,
+      "n": 61
+    },
+    {
+      "line_id": "P03-M22-003",
+      "start_s": 192.51,
+      "end_s": 193.242,
+      "text": "Suffer.",
+      "cps": 9.6,
+      "n": 62
+    },
+    {
+      "line_id": "P03-M22-004",
+      "start_s": 193.322,
+      "end_s": 195.342,
+      "text": "Then the valves are turned.",
+      "cps": 13.4,
+      "n": 63
+    },
+    {
+      "line_id": "P03-M22-004",
+      "start_s": 195.422,
+      "end_s": 199.102,
+      "text": "Every fluid line is redirected\ninto the central computing node,",
+      "cps": 17.1,
+      "n": 64
+    },
+    {
+      "line_id": "P03-M22-004",
+      "start_s": 199.182,
+      "end_s": 201.762,
+      "text": "and the node is flooded\nwith hydrochloric acid,",
+      "cps": 18.2,
+      "n": 65
+    },
+    {
+      "line_id": "P03-M22-004",
+      "start_s": 201.842,
+      "end_s": 205.722,
+      "text": "until its main computing systems\nare under, and can no longer work.",
+      "cps": 17.3,
+      "n": 66
+    },
+    {
+      "line_id": "P03-M22-005",
+      "start_s": 206.142,
+      "end_s": 207.832,
+      "text": "That buys a short window.",
+      "cps": 14.8,
+      "n": 67
+    },
+    {
+      "line_id": "P03-M22-005",
+      "start_s": 207.912,
+      "end_s": 211.192,
+      "text": "While the weapon is busy taking\nthe new material into itself,",
+      "cps": 18.6,
+      "n": 68
+    },
+    {
+      "line_id": "P03-M22-005",
+      "start_s": 211.272,
+      "end_s": 212.822,
+      "text": "the team rebuilds the Sinks.",
+      "cps": 18.1,
+      "n": 69
+    },
+    {
+      "line_id": "P03-M22-006",
+      "start_s": 213.242,
+      "end_s": 216.73,
+      "text": "And they can't do it often.\nThe file says to use it sparingly,",
+      "cps": 17.8,
+      "n": 70
+    },
+    {
+      "line_id": "P03-M22-006",
+      "start_s": 216.81,
+      "end_s": 220.312,
+      "text": "so that whatever the weapon has\nadapted for the moment is lost again",
+      "cps": 19.4,
+      "n": 71
+    },
+    {
+      "line_id": "P03-M22-006",
+      "start_s": 220.392,
+      "end_s": 222.702,
+      "text": "before the next RAGE-STATE.",
+      "cps": 11.7,
+      "n": 72
+    },
+    {
+      "line_id": "P03-M22-007",
+      "start_s": 223.122,
+      "end_s": 223.922,
+      "text": "Anguish.",
+      "cps": 10.0,
+      "n": 73
+    },
+    {
+      "line_id": "P03-M22-008",
+      "start_s": 224.062,
+      "end_s": 227.142,
+      "text": "Use the acid too often,\nand the weapon keeps what it learns.",
+      "cps": 19.5,
+      "n": 74
+    },
+    {
+      "line_id": "P03-M22-009",
+      "start_s": 227.562,
+      "end_s": 230.882,
+      "text": "Below the procedures, the file\nattaches a piece of recent footage.",
+      "cps": 19.9,
+      "n": 75
+    },
+    {
+      "line_id": "P03-M22-009",
+      "start_s": 230.962,
+      "end_s": 233.782,
+      "text": "Its caption reads:\nSection A, in RAGE-STATE.",
+      "cps": 15.6,
+      "n": 76
+    },
+    {
+      "line_id": "P03-M22-010",
+      "start_s": 234.202,
+      "end_s": 234.977,
+      "text": "Witness.",
+      "cps": 10.3,
+      "n": 77
+    },
+    {
+      "line_id": "P03-M22-012",
+      "start_s": 235.057,
+      "end_s": 238.587,
+      "text": "Three times now, the procedures\nhave used that word, RAGE-STATE,",
+      "cps": 18.1,
+      "n": 78
+    },
+    {
+      "line_id": "P03-M22-012",
+      "start_s": 238.667,
+      "end_s": 240.757,
+      "text": "and not once have they said what it is.",
+      "cps": 18.7,
+      "n": 79
+    },
+    {
+      "line_id": "P03-M22-012",
+      "start_s": 240.837,
+      "end_s": 245.907,
+      "text": "And each time, beside it, a footnote\nhas appeared, a single word in red.",
+      "cps": 14.2,
+      "n": 80
+    },
+    {
+      "line_id": "P03-M22-012",
+      "start_s": 245.987,
+      "end_s": 248.057,
+      "text": "Nothing here says who put them there.",
+      "cps": 17.9,
+      "n": 81
+    },
+    {
+      "line_id": "P03-M23-001",
+      "start_s": 249.427,
+      "end_s": 252.507,
+      "text": "Then the file describes what\nis living under Site One now.",
+      "cps": 18.8,
+      "n": 82
+    },
+    {
+      "line_id": "P03-M23-002",
+      "start_s": 252.927,
+      "end_s": 257.447,
+      "text": "SCP-6820 is, in its words, a\nsuperintelligent, autonomous eigenweapon.",
+      "cps": 15.5,
+      "n": 83
+    },
+    {
+      "line_id": "P03-M23-002",
+      "start_s": 257.527,
+      "end_s": 260.607,
+      "text": "It inhabits a colossal facility\nthat keeps itself running,",
+      "cps": 18.8,
+      "n": 84
+    },
+    {
+      "line_id": "P03-M23-002",
+      "start_s": 260.687,
+      "end_s": 263.887,
+      "text": "beneath Secure Administration Site One.",
+      "cps": 12.2,
+      "n": 85
+    },
+    {
+      "line_id": "P03-M23-003",
+      "start_s": 264.307,
+      "end_s": 268.267,
+      "text": "It has a PH-GOS of its own,\nits own way to rewrite reality,",
+      "cps": 14.9,
+      "n": 86
+    },
+    {
+      "line_id": "P03-M23-003",
+      "start_s": 268.347,
+      "end_s": 271.367,
+      "text": "and that alone ranks it\nas a Class Nine reality-bender.",
+      "cps": 18.2,
+      "n": 87
+    },
+    {
+      "line_id": "P03-M23-004",
+      "start_s": 271.787,
+      "end_s": 275.282,
+      "text": "It was built to run forever:\nto keep SCP-6820-A from existing,",
+      "cps": 17.7,
+      "n": 88
+    },
+    {
+      "line_id": "P03-M23-004",
+      "start_s": 275.362,
+      "end_s": 277.196,
+      "text": "by inventing creative solutions",
+      "cps": 16.9,
+      "n": 89
+    },
+    {
+      "line_id": "P03-M23-004",
+      "start_s": 277.276,
+      "end_s": 280.437,
+      "text": "and adaptations to any\nthreat from outside.",
+      "cps": 13.6,
+      "n": 90
+    },
+    {
+      "line_id": "P03-M23-004",
+      "start_s": 280.517,
+      "end_s": 283.957,
+      "text": "Creativity simulations\nwere already on Section D's list,",
+      "cps": 16.3,
+      "n": 91
+    },
+    {
+      "line_id": "P03-M23-004",
+      "start_s": 284.037,
+      "end_s": 285.427,
+      "text": "back in two thousand six.",
+      "cps": 18.0,
+      "n": 92
+    },
+    {
+      "line_id": "P03-M23-005",
+      "start_s": 285.847,
+      "end_s": 288.807,
+      "text": "Its computing power\nexceeds the human brain.",
+      "cps": 14.9,
+      "n": 93
+    },
+    {
+      "line_id": "P03-M23-005",
+      "start_s": 288.887,
+      "end_s": 291.487,
+      "text": "So part of it is stored\noutside the Noosphere,",
+      "cps": 17.7,
+      "n": 94
+    },
+    {
+      "line_id": "P03-M23-005",
+      "start_s": 291.567,
+      "end_s": 294.967,
+      "text": "outside the set of ideas human\nbeings are capable of having.",
+      "cps": 17.6,
+      "n": 95
+    },
+    {
+      "line_id": "P03-M23-006",
+      "start_s": 295.387,
+      "end_s": 298.863,
+      "text": "And that, the file says,\nhas left it partly corrupted.",
+      "cps": 15.5,
+      "n": 96
+    },
+    {
+      "line_id": "P03-M23-006",
+      "start_s": 298.943,
+      "end_s": 300.087,
+      "text": "By SCP-6820-A.",
+      "cps": 12.2,
+      "n": 97
+    },
+    {
+      "line_id": "P03-M23-007",
+      "start_s": 300.507,
+      "end_s": 305.047,
+      "text": "Go back to that first meeting.\nGenevieve said the concept was so large",
+      "cps": 15.4,
+      "n": 98
+    },
+    {
+      "line_id": "P03-M23-007",
+      "start_s": 305.127,
+      "end_s": 308.067,
+      "text": "that it only partly overlapped\nwith human thought.",
+      "cps": 17.0,
+      "n": 99
+    },
+    {
+      "line_id": "P03-M23-007",
+      "start_s": 308.147,
+      "end_s": 311.767,
+      "text": "Take it out of human thought,\nsaid Gears, and there's no risk.",
+      "cps": 17.1,
+      "n": 100
+    },
+    {
+      "line_id": "P03-M23-007",
+      "start_s": 311.847,
+      "end_s": 315.007,
+      "text": "Her answer was careful.\nAs far as we understand it.",
+      "cps": 16.1,
+      "n": 101
+    },
+    {
+      "line_id": "P03-M23-008",
+      "start_s": 315.427,
+      "end_s": 319.29,
+      "text": "Which brings back the first\nquestion the first file asked.",
+      "cps": 15.0,
+      "n": 102
+    },
+    {
+      "line_id": "P03-M23-008",
+      "start_s": 319.37,
+      "end_s": 322.507,
+      "text": "What was SCP-6820-A?\nThis time, the file answers.",
+      "cps": 15.6,
+      "n": 103
+    },
+    {
+      "line_id": "P03-M23-009",
+      "start_s": 322.927,
+      "end_s": 324.767,
+      "text": "It shows it first as a picture.",
+      "cps": 16.8,
+      "n": 104
+    },
+    {
+      "line_id": "P03-M23-009",
+      "start_s": 324.847,
+      "end_s": 328.912,
+      "text": "The caption calls it a visualization\nof SCP-6820-A's memeplex:",
+      "cps": 15.3,
+      "n": 105
+    },
+    {
+      "line_id": "P03-M23-009",
+      "start_s": 328.992,
+      "end_s": 332.387,
+      "text": "the largest cross-section\na human can comprehend.",
+      "cps": 14.4,
+      "n": 106
+    },
+    {
+      "line_id": "P03-M23-010",
+      "start_s": 332.807,
+      "end_s": 337.117,
+      "text": "Then in words. SCP-6820-A is \"an extremely\ndense thought.\" A memeplex,",
+      "cps": 16.2,
+      "n": 107
+    },
+    {
+      "line_id": "P03-M23-010",
+      "start_s": 337.197,
+      "end_s": 341.337,
+      "text": "a tightly bound web of ideas,\nbuilt around hatred, and hyper-logical.",
+      "cps": 16.7,
+      "n": 108
+    },
+    {
+      "line_id": "P03-M23-010",
+      "start_s": 341.417,
+      "end_s": 342.777,
+      "text": "Roughly, the file says,",
+      "cps": 16.9,
+      "n": 109
+    },
+    {
+      "line_id": "P03-M23-010",
+      "start_s": 342.857,
+      "end_s": 347.007,
+      "text": "it can be described as \"the difference\nbetween life and death.\"",
+      "cps": 15.2,
+      "n": 110
+    },
+    {
+      "line_id": "P03-M23-011",
+      "start_s": 347.427,
+      "end_s": 349.157,
+      "text": "And it means that precisely.",
+      "cps": 16.2,
+      "n": 111
+    },
+    {
+      "line_id": "P03-M23-011",
+      "start_s": 349.237,
+      "end_s": 352.354,
+      "text": "SCP-6820-A is an exact\ndescription of what it takes",
+      "cps": 16.4,
+      "n": 112
+    },
+    {
+      "line_id": "P03-M23-011",
+      "start_s": 352.434,
+      "end_s": 355.907,
+      "text": "for any arrangement\nof particles to count as alive.",
+      "cps": 14.7,
+      "n": 113
+    },
+    {
+      "line_id": "P03-M23-011",
+      "start_s": 355.987,
+      "end_s": 358.747,
+      "text": "And, on the other side,\nas dead, or inanimate.",
+      "cps": 16.7,
+      "n": 114
+    },
+    {
+      "line_id": "P03-M23-012",
+      "start_s": 359.167,
+      "end_s": 361.837,
+      "text": "Inside that description sit smaller ideas.",
+      "cps": 15.7,
+      "n": 115
+    },
+    {
+      "line_id": "P03-M23-012",
+      "start_s": 361.917,
+      "end_s": 365.027,
+      "text": "The file names five, and warns\nthe list is not complete.",
+      "cps": 18.0,
+      "n": 116
+    },
+    {
+      "line_id": "P03-M23-013",
+      "start_s": 365.447,
+      "end_s": 368.487,
+      "text": "A process, in theory,\nfor reversing entropy,",
+      "cps": 14.5,
+      "n": 117
+    },
+    {
+      "line_id": "P03-M23-013",
+      "start_s": 368.567,
+      "end_s": 372.367,
+      "text": "the slide of everything toward disorder,\non a large scale, in one place.",
+      "cps": 18.9,
+      "n": 118
+    },
+    {
+      "line_id": "P03-M23-014",
+      "start_s": 372.787,
+      "end_s": 375.227,
+      "text": "The particular physical\nproperties of hatred.",
+      "cps": 18.4,
+      "n": 119
+    },
+    {
+      "line_id": "P03-M23-015",
+      "start_s": 375.647,
+      "end_s": 378.227,
+      "text": "The molecular structure\nof hydrochloric acid.",
+      "cps": 17.4,
+      "n": 120
+    },
+    {
+      "line_id": "P03-M23-015",
+      "start_s": 378.307,
+      "end_s": 381.507,
+      "text": "The same acid the procedures\npour into the weapon's core.",
+      "cps": 17.8,
+      "n": 121
+    },
+    {
+      "line_id": "P03-M23-016",
+      "start_s": 381.927,
+      "end_s": 383.247,
+      "text": "The quality of \"adaptiveness.\"",
+      "cps": 22.7,
+      "n": 122
+    },
+    {
+      "line_id": "P03-M23-017",
+      "start_s": 383.667,
+      "end_s": 385.847,
+      "text": "And the state of being\n\"vaguely-reptilian.\"",
+      "cps": 19.7,
+      "n": 123
+    },
+    {
+      "line_id": "P03-M23-018",
+      "start_s": 386.267,
+      "end_s": 387.847,
+      "text": "A week after the activation,",
+      "cps": 17.7,
+      "n": 124
+    },
+    {
+      "line_id": "P03-M23-018",
+      "start_s": 387.927,
+      "end_s": 392.077,
+      "text": "the pattern pulled from the weapon's\ncore looked most like a reptile.",
+      "cps": 16.6,
+      "n": 125
+    },
+    {
+      "line_id": "P03-M23-018",
+      "start_s": 392.157,
+      "end_s": 394.987,
+      "text": "Now the word is written\ninto the concept itself.",
+      "cps": 17.0,
+      "n": 126
+    },
+    {
+      "line_id": "P03-M23-019",
+      "start_s": 395.407,
+      "end_s": 398.787,
+      "text": "And hatred. The first file listed\nuniversal hatred of SCP-6820-A",
+      "cps": 18.9,
+      "n": 127
+    },
+    {
+      "line_id": "P03-M23-019",
+      "start_s": 398.867,
+      "end_s": 404.047,
+      "text": "as something to investigate.\nGears marked it inconclusive.",
+      "cps": 11.2,
+      "n": 128
+    },
+    {
+      "line_id": "P03-M23-019",
+      "start_s": 404.127,
+      "end_s": 407.265,
+      "text": "Here, hatred is one of the things\nSCP-6820-A is made of.",
+      "cps": 17.8,
+      "n": 129
+    },
+    {
+      "line_id": "P03-M23-019",
+      "start_s": 407.345,
+      "end_s": 411.547,
+      "text": "Whether that is why everyone hated it,\nthe file does not say.",
+      "cps": 14.5,
+      "n": 130
+    },
+    {
+      "line_id": "P03-M24-001",
+      "start_s": 412.917,
+      "end_s": 416.473,
+      "text": "For much of known history,\nthe file says, SCP-6820-A had a body:",
+      "cps": 18.0,
+      "n": 131
+    },
+    {
+      "line_id": "P03-M24-001",
+      "start_s": 416.553,
+      "end_s": 418.321,
+      "text": "an essophysical embodiment,",
+      "cps": 15.3,
+      "n": 132
+    },
+    {
+      "line_id": "P03-M24-001",
+      "start_s": 418.401,
+      "end_s": 421.817,
+      "text": "an idea given a physical shape,\nout in the real world.",
+      "cps": 15.8,
+      "n": 133
+    },
+    {
+      "line_id": "P03-M24-002",
+      "start_s": 422.237,
+      "end_s": 425.357,
+      "text": "And nothing could end it,\nbecause it was neither alive nor dead.",
+      "cps": 20.5,
+      "n": 134
+    },
+    {
+      "line_id": "P03-M24-002",
+      "start_s": 425.437,
+      "end_s": 428.397,
+      "text": "How do you kill the line between the two?",
+      "cps": 13.9,
+      "n": 135
+    },
+    {
+      "line_id": "P03-M24-003",
+      "start_s": 428.867,
+      "end_s": 432.247,
+      "text": "That lasted until the day the weapon\ntore it out of the Noosphere.",
+      "cps": 19.5,
+      "n": 136
+    },
+    {
+      "line_id": "P03-M24-004",
+      "start_s": 432.667,
+      "end_s": 434.927,
+      "text": "Since then, the weapon's\ncore has kept advancing,",
+      "cps": 21.7,
+      "n": 137
+    },
+    {
+      "line_id": "P03-M24-004",
+      "start_s": 435.007,
+      "end_s": 437.837,
+      "text": "until its \"mental\" capacity\nfar exceeds a human's.",
+      "cps": 17.7,
+      "n": 138
+    },
+    {
+      "line_id": "P03-M24-004",
+      "start_s": 437.917,
+      "end_s": 440.507,
+      "text": "And that, the file says, has made it prey.",
+      "cps": 16.2,
+      "n": 139
+    },
+    {
+      "line_id": "P03-M24-005",
+      "start_s": 440.927,
+      "end_s": 443.237,
+      "text": "Prey to what the file calls \"foreign",
+      "cps": 15.6,
+      "n": 140
+    },
+    {
+      "line_id": "P03-M24-005",
+      "start_s": 443.317,
+      "end_s": 445.747,
+      "text": "ideatic predators.\"\nPredators made of ideas,",
+      "cps": 18.1,
+      "n": 141
+    },
+    {
+      "line_id": "P03-M24-005",
+      "start_s": 445.827,
+      "end_s": 449.847,
+      "text": "from outside human thought.\nSCP-6820-A is one of them.",
+      "cps": 13.4,
+      "n": 142
+    },
+    {
+      "line_id": "P03-M24-006",
+      "start_s": 450.267,
+      "end_s": 453.217,
+      "text": "And SCP-6820-A does not hold still.",
+      "cps": 11.9,
+      "n": 143
+    },
+    {
+      "line_id": "P03-M24-006",
+      "start_s": 453.297,
+      "end_s": 455.483,
+      "text": "Its conceptual fabric adapts,\nand mutates fast,",
+      "cps": 21.5,
+      "n": 144
+    },
+    {
+      "line_id": "P03-M24-006",
+      "start_s": 455.563,
+      "end_s": 460.007,
+      "text": "and every change puts the machine\nunder heavy computational strain.",
+      "cps": 15.1,
+      "n": 145
+    },
+    {
+      "line_id": "P03-M24-007",
+      "start_s": 460.427,
+      "end_s": 463.367,
+      "text": "Left unchecked,\nthat strain opens a weak moment.",
+      "cps": 16.3,
+      "n": 146
+    },
+    {
+      "line_id": "P03-M24-007",
+      "start_s": 463.447,
+      "end_s": 465.81,
+      "text": "In that moment, SCP-6820-A can corrupt",
+      "cps": 16.1,
+      "n": 147
+    },
+    {
+      "line_id": "P03-M24-007",
+      "start_s": 465.89,
+      "end_s": 468.717,
+      "text": "the part of the machine's intelligence",
+      "cps": 13.4,
+      "n": 148
+    },
+    {
+      "line_id": "P03-M24-007",
+      "start_s": 468.797,
+      "end_s": 470.527,
+      "text": "that thinks beyond human ideas.",
+      "cps": 17.9,
+      "n": 149
+    },
+    {
+      "line_id": "P03-M24-008",
+      "start_s": 470.946,
+      "end_s": 473.726,
+      "text": "When that happens,\nthe central node sends out an error.",
+      "cps": 19.8,
+      "n": 150
+    },
+    {
+      "line_id": "P03-M24-008",
+      "start_s": 473.806,
+      "end_s": 476.646,
+      "text": "The file gives its name: RAGE-STATE EVENT.",
+      "cps": 14.8,
+      "n": 151
+    },
+    {
+      "line_id": "P03-M24-009",
+      "start_s": 477.066,
+      "end_s": 477.866,
+      "text": "Despair.",
+      "cps": 10.0,
+      "n": 152
+    },
+    {
+      "line_id": "P03-M24-010",
+      "start_s": 477.964,
+      "end_s": 481.154,
+      "text": "Then the machine begins\nrewriting reality around itself.",
+      "cps": 17.6,
+      "n": 153
+    },
+    {
+      "line_id": "P03-M24-010",
+      "start_s": 481.234,
+      "end_s": 484.124,
+      "text": "The changes adapt,\nand, in the file's words,",
+      "cps": 15.2,
+      "n": 154
+    },
+    {
+      "line_id": "P03-M24-010",
+      "start_s": 484.204,
+      "end_s": 486.724,
+      "text": "they are \"directly prejudicial\nto life.\" It is the same",
+      "cps": 21.8,
+      "n": 155
+    },
+    {
+      "line_id": "P03-M24-010",
+      "start_s": 486.804,
+      "end_s": 491.004,
+      "text": "phrase Gears used for the thing\nhe could no longer remember.",
+      "cps": 14.3,
+      "n": 156
+    },
+    {
+      "line_id": "P03-M24-011",
+      "start_s": 491.424,
+      "end_s": 492.704,
+      "text": "And at the same moments,",
+      "cps": 18.7,
+      "n": 157
+    },
+    {
+      "line_id": "P03-M24-011",
+      "start_s": 492.784,
+      "end_s": 496.574,
+      "text": "Site One's secure database is corrupted,\nbeyond repair.",
+      "cps": 14.5,
+      "n": 158
+    },
+    {
+      "line_id": "P03-M24-011",
+      "start_s": 496.654,
+      "end_s": 500.164,
+      "text": "The archive that sat in the weapon's\nown blueprint, as Section G.",
+      "cps": 18.5,
+      "n": 159
+    },
+    {
+      "line_id": "P03-M24-012",
+      "start_s": 500.584,
+      "end_s": 502.544,
+      "text": "That is what the Sinks are holding back.",
+      "cps": 20.4,
+      "n": 160
+    },
+    {
+      "line_id": "P03-M24-012",
+      "start_s": 502.624,
+      "end_s": 504.344,
+      "text": "That is what the acid is for.",
+      "cps": 16.9,
+      "n": 161
+    },
+    {
+      "line_id": "P03-M24-013",
+      "start_s": 504.764,
+      "end_s": 508.074,
+      "text": "Then the paragraph goes on,\nand something changes.",
+      "cps": 15.1,
+      "n": 162
+    },
+    {
+      "line_id": "P03-M24-013",
+      "start_s": 508.154,
+      "end_s": 512.614,
+      "text": "The spacing breaks apart. Some\nof the words switch to a different type,",
+      "cps": 15.9,
+      "n": 163
+    },
+    {
+      "line_id": "P03-M24-013",
+      "start_s": 512.694,
+      "end_s": 514.724,
+      "text": "as if someone else were at the keyboard.",
+      "cps": 19.7,
+      "n": 164
+    },
+    {
+      "line_id": "P03-M24-014",
+      "start_s": 515.144,
+      "end_s": 516.914,
+      "text": "When perceived at the correct angle,",
+      "cps": 20.3,
+      "n": 165
+    },
+    {
+      "line_id": "P03-M24-014",
+      "start_s": 516.994,
+      "end_s": 520.884,
+      "text": "SCP-6820-A is loathsome,\ndisgusting, and malevolent.",
+      "cps": 13.4,
+      "n": 166
+    },
+    {
+      "line_id": "P03-M24-015",
+      "start_s": 521.304,
+      "end_s": 525.204,
+      "text": "And beneath it, pushed to the right\nedge of the page, one more line.",
+      "cps": 17.4,
+      "n": 167
+    },
+    {
+      "line_id": "P03-M24-016",
+      "start_s": 525.624,
+      "end_s": 526.684,
+      "text": "It must be destroyed.",
+      "cps": 19.8,
+      "n": 168
+    },
+    {
+      "line_id": "P03-M24-017",
+      "start_s": 527.104,
+      "end_s": 527.836,
+      "text": "Mutual.",
+      "cps": 9.6,
+      "n": 169
+    },
+    {
+      "line_id": "P03-M24-018",
+      "start_s": 527.916,
+      "end_s": 530.916,
+      "text": "The weapon was built\nto destroy SCP-6820-A.",
+      "cps": 14.3,
+      "n": 170
+    },
+    {
+      "line_id": "P03-M24-018",
+      "start_s": 530.996,
+      "end_s": 533.616,
+      "text": "Now the weapon itself must be destroyed.",
+      "cps": 15.3,
+      "n": 171
+    },
+    {
+      "line_id": "P03-M24-018",
+      "start_s": 533.696,
+      "end_s": 536.276,
+      "text": "The pages that follow\nrecord how they tried.",
+      "cps": 17.1,
+      "n": 172
+    }
+  ],
+  "exports": {
+    "srt": "production/SCP-6820/subtitles/part03.en.srt",
+    "map": "production/SCP-6820/subtitles/part03.map.md"
+  },
+  "warnings": [
+    "cue 15 (P03-M20-005) reads at 23.4 chars/s",
+    "cue 58 (P03-M22-002) reads at 21.5 chars/s",
+    "cue 122 (P03-M23-016) reads at 22.7 chars/s",
+    "cue 137 (P03-M24-004) reads at 21.7 chars/s",
+    "cue 144 (P03-M24-006) reads at 21.5 chars/s",
+    "cue 155 (P03-M24-010) reads at 21.8 chars/s"
+  ],
+  "schema_version": 1,
+  "episode": "SCP-6820",
+  "updated_at": "2026-12-04T09:47:52+00:00",
+  "revision": 3
+}

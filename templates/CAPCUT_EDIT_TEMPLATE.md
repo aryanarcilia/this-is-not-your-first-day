@@ -4,6 +4,9 @@ Build approval: pending
 
 ## Review before assembly
 
+- Before proposing pictures, text, sound or timing, read
+  `production/EDIT_LESSONS.md` and follow its `rule` entries; use `observed`
+  entries as the default proposal.
 - For each sample: identify the decision, time/phrase, acceptance criterion,
   what is provisional, and exactly what the verdict changes. Record technical
   checks separately. If there is nothing for the user to decide, don't ask.

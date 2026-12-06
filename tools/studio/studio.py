@@ -116,7 +116,7 @@ def parse_script(source):
 
 # ---------------------------------------------------------------- stable IDs
 
-def assign_ids(part, new_lines, old_doc):
+def assign_ids(part, new_lines, old_doc, episode_parts=None):
     """Give each parsed line an ID. Unchanged lines (same role+text) keep their ID wherever they
     moved; revised lines keep the ID of the line they replaced in place (same role); everything
     else gets a fresh ID. IDs of removed lines stay reserved. Returns (lines, removed, stats)."""
@@ -133,6 +133,18 @@ def assign_ids(part, new_lines, old_doc):
         counters[prefix] = counters.get(prefix, 0) + 1
         return f"{prefix}-{counters[prefix]:03d}"
 
+    part_status = next((p.get("status") for p in (episode_parts or []) if p.get("part") == part), None)
+
+    def carry(new, old):
+        if old.get("text_history"):
+            new["text_history"] = list(old["text_history"])
+
+    def revise(new, old):
+        """Keep the replaced wording: before/after pairs are what the learning loop harvests."""
+        new["text_history"] = list(old.get("text_history", [])) + [{
+            "text": old["text"], "text_hash": old["text_hash"], "replaced_at": stamp,
+            "part_status": part_status}]
+
     matched_old = set()
     stats = {"kept": 0, "revised": 0, "added": 0, "removed": 0}
     matcher = difflib.SequenceMatcher(None, [l["text_hash"] for l in old_lines],
@@ -141,6 +153,7 @@ def assign_ids(part, new_lines, old_doc):
         if tag == "equal":
             for old, new in zip(old_lines[i1:i2], new_lines[j1:j2]):
                 new.update(id=old["id"], first_synced_at=old["first_synced_at"], text_changed_at=old["text_changed_at"])
+                carry(new, old)
                 matched_old.add(old["id"])
                 stats["kept"] += 1
         elif tag == "replace":
@@ -148,6 +161,7 @@ def assign_ids(part, new_lines, old_doc):
                 old = old_lines[i1 + k] if i1 + k < i2 else None
                 if old and old["role"] == new["role"]:
                     new.update(id=old["id"], first_synced_at=old["first_synced_at"], text_changed_at=stamp)
+                    revise(new, old)
                     matched_old.add(old["id"])
                     stats["revised"] += 1
     # Moved lines: same text found elsewhere in the old part.
@@ -162,6 +176,7 @@ def assign_ids(part, new_lines, old_doc):
         if pool:
             old = pool.pop(0)
             new.update(id=old["id"], first_synced_at=old["first_synced_at"], text_changed_at=old["text_changed_at"])
+            carry(new, old)
             matched_old.add(old["id"])
             stats["kept"] += 1
         else:
@@ -170,7 +185,7 @@ def assign_ids(part, new_lines, old_doc):
     removed = list((old_doc or {}).get("removed", []))
     for old in old_lines:
         if old["id"] not in matched_old:
-            removed.append({**old, "removed_at": stamp})
+            removed.append({**old, "removed_at": stamp, "part_status": part_status})
             stats["removed"] += 1
     for order, line in enumerate(new_lines, start=1):
         line["order"] = order
@@ -188,10 +203,11 @@ def cmd_sync_script(args):
     if not lines:
         sys.exit("No **NARRATOR:** / **ROLE_X:** lines found.")
     old = store.load(args.episode, "script_part", number, default={}) or None
-    lines, removed, stats = assign_ids(part, lines, old)
+    ep_doc = store.load(args.episode, "episode", default={}) or {}
+    lines, removed, stats = assign_ids(part, lines, old, ep_doc.get("parts"))
     doc = {"part": part, "source": {"path": store.rel(source), "sha256": hashlib.sha256(source.read_bytes()).hexdigest(),
                                     "synced_at": store.now()},
-           "scenes": scenes, "lines": [{k: l[k] for k in LINE_KEYS} for l in lines], "removed": removed}
+           "scenes": scenes, "lines": [{k: l[k] for k in LINE_KEYS if k in l} for l in lines], "removed": removed}
     path = store.save(args.episode, "script_part", doc, part=number)
     ensure_episode_part(args.episode, part, store.rel(source))
     roles = {}
@@ -209,7 +225,7 @@ def cmd_sync_script(args):
 
 
 LINE_KEYS = ["id", "order", "scene", "role", "text", "text_marked", "text_vi", "source_text", "text_hash",
-             "redactions", "chars", "source_line", "first_synced_at", "text_changed_at"]
+             "redactions", "chars", "source_line", "first_synced_at", "text_changed_at", "text_history"]
 
 
 # ---------------------------------------------------------------- episode
@@ -269,7 +285,8 @@ def cmd_init(args):
     if args.title is not None:
         doc["title"] = args.title
     for script in sorted((store.REPO / "scripts-en" / args.episode).glob("part[0-9]*-review.md")):
-        part = f"P{int(re.search(r'part(\d+)', script.name).group(1)):02d}"
+        number = int(re.search(r"part(\d+)", script.name).group(1))
+        part = f"P{number:02d}"
         add_part(doc, part, store.rel(script))
     store.save(args.episode, "episode", doc)
     print(json.dumps(doc["docs"], ensure_ascii=False, indent=1))
@@ -382,6 +399,8 @@ def cmd_asset(args):
         asset["parent_id"] = args.parent
     if args.status:
         asset["status"] = args.status
+    if args.clear_uses:  # replace, not append (e.g. after a script line is removed)
+        asset["uses"] = []
     if args.use_scene or args.use_lines:
         asset["uses"].append({"scene_id": args.use_scene, "line_ids": args.use_lines or [], "note": args.use_note or ""})
     if args.note is not None:
@@ -506,6 +525,7 @@ def main():
     p.add_argument("--use-scene")
     p.add_argument("--use-lines", nargs="+")
     p.add_argument("--use-note")
+    p.add_argument("--clear-uses", action="store_true", help="drop existing uses before adding --use-scene/--use-lines")
     p.add_argument("--note")
     p.add_argument("--revision", type=int, help="revision of assets.json the edit is based on (optimistic lock)")
     p.add_argument("--existing", action="store_true", help="fail instead of creating a new asset (web app edits)")

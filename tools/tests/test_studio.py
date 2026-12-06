@@ -124,6 +124,19 @@ class ScriptSpineTests(unittest.TestCase):
         self.assertIn("P01-M06-002", [l["id"] for l in doc["lines"]])
         self.assertEqual(store.validate_episode("SCP-0000"), [])
 
+    def test_revision_keeps_old_wording_for_learning_loop(self):
+        run(studio, "part", "--episode", "SCP-0000", "--part", "1", "--status", "approved")
+        self.repo.sync(SCRIPT.replace("Found it for", "Have you found it for"))
+        self.repo.sync(SCRIPT.replace("Found it for", "Did you find it for"))
+        doc = self.repo.load("script_part", 1)
+        line = next(l for l in doc["lines"] if l["id"] == "P01-M05-003")
+        self.assertEqual([h["text"] for h in line["text_history"]],
+                         ["Found it for — redacted?", "Have you found it for — redacted?"])
+        self.assertEqual(line["text_history"][0]["part_status"], "approved")
+        unchanged = next(l for l in doc["lines"] if l["id"] == "P01-M05-001")
+        self.assertNotIn("text_history", unchanged)
+        self.assertEqual(store.validate_episode("SCP-0000"), [])
+
     def test_moved_line_keeps_id(self):
         moved = SCRIPT.replace("**ROLE_O5_8:** [PAUSE:1.2s] Fine.\n", "") \
                       .replace("## M05 — Cuộc họp\n", "## M05 — Cuộc họp\n**ROLE_O5_8:** Fine.\n")

@@ -1,0 +1,111 @@
+{
+ "schema_version": 1,
+ "records": [
+  {
+   "date": "2026-12-05",
+   "recorded_at": "2026-12-05T01:03:41+00:00",
+   "project": "SCP-6820",
+   "part": "P00",
+   "phase": "script",
+   "summary_vi": "Rà bù 2026-12-05: P00 sửa trước khi duyệt (bản 3 ngắn, tách tên tài liệu thành câu riêng theo user 2026-12-02). Không thêm mẫu: lời dẫn series, không phải lời kể thân bài.",
+   "covered_ids": [],
+   "files": []
+  },
+  {
+   "date": "2026-12-05",
+   "recorded_at": "2026-12-05T01:03:41+00:00",
+   "project": "SCP-6820",
+   "part": "P00",
+   "phase": "voice",
+   "summary_vi": "Rà bù: lỗi mất số '6820' ở câu ngắn đã có trong TTS_NOTES (2026-12-02) và quy tắc TTS 2.",
+   "covered_ids": [],
+   "files": []
+  },
+  {
+   "date": "2026-12-05",
+   "recorded_at": "2026-12-05T01:03:41+00:00",
+   "project": "SCP-6820",
+   "part": "P01",
+   "phase": "script",
+   "summary_vi": "Rà bù: các sửa P01 trước duyệt là sửa thoại nguyên văn (11-29), sửa cụm trùng nguồn phụ (11-29) và tên Placeholder (12-02); đã thành quy tắc dự án (thoại hai loại, cách ly nguồn phụ, đặt tên). Mẫu P01 đã có từ lúc tạo skill.",
+   "covered_ids": [],
+   "files": []
+  },
+  {
+   "date": "2026-12-05",
+   "recorded_at": "2026-12-05T01:03:41+00:00",
+   "project": "SCP-6820",
+   "part": "P01",
+   "phase": "voice",
+   "summary_vi": "Rà bù: retake P01 là do sửa lời; cách đọc 'Placeholder, M.D., Ph.D.' đã có trong TTS_NOTES. Không có lỗi TTS mới.",
+   "covered_ids": [],
+   "files": []
+  },
+  {
+   "date": "2026-12-05",
+   "recorded_at": "2026-12-05T01:03:42+00:00",
+   "project": "SCP-6820",
+   "part": "P02",
+   "phase": "script",
+   "summary_vi": "Rà bù: thêm EXEMPLARS §10 (M16-001/002 user chọn hướng nhãn lên thẻ; M11-002, M13-006, M16-003 vòng theo cùng nguyên tắc); nâng quy tắc E1.9. M16-011 là sửa dữ kiện (1/2^15); M13-010, M14-004 không thêm mẫu.",
+   "covered_ids": [
+    "P02-M16-011",
+    "P02-M13-010",
+    "P02-M14-004"
+   ],
+   "files": []
+  },
+  {
+   "date": "2026-12-05",
+   "recorded_at": "2026-12-05T01:03:42+00:00",
+   "project": "SCP-6820",
+   "part": "P02",
+   "phase": "voice",
+   "summary_vi": "Rà bù: thêm TTS_NOTES dòng M15-003 (gateway 422 TEXT_MISMATCH, retake được). 'Reptiles.' im lặng đã có.",
+   "covered_ids": [],
+   "files": []
+  },
+  {
+   "date": "2026-12-05",
+   "recorded_at": "2026-12-05T01:03:42+00:00",
+   "project": "SCP-6820",
+   "part": "P02",
+   "phase": "edit",
+   "summary_vi": "Rà bù: EDIT_LESSONS mục 1–2 và 5 từ các vòng v1–v12 (style P01, bỏ ảnh chữ học thuật, nhãn lên thẻ, Lo-Fi cho thoại ghi âm, trang review chỉ để so sánh).",
+   "covered_ids": [],
+   "files": []
+  },
+  {
+   "date": "2026-12-05",
+   "recorded_at": "2026-12-05T01:03:42+00:00",
+   "project": "SCP-6820",
+   "part": "P03",
+   "phase": "script",
+   "summary_vi": "Rà bù: EXEMPLARS §11 (K2 tên OVERKILL đứng cuối; W1 bỏ câu đuôi chú thích + 2,5 s lặng). Lời cũ của M21-003 không còn (trước khi có text_history).",
+   "covered_ids": [],
+   "files": []
+  },
+  {
+   "date": "2026-12-05",
+   "recorded_at": "2026-12-05T01:03:42+00:00",
+   "project": "SCP-6820",
+   "part": "P03",
+   "phase": "voice",
+   "summary_vi": "Rà bù: thêm TTS_NOTES PH-GOS → 'P.H. Goss'. Ghi chú M22-009 'nghe rõ cả RAGE và STATE' là bài học dựng, đã vào EDIT_LESSONS mục 3.",
+   "covered_ids": [
+    "PRON:PH-GOS"
+   ],
+   "files": []
+  },
+  {
+   "date": "2026-12-05",
+   "recorded_at": "2026-12-05T01:03:42+00:00",
+   "project": "SCP-6820",
+   "part": "P03",
+   "phase": "edit",
+   "summary_vi": "Rà bù: EDIT_LESSONS từ r13–r18 (zoom ảnh tĩnh, thẻ tên đúng chữ, chữ CapCut, bỏ gạch nối ở chữ hiển thị, nhạc thấp ~6 dB dưới giọng, nền âm không được gần im, Glitchy chữ đỏ, kiểm clip bằng khung hình).",
+   "covered_ids": [],
+   "files": []
+  }
+ ]
+}

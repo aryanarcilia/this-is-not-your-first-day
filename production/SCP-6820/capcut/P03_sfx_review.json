@@ -1,0 +1,644 @@
+{
+  "title": "SCP-6820 · P03 · chọn SFX/ambience",
+  "rounds": [
+    {
+      "id": "v1",
+      "date": "2026-12-04",
+      "heading": "P03 · 10 cue âm thanh, nghe ghép với giọng thật",
+      "context": "Mỗi file là đoạn giọng P03 thật (timeline 08:54) + một ứng viên đặt đúng chỗ dùng; mức âm là tạm.\n- Mỗi player: dòng thời gian đầu là lúc SFX vào; bấm để nhảy tới.\n- Chỉ lấy vài giây đầu của file gốc; điểm cắt và âm lượng thật chỉnh lúc dựng.\n- Chưa có hiệu ứng giọng, nhạc hay hình. Chưa tải bản đầy đủ của ứng viên nào.\n- License: ok = Mixkit/Commons dùng được; unverified = TiếngĐộng (không ghi license rõ); sharealike = phải theo CC BY-SA.",
+      "feedback": null,
+      "question": "Chọn 1 ứng viên cho mỗi cue (hoặc \"bỏ\" / \"tìm lại: ý\"). Chọn xong tôi mới tải bản đầy đủ và đăng ký asset; không quyết định mức âm hay điểm cắt cuối.",
+      "replies": [
+        "REDNOTE C__ | ALARM C__ | VALVE C__ | ACID C__ | ARC C__ | STAMP C__ | ERROR C__ | CORRUPT C__ | SUBHIT C__/HIT2 | MACHINE C__"
+      ],
+      "media": [
+        {
+          "label": "STAMP · C01 · Âm thanh tiếng Đóng Dấu văn bản, giấy tờ (unverified)",
+          "file": "P03_sfx_review/P03-STAMP-C01.mp3",
+          "note": "00:04,05 SFX vào — 01:16 P03-M21-003 \"Project ANTIKILL is over. The file calls it deprecated.\"\nHình: thẻ ANTIKILL bị đóng dấu DEPRECATED rồi đổi sang OVERKILL.\nMục đích: một nhát khô, hành chính, đánh dấu dự án cũ bị khai tử; không được to hơn giọng."
+        },
+        {
+          "label": "STAMP · C19 · Metal hammer hit (ok)",
+          "file": "P03_sfx_review/P03-STAMP-C19.mp3",
+          "note": "00:04,05 SFX vào — 01:16 P03-M21-003 \"Project ANTIKILL is over. The file calls it deprecated.\"\nHình: thẻ ANTIKILL bị đóng dấu DEPRECATED rồi đổi sang OVERKILL.\nMục đích: một nhát khô, hành chính, đánh dấu dự án cũ bị khai tử; không được to hơn giọng."
+        },
+        {
+          "label": "STAMP · C20 · Factory metal hard hit (ok)",
+          "file": "P03_sfx_review/P03-STAMP-C20.mp3",
+          "note": "00:04,05 SFX vào — 01:16 P03-M21-003 \"Project ANTIKILL is over. The file calls it deprecated.\"\nHình: thẻ ANTIKILL bị đóng dấu DEPRECATED rồi đổi sang OVERKILL.\nMục đích: một nhát khô, hành chính, đánh dấu dự án cũ bị khai tử; không được to hơn giọng."
+        },
+        {
+          "label": "MACHINE · C02 · Tiếng Ồn Ào làm việc trong nhà máy công nghiệp (unverified)",
+          "file": "P03_sfx_review/P03-MACHINE-C02.mp3",
+          "note": "00:00,00 SFX vào — 01:38 P03-M21-005 \"Then comes the defense… thirteen PH-GOS units\"\nHình: dãy 13 sink (IMG-M21-01). Nền này nằm dưới giọng suốt M21–M24, rất nhỏ.\nMục đích: cảm giác cỗ máy khổng lồ luôn chạy dưới chân; nghe thấy khi lặng, không lấn lời. Phải lặp được."
+        },
+        {
+          "label": "MACHINE · C07 · Industrial machine hum (ok)",
+          "file": "P03_sfx_review/P03-MACHINE-C07.mp3",
+          "note": "00:00,00 SFX vào — 01:38 P03-M21-005 \"Then comes the defense… thirteen PH-GOS units\"\nHình: dãy 13 sink (IMG-M21-01). Nền này nằm dưới giọng suốt M21–M24, rất nhỏ.\nMục đích: cảm giác cỗ máy khổng lồ luôn chạy dưới chân; nghe thấy khi lặng, không lấn lời. Phải lặp được."
+        },
+        {
+          "label": "MACHINE · C08 · Sci fi machine deep hum (ok)",
+          "file": "P03_sfx_review/P03-MACHINE-C08.mp3",
+          "note": "00:00,00 SFX vào — 01:38 P03-M21-005 \"Then comes the defense… thirteen PH-GOS units\"\nHình: dãy 13 sink (IMG-M21-01). Nền này nằm dưới giọng suốt M21–M24, rất nhỏ.\nMục đích: cảm giác cỗ máy khổng lồ luôn chạy dưới chân; nghe thấy khi lặng, không lấn lời. Phải lặp được."
+        },
+        {
+          "label": "MACHINE · C15 · Dishwasher end droning hissing humming.ogg (ok)",
+          "file": "P03_sfx_review/P03-MACHINE-C15.mp3",
+          "note": "00:00,00 SFX vào — 01:38 P03-M21-005 \"Then comes the defense… thirteen PH-GOS units\"\nHình: dãy 13 sink (IMG-M21-01). Nền này nằm dưới giọng suốt M21–M24, rất nhỏ.\nMục đích: cảm giác cỗ máy khổng lồ luôn chạy dưới chân; nghe thấy khi lặng, không lấn lời. Phải lặp được."
+        },
+        {
+          "label": "ALARM · C01 · Tiếng Còi báo động Hạt nhân kêu (unverified)",
+          "file": "P03_sfx_review/P03-ALARM-C01.mp3",
+          "note": "00:01,60 SFX vào — 02:55 P03-M22-002 \"If most of them go critical… everyone abandons the chamber.\"\nHình: catwalk vừa bị bỏ, đèn xoay đỏ (IMG-M22-01).\nMục đích: báo động ở XA, vang trong buồng ngầm; sự sơ tán, không phải hoảng loạn. Không có giọng loa."
+        },
+        {
+          "label": "ALARM · C08 · Facility alarm sound (ok)",
+          "file": "P03_sfx_review/P03-ALARM-C08.mp3",
+          "note": "00:01,60 SFX vào — 02:55 P03-M22-002 \"If most of them go critical… everyone abandons the chamber.\"\nHình: catwalk vừa bị bỏ, đèn xoay đỏ (IMG-M22-01).\nMục đích: báo động ở XA, vang trong buồng ngầm; sự sơ tán, không phải hoảng loạn. Không có giọng loa."
+        },
+        {
+          "label": "ALARM · C15 · Alarm or siren.ogg (ok)",
+          "file": "P03_sfx_review/P03-ALARM-C15.mp3",
+          "note": "00:01,60 SFX vào — 02:55 P03-M22-002 \"If most of them go critical… everyone abandons the chamber.\"\nHình: catwalk vừa bị bỏ, đèn xoay đỏ (IMG-M22-01).\nMục đích: báo động ở XA, vang trong buồng ngầm; sự sơ tán, không phải hoảng loạn. Không có giọng loa."
+        },
+        {
+          "label": "ALARM · C26 · Sci fi ship siren alert (ok)",
+          "file": "P03_sfx_review/P03-ALARM-C26.mp3",
+          "note": "00:01,60 SFX vào — 02:55 P03-M22-002 \"If most of them go critical… everyone abandons the chamber.\"\nHình: catwalk vừa bị bỏ, đèn xoay đỏ (IMG-M22-01).\nMục đích: báo động ở XA, vang trong buồng ngầm; sự sơ tán, không phải hoảng loạn. Không có giọng loa."
+        },
+        {
+          "label": "REDNOTE · C07 · Small electric glitch (ok)",
+          "file": "P03_sfx_review/P03-REDNOTE-C07.mp3",
+          "note": "00:04,75 SFX vào — 03:08 chữ đỏ H01 \"Suffer.\" đè lên \"rage state\" (dùng lại cho mọi chữ đỏ tới hết tập)\nHình: chữ RAGE-STATE glitch đỏ thành \"suffer\". Ở bản thử này giọng chưa có hiệu ứng CapCut và chưa đè; chỉ nghe tiếng sting.\nMục đích: chữ ký âm thanh của \"kẻ xâm nhập\" — phải khác hẳn tiếng che vạch ẩn (███) đã có, ngắn, có lực."
+        },
+        {
+          "label": "REDNOTE · C08 · Glitch static (ok)",
+          "file": "P03_sfx_review/P03-REDNOTE-C08.mp3",
+          "note": "00:04,75 SFX vào — 03:08 chữ đỏ H01 \"Suffer.\" đè lên \"rage state\" (dùng lại cho mọi chữ đỏ tới hết tập)\nHình: chữ RAGE-STATE glitch đỏ thành \"suffer\". Ở bản thử này giọng chưa có hiệu ứng CapCut và chưa đè; chỉ nghe tiếng sting.\nMục đích: chữ ký âm thanh của \"kẻ xâm nhập\" — phải khác hẳn tiếng che vạch ẩn (███) đã có, ngắn, có lực."
+        },
+        {
+          "label": "REDNOTE · C09 · Glitch roar (ok)",
+          "file": "P03_sfx_review/P03-REDNOTE-C09.mp3",
+          "note": "00:04,75 SFX vào — 03:08 chữ đỏ H01 \"Suffer.\" đè lên \"rage state\" (dùng lại cho mọi chữ đỏ tới hết tập)\nHình: chữ RAGE-STATE glitch đỏ thành \"suffer\". Ở bản thử này giọng chưa có hiệu ứng CapCut và chưa đè; chỉ nghe tiếng sting.\nMục đích: chữ ký âm thanh của \"kẻ xâm nhập\" — phải khác hẳn tiếng che vạch ẩn (███) đã có, ngắn, có lực."
+        },
+        {
+          "label": "REDNOTE · C10 · Electric buzz glitch (ok)",
+          "file": "P03_sfx_review/P03-REDNOTE-C10.mp3",
+          "note": "00:04,75 SFX vào — 03:08 chữ đỏ H01 \"Suffer.\" đè lên \"rage state\" (dùng lại cho mọi chữ đỏ tới hết tập)\nHình: chữ RAGE-STATE glitch đỏ thành \"suffer\". Ở bản thử này giọng chưa có hiệu ứng CapCut và chưa đè; chỉ nghe tiếng sting.\nMục đích: chữ ký âm thanh của \"kẻ xâm nhập\" — phải khác hẳn tiếng che vạch ẩn (███) đã có, ngắn, có lực."
+        },
+        {
+          "label": "VALVE · C03 · Âm thanh vặn Khóa Vòi nước đang chảy (unverified)",
+          "file": "P03_sfx_review/P03-VALVE-C03.mp3",
+          "note": "00:00,90 SFX vào — 03:09 P03-M22-004 \"Then the valves are turned.\"\nHình: tay găng xoay bánh van (IMG-M22-02).\nMục đích: kim loại nặng xoay, rồi chất lỏng bắt đầu dồn. Nguồn yếu: có thể ghép C16 (kẽo kẹt) + C03 (nước)."
+        },
+        {
+          "label": "VALVE · C16 · Door handle creaking.ogg (ok)",
+          "file": "P03_sfx_review/P03-VALVE-C16.mp3",
+          "note": "00:00,90 SFX vào — 03:09 P03-M22-004 \"Then the valves are turned.\"\nHình: tay găng xoay bánh van (IMG-M22-02).\nMục đích: kim loại nặng xoay, rồi chất lỏng bắt đầu dồn. Nguồn yếu: có thể ghép C16 (kẽo kẹt) + C03 (nước)."
+        },
+        {
+          "label": "VALVE · C18 · Tiếng Bồn rửa Nhà bếp chảy (nhanh) (unverified)",
+          "file": "P03_sfx_review/P03-VALVE-C18.mp3",
+          "note": "00:00,90 SFX vào — 03:09 P03-M22-004 \"Then the valves are turned.\"\nHình: tay găng xoay bánh van (IMG-M22-02).\nMục đích: kim loại nặng xoay, rồi chất lỏng bắt đầu dồn. Nguồn yếu: có thể ghép C16 (kẽo kẹt) + C03 (nước)."
+        },
+        {
+          "label": "ACID · C04 · Âm thanh tiếng Nước Sôi sủi bọt (unverified)",
+          "file": "P03_sfx_review/P03-ACID-C04.mp3",
+          "note": "00:01,60 SFX vào — 03:15 P03-M22-004 \"…the node is flooded with hydrochloric acid\"\nHình: axit bốc khói tràn giữa tấm vỏ (IMG-M22-03).\nMục đích: sôi xèo, ăn mòn, hơi bốc — nguy hiểm hoá học, không phải nấu ăn."
+        },
+        {
+          "label": "ACID · C06 · Tiếng Ấm nước Sôi sùng sục (unverified)",
+          "file": "P03_sfx_review/P03-ACID-C06.mp3",
+          "note": "00:01,60 SFX vào — 03:15 P03-M22-004 \"…the node is flooded with hydrochloric acid\"\nHình: axit bốc khói tràn giữa tấm vỏ (IMG-M22-03).\nMục đích: sôi xèo, ăn mòn, hơi bốc — nguy hiểm hoá học, không phải nấu ăn."
+        },
+        {
+          "label": "ACID · C18 · Zzrrrp sizzle.ogg (ok)",
+          "file": "P03_sfx_review/P03-ACID-C18.mp3",
+          "note": "00:01,60 SFX vào — 03:15 P03-M22-004 \"…the node is flooded with hydrochloric acid\"\nHình: axit bốc khói tràn giữa tấm vỏ (IMG-M22-03).\nMục đích: sôi xèo, ăn mòn, hơi bốc — nguy hiểm hoá học, không phải nấu ăn."
+        },
+        {
+          "label": "ACID · C29 · Boiling lentils.ogg (ok)",
+          "file": "P03_sfx_review/P03-ACID-C29.mp3",
+          "note": "00:01,60 SFX vào — 03:15 P03-M22-004 \"…the node is flooded with hydrochloric acid\"\nHình: axit bốc khói tràn giữa tấm vỏ (IMG-M22-03).\nMục đích: sôi xèo, ăn mòn, hơi bốc — nguy hiểm hoá học, không phải nấu ăn."
+        },
+        {
+          "label": "ARC · C01 · Tiếng Điện Nổ (âm thanh thực) (unverified)",
+          "file": "P03_sfx_review/P03-ARC-C01.mp3",
+          "note": "00:00,90 SFX vào — 03:43 P03-M22-009–011 \"Section A, in RAGE-STATE.\" / \"Witness.\" / \"Recent footage\"\nHình: clip wiki CLIP-M22-01 (lõi trong đỏ, sét đỏ) — clip không có tiếng.\nMục đích: cho clip \"sống\": điện phóng tách tách quanh lõi đang nổi giận."
+        },
+        {
+          "label": "ARC · C04 · Electric buzz glitch (ok)",
+          "file": "P03_sfx_review/P03-ARC-C04.mp3",
+          "note": "00:00,90 SFX vào — 03:43 P03-M22-009–011 \"Section A, in RAGE-STATE.\" / \"Witness.\" / \"Recent footage\"\nHình: clip wiki CLIP-M22-01 (lõi trong đỏ, sét đỏ) — clip không có tiếng.\nMục đích: cho clip \"sống\": điện phóng tách tách quanh lõi đang nổi giận."
+        },
+        {
+          "label": "ARC · C06 · Electricity static power up (ok)",
+          "file": "P03_sfx_review/P03-ARC-C06.mp3",
+          "note": "00:00,90 SFX vào — 03:43 P03-M22-009–011 \"Section A, in RAGE-STATE.\" / \"Witness.\" / \"Recent footage\"\nHình: clip wiki CLIP-M22-01 (lõi trong đỏ, sét đỏ) — clip không có tiếng.\nMục đích: cho clip \"sống\": điện phóng tách tách quanh lõi đang nổi giận."
+        },
+        {
+          "label": "ARC · C08 · Heavy electric shockwave impact (ok)",
+          "file": "P03_sfx_review/P03-ARC-C08.mp3",
+          "note": "00:00,90 SFX vào — 03:43 P03-M22-009–011 \"Section A, in RAGE-STATE.\" / \"Witness.\" / \"Recent footage\"\nHình: clip wiki CLIP-M22-01 (lõi trong đỏ, sét đỏ) — clip không có tiếng.\nMục đích: cho clip \"sống\": điện phóng tách tách quanh lõi đang nổi giận."
+        },
+        {
+          "label": "ERROR · C02 · Âm thanh Cảnh Báo Lỗi thiết bị, hệ thống (unverified)",
+          "file": "P03_sfx_review/P03-ERROR-C02.mp3",
+          "note": "00:03,35 SFX vào — 07:51 P03-M24-008 \"…the central node sends out an error. The file gives its name: RAGE-STATE EVENT.\"\nHình: lõi + thẻ lỗi \"RAGE-STATE EVENT\" (chữ sans đỏ).\nMục đích: tiếng báo lỗi hệ thống lạnh, máy móc; tránh nghe như gameshow."
+        },
+        {
+          "label": "ERROR · C07 · Wrong answer bass buzzer (ok)",
+          "file": "P03_sfx_review/P03-ERROR-C07.mp3",
+          "note": "00:03,35 SFX vào — 07:51 P03-M24-008 \"…the central node sends out an error. The file gives its name: RAGE-STATE EVENT.\"\nHình: lõi + thẻ lỗi \"RAGE-STATE EVENT\" (chữ sans đỏ).\nMục đích: tiếng báo lỗi hệ thống lạnh, máy móc; tránh nghe như gameshow."
+        },
+        {
+          "label": "ERROR · C10 · Wrong electricity buzz (ok)",
+          "file": "P03_sfx_review/P03-ERROR-C10.mp3",
+          "note": "00:03,35 SFX vào — 07:51 P03-M24-008 \"…the central node sends out an error. The file gives its name: RAGE-STATE EVENT.\"\nHình: lõi + thẻ lỗi \"RAGE-STATE EVENT\" (chữ sans đỏ).\nMục đích: tiếng báo lỗi hệ thống lạnh, máy móc; tránh nghe như gameshow."
+        },
+        {
+          "label": "ERROR · C13 · Error message.wav (sharealike)",
+          "file": "P03_sfx_review/P03-ERROR-C13.mp3",
+          "note": "00:03,35 SFX vào — 07:51 P03-M24-008 \"…the central node sends out an error. The file gives its name: RAGE-STATE EVENT.\"\nHình: lõi + thẻ lỗi \"RAGE-STATE EVENT\" (chữ sans đỏ).\nMục đích: tiếng báo lỗi hệ thống lạnh, máy móc; tránh nghe như gameshow."
+        },
+        {
+          "label": "CORRUPT · C02 · Glitch static (ok)",
+          "file": "P03_sfx_review/P03-CORRUPT-C02.mp3",
+          "note": "00:01,70 SFX vào — 08:09 P03-M24-011 \"…Site One's secure database is corrupted, beyond repair.\"\nHình: sảnh dữ liệu (IMG-INTRO-02) đèn chết dần + glitch.\nMục đích: dữ liệu vỡ vụn, mất không lấy lại được."
+        },
+        {
+          "label": "CORRUPT · C03 · Broken radio frequency signal (ok)",
+          "file": "P03_sfx_review/P03-CORRUPT-C03.mp3",
+          "note": "00:01,70 SFX vào — 08:09 P03-M24-011 \"…Site One's secure database is corrupted, beyond repair.\"\nHình: sảnh dữ liệu (IMG-INTRO-02) đèn chết dần + glitch.\nMục đích: dữ liệu vỡ vụn, mất không lấy lại được."
+        },
+        {
+          "label": "CORRUPT · C06 · Glitch sci fi rewind transition (ok)",
+          "file": "P03_sfx_review/P03-CORRUPT-C06.mp3",
+          "note": "00:01,70 SFX vào — 08:09 P03-M24-011 \"…Site One's secure database is corrupted, beyond repair.\"\nHình: sảnh dữ liệu (IMG-INTRO-02) đèn chết dần + glitch.\nMục đích: dữ liệu vỡ vụn, mất không lấy lại được."
+        },
+        {
+          "label": "CORRUPT · C09 · Glitch by Wuzzy (Minetest) glitch sounds glitche (ok)",
+          "file": "P03_sfx_review/P03-CORRUPT-C09.mp3",
+          "note": "00:01,70 SFX vào — 08:09 P03-M24-011 \"…Site One's secure database is corrupted, beyond repair.\"\nHình: sảnh dữ liệu (IMG-INTRO-02) đèn chết dần + glitch.\nMục đích: dữ liệu vỡ vụn, mất không lấy lại được."
+        },
+        {
+          "label": "SUBHIT · C07 · Movie impact intro presentation (ok)",
+          "file": "P03_sfx_review/P03-SUBHIT-C07.mp3",
+          "note": "00:03,35 SFX vào — 08:44 chữ đỏ H05 \"Mutual.\" sau \"It must be destroyed.\" rồi màn đen\nHình: chữ \"mutual\" giữ ~1,5 s rồi cắt về đen; từ M24-013 đã cắt hết nền.\nMục đích: một nhát trầm chốt part, sau đó lặng. Không gầm (để dành M26)."
+        },
+        {
+          "label": "SUBHIT · C13 · Explosion 10.ogg (ok)",
+          "file": "P03_sfx_review/P03-SUBHIT-C13.mp3",
+          "note": "00:03,35 SFX vào — 08:44 chữ đỏ H05 \"Mutual.\" sau \"It must be destroyed.\" rồi màn đen\nHình: chữ \"mutual\" giữ ~1,5 s rồi cắt về đen; từ M24-013 đã cắt hết nền.\nMục đích: một nhát trầm chốt part, sau đó lặng. Không gầm (để dành M26)."
+        },
+        {
+          "label": "SUBHIT · C14 · Explosion-LS100155.ogg (ok)",
+          "file": "P03_sfx_review/P03-SUBHIT-C14.mp3",
+          "note": "00:03,35 SFX vào — 08:44 chữ đỏ H05 \"Mutual.\" sau \"It must be destroyed.\" rồi màn đen\nHình: chữ \"mutual\" giữ ~1,5 s rồi cắt về đen; từ M24-013 đã cắt hết nền.\nMục đích: một nhát trầm chốt part, sau đó lặng. Không gầm (để dành M26)."
+        },
+        {
+          "label": "SUBHIT · HIT2 · SFX-INTRO-TITLE-HIT2 (đã có, dùng ở INTRO) (đã có)",
+          "file": "P03_sfx_review/P03-SUBHIT-HIT2.mp3",
+          "note": "00:03,35 SFX vào — 08:44 chữ đỏ H05 \"Mutual.\" sau \"It must be destroyed.\" rồi màn đen\nHình: chữ \"mutual\" giữ ~1,5 s rồi cắt về đen; từ M24-013 đã cắt hết nền.\nMục đích: một nhát trầm chốt part, sau đó lặng. Không gầm (để dành M26)."
+        }
+      ],
+      "at": null,
+      "verdict": null
+    },
+    {
+      "id": "v2",
+      "date": "2026-12-04",
+      "heading": "P03 · 10 cue âm thanh, chia nhóm theo cue",
+      "context": "Mỗi player là đoạn giọng P03 thật + một ứng viên đặt đúng chỗ dùng; mức âm và điểm cắt là tạm. Bấm mốc thời gian để nhảy tới lúc SFX vào.\n- Chưa có hiệu ứng giọng, nhạc hay hình. Chưa tải bản đầy đủ của ứng viên nào.",
+      "feedback": "User hỏi cách phân biệt P03-STAMP, P03-ALARM… trên trang v1 (38 player liền nhau).\n- v2: mỗi cue là một khung riêng có số thứ tự, tên, hoàn cảnh và mục đích; thanh mục lục bám đầu trang để nhảy giữa các cue.\n- Âm thanh giữ nguyên file của v1, không đổi.",
+      "question": "Chọn 1 ứng viên cho mỗi cue (hoặc \"bỏ\" / \"tìm lại: ý\"). Chọn xong tôi mới tải bản đầy đủ và đăng ký asset; không quyết định mức âm hay điểm cắt cuối.",
+      "replies": [
+        "REDNOTE C__ | ALARM C__ | VALVE C__ | ACID C__ | ARC C__ | STAMP C__ | ERROR C__ | CORRUPT C__ | SUBHIT C__/HIT2 | MACHINE C__"
+      ],
+      "groups": [
+        {
+          "title": "P03-STAMP · ANTIKILL bị khai tử",
+          "text": "Khi nào: 01:16 · P03-M21-003: \"Project ANTIKILL is over. The file calls it deprecated.\"\nHình: thẻ ANTIKILL bị đóng dấu DEPRECATED rồi đổi sang OVERKILL.\nMục đích: Một nhát khô, hành chính: dự án cũ chính thức bị khai tử. Không to hơn giọng."
+        },
+        {
+          "title": "P03-MACHINE · Nền máy dưới M21–M24",
+          "text": "Khi nào: 01:38 · P03-M21-005: \"Then comes the defense… thirteen PH-GOS units\". Nền này nằm dưới giọng suốt M21–M24.\nHình: dãy 13 sink (IMG-M21-01), rồi buồng ngầm, lõi.\nMục đích: Cỗ máy khổng lồ luôn chạy dưới chân. Chỉ nghe rõ khi giọng nghỉ, không lấn lời, phải lặp được."
+        },
+        {
+          "title": "P03-ALARM · Sink sụp, mọi người bỏ buồng",
+          "text": "Khi nào: 02:55 · P03-M22-002: \"If most of them go critical… everyone abandons the chamber.\"\nHình: catwalk vừa bị bỏ, đèn xoay đỏ (IMG-M22-01).\nMục đích: Báo động ở XA, vang trong buồng ngầm; là lệnh sơ tán, không phải hoảng loạn. Không có giọng loa."
+        },
+        {
+          "title": "P03-REDNOTE · Chữ đỏ của kẻ xâm nhập",
+          "text": "Khi nào: 03:08 · chữ đỏ H01 \"Suffer.\" đè lên \"rage state\". Dùng lại cho MỌI chữ đỏ tới hết tập (H01–H05 ở P03 và các phần sau).\nHình: chữ RAGE-STATE glitch đỏ thành \"suffer\". Bản thử: giọng chưa có hiệu ứng CapCut và chưa đè; chỉ chọn tiếng sting.\nMục đích: Chữ ký âm thanh của kẻ xâm nhập: ngắn, có lực, khác hẳn tiếng che vạch ẩn (███) đã có."
+        },
+        {
+          "title": "P03-VALVE · Xoay van chuyển dòng",
+          "text": "Khi nào: 03:09 · P03-M22-004: \"Then the valves are turned.\"\nHình: tay găng xoay bánh van (IMG-M22-02).\nMục đích: Kim loại nặng xoay, rồi chất lỏng bắt đầu dồn. Nguồn yếu: có thể ghép C16 (kẽo kẹt) + C03 (nước)."
+        },
+        {
+          "title": "P03-ACID · Ngập axit",
+          "text": "Khi nào: 03:15 · P03-M22-004: \"…the node is flooded with hydrochloric acid\"\nHình: axit bốc khói tràn giữa tấm vỏ (IMG-M22-03).\nMục đích: Sôi xèo, ăn mòn, hơi bốc: nguy hiểm hoá học, không giống bếp nấu ăn."
+        },
+        {
+          "title": "P03-ARC · Clip lõi trong RAGE-STATE",
+          "text": "Khi nào: 03:43 · P03-M22-009–011: \"Section A, in RAGE-STATE.\" / \"Witness.\" / \"Recent footage\"\nHình: clip wiki CLIP-M22-01 (lõi phủ đỏ, sét đỏ). Clip gốc không có tiếng.\nMục đích: Làm clip \"sống\": điện phóng tách tách quanh lõi đang nổi giận."
+        },
+        {
+          "title": "P03-ERROR · Nút trung tâm báo lỗi",
+          "text": "Khi nào: 07:51 · P03-M24-008: \"…the central node sends out an error. The file gives its name: RAGE-STATE EVENT.\"\nHình: lõi + thẻ lỗi \"RAGE-STATE EVENT\" (chữ sans đỏ).\nMục đích: Tiếng báo lỗi hệ thống lạnh, máy móc; tránh nghe như gameshow."
+        },
+        {
+          "title": "P03-CORRUPT · Cơ sở dữ liệu bị hỏng",
+          "text": "Khi nào: 08:09 · P03-M24-011: \"…Site One's secure database is corrupted, beyond repair.\"\nHình: sảnh dữ liệu (IMG-INTRO-02) đèn chết dần + glitch.\nMục đích: Dữ liệu vỡ vụn, mất không lấy lại được."
+        },
+        {
+          "title": "P03-SUBHIT · \"Mutual.\" rồi màn đen",
+          "text": "Khi nào: 08:44 · chữ đỏ H05 \"Mutual.\" ngay sau \"It must be destroyed.\", rồi cắt về đen. Từ M24-013 đã cắt hết nền.\nHình: chữ \"mutual\" giữ ~1,5 s rồi đen.\nMục đích: Một nhát trầm chốt part, sau đó lặng. Không gầm (để dành cho M26)."
+        }
+      ],
+      "media": [
+        {
+          "label": "C01 · Âm thanh tiếng Đóng Dấu văn bản, giấy tờ",
+          "file": "P03_sfx_review/P03-STAMP-C01.mp3",
+          "note": "00:04,05 Đóng dấu vào\nNguồn: tiengdong · không ghi license rõ",
+          "group": 0
+        },
+        {
+          "label": "C19 · Metal hammer hit",
+          "file": "P03_sfx_review/P03-STAMP-C19.mp3",
+          "note": "00:04,05 Đóng dấu vào\nNguồn: mixkit · dùng được",
+          "group": 0
+        },
+        {
+          "label": "C20 · Factory metal hard hit",
+          "file": "P03_sfx_review/P03-STAMP-C20.mp3",
+          "note": "00:04,05 Đóng dấu vào\nNguồn: mixkit · dùng được",
+          "group": 0
+        },
+        {
+          "label": "C02 · Tiếng Ồn Ào làm việc trong nhà máy công nghiệp",
+          "file": "P03_sfx_review/P03-MACHINE-C02.mp3",
+          "note": "00:00,00 Nền máy (ambience) vào\nNguồn: tiengdong · không ghi license rõ",
+          "group": 1
+        },
+        {
+          "label": "C07 · Industrial machine hum",
+          "file": "P03_sfx_review/P03-MACHINE-C07.mp3",
+          "note": "00:00,00 Nền máy (ambience) vào\nNguồn: mixkit · dùng được",
+          "group": 1
+        },
+        {
+          "label": "C08 · Sci fi machine deep hum",
+          "file": "P03_sfx_review/P03-MACHINE-C08.mp3",
+          "note": "00:00,00 Nền máy (ambience) vào\nNguồn: mixkit · dùng được",
+          "group": 1
+        },
+        {
+          "label": "C15 · Dishwasher end droning hissing humming.ogg",
+          "file": "P03_sfx_review/P03-MACHINE-C15.mp3",
+          "note": "00:00,00 Nền máy (ambience) vào\nNguồn: commons · dùng được",
+          "group": 1
+        },
+        {
+          "label": "C01 · Tiếng Còi báo động Hạt nhân kêu",
+          "file": "P03_sfx_review/P03-ALARM-C01.mp3",
+          "note": "00:01,60 Báo động vào\nNguồn: tiengdong · không ghi license rõ",
+          "group": 2
+        },
+        {
+          "label": "C08 · Facility alarm sound",
+          "file": "P03_sfx_review/P03-ALARM-C08.mp3",
+          "note": "00:01,60 Báo động vào\nNguồn: mixkit · dùng được",
+          "group": 2
+        },
+        {
+          "label": "C15 · Alarm or siren.ogg",
+          "file": "P03_sfx_review/P03-ALARM-C15.mp3",
+          "note": "00:01,60 Báo động vào\nNguồn: commons · dùng được",
+          "group": 2
+        },
+        {
+          "label": "C26 · Sci fi ship siren alert",
+          "file": "P03_sfx_review/P03-ALARM-C26.mp3",
+          "note": "00:01,60 Báo động vào\nNguồn: mixkit · dùng được",
+          "group": 2
+        },
+        {
+          "label": "C07 · Small electric glitch",
+          "file": "P03_sfx_review/P03-REDNOTE-C07.mp3",
+          "note": "00:04,75 Sting chữ đỏ vào\nNguồn: mixkit · dùng được",
+          "group": 3
+        },
+        {
+          "label": "C08 · Glitch static",
+          "file": "P03_sfx_review/P03-REDNOTE-C08.mp3",
+          "note": "00:04,75 Sting chữ đỏ vào\nNguồn: mixkit · dùng được",
+          "group": 3
+        },
+        {
+          "label": "C09 · Glitch roar",
+          "file": "P03_sfx_review/P03-REDNOTE-C09.mp3",
+          "note": "00:04,75 Sting chữ đỏ vào\nNguồn: mixkit · dùng được",
+          "group": 3
+        },
+        {
+          "label": "C10 · Electric buzz glitch",
+          "file": "P03_sfx_review/P03-REDNOTE-C10.mp3",
+          "note": "00:04,75 Sting chữ đỏ vào\nNguồn: mixkit · dùng được",
+          "group": 3
+        },
+        {
+          "label": "C03 · Âm thanh vặn Khóa Vòi nước đang chảy",
+          "file": "P03_sfx_review/P03-VALVE-C03.mp3",
+          "note": "00:00,90 Van vào\nNguồn: tiengdong · không ghi license rõ",
+          "group": 4
+        },
+        {
+          "label": "C16 · Door handle creaking.ogg",
+          "file": "P03_sfx_review/P03-VALVE-C16.mp3",
+          "note": "00:00,90 Van vào\nNguồn: commons · dùng được",
+          "group": 4
+        },
+        {
+          "label": "C18 · Tiếng Bồn rửa Nhà bếp chảy (nhanh)",
+          "file": "P03_sfx_review/P03-VALVE-C18.mp3",
+          "note": "00:00,90 Van vào\nNguồn: tiengdong · không ghi license rõ",
+          "group": 4
+        },
+        {
+          "label": "C04 · Âm thanh tiếng Nước Sôi sủi bọt",
+          "file": "P03_sfx_review/P03-ACID-C04.mp3",
+          "note": "00:01,60 Axit vào\nNguồn: tiengdong · không ghi license rõ",
+          "group": 5
+        },
+        {
+          "label": "C06 · Tiếng Ấm nước Sôi sùng sục",
+          "file": "P03_sfx_review/P03-ACID-C06.mp3",
+          "note": "00:01,60 Axit vào\nNguồn: tiengdong · không ghi license rõ",
+          "group": 5
+        },
+        {
+          "label": "C18 · Zzrrrp sizzle.ogg",
+          "file": "P03_sfx_review/P03-ACID-C18.mp3",
+          "note": "00:01,60 Axit vào\nNguồn: commons · dùng được",
+          "group": 5
+        },
+        {
+          "label": "C29 · Boiling lentils.ogg",
+          "file": "P03_sfx_review/P03-ACID-C29.mp3",
+          "note": "00:01,60 Axit vào\nNguồn: commons · dùng được",
+          "group": 5
+        },
+        {
+          "label": "C01 · Tiếng Điện Nổ (âm thanh thực)",
+          "file": "P03_sfx_review/P03-ARC-C01.mp3",
+          "note": "00:00,90 Điện phóng vào\nNguồn: tiengdong · không ghi license rõ",
+          "group": 6
+        },
+        {
+          "label": "C04 · Electric buzz glitch",
+          "file": "P03_sfx_review/P03-ARC-C04.mp3",
+          "note": "00:00,90 Điện phóng vào\nNguồn: mixkit · dùng được",
+          "group": 6
+        },
+        {
+          "label": "C06 · Electricity static power up",
+          "file": "P03_sfx_review/P03-ARC-C06.mp3",
+          "note": "00:00,90 Điện phóng vào\nNguồn: mixkit · dùng được",
+          "group": 6
+        },
+        {
+          "label": "C08 · Heavy electric shockwave impact",
+          "file": "P03_sfx_review/P03-ARC-C08.mp3",
+          "note": "00:00,90 Điện phóng vào\nNguồn: mixkit · dùng được",
+          "group": 6
+        },
+        {
+          "label": "C02 · Âm thanh Cảnh Báo Lỗi thiết bị, hệ thống",
+          "file": "P03_sfx_review/P03-ERROR-C02.mp3",
+          "note": "00:03,35 Báo lỗi vào\nNguồn: tiengdong · không ghi license rõ",
+          "group": 7
+        },
+        {
+          "label": "C07 · Wrong answer bass buzzer",
+          "file": "P03_sfx_review/P03-ERROR-C07.mp3",
+          "note": "00:03,35 Báo lỗi vào\nNguồn: mixkit · dùng được",
+          "group": 7
+        },
+        {
+          "label": "C10 · Wrong electricity buzz",
+          "file": "P03_sfx_review/P03-ERROR-C10.mp3",
+          "note": "00:03,35 Báo lỗi vào\nNguồn: mixkit · dùng được",
+          "group": 7
+        },
+        {
+          "label": "C13 · Error message.wav",
+          "file": "P03_sfx_review/P03-ERROR-C13.mp3",
+          "note": "00:03,35 Báo lỗi vào\nNguồn: commons · CC BY-SA",
+          "group": 7
+        },
+        {
+          "label": "C02 · Glitch static",
+          "file": "P03_sfx_review/P03-CORRUPT-C02.mp3",
+          "note": "00:01,70 Dữ liệu hỏng vào\nNguồn: mixkit · dùng được",
+          "group": 8
+        },
+        {
+          "label": "C03 · Broken radio frequency signal",
+          "file": "P03_sfx_review/P03-CORRUPT-C03.mp3",
+          "note": "00:01,70 Dữ liệu hỏng vào\nNguồn: mixkit · dùng được",
+          "group": 8
+        },
+        {
+          "label": "C06 · Glitch sci fi rewind transition",
+          "file": "P03_sfx_review/P03-CORRUPT-C06.mp3",
+          "note": "00:01,70 Dữ liệu hỏng vào\nNguồn: mixkit · dùng được",
+          "group": 8
+        },
+        {
+          "label": "C09 · Glitch by Wuzzy (Minetest) glitch sounds glitched.og",
+          "file": "P03_sfx_review/P03-CORRUPT-C09.mp3",
+          "note": "00:01,70 Dữ liệu hỏng vào\nNguồn: commons · dùng được",
+          "group": 8
+        },
+        {
+          "label": "C07 · Movie impact intro presentation",
+          "file": "P03_sfx_review/P03-SUBHIT-C07.mp3",
+          "note": "00:03,35 Nhát trầm cuối vào\nNguồn: mixkit · dùng được",
+          "group": 9
+        },
+        {
+          "label": "C13 · Explosion 10.ogg",
+          "file": "P03_sfx_review/P03-SUBHIT-C13.mp3",
+          "note": "00:03,35 Nhát trầm cuối vào\nNguồn: commons · dùng được",
+          "group": 9
+        },
+        {
+          "label": "C14 · Explosion-LS100155.ogg",
+          "file": "P03_sfx_review/P03-SUBHIT-C14.mp3",
+          "note": "00:03,35 Nhát trầm cuối vào\nNguồn: commons · dùng được",
+          "group": 9
+        },
+        {
+          "label": "HIT2 · SFX-INTRO-TITLE-HIT2",
+          "file": "P03_sfx_review/P03-SUBHIT-HIT2.mp3",
+          "note": "00:03,35 Nhát trầm cuối vào\nNguồn: INTRO · đã dùng ở INTRO",
+          "group": 9
+        }
+      ],
+      "at": null,
+      "verdict": "MACHINE C07, ALARM C01 (nhỏ lại), REDNOTE C09, ARC C08, SUBHIT C07; bỏ STAMP/VALVE/ACID/CORRUPT/ERROR (user 2026-12-04)"
+    },
+    {
+      "id": "v3",
+      "date": "2026-12-04",
+      "heading": "P03 · chữ đỏ cắt RAGE-STATE, khoảng lặng cho clip, báo động nhỏ lại",
+      "context": "Đã tải bản đầy đủ 5 file đã chọn; v3 dùng các file đó.\n- Hiệu ứng giọng cho chữ đỏ ở đây là TẠM (làm bằng ffmpeg) chỉ để nghe nhịp; bản thật dùng một preset giọng CapCut.\n- Điểm bắt đầu chữ \"rage\" tôi đo theo năng lượng âm, có thể lệch 0,05–0,1 s: nếu còn nghe \"r…\" hay mất chữ trước, báo mốc.\n- Không đổi voice gốc; cắt và khoảng lặng sẽ làm trong bản dựng CapCut.",
+      "feedback": "User chọn: MACHINE C07, ALARM C01 (nhỏ lại), REDNOTE C09, ARC C08, SUBHIT C07; bỏ STAMP, VALVE, ACID, CORRUPT, ERROR.\n- REDNOTE: đọc hết \"rage state\" rồi mới glitch là sai cảm giác → v3 CẮT giọng ở chữ RAGE-STATE; chữ chỉ còn trên màn hình (glitch biến thành chữ đỏ).\n- ERROR: RAGE-STATE EVENT có chú thích đỏ \"Despair.\" (H04) → làm y như các chữ đỏ khác, không thêm tiếng báo lỗi.\n- ARC: narrator dừng ~2,5 s để clip CLIP-M22-01 + tiếng điện chạy một mình.\n- ALARM: hạ ~10 dB so với v2. SUBHIT: thêm khoảng lặng 1,6 s sau \"Mutual.\" để nhát trầm tắt trước câu cuối.",
+      "question": "1) Cắt RAGE-STATE kiểu A (bỏ hẳn) hay B (giữ \"rage—\")? 2) Khoảng lặng clip, mức báo động, nhát trầm cuối: giữ hay sửa? OK sẽ chốt cách cắt cho cả 13 chữ đỏ của tập và các mức này vào P03_CAPCUT_EDIT.",
+      "replies": [
+        "Cắt: A | ARC: giữ | ALARM: giữ | SUBHIT: giữ",
+        "Cắt: B | ARC: giữ | ALARM: giữ | SUBHIT: giữ",
+        "sửa <nhóm>: <ý>"
+      ],
+      "groups": [
+        {
+          "title": "1 · Chữ đỏ cắt RAGE-STATE: A hay B",
+          "text": "Khi nào: H01 03:08 (M22-002 \"…suffer the effects of its RAGE-STATE.\" → \"Suffer.\"), H02 03:39 (\"…before the next RAGE-STATE.\" → \"Anguish.\"), H04 07:54 (\"The file gives its name: RAGE-STATE EVENT.\" → \"Despair.\").\nHình: chữ RAGE-STATE trên màn hình glitch đỏ rồi biến thành chữ ghi chú; người xem đọc được RAGE-STATE trên chữ dù giọng bị cắt.\nMục đích: cảm giác bị cướp lời. A = giọng dừng ngay trước \"rage\"; B = còn nghe \"rage—\" rồi bị cắt."
+        },
+        {
+          "title": "2 · P03-ARC · Clip RAGE-STATE có khoảng lặng",
+          "text": "Khi nào: 03:43 M22-009 \"…Its caption reads: Section A, in RAGE-STATE.\" → \"Witness.\" → lặng ~2,5 s → \"Recent footage, the caption ends.\"\nHình: CLIP-M22-01 (lõi đỏ, sét) chạy suốt; khoảng lặng là lúc clip được xem trọn.\nMục đích: tiếng điện nhỏ dưới lời, to lên khi narrator dừng, rồi nhỏ lại; giọng không bị che."
+        },
+        {
+          "title": "3 · P03-ALARM · Báo động nhỏ lại",
+          "text": "Khi nào: 02:55 M22-002 \"If most of them go critical… everyone abandons the chamber.\"\nHình: catwalk bị bỏ, đèn xoay đỏ (IMG-M22-01).\nMục đích: báo động ở xa, nằm dưới giọng. v3 nhỏ hơn v2 khoảng 10 dB."
+        },
+        {
+          "title": "4 · P03-SUBHIT · \"Mutual.\" rồi màn đen",
+          "text": "Khi nào: 08:44 \"It must be destroyed.\" → \"Mutual.\" → đen → \"The weapon was built to destroy…\"\nHình: chữ \"mutual\" ~1,5 s rồi đen.\nMục đích: nhát trầm chốt part rồi tắt hẳn trong khoảng lặng 1,6 s mới thêm, không đè câu cuối."
+        }
+      ],
+      "media": [
+        {
+          "label": "H01 · A (bỏ hẳn rage state)",
+          "file": "P03_sfx_review/v3/H01-A.mp3",
+          "note": "00:03,84 cắt + sting + \"Suffer.\"",
+          "group": 0
+        },
+        {
+          "label": "H01 · B (còn \"rage—\")",
+          "file": "P03_sfx_review/v3/H01-B.mp3",
+          "note": "00:04,12 cắt + sting + \"Suffer.\"",
+          "group": 0
+        },
+        {
+          "label": "H02 · A",
+          "file": "P03_sfx_review/v3/H02-A.mp3",
+          "note": "00:03,49 cắt + sting + \"Anguish.\"",
+          "group": 0
+        },
+        {
+          "label": "H02 · B",
+          "file": "P03_sfx_review/v3/H02-B.mp3",
+          "note": "00:03,76 cắt + sting + \"Anguish.\"",
+          "group": 0
+        },
+        {
+          "label": "H04 · A (thay tiếng báo lỗi)",
+          "file": "P03_sfx_review/v3/H04-A.mp3",
+          "note": "00:02,70 cắt + sting + \"Despair.\"",
+          "group": 0
+        },
+        {
+          "label": "H04 · B",
+          "file": "P03_sfx_review/v3/H04-B.mp3",
+          "note": "00:03,02 cắt + sting + \"Despair.\"",
+          "group": 0
+        },
+        {
+          "label": "H03 + ARC C08 (cắt kiểu A)",
+          "file": "P03_sfx_review/v3/H03-ARC.mp3",
+          "note": "00:00 tiếng điện nhỏ dưới lời\n00:04,88 cắt + sting + \"Witness.\"\n00:05,59 narrator dừng, tiếng điện to\n00:08,09 \"Recent footage…\", tiếng điện nhỏ lại",
+          "group": 1
+        },
+        {
+          "label": "ALARM C01 (−38 LUFS)",
+          "file": "P03_sfx_review/v3/ALARM.mp3",
+          "note": "00:01,60 báo động vào",
+          "group": 2
+        },
+        {
+          "label": "H05 + SUBHIT C07",
+          "file": "P03_sfx_review/v3/H05-SUBHIT.mp3",
+          "note": "00:03,37 \"Mutual.\" + nhát trầm\n00:05,55 câu cuối M24-018 vào",
+          "group": 3
+        }
+      ],
+      "at": null,
+      "verdict": "Cắt B; sting lấn 'Suffer'; không nghe 'Witness'; ALARM giữ; bỏ SUBHIT (user 2026-12-04)"
+    },
+    {
+      "id": "v4",
+      "date": "2026-12-04",
+      "heading": "P03 · cắt B, sting nhỏ và tắt trước chữ đỏ, Witness rõ, bỏ SUBHIT",
+      "context": "Hiệu ứng giọng chữ đỏ vẫn là bản tạm để nghe nhịp; bản thật là preset CapCut, phải kiểm lại độ rõ lúc dựng.",
+      "feedback": "v3: user chọn cắt B; tiếng glitch lấn làm không nghe rõ \"Suffer\"; ở clip không nghe được \"Witness\"; báo động giữ; bỏ SUBHIT.\n- Sting: nhỏ hơn ~4 dB, vào sớm 0,03 s tại điểm cắt và tắt hẳn sau ~0,37 s; chữ đỏ lùi tới +0,30 s, nên sting và chữ đỏ không còn chồng nhau.\n- Hiệu ứng giọng tạm nhẹ hơn (bớt méo) để chữ đỏ rõ.\n- Clip: tiếng điện giữ nhỏ cho tới khi \"Witness.\" đọc xong, rồi mới to lên trong 2,5 s lặng; H03 cắt kiểu B.\n- SUBHIT bỏ: \"Mutual.\" dùng sting chung như mọi chữ đỏ, không thêm khoảng lặng 1,6 s.",
+      "question": "Chữ đỏ đã nghe rõ chưa (H01, H02, H04, Witness, Mutual)? OK sẽ chốt cách cắt B + mức sting này cho cả 13 chữ đỏ và ghi vào P03_CAPCUT_EDIT.",
+      "replies": [
+        "v4: ok",
+        "v4: sửa <H0x>: <ý>"
+      ],
+      "groups": [
+        {
+          "title": "1 · Chữ đỏ, cắt B",
+          "text": "Khi nào: H01 03:08 \"…its RAGE-STATE.\" → Suffer; H02 03:39 \"…the next RAGE-STATE.\" → Anguish; H04 07:54 \"…its name: RAGE-STATE EVENT.\" → Despair.\nHình: RAGE-STATE trên màn hình glitch thành chữ đỏ.\nMục đích: nghe \"rage—\" bị cướp lời, sting ngắn, rồi chữ đỏ rõ ràng."
+        },
+        {
+          "title": "2 · Clip RAGE-STATE + tiếng điện",
+          "text": "Khi nào: 03:43 M22-009 → \"Witness.\" → lặng 2,5 s → \"Recent footage…\"\nHình: CLIP-M22-01 chạy suốt.\nMục đích: \"Witness.\" phải rõ; tiếng điện chỉ to trong khoảng lặng."
+        },
+        {
+          "title": "3 · Mutual, không SUBHIT",
+          "text": "Khi nào: 08:44 \"It must be destroyed.\" → \"Mutual.\" → câu cuối.\nHình: chữ \"mutual\" rồi đen.\nMục đích: chỉ sting chung của chữ đỏ, không nhát trầm, không thêm lặng."
+        }
+      ],
+      "media": [
+        {
+          "label": "H01 · Suffer",
+          "file": "P03_sfx_review/v4/H01-B.mp3",
+          "note": "00:04,12 cắt \"rage—\" + sting\n00:04,42 \"Suffer.\"",
+          "group": 0
+        },
+        {
+          "label": "H02 · Anguish",
+          "file": "P03_sfx_review/v4/H02-B.mp3",
+          "note": "00:03,76 cắt + sting\n00:04,06 \"Anguish.\"",
+          "group": 0
+        },
+        {
+          "label": "H04 · Despair",
+          "file": "P03_sfx_review/v4/H04-B.mp3",
+          "note": "00:03,02 cắt + sting\n00:03,32 \"Despair.\"",
+          "group": 0
+        },
+        {
+          "label": "H03 · Witness + ARC",
+          "file": "P03_sfx_review/v4/H03-ARC.mp3",
+          "note": "00:05,21 cắt \"rage—\" + sting\n00:05,51 \"Witness.\"\n00:06,10 lặng, tiếng điện to\n00:08,60 \"Recent footage…\", tiếng điện nhỏ lại",
+          "group": 1
+        },
+        {
+          "label": "H05 · Mutual",
+          "file": "P03_sfx_review/v4/H05.mp3",
+          "note": "00:03,07 sting\n00:03,37 \"Mutual.\"\n00:04,19 câu cuối",
+          "group": 2
+        }
+      ],
+      "at": null,
+      "verdict": "OK: cắt B + sting −23 LUFS tắt trước chữ đỏ (+0,30 s) cho mọi chữ đỏ; ARC lặng 2,5 s; ALARM −38; không SUBHIT (user 2026-12-04)"
+    }
+  ]
+}

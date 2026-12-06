@@ -143,3 +143,110 @@ CapCut draft hay bản phát hành. Cùng giọng và thẻ hồ sơ; A không S
 0,38 giây từ preview C06 giữa hai câu (timeline mới: khoảng 09:19.60).
 Không có nhạc/nền hoặc SFX khác. Cập nhật 03/12/2026: user chọn B ở vòng v2;
 WAV gốc đã tải, chưa áp vào CapCut.
+
+## P03 — Chuẩn bị hình và âm thanh (đề xuất 2026-12-04, chờ duyệt)
+
+Mốc từ timeline P03 08:54,17 (`subtitles/part03.map.md`), mốc trong part.
+Cung màu M16–M24 (Bible §2): lạnh, máy hiện rõ, đỏ ở khe và đèn báo; đỏ
+phủ khung chỉ ở chữ đỏ H01–H05 và clip RAGE-STATE. Cấm: tua đen (M26), bánh
+răng (M29), mọi hình/tên SCP-682, sinh vật. Axit mở từ M22.
+**Kế hoạch user duyệt 2026-12-04.** 10 ảnh AI P03 đã tạo và user giữ hết (assets.json, CREDITS).
+
+Wiki đã kiểm (2026-12-04): `CLIP-M21-01` (PH-GOS Mk II, nét trắng, 12,4 s,
+không tiếng) và `CLIP-M22-01` (lõi trong RAGE-STATE, 4,8 s, không tiếng) có
+đúng tên trong license box (syuzhet, CC BY-SA 3.0) → đã đăng ký, user clear 2026-12-04. Ảnh "visualization of memeplex" của bài **không có
+hàng trong license box** → không dùng; thay bằng AI `IMG-M23-02`.
+
+| Nhịp | Line (mốc) | Hình | Lớp chữ / VFX | Âm thanh (cue) |
+|---|---|---|---|---|
+| M20a | M20-001–002 (00:00–00:13) | `IMG-M10-01` (File 1 đóng) → cắt `IMG-M20-01` (File 2) | Thẻ nhỏ "LEVEL 4 → LEVEL 6" | Nền máy trầm vào nhẹ |
+| M20b | M20-003–006 (00:13–00:51) | **Thẻ thanh phân loại**: Thaumiel giữ; Drygioni → Apollyon; Ekhi → Amida; Caution → Critical (nhãn cũ glitch đổi sang nhãn mới đỏ, theo lời) | Icon cũ `IMG-M02-0x` nếu khớp; nhãn mới chỉ chữ | Tick chuyển nhãn nhỏ (dùng chung) |
+| M20c | M20-007 (00:51–00:56) | `IMG-M04-01` buồng H1, Zoom In chậm | — | — |
+| M21a | M21-001–002 (00:57–01:16) | `IMG-M04-03` lõi wiki (lần đầu thấy rõ ở P03) → `IMG-M16-04` cận vỏ | — | — |
+| M21b | M21-003 (01:16–01:29) | Thẻ: ANTIKILL "DEPRECATED" → OVERKILL | Stamp đỏ | Tiếng dấu đóng/thump |
+| M21c | M21-004 (01:29–01:38) | `IMG-M18-01` cửa hầm đóng (giữ bí mật) | — | — |
+| M21d | M21-005 (01:38–01:53) | **`IMG-M21-01`** dãy 13 sink | — | Nền rung điện từ của sink |
+| M21e | M21-006 (01:54–02:05) | `IMG-INTRO-05` sink cận → **`CLIP-M21-01`** đúng "The file shows one of them" | Chú thích nhỏ "PH-GOS Mk. II" | — |
+| M21f | M21-007 (02:05–02:19) | **`IMG-M21-02`** kỹ thuật viên sửa sink | — | Dụng cụ kim loại, nhẹ |
+| M21g | M21-008 (02:19–02:33) | `IMG-INTRO-02` sảnh dữ liệu | Chữ "EXTRA-UNIVERSAL BACKUP MECHANISM DELTA" | Tiếng tải lên/data tick |
+| M21h | M21-009 (02:33–02:36) | `IMG-M16-03` nhật ký cháy | L3: chữ "Further." đè, cắt cứng | Khoảng lặng ngắn |
+| M21i | M21-010 (02:36–02:50) | `IMG-INTRO-05` crop khác | Chữ "≤ 18 WEEKS" | — |
+| M22a | M22-001 (02:51–02:55) | `IMG-M21-01` dùng lại, đèn sink tắt dần (keyframe tối) | — | Nền tụt |
+| M22b | M22-002 (02:55–03:08) | **`IMG-M22-01`** catwalk bị bỏ, đèn xoay đỏ | — | Còi báo động xa |
+| H01 | M22-003 (03:08,8) | Đỏ + chữ "suffer" (xem bảng chữ đỏ dưới) | Glitch đỏ + chữ RAGE-STATE → suffer | Sting chữ đỏ (một SFX cho mọi ghi chú) |
+| M22c | M22-004 (03:09–03:22) | **`IMG-M22-02`** xoay van → **`IMG-M22-03`** axit ngập | — | Van rít, nước dồn, axit sôi xèo |
+| M22d | M22-005 (03:22–03:29) | `IMG-M21-02` crop khác | — | — |
+| M22e | M22-006 (03:29–03:39) | `IMG-M22-03` crop khác | — | — |
+| H02 | M22-007 (03:39,4) | Chữ đỏ "anguish" | như H01 | như H01 |
+| M22f | M22-008 (03:40–03:43) | `IMG-M04-03` cận khe đỏ | — | — |
+| M22g | M22-009–011 (03:43–03:52) | **`CLIP-M22-01`** (làm chậm/lặp tới 8–9 s, upscale) | Chú thích "Section A, in RAGE-STATE." / "Recent footage." | Tiếng điện phóng tách lách (clip không có tiếng) |
+| H03 | M22-010 (03:49,8) | Chữ đỏ "witness" đè lên clip | như H01 | như H01 |
+| M22h | M22-012 (03:52–04:06) | **Thẻ tóm tắt**: ba chữ RAGE-STATE, mỗi chữ có ghi chú đỏ bên cạnh (suffer / anguish / witness) hiện lần lượt | — | — |
+| M23a | M23-001 (04:07–04:10) | `IMG-M19-02` hành lang hành chính, đỏ dưới lưới | — | — |
+| M23b | M23-002 (04:10–04:21) | **`IMG-M23-01`** buồng tự vận hành | — | Nền máy, tiếng servo xa |
+| M23c | M23-003–004 (04:22–04:43) | `IMG-INTRO-05` → `IMG-INTRO-02` (Khu D) | Chữ "CLASS 9" | — |
+| M23d | M23-005–006 (04:43–04:57) | `IMG-M04-02` (hạt trí quyển) + khối tối ở mép như S20 P01; tới "corrupted" thì vài hạt đỏ | L3 glitch nhẹ ở "By SCP-6820-A." | — |
+| M23e | M23-007 (04:58–05:12) | Hồi tưởng: `IMG-M05-01` (đen trắng hơn) → `IMG-M05-02` Genevieve | Fade lùi thời gian | Nền phòng họp như P01 |
+| M23f | M23-008 (05:13–05:20) | Thẻ câu hỏi File 1 "What was SCP-6820-A?" | — | — |
+| M23g | M23-009–011 (05:20–05:56) | **`IMG-M23-02`** mặt cắt memeplex | Hai trích: "an extremely dense thought" / "the difference between life and death" | — |
+| M23h | M23-012–017 (05:56–06:23) | Thẻ danh sách 5 ý xây dần + dòng "…" (không đủ); ở M23-015 chèn nhanh `IMG-M22-03` | — | Tick nhỏ mỗi mục |
+| M23i | M23-018 (06:24–06:32) | `IMG-M16-01` lưới chấm (hồi gọi P02) | — | — |
+| M23j | M23-019 (06:33–06:49) | `IMG-M16-02` Gears + chữ "INCONCLUSIVE" (như P02) | — | — |
+| M24a | M24-001–002 (06:50–07:06) | `IMG-M11-02` lối đi hồ sơ (cả lịch sử không giết được nó) → `IMG-M04-02` | — | — |
+| M24b | M24-003 (07:06–07:10) | `IMG-M04-02`: đám hạt xé ra một khoảng trống (CapCut split/shatter) | L3 ngắn | Tiếng xé trầm |
+| M24c | M24-004–005 (07:10–07:27) | `IMG-M04-03` lõi, khe sáng hơn → `IMG-M04-02` mép tối | Trích "foreign ideatic predators" | — |
+| M24d | M24-006–007 (07:28–07:48) | **`IMG-M24-01`** bó cáp quá tải | — | Điện rít, quạt gầm lên |
+| M24e | M24-008 (07:48–07:54) | `IMG-M04-03` + thẻ lỗi "RAGE-STATE EVENT" (sans, đỏ; **không** monospace) | — | Tiếng báo lỗi |
+| H04 | M24-009 (07:54,8) | Chữ đỏ "despair" | như H01 | như H01 |
+| M24f | M24-010 (07:55–08:08) | **`IMG-M24-02`** thực tại bị viết lại | Trích "directly prejudicial to life" | Kim loại uốn rên |
+| M24g | M24-011 (08:09–08:18) | `IMG-INTRO-02` (Khu G) đèn chết dần + glitch | — | Dữ liệu hỏng, digital stutter |
+| M24h | M24-012 (08:18–08:22) | Cắt nhanh `IMG-M21-01` → `IMG-M22-03` | — | — |
+| M24i | M24-013–016 (08:22–08:44) | **Thẻ trang hồ sơ**: đoạn văn đang bình thường thì khoảng cách vỡ, các từ chuyển sang monospace (lần đầu dùng font dành cho tiếng xâm nhập); câu "When perceived at the correct angle…" giãn chữ; "It must be destroyed." đẩy sát lề phải | Glitch nhẹ khi đổi font | **Cắt hết nền** từ M24-013 |
+| H05 | M24-017 (08:44,9) | Chữ đỏ "mutual", giữ ~0,8 s rồi đen (v4) | glitch, không đè | Sting chung (SUBHIT đã bỏ) |
+| M24j | M24-018 (08:45–08:54) | Từ đen mở `IMG-M04-03` toàn lõi, Zoom Out chậm, Fade Out | — | Nền quay lại rất nhỏ |
+
+Đếm: 10 ảnh AI mới, 2 clip wiki, 14 ảnh dùng lại (chủ yếu ảnh P02 và hero
+P01), 6 thẻ toàn màn (M20b, M21b, M22h, M23f, M23h, M24i) cùng chữ đè ngắn.
+
+**Cue âm thanh** (đã đăng ký và shortlist trong `data/sounds.json` ngày 2026-12-04, ID cue `P03-REDNOTE`… — chờ user chọn, chưa tải; tên asset dự kiến bên dưới):
+`SFX-P03-REDNOTE` (sting glitch cho mọi ghi chú đỏ, dùng lại tới hết tập),
+`SFX-P03-ALARM` (còi xa, M22b), `SFX-P03-VALVE` (van rít + nước dồn),
+`SFX-P03-ACID` (sôi xèo/hơi), `SFX-P03-ARC` (điện phóng dưới CLIP-M22-01),
+`SFX-P03-STAMP` (M21b), `SFX-P03-ERROR` (M24e), `SFX-P03-CORRUPT` (M24g),
+`SFX-P03-SUBHIT` (H05), `AMB-P03-MACHINE` (nền máy trầm cho M21–M24).
+Không gầm ở P03 (để M26). Nhạc: thủ công; brief: drone lạnh tăng dần ở M24,
+cắt hẳn ở M24-013.
+
+### P03 — Âm thanh: user chọn 2026-12-04 (trang `capcut/P03_sfx_review.html` v2)
+
+Giữ: `AMB-P03-MACHINE` (Mixkit #2504), `SFX-P03-ALARM` (TiếngĐộng, phải nhỏ dưới giọng), `SFX-P03-REDNOTE` (Mixkit #1033, mọi chữ đỏ), `SFX-P03-ARC` (Mixkit #2599), `SFX-P03-SUBHIT` (Mixkit #2902). Đã tải, chờ nghe trong bản dựng. Bỏ: STAMP, VALVE, ACID, CORRUPT, ERROR (H04 "RAGE-STATE EVENT" có chú thích đỏ Despair nên làm như mọi chữ đỏ).
+
+**Đổi cách chữ đỏ (thay cách A bên dưới, chờ user chọn A/B ở v3):** giọng câu trước bị CẮT tại chữ RAGE-STATE (A: ngay trước "rage"; B: sau "rage—"), sting REDNOTE vào tại điểm cắt, chữ ghi chú theo sau ~0,12 s; chữ RAGE-STATE chỉ còn trên màn hình, glitch thành chữ đỏ. Điểm "rage" đo theo năng lượng (part, chưa cộng offset V01): H01 03:07,84; H02 03:38,49; H03 03:48,75; H04 07:53,30 ("RAGE-STATE EVENT"). Cắt làm thời gian sau đó ngắn lại; builder phải nối theo line ID, không theo mốc cũ.
+ARC: narrator dừng ~2,5 s sau "Witness." để CLIP-M22-01 + `SFX-P03-ARC` chạy một mình (tiếng điện nhỏ cho tới hết "Witness."), rồi "Recent footage…". ALARM khoảng −38 LUFS (user giữ, v3).
+
+**v3 → v4 (2026-12-04):** user chọn **cắt B** (giữ "rage—"). Sting chung: khoảng −23 LUFS, vào 0,03 s trước điểm cắt, tắt hẳn sau ~0,37 s; chữ đỏ vào +0,30 s sau điểm cắt (không chồng sting). **Bỏ `SFX-P03-SUBHIT`** (user: chỗ Mutual không cần nhấn, SFX không mang ẩn dụ): H05 chỉ dùng sting chung, không thêm lặng; vì khoảng nghỉ trước M24-018 chỉ 0,3 s, chữ "mutual" giữ ~0,8 s rồi cắt sang đen/ảnh lõi ở M24-018 (thay "giữ 1,5 s"). v4 chờ user nghe.
+
+## P03 — Chữ đỏ đè lên RAGE-STATE (user chọn A, 2026-12-04)
+
+Mục này giữ quyết định dựng cho chữ đỏ và danh sách **phải kiểm lại khi đã có CapCut** (có hiệu ứng giọng, glitch đỏ và chữ). Voice không đổi: narrator vẫn đọc trọn "rage state", chữ đỏ là clip riêng.
+
+**Cách dựng (A):** clip chữ đỏ (narrator orbit + hiệu ứng giọng xâm nhập, một preset cố định cho cả 13 ghi chú) **bắt đầu sớm 0,2–0,4 s**, đè lên âm cuối của "rage state" ở câu trước; cắt/giảm nhanh đuôi câu trước tại điểm đè để nghe như bị cướp lời ("rage st—SUFFER"). Hình: chữ RAGE-STATE trên màn hình glitch đỏ rồi biến thành chữ ghi chú (đỏ `#C72E33`, font máy). H05 *mutual* không đè (đứng sau "It must be destroyed."), chỉ glitch + chữ.
+
+Mốc theo timeline P03 (build 2026-12-04, 08:54,17; mốc trong part, chưa cộng offset V01). "rage state" nằm ở **cuối** câu trước, khoảng 0,6 s trước điểm hết lời.
+
+| Ghi chú | Câu trước (hết lời) | Clip chữ đỏ (take) | Điểm đè dự kiến | Kiểm trong CapCut |
+|---|---|---|---|---|
+| H01 suffer | P03-M22-002, 02:55,64–03:08,40 | P03-M22-003 t01, 03:08,82–03:09,22 | ~03:08,1 | Còn nghe ra "rage…" không; "suffer" vọng lần hai có rõ |
+| H02 anguish | P03-M22-006, 03:29,55–03:39,01 | P03-M22-007 t03, 03:39,43–03:40,07 | ~03:38,7 | Đuôi "..." của take 3 sau hiệu ứng có kéo dài quá không |
+| H03 witness | P03-M22-009, 03:43,87–03:49,39 | P03-M22-010 t01, 03:49,81–03:50,37 | ~03:49,1 | Sau đè, câu "Recent footage, the caption ends." (M22-011) còn nối được |
+| H04 despair | P03-M24-008, 07:48,72–07:54,42 | P03-M24-009 t03, 07:54,84–07:55,43 | ~07:54,1 | Đè "rage state **event**": chữ "event" có bị mất hết không (chấp nhận được nếu vẫn nghe "rage state") |
+| H05 mutual | P03-M24-016 "It must be destroyed.", 08:43,39–08:44,45 | P03-M24-017 t01, 08:44,87–08:45,39 | không đè | Giữ chữ ~1,5 s rồi đen |
+
+Khi kiểm: nếu cú đè làm mất hẳn từ RAGE-STATE ở cả bốn chỗ, lùi điểm đè (bớt 0,1–0,2 s) trước khi nghĩ tới sửa kịch bản (phương án B cũ). Khi P03 được nối vào V01, thêm cột mốc V01 vào bảng này.
+
+**r17 (2026-12-04):** mốc chữ đỏ như r15 dưới đây; track đổi tên `P03 Chữ đỏ (Glitchy)`, mỗi chữ có voice filter CapCut Glitchy 100.
+
+**Mốc V01 (draft `SCP-6820-V01-r15`, 2026-12-04; thay mốc r13):** clip chữ đỏ trên track `P03 Chữ đỏ (giọng sạch, chờ effect)`: H01 *Suffer.* 29:39,935 (0,51 s) · H02 *Anguish.* 30:10,175 (0,64 s) · H03 *Witness.* 30:20,773 (0,56 s) · H04 *Despair.* 34:22,721 (0,60 s) · H05 *Mutual.* 35:12,759 (0,51 s). Sting vào 0,33 s trước mỗi chữ. Cú lộ OVERKILL: chữ "OVERKILL." 27:49,44, lặng 1,8 s, M21-011 vào 27:52,25.
+
+**(Cũ) Mốc V01 (draft `SCP-6820-V01-r13`, 2026-12-04; cách B đã thay cách A ở trên):** clip chữ đỏ trên track `P03 Chữ đỏ (giọng sạch, chờ effect)`: H01 *Suffer.* 29:34,445 (0,51 s) · H02 *Anguish.* 30:04,685 (0,64 s) · H03 *Witness.* 30:14,633 (0,56 s) · H04 *Despair.* 34:20,941 (0,60 s) · H05 *Mutual.* 35:10,979 (0,51 s). Sting vào 0,33 s trước mỗi chữ.
+

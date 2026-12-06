@@ -12,6 +12,11 @@ review (skill §4.5). Observations, not guesses.
 | 2026-12-02 | Colons inside narrator lines, e.g. "Its first job: read the universe." (P02 M13-003/004/005/006/011) | orbit paused naturally at the colon | None needed | Yes; user approved all five |
 | 2026-12-02 | "The master paratechnician, Placeholder, M.D., Ph.D." (P01 M05-002) | User: titles are for reading, not speaking | Phrase pronunciation "…, Placeholder." (written form kept in script/subtitles) | Yes, t03 approved |
 
+| 2026-12-04 | "Anguish." and "Despair." (SCP-6820 P03 M22-007, M24-009, one-word note lines) | t01 **and** t02 came back silent (max −47 dB) while text_match was 1.0; "Suffer.", "Witness.", "Mutual." rendered fine on t01 | Spoken-only override in voice_cast.json pronunciations: "Anguish."→"Anguish...", "Despair."→"Despair..." (script and subtitle unchanged) | Yes: t03 both voiced (peak −3/−4 dB); user approved 2026-12-04 |
+| 2026-12-04 | "RAGE-STATE" in caps (P03, several lines) | Pre-emptive: pronunciation "RAGE-STATE"→"rage state", "RAGE-STATE EVENT"→"rage state event" | — | Yes: user approved all P03 takes 2026-12-04 |
+| 2026-12-04 | "PH-GOS" (P03, the Pan-Human GOC designation) | Pre-emptive: pronunciation "PH-GOS"→"P.H. Goss" so the letters are not read as one word | — | Yes: takes approved 2026-12-04 (recorded in the catch-up run 2026-12-05) |
+| 2026-12-03 | P02 M15-003 "Eight months were planned for the digging. The whole project took fifteen years. …" | t01 failed at the gateway: `422 TEXT_MISMATCH` (similarity 0.00), no audio kept | Plain retake, same text | Yes: t02 text_match 1.0, user approved. A gateway failure is not a text problem; retry before editing the line |
+
 ## Rules learned (user, 2026-12-02)
 
 1. **The gateway's `text_match` is not an audio check.** It said 1.0 for a silent
@@ -23,7 +28,7 @@ review (skill §4.5). Observations, not guesses.
    P00 dropped "6820" in a short line; P02 "Reptiles." came back silent. After
    every batch: retake any `silent`/`short` take at once, and put every
    `very_short` and `number` line at the top of the user's listening list.
-3. **If a one-word or very short line fails twice**, propose to the user (script
+3. **If a one-word or very short line fails twice**, first try a spoken-only trailing ellipsis override ("Word."→"Word...", worked on P03, 2026-12-04); if that also fails, propose to the user (script
    edit) attaching it to the previous sentence in the same line, so the TTS gets
    context ("…one class of animal. Reptiles."); keep the dramatic pause with the
    full stop.

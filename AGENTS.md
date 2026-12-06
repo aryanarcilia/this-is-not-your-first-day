@@ -73,6 +73,18 @@ and sample scripts do not override it.
   `.agents/skills/scp-english-narration/SKILL.md` (house exemplars, TTS notes,
   cited sources); it is upgraded after every approved part and voice review. `.claude/skills` is a link to
   `.agents/skills`; edit skills in `.agents/skills`.
+- **Learning loop, automatic trigger (user, 2026-12-05).** Lessons only carry
+  over through files. **Trigger: when the user approves the CapCut draft that
+  contains a part** (e.g. "r18 ok", "duyệt draft"), run the full learning pass
+  for that part in the same turn, without being asked: script + voice per
+  `.agents/skills/scp-english-narration/SKILL.md` §4, edit taste in
+  `production/EDIT_LESSONS.md` (`scp-capcut-builder` §8). Start from
+  `python3 tools/learning/learning_audit.py digest`, finish with one `record`
+  per phase (script, voice, edit), then show `audit` and report in Vietnamese
+  what was added or promoted. This is the only scheduled learning point; do not
+  run separate passes at script or voice approval. Safety net: when starting a
+  new part, run `learning_audit.py audit`; if a part shows `CHƯA HỌC`, say so
+  and run its pass before drafting.
 - INTRO: atmospheric, topic-specific and spoiler-controlled; use
   `.agents/skills/scp-teaser-director/SKILL.md`. It does not write the main story.
 - One folder per SCP (episode file layout, 2026-11-28):

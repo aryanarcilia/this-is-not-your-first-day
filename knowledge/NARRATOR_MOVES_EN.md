@@ -323,6 +323,16 @@ channel's measured style.
 8. **Accuracy wins every conflict.** Planned design stays planned ("would",
    "is meant to"); hypotheses stay hypotheses. If an image would overstate
    certainty, cut the image, not the qualifier.
+9. **Labels go on screen; the voice follows a person** (promoted 2026-12-05
+   by the learning loop). Document headers, protocol names, file numbers and
+   form fields ("Documents reviewed: 177") are shown on a card, not recited.
+   The narration says who is doing what with the document ("Gears records
+   his initial findings"), and keeps a label in speech only when the listener
+   needs it later. Administrative passages are told compactly; verbatim words
+   are kept at the points that matter and woven into the narrator's sentence.
+   Evidence: SCP-6820 P02 M16 (user's choice, 2026-12-03) and the follow-up
+   P02 pass the user approved; P03 user direction 2026-12-04 (EXEMPLARS §9,
+   §10). Limit: a type 1 source exchange is never retold under this rule.
 
 ### E2. Lines to flag in the style pass
 
@@ -331,6 +341,7 @@ channel's measured style.
 | Meta / editor's aside | "Rather than go letter by letter, let's take them by what they do." | "Start with its mind." |
 | Filing language | "The chamber gets a name… and it will hold every mechanism." | Who builds what, where, how big |
 | Dossier recited in order | "Section F is the Calibration Towers: the weapon's main observation and diagnostic facilities." | Lead with what it does or what it means for the machine, then the name |
+| Header or form fields read aloud (E1.9) | "Drygioni Protocol. Investigation 6820-A. Initial findings." | Put the labels on a card; "Gears records his initial findings." |
 | Summary ending | "So, to put it together, that's the design." | End on the image or the open question |
 | Empty intensifier | "staggering", "incredible", "terrifying" alone | Let the fact carry it ("read the entire universe") |
 | Repeated frame | "Notice…" three times in a scene | Vary or cut |

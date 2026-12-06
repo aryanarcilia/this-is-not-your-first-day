@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCP-6820 P03 · Nền trầm dưới footage RAGE-STATE (M22-009…011)</title>
+<style>
+/* scp-media-review template v2 (2026-12-03). Edit this file, then run
+   review_page.py <page> --rebuild for every page that should follow it. */
+:root {
+  color-scheme: dark;
+  --bg:#101316; --panel:#171c21; --panel2:#1d242a; --line:#2e3840;
+  --ink:#eceff1; --soft:#b9c3cb; --dim:#8a96a0;
+  --accent:#f2b35b; --ok:#7fcf9a; --ask:#2a2416;
+  font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size:17px; line-height:1.65;
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); }
+main { width:min(1000px, 100% - 32px); margin:0 auto; padding:40px 0 80px; }
+h1,h2,h3,p,ul,ol { margin:0; }
+h1 { font-size:1.9rem; line-height:1.25; font-weight:700; }
+.sub { color:var(--soft); margin-top:6px; }
+.toc { margin:22px 0 8px; display:flex; flex-wrap:wrap; gap:8px; }
+.toc a { color:var(--soft); text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:3px 12px; font-size:.85rem; }
+.toc a.latest { color:var(--bg); background:var(--accent); border-color:var(--accent); font-weight:600; }
+.toc a.done::after { content:" ✓"; color:var(--ok); }
+details { margin-top:18px; border:1px solid var(--line); border-radius:10px; background:var(--panel); }
+summary { cursor:pointer; padding:14px 20px; display:flex; flex-wrap:wrap; align-items:baseline; gap:10px; list-style:none; }
+summary::-webkit-details-marker { display:none; }
+summary::before { content:"▸"; color:var(--dim); }
+details[open] > summary::before { content:"▾"; }
+.rid { font-weight:700; color:var(--accent); }
+.date { color:var(--dim); font-size:.85rem; }
+.htitle { font-size:1.15rem; font-weight:600; flex:1 1 300px; }
+.verdict { font-size:.82rem; padding:2px 10px; border-radius:999px; background:#1f3327; color:var(--ok); }
+.verdict.wait { background:var(--ask); color:var(--accent); }
+.body { padding:4px 20px 22px; }
+.block { margin-top:16px; }
+.label { font-size:.78rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--dim); margin-bottom:4px; }
+.text { color:var(--soft); max-width:72ch; }
+.text p + p { margin-top:8px; }
+.text ul { padding-left:1.2em; }
+.feedback { border-left:3px solid var(--accent); padding-left:14px; }
+.ask { margin-top:20px; padding:16px 18px; border-radius:8px; background:var(--ask); border:1px solid #5a4a26; }
+.ask .label { color:var(--accent); }
+.ask.done { background:var(--panel2); border-color:var(--line); }
+.ask.done .label { color:var(--dim); }
+.ask.done p { color:var(--soft); }
+@media (min-width:900px) { .cues { grid-template-columns:1fr 1fr; column-gap:24px; } }
+.ask p { color:var(--ink); max-width:72ch; }
+.replies { margin-top:10px; display:flex; flex-wrap:wrap; gap:8px; }
+.reply { font:inherit; font-size:.9rem; color:var(--ink); background:#3a321e; border:1px solid #6b5a2e; border-radius:6px; padding:4px 10px; cursor:pointer; }
+.reply.copied { border-color:var(--ok); color:var(--ok); }
+.gnav { position:sticky; top:0; z-index:2; display:flex; flex-wrap:wrap; gap:6px; margin-top:18px; padding:10px 0; background:var(--panel, #111); }
+.gnav a { font-size:.85rem; color:var(--ink); text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:2px 10px; }
+.group { margin-top:34px; padding:18px 18px 6px; border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; scroll-margin-top:64px; }
+.gtitle { font-size:1.25rem; display:flex; gap:12px; align-items:baseline; }
+.gnum { font-size:.8rem; color:var(--dim); font-weight:600; }
+.gtext { margin-top:8px; }
+.group article { margin-top:14px; }
+article { margin-top:18px; padding:16px; border-radius:8px; background:var(--panel2); }
+article h3 { font-size:1.05rem; margin-bottom:10px; }
+video, audio, img { display:block; width:100%; border-radius:6px; background:#000; }
+video, img { aspect-ratio:16/9; object-fit:contain; }
+.cues { list-style:none; padding:0; margin-top:12px; display:grid; gap:4px; }
+.cues li { display:grid; grid-template-columns:5.2em 1fr; gap:10px; color:var(--soft); }
+.cues li.plain { grid-template-columns:1fr; }
+.cue { font:inherit; font-variant-numeric:tabular-nums; font-size:.9rem; color:var(--accent); background:none; border:1px solid var(--line); border-radius:5px; padding:0 6px; cursor:pointer; text-align:center; height:fit-content; }
+.cue:hover { border-color:var(--accent); }
+.open { display:inline-block; margin-top:10px; color:var(--dim); font-size:.85rem; }
+button:focus-visible, a:focus-visible, summary:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+@media (max-width:640px) { :root { font-size:16px; } .body, summary { padding-left:14px; padding-right:14px; } }
+</style>
+</head>
+<body><main>
+<header>
+<h1>SCP-6820 P03 · Nền trầm dưới footage RAGE-STATE (M22-009…011)</h1>
+<p class="sub">Vòng mới nhất ở trên cùng và đang mở; bấm vào vòng cũ để xem lại.</p>
+<nav class="toc"><a href="#round-v1" class="latest">v1</a></nav>
+</header>
+<!-- scp-media-review: rounds -->
+<details id="round-v1" open><summary><span class="rid">v1</span><span class="date">2026-12-04</span><span class="htitle">P03 · Thay tiếng điện bằng nền trầm dưới footage</span><span class="verdict wait">Chờ trả lời</span></summary><div class="body"><div class="ask"><div class="label">Cần bạn trả lời</div><p>Chọn 1 nền cho footage M22, và giữ hay bỏ 2,5 s lặng sau Witness. OK sẽ đưa nền đó vào bản dựng r14 thay SFX-P03-ARC.</p><div class="replies"><button type="button" class="reply" data-text="v1: nền &lt;mã&gt; | lặng: giữ" title="Bấm để chép">v1: nền &lt;mã&gt; | lặng: giữ</button><button type="button" class="reply" data-text="v1: nền &lt;mã&gt; | lặng: bỏ" title="Bấm để chép">v1: nền &lt;mã&gt; | lặng: bỏ</button><button type="button" class="reply" data-text="v1: chưa ưng – &lt;ý&gt;" title="Bấm để chép">v1: chưa ưng – &lt;ý&gt;</button></div></div><div class="block"><div class="label">Bối cảnh</div><div class="text"><p>User 2026-12-04: giữ footage &quot;Section A in RAGE-STATE&quot; ở M22 nhưng đổi tiếng điện thành âm trầm nhẹ như nhạc nền, narrator vẫn rõ.</p><ul><li>Mọi bản: cùng giọng, cùng sting + &quot;Witness.&quot;, cùng tiếng máy nền −42 LUFS như r13; chỉ đổi lớp nền mới.</li><li>Nền mới đặt khoảng −30 LUFS dưới lời, lên ~+6 dB trong 2,5 s lặng, fade vào/ra 1 s. Mức chỉnh tiếp được sau khi chọn.</li><li>Video là clip đã render cho r13 (chưa có chú thích chữ), 720p cho nhẹ.</li><li>File ứng viên là bản preview của trang nguồn; chọn xong mới tải bản đầy đủ.</li></ul></div></div><nav class="gnav"><a href="#g-v1-0">1 · Nền trầm</a><a href="#g-v1-1">2 · Khoảng lặng sau Witness</a></nav><section class="group" id="g-v1-0"><h2 class="gtitle"><span class="gnum">1/2</span>1 · Nền trầm</h2><div class="text gtext"><p>Khi nào: P03-M22-009 &quot;Below the procedures, the file attaches a recording…&quot; tới hết P03-M22-011 &quot;Recent footage, the caption ends.&quot; (V01 r13 ~30:09–30:20).</p><p>Hình: footage lõi SCP-6820 đỏ, sét đỏ (CLIP-M22-01, chậm 70%).</p><p>Mục đích: một nền trầm, u ám, nhẹ như nhạc nền; không lấn narrator; không còn tiếng điện tách tách.</p></div><article><h3>REF · r13 hiện tại (tiếng điện ARC)</h3><video controls preload="metadata" src="P03_bed_review/v1/REF-arc.mp4" aria-label="REF · r13 hiện tại (tiếng điện ARC)"></video><ol class="cues"><li><button type="button" class="cue" data-at="1.5">00:01,5</button><span>footage RAGE-STATE vào (nền vào 1 s)</span></li><li><button type="button" class="cue" data-at="7">00:07,0</button><span>sting + &quot;Witness.&quot;</span></li><li><button type="button" class="cue" data-at="7.6">00:07,6</button><span>khoảng lặng 2,5 s: nền lên ~+6 dB</span></li><li><button type="button" class="cue" data-at="10.1">00:10,1</button><span>&quot;Recent footage, the caption ends.&quot; nền về mức cũ</span></li><li><button type="button" class="cue" data-at="12.2">00:12,2</button><span>hết footage, nền tắt</span></li><li class="plain">Ghi chú: trong r13 tiếng điện gần như mất ở khoảng lặng (file lặp lại từ đoạn im). Chỉ để so.</li></ol><a class="open" href="P03_bed_review/v1/REF-arc.mp4">Mở file riêng</a></article><article><h3>M · tiếng máy nền sẵn có, lọc trầm</h3><video controls preload="metadata" src="P03_bed_review/v1/M-machine-low.mp4" aria-label="M · tiếng máy nền sẵn có, lọc trầm"></video><ol class="cues"><li><button type="button" class="cue" data-at="1.5">00:01,5</button><span>footage RAGE-STATE vào (nền vào 1 s)</span></li><li><button type="button" class="cue" data-at="7">00:07,0</button><span>sting + &quot;Witness.&quot;</span></li><li><button type="button" class="cue" data-at="7.6">00:07,6</button><span>khoảng lặng 2,5 s: nền lên ~+6 dB</span></li><li><button type="button" class="cue" data-at="10.1">00:10,1</button><span>&quot;Recent footage, the caption ends.&quot; nền về mức cũ</span></li><li><button type="button" class="cue" data-at="12.2">00:12,2</button><span>hết footage, nền tắt</span></li><li class="plain">AMB-P03-MACHINE (Mixkit #2504, đã tải) qua lọc thấp 260 Hz; không cần tải thêm.</li></ol><a class="open" href="P03_bed_review/v1/M-machine-low.mp4">Mở file riêng</a></article><article><h3>C13 · Low drone engine hum</h3><video controls preload="metadata" src="P03_bed_review/v1/C13.mp4" aria-label="C13 · Low drone engine hum"></video><ol class="cues"><li><button type="button" class="cue" data-at="1.5">00:01,5</button><span>footage RAGE-STATE vào (nền vào 1 s)</span></li><li><button type="button" class="cue" data-at="7">00:07,0</button><span>sting + &quot;Witness.&quot;</span></li><li><button type="button" class="cue" data-at="7.6">00:07,6</button><span>khoảng lặng 2,5 s: nền lên ~+6 dB</span></li><li><button type="button" class="cue" data-at="10.1">00:10,1</button><span>&quot;Recent footage, the caption ends.&quot; nền về mức cũ</span></li><li><button type="button" class="cue" data-at="12.2">00:12,2</button><span>hết footage, nền tắt</span></li><li class="plain">Mixkit #2745 · Mixkit SFX Free License</li></ol><a class="open" href="P03_bed_review/v1/C13.mp4">Mở file riêng</a></article><article><h3>C14 · Drone terror ambience</h3><video controls preload="metadata" src="P03_bed_review/v1/C14.mp4" aria-label="C14 · Drone terror ambience"></video><ol class="cues"><li><button type="button" class="cue" data-at="1.5">00:01,5</button><span>footage RAGE-STATE vào (nền vào 1 s)</span></li><li><button type="button" class="cue" data-at="7">00:07,0</button><span>sting + &quot;Witness.&quot;</span></li><li><button type="button" class="cue" data-at="7.6">00:07,6</button><span>khoảng lặng 2,5 s: nền lên ~+6 dB</span></li><li><button type="button" class="cue" data-at="10.1">00:10,1</button><span>&quot;Recent footage, the caption ends.&quot; nền về mức cũ</span></li><li><button type="button" class="cue" data-at="12.2">00:12,2</button><span>hết footage, nền tắt</span></li><li class="plain">Mixkit #2749 · Mixkit SFX Free License</li></ol><a class="open" href="P03_bed_review/v1/C14.mp4">Mở file riêng</a></article><article><h3>C16 · Creepy organ drone</h3><video controls preload="metadata" src="P03_bed_review/v1/C16.mp4" aria-label="C16 · Creepy organ drone"></video><ol class="cues"><li><button type="button" class="cue" data-at="1.5">00:01,5</button><span>footage RAGE-STATE vào (nền vào 1 s)</span></li><li><button type="button" class="cue" data-at="7">00:07,0</button><span>sting + &quot;Witness.&quot;</span></li><li><button type="button" class="cue" data-at="7.6">00:07,6</button><span>khoảng lặng 2,5 s: nền lên ~+6 dB</span></li><li><button type="button" class="cue" data-at="10.1">00:10,1</button><span>&quot;Recent footage, the caption ends.&quot; nền về mức cũ</span></li><li><button type="button" class="cue" data-at="12.2">00:12,2</button><span>hết footage, nền tắt</span></li><li class="plain">Mixkit #2746 · Mixkit SFX Free License</li></ol><a class="open" href="P03_bed_review/v1/C16.mp4">Mở file riêng</a></article><article><h3>C21 · Suspense mystery bass</h3><video controls preload="metadata" src="P03_bed_review/v1/C21.mp4" aria-label="C21 · Suspense mystery bass"></video><ol class="cues"><li><button type="button" class="cue" data-at="1.5">00:01,5</button><span>footage RAGE-STATE vào (nền vào 1 s)</span></li><li><button type="button" class="cue" data-at="7">00:07,0</button><span>sting + &quot;Witness.&quot;</span></li><li><button type="button" class="cue" data-at="7.6">00:07,6</button><span>khoảng lặng 2,5 s: nền lên ~+6 dB</span></li><li><button type="button" class="cue" data-at="10.1">00:10,1</button><span>&quot;Recent footage, the caption ends.&quot; nền về mức cũ</span></li><li><button type="button" class="cue" data-at="12.2">00:12,2</button><span>hết footage, nền tắt</span></li><li class="plain">Mixkit #685 · Mixkit SFX Free License</li></ol><a class="open" href="P03_bed_review/v1/C21.mp4">Mở file riêng</a></article><article><h3>C27 · Cinematic suspense ambience</h3><video controls preload="metadata" src="P03_bed_review/v1/C27.mp4" aria-label="C27 · Cinematic suspense ambience"></video><ol class="cues"><li><button type="button" class="cue" data-at="1.5">00:01,5</button><span>footage RAGE-STATE vào (nền vào 1 s)</span></li><li><button type="button" class="cue" data-at="7">00:07,0</button><span>sting + &quot;Witness.&quot;</span></li><li><button type="button" class="cue" data-at="7.6">00:07,6</button><span>khoảng lặng 2,5 s: nền lên ~+6 dB</span></li><li><button type="button" class="cue" data-at="10.1">00:10,1</button><span>&quot;Recent footage, the caption ends.&quot; nền về mức cũ</span></li><li><button type="button" class="cue" data-at="12.2">00:12,2</button><span>hết footage, nền tắt</span></li><li class="plain">Mixkit #2510 · Mixkit SFX Free License</li></ol><a class="open" href="P03_bed_review/v1/C27.mp4">Mở file riêng</a></article><article><h3>C30 · Deep cinematic wind hum</h3><video controls preload="metadata" src="P03_bed_review/v1/C30.mp4" aria-label="C30 · Deep cinematic wind hum"></video><ol class="cues"><li><button type="button" class="cue" data-at="1.5">00:01,5</button><span>footage RAGE-STATE vào (nền vào 1 s)</span></li><li><button type="button" class="cue" data-at="7">00:07,0</button><span>sting + &quot;Witness.&quot;</span></li><li><button type="button" class="cue" data-at="7.6">00:07,6</button><span>khoảng lặng 2,5 s: nền lên ~+6 dB</span></li><li><button type="button" class="cue" data-at="10.1">00:10,1</button><span>&quot;Recent footage, the caption ends.&quot; nền về mức cũ</span></li><li><button type="button" class="cue" data-at="12.2">00:12,2</button><span>hết footage, nền tắt</span></li><li class="plain">Mixkit #1177 · Mixkit SFX Free License</li></ol><a class="open" href="P03_bed_review/v1/C30.mp4">Mở file riêng</a></article><article><h3>C33 · Nhạc nền Kinh dị, Đáng sợ</h3><video controls preload="metadata" src="P03_bed_review/v1/C33.mp4" aria-label="C33 · Nhạc nền Kinh dị, Đáng sợ"></video><ol class="cues"><li><button type="button" class="cue" data-at="1.5">00:01,5</button><span>footage RAGE-STATE vào (nền vào 1 s)</span></li><li><button type="button" class="cue" data-at="7">00:07,0</button><span>sting + &quot;Witness.&quot;</span></li><li><button type="button" class="cue" data-at="7.6">00:07,6</button><span>khoảng lặng 2,5 s: nền lên ~+6 dB</span></li><li><button type="button" class="cue" data-at="10.1">00:10,1</button><span>&quot;Recent footage, the caption ends.&quot; nền về mức cũ</span></li><li><button type="button" class="cue" data-at="12.2">00:12,2</button><span>hết footage, nền tắt</span></li><li class="plain">TiếngĐộng · không có license rõ, cần ghi công</li></ol><a class="open" href="P03_bed_review/v1/C33.mp4">Mở file riêng</a></article><article><h3>C36 · Nhạc nền Kể Chuyện Ma kinh dị</h3><video controls preload="metadata" src="P03_bed_review/v1/C36.mp4" aria-label="C36 · Nhạc nền Kể Chuyện Ma kinh dị"></video><ol class="cues"><li><button type="button" class="cue" data-at="1.5">00:01,5</button><span>footage RAGE-STATE vào (nền vào 1 s)</span></li><li><button type="button" class="cue" data-at="7">00:07,0</button><span>sting + &quot;Witness.&quot;</span></li><li><button type="button" class="cue" data-at="7.6">00:07,6</button><span>khoảng lặng 2,5 s: nền lên ~+6 dB</span></li><li><button type="button" class="cue" data-at="10.1">00:10,1</button><span>&quot;Recent footage, the caption ends.&quot; nền về mức cũ</span></li><li><button type="button" class="cue" data-at="12.2">00:12,2</button><span>hết footage, nền tắt</span></li><li class="plain">TiếngĐộng · không có license rõ, cần ghi công</li></ol><a class="open" href="P03_bed_review/v1/C36.mp4">Mở file riêng</a></article></section><section class="group" id="g-v1-1"><h2 class="gtitle"><span class="gnum">2/2</span>2 · Khoảng lặng sau Witness</h2><div class="text gtext"><p>Khi nào: giữa &quot;Witness.&quot; (P03-M22-010) và &quot;Recent footage…&quot; (P03-M22-011).</p><p>Hình: footage chạy tiếp, chữ ghi chú đỏ &quot;witness&quot; trên chú thích.</p><p>Mục đích: khoảng lặng 2,5 s vốn để tiếng điện chạy một mình; với nền trầm nhẹ có thể không cần. Cùng nền M, chỉ khác có/không lặng.</p></div><article><h3>Giữ 2,5 s lặng (nền M)</h3><video controls preload="metadata" src="P03_bed_review/v1/M-machine-low.mp4" aria-label="Giữ 2,5 s lặng (nền M)"></video><ol class="cues"><li><button type="button" class="cue" data-at="7">00:07,0</button><span>&quot;Witness.&quot;</span></li><li><button type="button" class="cue" data-at="10.1">00:10,1</button><span>&quot;Recent footage…&quot; sau 2,5 s</span></li></ol><a class="open" href="P03_bed_review/v1/M-machine-low.mp4">Mở file riêng</a></article><article><h3>Bỏ lặng, nối như kịch bản (nền M)</h3><video controls preload="metadata" src="P03_bed_review/v1/M-machine-low-norest.mp4" aria-label="Bỏ lặng, nối như kịch bản (nền M)"></video><ol class="cues"><li><button type="button" class="cue" data-at="7">00:07,0</button><span>&quot;Witness.&quot;</span></li><li><button type="button" class="cue" data-at="7.9">00:07,9</button><span>&quot;Recent footage…&quot; ngay sau (0,3 s)</span></li></ol><a class="open" href="P03_bed_review/v1/M-machine-low-norest.mp4">Mở file riêng</a></article></section></div></details>
+</main>
+<script>
+const players = document.querySelectorAll('audio, video');
+for (const p of players) p.addEventListener('play', () => { for (const o of players) if (o !== p) o.pause(); });
+for (const b of document.querySelectorAll('[data-at]')) {
+  b.addEventListener('click', () => {
+    const p = b.closest('article').querySelector('audio, video');
+    if (!p) return;
+    const at = Number(b.dataset.at);
+    const go = () => { p.currentTime = Math.min(at, p.duration || at); p.play(); };
+    if (p.readyState) go(); else p.addEventListener('loadedmetadata', go, { once:true });
+  });
+}
+for (const r of document.querySelectorAll('.reply')) {
+  r.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(r.dataset.text); r.classList.add('copied'); setTimeout(() => r.classList.remove('copied'), 1200); } catch (e) {}
+  });
+}
+</script>
+</body></html>

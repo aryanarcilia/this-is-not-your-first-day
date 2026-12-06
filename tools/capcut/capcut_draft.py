@@ -198,6 +198,55 @@ class Draft:
         tr["segments"].append(seg)
         return seg
 
+    # ---------- video clip ----------
+    def video(self, path, start, end, kind="main", lane=None, src_start=0.0, fade_in=0.0, fade_out=0.0):
+        """Silent video footage (pre-rendered to the exact look/speed; speed stays 1.0).
+        src_start: where in the file this segment begins (seconds)."""
+        src = self.pending.get(path, path)
+        probe = json.loads(subprocess.run(
+            ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+             "stream=width,height:format=duration", "-of", "json", src],
+            capture_output=True, text=True, check=True).stdout)
+        w, h = probe["streams"][0]["width"], probe["streams"][0]["height"]
+        mdur = us(float(probe["format"]["duration"]))
+        dur = us(end) - us(start)
+        if us(src_start) + dur > mdur + 1000:
+            raise ValueError(f"{os.path.basename(path)}: segment runs past the end of the file")
+        tr = self._track(kind, start, end, lane=lane)
+        m = copy.deepcopy(T["video_mat"])
+        m.update(id=U(), unique_id=uuid.uuid4().hex, path=path, width=w, height=h, type="video",
+                 duration=mdur, has_audio=False, material_name=os.path.basename(path),
+                 local_material_id="", origin_material_id="", media_path="")
+        self.mats["videos"].append(m)
+        if path not in [p["file_Path"] for p in self.photos_meta]:
+            self.photos_meta.append({"ai_group_type": "", "create_time": int(time.time()),
+                                     "duration": mdur, "enter_from": 0,
+                                     "extra_info": os.path.basename(path), "file_Path": path,
+                                     "height": h, "id": str(uuid.uuid4()),
+                                     "import_time": int(time.time()),
+                                     "import_time_ms": int(time.time() * SEC), "item_source": 1,
+                                     "material_color_tag": "", "md5": "", "metetype": "video",
+                                     "roughcut_time_range": {"duration": -1, "start": -1},
+                                     "sub_time_range": {"duration": -1, "start": -1},
+                                     "type": 0, "width": w})
+        anims = []
+        if fade_in:
+            anims.append(self._anim("Fade In", 0, min(us(fade_in), dur // 2)))
+        if fade_out:
+            od = min(us(fade_out), dur // 2)
+            anims.append(self._anim("Fade Out", dur - od, od))
+        seg = copy.deepcopy(T["video_seg"])
+        seg.update(id=U(), material_id=m["id"], speed=1.0,
+                   source_timerange={"start": us(src_start), "duration": dur},
+                   target_timerange={"start": us(start), "duration": dur},
+                   common_keyframes=[], keyframe_refs=[], volume=0.0, last_nonzero_volume=1.0)
+        seg["clip"] = {"scale": {"x": 1.0, "y": 1.0}, "rotation": 0.0, "transform": pos(W / 2, H / 2),
+                       "flip": {"vertical": False, "horizontal": False}, "alpha": 1.0}
+        seg["uniform_scale"] = {"on": True, "value": 1.0}
+        seg["extra_material_refs"] = self._refs(T["seg_refs"], anims)
+        tr["segments"].append(seg)
+        return seg
+
     # ---------- text ----------
     def text(self, runs, start, end, x=W / 2, y=H / 2, size=8, kind="text", anim="Fade In",
              anim_out=None, align=1, alpha=1.0, stroke=False, lane=None):
@@ -419,6 +468,9 @@ class Shifted:
 
     def photo(self, path, start, end, *a, **k):
         return self._d.photo(path, start + self.offset, end + self.offset, *a, **k)
+
+    def video(self, path, start, end, *a, **k):
+        return self._d.video(path, start + self.offset, end + self.offset, *a, **k)
 
     def text(self, runs, start, end, *a, **k):
         return self._d.text(runs, start + self.offset, end + self.offset, *a, **k)

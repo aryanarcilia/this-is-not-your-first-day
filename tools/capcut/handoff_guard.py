@@ -1,4 +1,5 @@
 """Check an approved Markdown edit plan against an assembled CapCut timeline."""
+import json
 from pathlib import Path
 
 
@@ -57,20 +58,23 @@ def check_placements(draft, rows, resolve, start, end):
     Precise short cue timing and the rendered look still require playback QA.
     """
     materials = {
-        m["id"]: m for k in ("audios", "videos", "video_effects")
+        m["id"]: m for k in ("audios", "videos", "video_effects", "texts")
         for m in draft.mats.get(k, [])
     }
     spans = {}
     for (kind, _), track in draft.tracks.items():
-        if kind not in {"main", "over", "audio", "fx"}:
+        if kind not in {"main", "over", "audio", "fx", "text"}:
             continue
         for seg in track["segments"]:
             m = materials.get(seg["material_id"], {})
             path = m.get("path", "")
-            name = m.get("name", "") if kind == "fx" else Path(path).name
+            if kind == "text":   # CapCut text layer: named by its text ("text:RAGE STATE")
+                name = json.loads(m.get("content") or "{}").get("text", "")
+            else:
+                name = m.get("name", "") if kind == "fx" else Path(path).name
             if not name:
                 continue
-            if kind != "fx" and not Path(draft.pending.get(path, path)).is_file():
+            if kind not in {"fx", "text"} and not Path(draft.pending.get(path, path)).is_file():
                 continue
             if seg.get("visible") is False or (kind == "audio" and seg.get("volume", 1) <= 0):
                 continue
@@ -81,7 +85,7 @@ def check_placements(draft, rows, resolve, start, end):
             spans.setdefault(f"{kind}:{name}", []).append((a, a + tm["duration"] / 1e6))
 
     pos, errors = start, []
-    kinds = ({"main", "over"}, {"audio"}, {"audio"}, {"audio"}, {"fx"})
+    kinds = ({"main", "over", "text"}, {"audio"}, {"audio"}, {"audio"}, {"fx"})
     for row in rows:
         beat = row["Beat"]
         try:
