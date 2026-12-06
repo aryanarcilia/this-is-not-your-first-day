@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-04T03:54:18+00:00",
+  "updated_at": "2026-12-06T06:38:14+00:00",
   "visual_bible": null,
   "requests": [
     {
@@ -1340,7 +1340,444 @@
       "notes": "",
       "created_at": "2026-12-04T03:21:12+00:00",
       "updated_at": "2026-12-04T03:48:50+00:00"
+    },
+    {
+      "id": "IMG-M25-01",
+      "scene_id": "M25",
+      "line_ids": [
+        "P04-M25-005"
+      ],
+      "purpose_vi": "Chiếu tín hiệu lên tường xa của buồng, trong tầm ống kính quan sát của sink Khu B (H3); khung chiếu để trống để CapCut ghép huy hiệu 2140 vào",
+      "search_note": "Repo: IMG-INTRO-05 sink cận không có tường chiếu; IMG-M04-01 buồng không có máy chiếu. → AI theo H3.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal wide shot across a dark underground chamber. In the left foreground, seen from behind and slightly to the side: A tall industrial reality-anchor column, about four storeys high, a cylindrical steel core wrapped in stacked copper coil rings, braced by four angled support legs bolted to a concrete pad, a single large round observation lens set in its upper housing, cable trunks connecting it to the chamber wall, small red status lamps along its base. Its observation lens is dark, passive glass that emits no light, turned toward the far curved concrete wall of the chamber. A separate projector beam comes from behind the camera, high above, over the viewer's shoulder: a wide cone of pale light passing above and to the right of the column, never touching or originating from the lens, landing on that far wall as one large plain rectangle of pale white light, completely blank and empty inside, sharp edges. The lens only watches the rectangle. Between them, in the haze, only a dark curved edge of a vast machine is hinted at the right frame edge. Cold grey-white work lights; the dark lens shows only a tiny reflection of the bright rectangle. No beam or glow coming out of the column. 28 mm lens, eye level. Waiting, clinical. The projected rectangle is blank: no image, no symbol, no shapes inside it. Glass lens, not an eye. No text, no letters, no numbers, no logos, no signage, no watermark, no faces, no creatures. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal wide shot across a dark underground chamber. In the left foreground, seen from behind and slightly to the side: A tall industrial reality-anchor column, about four storeys high, a cylindrical steel core wrapped in stacked copper coil rings, braced by four angled support legs bolted to a concrete pad, a single large round observation lens set in its upper housing, cable trunks connecting it to the chamber wall, small red status lamps along its base. Its observation lens faces the far curved concrete wall of the chamber. A narrow beam from an unseen projector crosses the haze and lands on that far wall as one large plain rectangle of pale white light, completely blank and empty inside, sharp edges. Between them, in the haze, only a dark curved edge of a vast machine is hinted at the right frame edge. Cold grey-white work lights, the lens catching a small reflection of the bright rectangle. 28 mm lens, eye level. Waiting, clinical. The projected rectangle is blank: no image, no symbol, no shapes inside it. Glass lens, not an eye. No text, no letters, no numbers, no logos, no signage, no watermark, no faces, no creatures. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M25-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M25-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "cbd0fa2cdfe67891a49b49291359374744e68b75c34e25c0ca899966666186f1",
+          "created_at": "2026-12-06T05:02:20+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "Lỗi: luồng sáng phát ra từ ống kính sink (đọc như sink là máy chiếu); user 'sửa M25-01' 2026-12-06"
+        },
+        {
+          "n": 2,
+          "prompt": "Cinematic photoreal wide shot across a dark underground chamber. In the left foreground, seen from behind and slightly to the side: A tall industrial reality-anchor column, about four storeys high, a cylindrical steel core wrapped in stacked copper coil rings, braced by four angled support legs bolted to a concrete pad, a single large round observation lens set in its upper housing, cable trunks connecting it to the chamber wall, small red status lamps along its base. Its observation lens is dark, passive glass that emits no light, turned toward the far curved concrete wall of the chamber. A separate projector beam comes from behind the camera, high above, over the viewer's shoulder: a wide cone of pale light passing above and to the right of the column, never touching or originating from the lens, landing on that far wall as one large plain rectangle of pale white light, completely blank and empty inside, sharp edges. The lens only watches the rectangle. Between them, in the haze, only a dark curved edge of a vast machine is hinted at the right frame edge. Cold grey-white work lights; the dark lens shows only a tiny reflection of the bright rectangle. No beam or glow coming out of the column. 28 mm lens, eye level. Waiting, clinical. The projected rectangle is blank: no image, no symbol, no shapes inside it. Glass lens, not an eye. No text, no letters, no numbers, no logos, no signage, no watermark, no faces, no creatures. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M25-01-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M25-01-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "6c344ec4176fa0edc0dc19440c71f49c70e6532ecebd71169f0a70ac0d77d713",
+          "created_at": "2026-12-06T06:23:37+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ (chat 'M25-01: giữ', 2026-12-06)"
+        }
+      ],
+      "asset_id": "IMG-M25-01",
+      "notes": "",
+      "created_at": "2026-12-06T04:38:25+00:00",
+      "updated_at": "2026-12-06T06:23:37+00:00"
+    },
+    {
+      "id": "IMG-M25-02",
+      "scene_id": "M25",
+      "line_ids": [
+        "P04-M25-006"
+      ],
+      "purpose_vi": "Trạng thái S2 (Bible H2): tấm vỏ lõi rung, một tấm dưới bật mở như nắp, bên trong tối; không người; chỉ một phần vỏ",
+      "search_note": "Repo: IMG-M16-04 là vỏ S1 yên, cấm mở. Stock không có đúng vỏ tam giác của lõi → AI theo IMG-M16-04.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal close detail of the outer shell of a gigantic computing core in a hazy underground chamber: large flat triangular facet panels of dark grey metal and pale frosted grey-green opaque glass meeting in sharp angled seams, some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels. The shell is disturbed: several panels along the lower curve are trembling, their edges caught in slight motion blur, dust shaken loose drifting in the work light. One large lower triangular panel has swung outward on its hinge like a hatch, opening onto pure darkness inside, nothing visible within. A narrow steel inspection catwalk with a handrail runs below, empty. Only a section of the shell is visible, the curve of the whole shape implied but never shown. 50 mm lens, low angle looking up at the open panel. Something is about to come out. No people, no figures, no creatures, no eyes in the darkness. No text, no letters, no numbers, no logos, no signage, no watermark, no faces. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal close detail of the outer shell of a gigantic computing core in a hazy underground chamber: large flat triangular facet panels of dark grey metal and pale frosted grey-green opaque glass meeting in sharp angled seams, some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels. The shell is disturbed: several panels along the lower curve are trembling, their edges caught in slight motion blur, dust shaken loose drifting in the work light. One large lower triangular panel has swung outward on its hinge like a hatch, opening onto pure darkness inside, nothing visible within. A narrow steel inspection catwalk with a handrail runs below, empty. Only a section of the shell is visible, the curve of the whole shape implied but never shown. 50 mm lens, low angle looking up at the open panel. Something is about to come out. No people, no figures, no creatures, no eyes in the darkness. No text, no letters, no numbers, no logos, no signage, no watermark, no faces. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M25-02-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M25-02-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "d5b5d215fd172f583dd78c7e60a98a50b79e367c6a8686ab09d9c8a4743f6905",
+          "created_at": "2026-12-06T05:02:44+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+        }
+      ],
+      "asset_id": "IMG-M25-02",
+      "notes": "",
+      "created_at": "2026-12-06T04:38:25+00:00",
+      "updated_at": "2026-12-06T05:02:44+00:00"
+    },
+    {
+      "id": "IMG-M25-03",
+      "scene_id": "M25",
+      "line_ids": [
+        "P04-M25-007"
+      ],
+      "purpose_vi": "Đội người cao, dị dạng, da nhợt, áo cam bước đều ra khỏi nắp lõi, cầm dụng cụ; 8 người (user chọn A); nhìn thẳng từ trên xuống, không thấy mặt",
+      "search_note": "Wiki 6820/2140: không có hình các thực thể này. Stock: không có (sinh vật hư cấu). → AI từ mô tả L1216.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal high-angle shot looking straight down from an upper catwalk onto a lower steel catwalk beside the shell of a gigantic computing core (large flat triangular facet panels of dark grey metal and pale frosted grey-green opaque glass meeting in sharp angled seams, some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels). A large lower triangular panel stands open like a hatch. Out of the darkness behind it files an orderly column of tall, malformed, pale-skinned humanoid figures in identical orange jumpsuits, marching in step along the catwalk away from the hatch. Seen only from directly above and behind: hairless pale scalps, unnaturally long arms, stooped uneven shoulders, too many joints in the fingers; each carries tools, welding gear, metal bars and cable coils. Exactly eight figures in total, evenly spaced in one single-file line: the first seven on the catwalk, the eighth just stepping out of the hatch. No more figures anywhere, nobody inside the hatch. Heads always seen from the top, faces never visible, no profiles. Cold grey-white work lights, hard shadows on the grating. 35 mm lens. Organized, wrong, silent. No blood, no gore, no eyes. No text, no letters, no numbers, no logos, no signage, no watermark, no faces. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal high-angle shot looking straight down from an upper catwalk onto a lower steel catwalk beside the shell of a gigantic computing core (large flat triangular facet panels of dark grey metal and pale frosted grey-green opaque glass meeting in sharp angled seams, some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels). A large lower triangular panel stands open like a hatch. Out of the darkness behind it files an orderly column of tall, malformed, pale-skinned humanoid figures in identical orange jumpsuits, marching in step along the catwalk away from the hatch. Seen only from directly above and behind: hairless pale scalps, unnaturally long arms, stooped uneven shoulders, too many joints in the fingers; each carries tools, welding gear, metal bars and cable coils. About a dozen figures, the column continuing out of the dark hatch. Heads always seen from the top, faces never visible, no profiles. Cold grey-white work lights, hard shadows on the grating. 35 mm lens. Organized, wrong, silent. No blood, no gore, no eyes. No text, no letters, no numbers, no logos, no signage, no watermark, no faces. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M25-03-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M25-03-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "b5ba2de2e223a562e486dbcf2610b49457380e582861fb34dfaa81d6815f391a",
+          "created_at": "2026-12-06T05:03:18+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "User 2026-12-06: quá đông (~14); chọn A = 8 người"
+        },
+        {
+          "n": 2,
+          "prompt": "Cinematic photoreal high-angle shot looking straight down from an upper catwalk onto a lower steel catwalk beside the shell of a gigantic computing core (large flat triangular facet panels of dark grey metal and pale frosted grey-green opaque glass meeting in sharp angled seams, some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels). A large lower triangular panel stands open like a hatch. Out of the darkness behind it files an orderly column of tall, malformed, pale-skinned humanoid figures in identical orange jumpsuits, marching in step along the catwalk away from the hatch. Seen only from directly above and behind: hairless pale scalps, unnaturally long arms, stooped uneven shoulders, too many joints in the fingers; each carries tools, welding gear, metal bars and cable coils. Exactly eight figures in total, evenly spaced in one single-file line: the first seven on the catwalk, the eighth just stepping out of the hatch. No more figures anywhere, nobody inside the hatch. Heads always seen from the top, faces never visible, no profiles. Cold grey-white work lights, hard shadows on the grating. 35 mm lens. Organized, wrong, silent. No blood, no gore, no eyes. No text, no letters, no numbers, no logos, no signage, no watermark, no faces. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M25-03-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M25-03-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "de9cf959252f795932e272023265fb8d10d710525f67a77323f21229ea6525ab",
+          "created_at": "2026-12-06T05:46:53+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+        }
+      ],
+      "asset_id": "IMG-M25-03",
+      "notes": "",
+      "created_at": "2026-12-06T04:38:25+00:00",
+      "updated_at": "2026-12-06T05:46:53+00:00"
+    },
+    {
+      "id": "IMG-M25-04",
+      "scene_id": "M25",
+      "line_ids": [
+        "P04-M25-008",
+        "P04-M25-009",
+        "P04-M25-010"
+      ],
+      "purpose_vi": "Các thực thể hàn tấm huy hiệu khổng lồ lên mặt lõi, không đồ bảo hộ; 4 người hàn + 3 người cầm vật tư (user chọn A); mặt tấm chìm trong chói hàn",
+      "search_note": "Pexels 2026-12-06: ảnh thợ hàn người thật có đồ bảo hộ, không có vỏ lõi → sai nghĩa. → AI.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal medium-wide shot of the curved shell of a gigantic computing core (large flat triangular facet panels of dark grey metal and pale frosted grey-green opaque glass meeting in sharp angled seams, some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels). Against it, a huge flat plate of dark raw metal, several storeys tall, is being welded onto the shell. Exactly four tall, malformed, pale-skinned humanoid figures in orange jumpsuits, with unnaturally long arms and stooped uneven shoulders, seen from behind and from below, cling to the shell on ropes and improvised scaffolding, bare-handed, with no masks or protective gear, holding welding torches to the plate's edges; on the catwalk below, three more of them stand idle holding spare metal bars and cable coils, faces turned to the plate. Seven figures in total, no others; showers of bright white-orange sparks cascade down into the haze. The face of the plate is lost in blinding welding glare and smoke, its design never visible. Their faces are turned toward the metal, away from camera, no profiles. Cold work lights below, sparks the brightest source. 35 mm lens, low angle. Reckless, tireless. No symbols, no glyphs, no markings on the plate. No blood, no creatures besides the figures. No text, no letters, no numbers, no logos, no signage, no watermark, no faces. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal medium-wide shot of the curved shell of a gigantic computing core (large flat triangular facet panels of dark grey metal and pale frosted grey-green opaque glass meeting in sharp angled seams, some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels). Against it, a huge flat plate of dark raw metal, several storeys tall, is being welded onto the shell. Tall pale-skinned humanoid figures in orange jumpsuits, seen from behind and from below, cling to the shell on ropes and improvised scaffolding, bare-handed, with no masks or protective gear, holding welding torches to the plate's edges; showers of bright white-orange sparks cascade down into the haze. The face of the plate is lost in blinding welding glare and smoke, its design never visible. Their faces are turned toward the metal, away from camera, no profiles. Cold work lights below, sparks the brightest source. 35 mm lens, low angle. Reckless, tireless. No symbols, no glyphs, no markings on the plate. No blood, no creatures besides the figures. No text, no letters, no numbers, no logos, no signage, no watermark, no faces. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M25-04-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M25-04-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "84158bf50ca45b494ac648e19580c295716cd23b8f4e611e537a9158561e9b5f",
+          "created_at": "2026-12-06T05:03:49+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "User 2026-12-06: quá đông; chọn A = 4 người hàn + vài người đưa vật tư"
+        },
+        {
+          "n": 2,
+          "prompt": "Cinematic photoreal medium-wide shot of the curved shell of a gigantic computing core (large flat triangular facet panels of dark grey metal and pale frosted grey-green opaque glass meeting in sharp angled seams, some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels). Against it, a huge flat plate of dark raw metal, several storeys tall, is being welded onto the shell. Exactly four tall, malformed, pale-skinned humanoid figures in orange jumpsuits, with unnaturally long arms and stooped uneven shoulders, seen from behind and from below, cling to the shell on ropes and improvised scaffolding, bare-handed, with no masks or protective gear, holding welding torches to the plate's edges; on the catwalk below, three more of them stand idle holding spare metal bars and cable coils, faces turned to the plate. Seven figures in total, no others; showers of bright white-orange sparks cascade down into the haze. The face of the plate is lost in blinding welding glare and smoke, its design never visible. Their faces are turned toward the metal, away from camera, no profiles. Cold work lights below, sparks the brightest source. 35 mm lens, low angle. Reckless, tireless. No symbols, no glyphs, no markings on the plate. No blood, no creatures besides the figures. No text, no letters, no numbers, no logos, no signage, no watermark, no faces. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M25-04-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M25-04-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "e6248b06f0070bcb701f198e5473a5aae3c4ad913cb6033cac3d3175f4d73890",
+          "created_at": "2026-12-06T05:47:37+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+        }
+      ],
+      "asset_id": "IMG-M25-04",
+      "notes": "",
+      "created_at": "2026-12-06T04:38:26+00:00",
+      "updated_at": "2026-12-06T05:47:37+00:00"
+    },
+    {
+      "id": "IMG-M26-01",
+      "scene_id": "M26",
+      "line_ids": [
+        "P04-M26-006",
+        "P04-M26-007",
+        "P04-M26-011"
+      ],
+      "purpose_vi": "Mây đen tuôn từ hai cực, nuốt gần hết quả cầu trong buồng H1; chỉ lộ một khe vỏ; không hình sinh vật trong khói",
+      "search_note": "Repo: IMG-INTRO/IMG-M04 không có trạng thái mây đen. Stock khói đen không có buồng H1. Cần H1 nhất quán → AI.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal wide shot inside the underground shaft: A colossal vertical cylindrical shaft excavated in dark raw rock, lined with tall curved concrete ribs, encircled by many stacked ring catwalks with steel grating and pipe handrails, vertical service ladders between levels, thick cable bundles running down along the ribs, small rectangular white wall lamps on each ring, the bottom lost in haze with a faint deep red glow. At the centre of the shaft hangs a vast spherical mass almost entirely swallowed by a dense, churning cloud of black smoke that pours from its top and bottom and spreads outward, rolling over the nearest ring catwalks. Through one small gap in the cloud, a sliver of the machine's surface shows: large flat triangular facet panels of dark grey metal and pale frosted grey-green opaque glass meeting in sharp angled seams, some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels. Faint deep red (#C72E33) light glows from inside the cloud. The white wall lamps on the rings flicker and dim. Empty catwalk in the foreground for scale. 24 mm lens, eye level from a wall catwalk. Suffocating, slow. The smoke is formless: no faces, no eyes, no animal or reptile shapes, no creatures in it. No text, no letters, no numbers, no logos, no signage, no watermark, no faces. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal wide shot inside the underground shaft: A colossal vertical cylindrical shaft excavated in dark raw rock, lined with tall curved concrete ribs, encircled by many stacked ring catwalks with steel grating and pipe handrails, vertical service ladders between levels, thick cable bundles running down along the ribs, small rectangular white wall lamps on each ring, the bottom lost in haze with a faint deep red glow. At the centre of the shaft hangs a vast spherical mass almost entirely swallowed by a dense, churning cloud of black smoke that pours from its top and bottom and spreads outward, rolling over the nearest ring catwalks. Through one small gap in the cloud, a sliver of the machine's surface shows: large flat triangular facet panels of dark grey metal and pale frosted grey-green opaque glass meeting in sharp angled seams, some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels. Faint deep red (#C72E33) light glows from inside the cloud. The white wall lamps on the rings flicker and dim. Empty catwalk in the foreground for scale. 24 mm lens, eye level from a wall catwalk. Suffocating, slow. The smoke is formless: no faces, no eyes, no animal or reptile shapes, no creatures in it. No text, no letters, no numbers, no logos, no signage, no watermark, no faces. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M26-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M26-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "9d4191b4e5eb3b620d448fe37644104fe39a01f51d63c78ad0b935708c8723fc",
+          "created_at": "2026-12-06T05:04:25+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+        }
+      ],
+      "asset_id": "IMG-M26-01",
+      "notes": "",
+      "created_at": "2026-12-06T04:38:26+00:00",
+      "updated_at": "2026-12-06T05:04:25+00:00"
+    },
+    {
+      "id": "IMG-M26-02",
+      "scene_id": "M26",
+      "line_ids": [
+        "P04-M26-010"
+      ],
+      "purpose_vi": "Tua đen dạng dải quấn sink PH-GOS (H3) kéo xuống nền bê tông vỡ",
+      "search_note": "Repo: IMG-M21-01 dãy sink nguyên vẹn. Không stock nào có hero H3 → AI.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal medium-wide shot on a concrete floor of an underground gallery: A tall industrial reality-anchor column, about four storeys high, a cylindrical steel core wrapped in stacked copper coil rings, braced by four angled support legs bolted to a concrete pad, a single large round observation lens set in its upper housing, cable trunks connecting it to the chamber wall, small red status lamps along its base. The column is being dragged down: thick matte black tentacle-like protrusions, smoky and ribbon-like at their edges, have wrapped tightly around its support legs and coil rings and are pulling it several metres into the ground. The concrete pad has shattered and buckled, the column tilted and half sunk into a cracked crater, cable trunks torn from the wall and sparking, red status lamps at its base broken and flickering. The tendrils emerge from the cracks in the floor; they are black and featureless, no suckers, no eyes, no flesh. A second identical column stands intact in the background haze. 28 mm lens, low angle. Violent, silent. No people, no blood. No text, no letters, no numbers, no logos, no signage, no watermark, no faces. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal medium-wide shot on a concrete floor of an underground gallery: A tall industrial reality-anchor column, about four storeys high, a cylindrical steel core wrapped in stacked copper coil rings, braced by four angled support legs bolted to a concrete pad, a single large round observation lens set in its upper housing, cable trunks connecting it to the chamber wall, small red status lamps along its base. The column is being dragged down: thick matte black tentacle-like protrusions, smoky and ribbon-like at their edges, have wrapped tightly around its support legs and coil rings and are pulling it several metres into the ground. The concrete pad has shattered and buckled, the column tilted and half sunk into a cracked crater, cable trunks torn from the wall and sparking, red status lamps at its base broken and flickering. The tendrils emerge from the cracks in the floor; they are black and featureless, no suckers, no eyes, no flesh. A second identical column stands intact in the background haze. 28 mm lens, low angle. Violent, silent. No people, no blood. No text, no letters, no numbers, no logos, no signage, no watermark, no faces. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M26-02-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M26-02-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "e1aea86a3a27520c6214a0ce3d90993da0c8ba79a203f1af677725004b7e3931",
+          "created_at": "2026-12-06T05:04:55+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+        }
+      ],
+      "asset_id": "IMG-M26-02",
+      "notes": "",
+      "created_at": "2026-12-06T04:38:27+00:00",
+      "updated_at": "2026-12-06T05:04:55+00:00"
+    },
+    {
+      "id": "IMG-M27-01",
+      "scene_id": "M27",
+      "line_ids": [
+        "P04-M27-014",
+        "P04-M27-015"
+      ],
+      "purpose_vi": "Trạng thái S3: một phần lõi lộn trái, linh kiện bên trong phơi ra ngoài; tâm là vùng ống kính không bắt được (vượt nhận thức), không thành căn phòng",
+      "search_note": "Không có nguồn nào cho trạng thái này; wiki 6820 chỉ có ảnh lõi nguyên. → AI theo vỏ IMG-M16-04.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal medium close shot of part of a gigantic computing core that has been turned inside out. Its outer shell (large flat triangular facet panels of dark grey metal and pale frosted grey-green opaque glass meeting in sharp angled seams, some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels) is peeled back and folded outward the wrong way, the triangular panels inverted, seams split open, so that what was inside now sits on the outside, spilling into the chamber: dense racks of circuitry, coiled superconductors, conduits and cooling pipes twisted into the open air, hanging over the catwalk. At the centre of the inversion is a region the camera cannot resolve: a pocket of overexposed light and smeared chromatic distortion, warped geometry that does not settle into any shape. Not a room, not a doorway, no recognisable interior. Faint deep red (#C72E33) glow from torn seams; cold work lamp tipped over on the catwalk. 40 mm lens, slightly tilted. Wrong, injured, incomprehensible. No organic forms, no flesh, no creatures, no eyes, no web, no threads. No text, no letters, no numbers, no logos, no signage, no watermark, no faces. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal medium close shot of part of a gigantic computing core that has been turned inside out. Its outer shell (large flat triangular facet panels of dark grey metal and pale frosted grey-green opaque glass meeting in sharp angled seams, some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels) is peeled back and folded outward the wrong way, the triangular panels inverted, seams split open, so that what was inside now sits on the outside, spilling into the chamber: dense racks of circuitry, coiled superconductors, conduits and cooling pipes twisted into the open air, hanging over the catwalk. At the centre of the inversion is a region the camera cannot resolve: a pocket of overexposed light and smeared chromatic distortion, warped geometry that does not settle into any shape. Not a room, not a doorway, no recognisable interior. Faint deep red (#C72E33) glow from torn seams; cold work lamp tipped over on the catwalk. 40 mm lens, slightly tilted. Wrong, injured, incomprehensible. No organic forms, no flesh, no creatures, no eyes, no web, no threads. No text, no letters, no numbers, no logos, no signage, no watermark, no faces. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M27-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M27-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "2d5a27baf53f4f07ebd3d48601154c1eb4bbbdc712d3c18f67ffa1c188e538b0",
+          "created_at": "2026-12-06T05:05:26+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+        }
+      ],
+      "asset_id": "IMG-M27-01",
+      "notes": "",
+      "created_at": "2026-12-06T04:38:27+00:00",
+      "updated_at": "2026-12-06T05:05:26+00:00"
+    },
+    {
+      "id": "IMG-M28-01",
+      "scene_id": "M28",
+      "line_ids": [
+        "P04-M28-002",
+        "P04-M28-003",
+        "P04-M28-004",
+        "P04-M28-010"
+      ],
+      "purpose_vi": "SCP-079: máy vi tính cuối thập niên 1970 (bàn phím liền thân, màn CRT) trong buồng giam, nối một ổ cứng ngoài hiện đại; màn trống, không chữ, không nhãn hãng",
+      "search_note": "Wiki SCP-079: không có ảnh (license box chỉ văn bản). Kênh: chưa dựng 079. Pexels 2026-12-06 'vintage computer': chủ yếu Apple II/Commodore có logo, không có ổ ngoài/buồng giam → AI dạng chung, không hãng (CHARACTER_VISUALS).",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal medium shot of an isolated containment cell with bare grey walls. On a plain steel table sits an old late-1970s home microcomputer: a beige and black wedge-shaped console with a built-in full-travel keyboard, a small bulky CRT monitor with a rounded glass screen set on top of it, chunky ribbon cables. The screen glows a dim grey-white, completely blank except for faint scanlines. Plugged into it by a single new cable is a modern matte black external hard drive with one small red (#C72E33) activity light, the only red in the room. Generic design, no brand, no badges. One overhead cold lamp. 50 mm lens, eye level, the computer slightly left of centre, the lower quarter of the frame empty table. Old, alert, hostile. No people, no writing on the screen, no characters, no symbols. No text, no letters, no numbers, no logos, no signage, no watermark, no faces, no creatures. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal medium shot of an isolated containment cell with bare grey walls. On a plain steel table sits an old late-1970s home microcomputer: a beige and black wedge-shaped console with a built-in full-travel keyboard, a small bulky CRT monitor with a rounded glass screen set on top of it, chunky ribbon cables. The screen glows a dim grey-white, completely blank except for faint scanlines. Plugged into it by a single new cable is a modern matte black external hard drive with one small red (#C72E33) activity light, the only red in the room. Generic design, no brand, no badges. One overhead cold lamp. 50 mm lens, eye level, the computer slightly left of centre, the lower quarter of the frame empty table. Old, alert, hostile. No people, no writing on the screen, no characters, no symbols. No text, no letters, no numbers, no logos, no signage, no watermark, no faces, no creatures. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M28-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M28-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "1d8e51e8825a6105163a4c3ffc61fed334b14bdb5f9c991622f75502b0f66ed1",
+          "created_at": "2026-12-06T05:05:49+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+        }
+      ],
+      "asset_id": "IMG-M28-01",
+      "notes": "",
+      "created_at": "2026-12-06T04:38:27+00:00",
+      "updated_at": "2026-12-06T05:05:49+00:00"
+    },
+    {
+      "id": "IMG-M28-02",
+      "scene_id": "M28",
+      "line_ids": [
+        "P04-M28-007",
+        "P04-M28-008"
+      ],
+      "purpose_vi": "Trạng thái S4: buồng dựng lại, mọi bề mặt phủ một hợp kim liền màu bạc, chỉ có ánh trắng, ảnh không màu (chữ HATEFUL đỏ thêm trong CapCut)",
+      "search_note": "Không nguồn nào có buồng H1 phủ hợp kim → AI.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal wide shot inside a rebuilt underground chamber where every surface has been plated in one seamless pale silver-grey alloy with a faint crystalline glitter: the curved walls, the ring catwalks and their handrails, the ladders, and the curved shell of a gigantic machine at the right frame edge, its triangular facet panels now fused smooth under the same alloy. The arrangement is unchanged, but nothing has its old material. The only light is flat, even, shadowless white from no visible source. The whole image is colourless: white, silver and grey only, completely desaturated. Empty catwalk in the foreground for scale. 24 mm lens, eye level. Sterile, wrong, unbearable to look at. No red light source of any kind, no indicator lamps, no coloured light. No people. No text, no letters, no numbers, no logos, no signage, no watermark, no faces, no creatures. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal wide shot inside a rebuilt underground chamber where every surface has been plated in one seamless pale silver-grey alloy with a faint crystalline glitter: the curved walls, the ring catwalks and their handrails, the ladders, and the curved shell of a gigantic machine at the right frame edge, its triangular facet panels now fused smooth under the same alloy. The arrangement is unchanged, but nothing has its old material. The only light is flat, even, shadowless white from no visible source. The whole image is colourless: white, silver and grey only, completely desaturated. Empty catwalk in the foreground for scale. 24 mm lens, eye level. Sterile, wrong, unbearable to look at. No red light source of any kind, no indicator lamps, no coloured light. No people. No text, no letters, no numbers, no logos, no signage, no watermark, no faces, no creatures. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M28-02-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M28-02-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "e3cad7bdb5e0bd90adec175621a3a97e7fe4d803cb9f58b8fc2dd05a946a16df",
+          "created_at": "2026-12-06T05:06:07+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+        }
+      ],
+      "asset_id": "IMG-M28-02",
+      "notes": "",
+      "created_at": "2026-12-06T04:38:28+00:00",
+      "updated_at": "2026-12-06T05:06:07+00:00"
+    },
+    {
+      "id": "IMG-M29-01",
+      "scene_id": "M29",
+      "line_ids": [
+        "P04-M29-005",
+        "P04-M29-006"
+      ],
+      "purpose_vi": "Trạng thái S5: vòng răng cưa khổng lồ quanh xích đạo lõi, dựng từ hạt phản quang còn trôi ra từ cổng; hai bán cầu lệch nhau",
+      "search_note": "Stock bánh răng (Pexels 9966041, 4824781) là đồng hồ nhỏ, dùng cho M29a/c; không có lõi. → AI cho trạng thái của lõi.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal close shot of the equator of a gigantic spherical computing core in a hazy underground chamber, only a curved section visible: large flat triangular facet panels of dark grey metal and pale frosted grey-green opaque glass meeting in sharp angled seams, some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels. Around its middle runs a newly formed, enormous toothed gear ring, its heavy serrated teeth built from countless tiny glittering reflective particles packed together into solid brass-grey metal. The upper and lower halves of the sphere are separated by the ring, the upper half slightly turned against the lower, motion blur on the teeth. From a round entry port at the left, a drifting cloud of loose reflective particles still streams out and joins the ring. A railed catwalk below for scale, empty. Cold work light from below, faint red (#C72E33) glints in the seams. 85 mm lens, low angle along the curve. Mechanical, alive, patient. No organic tissue, no faces, no creatures. No text, no letters, no numbers, no logos, no signage, no watermark, no faces. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal close shot of the equator of a gigantic spherical computing core in a hazy underground chamber, only a curved section visible: large flat triangular facet panels of dark grey metal and pale frosted grey-green opaque glass meeting in sharp angled seams, some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels. Around its middle runs a newly formed, enormous toothed gear ring, its heavy serrated teeth built from countless tiny glittering reflective particles packed together into solid brass-grey metal. The upper and lower halves of the sphere are separated by the ring, the upper half slightly turned against the lower, motion blur on the teeth. From a round entry port at the left, a drifting cloud of loose reflective particles still streams out and joins the ring. A railed catwalk below for scale, empty. Cold work light from below, faint red (#C72E33) glints in the seams. 85 mm lens, low angle along the curve. Mechanical, alive, patient. No organic tissue, no faces, no creatures. No text, no letters, no numbers, no logos, no signage, no watermark, no faces. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M29-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M29-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "435021af93a994503d1f4d51008e056b38d870936a2f7b5fea5c3202d5e7bcd6",
+          "created_at": "2026-12-06T05:06:35+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+        }
+      ],
+      "asset_id": "IMG-M29-01",
+      "notes": "",
+      "created_at": "2026-12-06T04:38:28+00:00",
+      "updated_at": "2026-12-06T05:06:35+00:00"
+    },
+    {
+      "id": "IMG-M30-01",
+      "scene_id": "M30",
+      "line_ids": [
+        "P04-M30-006",
+        "P04-M30-008"
+      ],
+      "purpose_vi": "Các khu C–H của buồng H1 bị đất lấp đột ngột, dầm thép cong gãy, bụi còn treo",
+      "search_note": "Repo không có. Stock sập hầm mỏ không phải buồng H1 → AI.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal wide shot of the lower levels of an underground shaft (A colossal vertical cylindrical shaft excavated in dark raw rock, lined with tall curved concrete ribs, encircled by many stacked ring catwalks with steel grating and pipe handrails, vertical service ladders between levels, thick cable bundles running down along the ribs, small rectangular white wall lamps on each ring, the bottom lost in haze with a faint deep red glow.) suddenly filled with soil: packed dark earth and rubble fill the shaft up to a ragged surface, burying the lower rings. Heavy steel support beams and metal framework bent and snapped under the pressure, protruding from the earth at wild angles; crushed catwalks folded into the soil; cable bundles torn and hanging. Dust still hangs thick in the air, falling in the beams of the few surviving white wall lamps, some flickering. Empty, no people. 24 mm lens, high angle from an upper ring looking down. Total, violent, sudden. No text, no letters, no numbers, no logos, no signage, no watermark, no faces, no creatures, no bodies. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal wide shot of the lower levels of an underground shaft (A colossal vertical cylindrical shaft excavated in dark raw rock, lined with tall curved concrete ribs, encircled by many stacked ring catwalks with steel grating and pipe handrails, vertical service ladders between levels, thick cable bundles running down along the ribs, small rectangular white wall lamps on each ring, the bottom lost in haze with a faint deep red glow.) suddenly filled with soil: packed dark earth and rubble fill the shaft up to a ragged surface, burying the lower rings. Heavy steel support beams and metal framework bent and snapped under the pressure, protruding from the earth at wild angles; crushed catwalks folded into the soil; cable bundles torn and hanging. Dust still hangs thick in the air, falling in the beams of the few surviving white wall lamps, some flickering. Empty, no people. 24 mm lens, high angle from an upper ring looking down. Total, violent, sudden. No text, no letters, no numbers, no logos, no signage, no watermark, no faces, no creatures, no bodies. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M30-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M30-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "e21592b2b72645797632205095fe2df14cb8cc624d75b7739fa1214df0202094",
+          "created_at": "2026-12-06T05:07:05+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+        }
+      ],
+      "asset_id": "IMG-M30-01",
+      "notes": "",
+      "created_at": "2026-12-06T04:38:29+00:00",
+      "updated_at": "2026-12-06T05:07:05+00:00"
+    },
+    {
+      "id": "IMG-M30-02",
+      "scene_id": "M30",
+      "line_ids": [
+        "P04-M30-007"
+      ],
+      "purpose_vi": "Máy xúc đào thông vào Khu A/B: vỏ lõi nguyên vẹn, sạch sẽ, tương phản đất nát bên ngoài",
+      "search_note": "Pexels 'excavator tunnel': máy xúc công trường ban ngày, không có lõi → AI.",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal medium-wide shot from inside a freshly dug tunnel through packed dark earth, the toothed bucket and yellow-grey arm of a heavy excavator entering from the left foreground, its headlights cutting through dust. Ahead, the tunnel breaks into an intact dark chamber where nothing has changed: the clean, undamaged curved shell of a gigantic machine (large flat triangular facet panels of dark grey metal and pale frosted grey-green opaque glass meeting in sharp angled seams, some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels) stands untouched, a dry clean catwalk and handrail before it, small blue-white lights still glowing in its panels. Contrast between crushed soil and pristine machine. Faint deep red (#C72E33) glow in the shell seams. 28 mm lens, eye level from behind the excavator. No people, no operator visible, cab dark. Only a section of the shell is visible, the whole shape never shown. No text, no letters, no numbers, no logos, no signage, no watermark, no faces, no creatures. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal medium-wide shot from inside a freshly dug tunnel through packed dark earth, the toothed bucket and yellow-grey arm of a heavy excavator entering from the left foreground, its headlights cutting through dust. Ahead, the tunnel breaks into an intact dark chamber where nothing has changed: the clean, undamaged curved shell of a gigantic machine (large flat triangular facet panels of dark grey metal and pale frosted grey-green opaque glass meeting in sharp angled seams, some panels perforated with neat rows of small round holes glowing soft cold blue-white, thick black and red-sheathed cables entering between lower panels) stands untouched, a dry clean catwalk and handrail before it, small blue-white lights still glowing in its panels. Contrast between crushed soil and pristine machine. Faint deep red (#C72E33) glow in the shell seams. 28 mm lens, eye level from behind the excavator. No people, no operator visible, cab dark. Only a section of the shell is visible, the whole shape never shown. No text, no letters, no numbers, no logos, no signage, no watermark, no faces, no creatures. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M30-02-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M30-02-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "5ca7b4535d2a70077b5367bbe72f1519e941a232c890cf69efdd146363bbaa58",
+          "created_at": "2026-12-06T05:07:31+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+        }
+      ],
+      "asset_id": "IMG-M30-02",
+      "notes": "",
+      "created_at": "2026-12-06T04:38:29+00:00",
+      "updated_at": "2026-12-06T05:07:31+00:00"
     }
   ],
-  "revision": 164
+  "revision": 219
 }

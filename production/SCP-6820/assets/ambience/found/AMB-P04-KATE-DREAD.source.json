@@ -1,0 +1,20 @@
+{
+  "asset_id": "AMB-P04-KATE-DREAD",
+  "cue_id": "P04-KATE-DREAD",
+  "candidate_id": "C41",
+  "title": "Guitar amp feedback - low rumble.ogg",
+  "source": "commons",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Guitar_amp_feedback_-_low_rumble.ogg",
+  "source_audio_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3c/Guitar_amp_feedback_-_low_rumble.ogg/Guitar_amp_feedback_-_low_rumble.ogg.mp3",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Guitar_amp_feedback_-_low_rumble.ogg",
+  "conversion_note": "Commons MP3 transcode of the original (original is Ogg/Opus; CapCut-safe copy)",
+  "license": "CC BY 4.0",
+  "license_class": "ok",
+  "creator": "Skimel",
+  "credit_text": "\"Guitar amp feedback - low rumble.ogg\" by Skimel, CC BY 4.0, via Wikimedia Commons",
+  "content_type": "audio/mpeg",
+  "size_bytes": 416645,
+  "downloaded_at_utc": "2026-12-06T05:44:50+00:00",
+  "rights_status": "per-file license recorded from Commons metadata; verify credit before release",
+  "music": false
+}

@@ -345,6 +345,9 @@ channel's measured style.
 | Summary ending | "So, to put it together, that's the design." | End on the image or the open question |
 | Empty intensifier | "staggering", "incredible", "terrifying" alone | Let the fact carry it ("read the entire universe") |
 | Repeated frame | "Notice…" three times in a scene | Vary or cut |
+| Repeated frame across scenes (user, 2026-12-05) | Five scenes in a row open "The second/third/fourth… attempt" (SCP-6820 P04 draft 1) | Open each scene from the previous result ("So they turn to information.") |
+| Word stronger than, or different from, the source term or an approved term (user, 2026-12-05; E1.8) | "The weapon has to die." for "must be terminated", after P03 approved "must be destroyed" | Use the source's term or the approved one ("must be destroyed") |
+| Opening restates the previous part's close (user, 2026-12-05) | P04 opened on "the weapon has to die / the file records six attempts" right after P03 closed "must be destroyed… record how they tried" | Start from the next new fact or action ("They try six times…") |
 
 ### E3. Style pass procedure (skill `scp-script-writer` step 5)
 
@@ -352,4 +355,7 @@ Read every NARRATOR line aloud in order. Mark each line OK or flag it with an
 E2 pattern or an E1 rule number. For each flagged line, write a before/after in
 a table with the reason and the source support for any new image. Show the
 table to the user before editing an existing part; for a first draft, fix
-before handoff and list what changed.
+before handoff and list what changed. The table covers 100% of NARRATOR lines
+and is saved as `partNN-style-pass.md`; a QA note that only says the lines
+were read does not count (user, 2026-12-05, after SCP-6820 P04 draft 1 claimed
+a pass that had not been done line by line).

@@ -1,0 +1,20 @@
+{
+  "asset_id": "SFX-P04-CLOCKWORK",
+  "cue_id": "P04-CLOCKWORK",
+  "candidate_id": "C69",
+  "title": "Houtzaag van Molen de Ster.ogg",
+  "source": "commons",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Houtzaag_van_Molen_de_Ster.ogg",
+  "source_audio_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0d/Houtzaag_van_Molen_de_Ster.ogg/Houtzaag_van_Molen_de_Ster.ogg.mp3",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Houtzaag_van_Molen_de_Ster.ogg",
+  "conversion_note": "Commons MP3 transcode of the original (original is Ogg/Opus; CapCut-safe copy)",
+  "license": "CC0",
+  "license_class": "ok",
+  "creator": "Mayhooom",
+  "credit_text": "\"Houtzaag van Molen de Ster.ogg\" by Mayhooom, CC0, via Wikimedia Commons",
+  "content_type": "audio/mpeg",
+  "size_bytes": 218423,
+  "downloaded_at_utc": "2026-12-06T05:44:46+00:00",
+  "rights_status": "per-file license recorded from Commons metadata; verify credit before release",
+  "music": false
+}

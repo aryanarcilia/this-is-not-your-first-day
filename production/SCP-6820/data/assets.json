@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-04T09:43:15+00:00",
+  "updated_at": "2026-12-06T07:38:17+00:00",
   "assets": [
     {
       "created_at": "2026-11-30T12:15:18+00:00",
@@ -3781,7 +3781,1214 @@
         }
       ],
       "notes": "User nghe trong P03_overkill_review v1/v2, chọn X2: nhỏ ~−36 LUFS, impact đúng chữ OVERKILL"
+    },
+    {
+      "created_at": "2026-12-06T05:02:10+00:00",
+      "updated_at": "2026-12-06T05:46:08+00:00",
+      "id": "SFX-P04-RATTLE",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P04-RATTLE.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P04-RATTLE.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P04-RATTLE"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/metal-impact/#sfx-783",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/783/783.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P04-RATTLE.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 2349326,
+        "sha256": "ad1e3496e457f137d53d7c459cd287b06c496fe02bce9b1cfa4658c83857579f",
+        "width": null,
+        "height": null,
+        "duration_s": 8.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M25",
+          "line_ids": [
+            "P04-M25-006"
+          ],
+          "note": "Tấm kim loại lớn rung lạch cạch rồi bật mở (nắp vỏ lõi), gần, buồng vang; 2–5 s; không giọng"
+        }
+      ],
+      "notes": "User nghe ở trang P04_sfx_review v1+v2 (2026-12-06)"
+    },
+    {
+      "created_at": "2026-12-06T05:02:12+00:00",
+      "updated_at": "2026-12-06T05:46:10+00:00",
+      "id": "SFX-P04-WELD",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P04-WELD.mp3",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P04-WELD.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P04-MARCH-WELD"
+      },
+      "source": {
+        "site": "tiengdong",
+        "page_url": "https://tiengdong.com/tieng-han-co-khi-nhu-tig-va-mig-mag",
+        "file_url": "https://tiengdong.com/wp-content/uploads/tieng-han-co-khi-nhu-tig-va-mig-mag-www_tiengdong_com.mp3",
+        "creator": "TiengDong.com"
+      },
+      "license": {
+        "name": "TiengDong.com terms (no explicit license; credit requested)",
+        "class": "unverified",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P04-WELD.source.json",
+        "credit_text": "Download hiệu ứng âm thanh miễn phí: https://TiengDong.com"
+      },
+      "tech": {
+        "mime": "audio/mpeg",
+        "bytes": 604890,
+        "sha256": "d34587ac3e830b3565d055134561ec1c308c5b81bb8cb5fa362e9a3713004e46",
+        "width": null,
+        "height": null,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M25",
+          "line_ids": [
+            "P04-M25-007",
+            "P04-M25-008"
+          ],
+          "note": "Bước chân đều của một đội trên sàn thép, rồi tiếng hàn xì/tia hàn; 5–15 s, có thể ghép 2 file; không hô, không giọng"
+        }
+      ],
+      "notes": "User nghe ở trang P04_sfx_review v1+v2 (2026-12-06)"
+    },
+    {
+      "created_at": "2026-12-06T05:02:14+00:00",
+      "updated_at": "2026-12-06T05:46:09+00:00",
+      "id": "SFX-P04-DRAG",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P04-DRAG.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P04-DRAG.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P04-DRAG"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/rumble/#sfx-2297",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/2297/2297.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P04-DRAG.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 1234368,
+        "sha256": "55db3ca5c1d5245a7c57a389843dd339556deb0518d05cba772bf6f3ec0a67fa",
+        "width": null,
+        "height": null,
+        "duration_s": 6.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M26",
+          "line_ids": [
+            "P04-M26-010"
+          ],
+          "note": "Vật nặng kim loại bị kéo xuống, bê tông nứt vỡ, kim loại rên; 3–8 s"
+        }
+      ],
+      "notes": "User nghe ở trang P04_sfx_review v1+v2 (2026-12-06)"
+    },
+    {
+      "created_at": "2026-12-06T05:02:16+00:00",
+      "updated_at": "2026-12-06T07:38:17+00:00",
+      "id": "SFX-P04-POWERDOWN",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P04-POWERDOWN.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P04-POWERDOWN.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P04-POWERDOWN"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/electricity/#sfx-2599",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/2599/2599.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P04-POWERDOWN.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 1759406,
+        "sha256": "e4b4a658a77136544978137b3760ea1b6c959c455641142466edc7d146ca61c4",
+        "width": null,
+        "height": null,
+        "duration_s": 6.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M28",
+          "line_ids": [
+            "P04-M28-006"
+          ],
+          "note": "Mất điện toàn bộ: máy tụt nguồn, ù tắt, rồi im; 2–5 s"
+        }
+      ],
+      "notes": "user chọn sau khi nghe preview (P04_sfx_review v1/v2); mức chốt trong SCENE_ASSET_MAP"
+    },
+    {
+      "created_at": "2026-12-06T05:02:18+00:00",
+      "updated_at": "2026-12-06T05:46:10+00:00",
+      "id": "SFX-P04-EARTH",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P04-EARTH.mp3",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P04-EARTH.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P04-EARTH"
+      },
+      "source": {
+        "site": "tiengdong",
+        "page_url": "https://tiengdong.com/tieng-sap-nha",
+        "file_url": "https://tiengdong.com/wp-content/uploads/Tieng-sap-nha-www_tiengdong_com.mp3",
+        "creator": "TiengDong.com"
+      },
+      "license": {
+        "name": "TiengDong.com terms (no explicit license; credit requested)",
+        "class": "unverified",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P04-EARTH.source.json",
+        "credit_text": "Download hiệu ứng âm thanh miễn phí: https://TiengDong.com"
+      },
+      "tech": {
+        "mime": "audio/mpeg",
+        "bytes": 170797,
+        "sha256": "daa43f8fd231bd5c2703590a71829832a4afcb4fe372ee3b3d4a15b0f8fae0c1",
+        "width": null,
+        "height": null,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M30",
+          "line_ids": [
+            "P04-M30-006"
+          ],
+          "note": "Đất đá sụp ồ ạt, rền, dầm thép gãy; 3–8 s, lớn"
+        }
+      ],
+      "notes": "User nghe ở trang P04_sfx_review v1+v2 (2026-12-06)"
+    },
+    {
+      "created_at": "2026-12-06T05:02:20+00:00",
+      "updated_at": "2026-12-06T05:46:09+00:00",
+      "id": "SFX-P04-TICK",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P04-TICK.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P04-TICK.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P04-TICK"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/click/#sfx-900",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/900/900.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P04-TICK.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 184244,
+        "sha256": "54c192b29a4acd8ddbcd68aa9c34184885cdc52cec011c7c21947b278d12a4c4",
+        "width": null,
+        "height": null,
+        "duration_s": 1.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M27",
+          "line_ids": [
+            "P04-M27-008"
+          ],
+          "note": "Tick/blip UI ngắn, khô, nhỏ cho thẻ/sơ đồ hiện từng dòng (tùy chọn); <1 s"
+        }
+      ],
+      "notes": "User nghe ở trang P04_sfx_review v1+v2 (2026-12-06)"
+    },
+    {
+      "created_at": "2026-12-06T05:44:46+00:00",
+      "updated_at": "2026-12-06T07:38:16+00:00",
+      "id": "SFX-P04-CLOCKWORK",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P04-CLOCKWORK.mp3",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P04-CLOCKWORK.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P04-CLOCKWORK"
+      },
+      "source": {
+        "site": "commons",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Houtzaag_van_Molen_de_Ster.ogg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0d/Houtzaag_van_Molen_de_Ster.ogg/Houtzaag_van_Molen_de_Ster.ogg.mp3",
+        "creator": "Mayhooom"
+      },
+      "license": {
+        "name": "CC0",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/license-evidence/SFX-P04-CLOCKWORK.commons.json",
+        "credit_text": "\"Houtzaag van Molen de Ster.ogg\" by Mayhooom, CC0, via Wikimedia Commons"
+      },
+      "tech": {
+        "mime": "audio/mpeg",
+        "bytes": 218423,
+        "sha256": "71d5575e6f725840ecffcc11f9dcb178caa2a76cd83e5c31254c60e093cb44ab",
+        "width": null,
+        "height": null,
+        "duration_s": 10.6
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M29",
+          "line_ids": [
+            "P04-M29-006"
+          ],
+          "note": "User 2026-12-06: vòng bánh răng KHỔNG LỒ quanh lõi — cần tiếng bánh răng/cơ cấu lớn xoay nặng, trầm, nghiến, như cỗ máy khổng lồ (không phải đồng hồ nhỏ tích tắc); 5–20 s"
+        }
+      ],
+      "notes": "user chọn sau khi nghe preview (P04_sfx_review v1/v2); mức chốt trong SCENE_ASSET_MAP"
+    },
+    {
+      "created_at": "2026-12-06T05:44:50+00:00",
+      "updated_at": "2026-12-06T07:38:17+00:00",
+      "id": "AMB-P04-KATE-DREAD",
+      "type": "ambience",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/ambience/found/AMB-P04-KATE-DREAD.mp3",
+      "sidecar": "production/SCP-6820/assets/ambience/found/AMB-P04-KATE-DREAD.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P04-KATE-DREAD"
+      },
+      "source": {
+        "site": "commons",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Guitar_amp_feedback_-_low_rumble.ogg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3c/Guitar_amp_feedback_-_low_rumble.ogg/Guitar_amp_feedback_-_low_rumble.ogg.mp3",
+        "creator": "Skimel"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/license-evidence/AMB-P04-KATE-DREAD.commons.json",
+        "credit_text": "\"Guitar amp feedback - low rumble.ogg\" by Skimel, CC BY 4.0, via Wikimedia Commons"
+      },
+      "tech": {
+        "mime": "audio/mpeg",
+        "bytes": 416645,
+        "sha256": "19663c41e0820ba3db24e8973c6f3209e05425d8e337201621dbc7abf8c33538",
+        "width": null,
+        "height": null,
+        "duration_s": 20.9
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M30",
+          "line_ids": [
+            "P04-M30-003",
+            "P04-M30-004",
+            "P04-M30-005"
+          ],
+          "note": "Thay TYPE-SAVE (user 2026-12-06): nền trầm, nguy hiểm, kiểu drone/âm nền kinh dị thấp dưới hai câu KATE; 10–30 s; không giai điệu rõ, không trống; cắt im ở 'The file was then saved.'"
+        }
+      ],
+      "notes": "user chọn sau khi nghe preview (P04_sfx_review v1/v2); mức chốt trong SCENE_ASSET_MAP"
+    },
+    {
+      "created_at": "2026-12-06T06:22:51+00:00",
+      "updated_at": "2026-12-06T06:22:51+00:00",
+      "id": "IMG-M25-02",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M25-02-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M25-02-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M25-02"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M25-02-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "d5b5d215fd172f583dd78c7e60a98a50b79e367c6a8686ab09d9c8a4743f6905",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M25",
+          "line_ids": [
+            "P04-M25-006"
+          ],
+          "note": "Trạng thái S2 (Bible H2): tấm vỏ lõi rung, một tấm dưới bật mở như nắp, bên trong tối; không người; chỉ một phần vỏ"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+    },
+    {
+      "created_at": "2026-12-06T06:22:52+00:00",
+      "updated_at": "2026-12-06T06:22:52+00:00",
+      "id": "IMG-M25-03",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M25-03-a02.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M25-03-a02.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M25-03"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M25-03-a02.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "de9cf959252f795932e272023265fb8d10d710525f67a77323f21229ea6525ab",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M25",
+          "line_ids": [
+            "P04-M25-007"
+          ],
+          "note": "Đội người cao, dị dạng, da nhợt, áo cam bước đều ra khỏi nắp lõi, cầm dụng cụ; 8 người (user chọn A); nhìn thẳng từ trên xuống, không thấy mặt"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+    },
+    {
+      "created_at": "2026-12-06T06:22:52+00:00",
+      "updated_at": "2026-12-06T06:22:52+00:00",
+      "id": "IMG-M25-04",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M25-04-a02.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M25-04-a02.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M25-04"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M25-04-a02.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "e6248b06f0070bcb701f198e5473a5aae3c4ad913cb6033cac3d3175f4d73890",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M25",
+          "line_ids": [
+            "P04-M25-008",
+            "P04-M25-009",
+            "P04-M25-010"
+          ],
+          "note": "Các thực thể hàn tấm huy hiệu khổng lồ lên mặt lõi, không đồ bảo hộ; 4 người hàn + 3 người cầm vật tư (user chọn A); mặt tấm chìm trong chói hàn"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+    },
+    {
+      "created_at": "2026-12-06T06:22:52+00:00",
+      "updated_at": "2026-12-06T06:22:52+00:00",
+      "id": "IMG-M26-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M26-01-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M26-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M26-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M26-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "9d4191b4e5eb3b620d448fe37644104fe39a01f51d63c78ad0b935708c8723fc",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M26",
+          "line_ids": [
+            "P04-M26-006",
+            "P04-M26-007",
+            "P04-M26-011"
+          ],
+          "note": "Mây đen tuôn từ hai cực, nuốt gần hết quả cầu trong buồng H1; chỉ lộ một khe vỏ; không hình sinh vật trong khói"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+    },
+    {
+      "created_at": "2026-12-06T06:22:53+00:00",
+      "updated_at": "2026-12-06T06:22:53+00:00",
+      "id": "IMG-M26-02",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M26-02-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M26-02-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M26-02"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M26-02-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "e1aea86a3a27520c6214a0ce3d90993da0c8ba79a203f1af677725004b7e3931",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M26",
+          "line_ids": [
+            "P04-M26-010"
+          ],
+          "note": "Tua đen dạng dải quấn sink PH-GOS (H3) kéo xuống nền bê tông vỡ"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+    },
+    {
+      "created_at": "2026-12-06T06:22:53+00:00",
+      "updated_at": "2026-12-06T06:22:53+00:00",
+      "id": "IMG-M27-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M27-01-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M27-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M27-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M27-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "2d5a27baf53f4f07ebd3d48601154c1eb4bbbdc712d3c18f67ffa1c188e538b0",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M27",
+          "line_ids": [
+            "P04-M27-014",
+            "P04-M27-015"
+          ],
+          "note": "Trạng thái S3: một phần lõi lộn trái, linh kiện bên trong phơi ra ngoài; tâm là vùng ống kính không bắt được (vượt nhận thức), không thành căn phòng"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+    },
+    {
+      "created_at": "2026-12-06T06:22:53+00:00",
+      "updated_at": "2026-12-06T06:22:53+00:00",
+      "id": "IMG-M28-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M28-01-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M28-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M28-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M28-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "1d8e51e8825a6105163a4c3ffc61fed334b14bdb5f9c991622f75502b0f66ed1",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M28",
+          "line_ids": [
+            "P04-M28-002",
+            "P04-M28-003",
+            "P04-M28-004",
+            "P04-M28-010"
+          ],
+          "note": "SCP-079: máy vi tính cuối thập niên 1970 (bàn phím liền thân, màn CRT) trong buồng giam, nối một ổ cứng ngoài hiện đại; màn trống, không chữ, không nhãn hãng"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+    },
+    {
+      "created_at": "2026-12-06T06:22:54+00:00",
+      "updated_at": "2026-12-06T06:22:54+00:00",
+      "id": "IMG-M28-02",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M28-02-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M28-02-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M28-02"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M28-02-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "e3cad7bdb5e0bd90adec175621a3a97e7fe4d803cb9f58b8fc2dd05a946a16df",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M28",
+          "line_ids": [
+            "P04-M28-007",
+            "P04-M28-008"
+          ],
+          "note": "Trạng thái S4: buồng dựng lại, mọi bề mặt phủ một hợp kim liền màu bạc, chỉ có ánh trắng, ảnh không màu (chữ HATEFUL đỏ thêm trong CapCut)"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+    },
+    {
+      "created_at": "2026-12-06T06:22:54+00:00",
+      "updated_at": "2026-12-06T06:22:54+00:00",
+      "id": "IMG-M29-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M29-01-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M29-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M29-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M29-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "435021af93a994503d1f4d51008e056b38d870936a2f7b5fea5c3202d5e7bcd6",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M29",
+          "line_ids": [
+            "P04-M29-005",
+            "P04-M29-006"
+          ],
+          "note": "Trạng thái S5: vòng răng cưa khổng lồ quanh xích đạo lõi, dựng từ hạt phản quang còn trôi ra từ cổng; hai bán cầu lệch nhau"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+    },
+    {
+      "created_at": "2026-12-06T06:22:54+00:00",
+      "updated_at": "2026-12-06T06:22:54+00:00",
+      "id": "IMG-M30-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M30-01-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M30-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M30-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M30-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "e21592b2b72645797632205095fe2df14cb8cc624d75b7739fa1214df0202094",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M30",
+          "line_ids": [
+            "P04-M30-006",
+            "P04-M30-008"
+          ],
+          "note": "Các khu C–H của buồng H1 bị đất lấp đột ngột, dầm thép cong gãy, bụi còn treo"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+    },
+    {
+      "created_at": "2026-12-06T06:22:55+00:00",
+      "updated_at": "2026-12-06T06:22:55+00:00",
+      "id": "IMG-M30-02",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M30-02-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M30-02-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M30-02"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M30-02-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "5ca7b4535d2a70077b5367bbe72f1519e941a232c890cf69efdd146363bbaa58",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M30",
+          "line_ids": [
+            "P04-M30-007"
+          ],
+          "note": "Máy xúc đào thông vào Khu A/B: vỏ lõi nguyên vẹn, sạch sẽ, tương phản đất nát bên ngoài"
+        }
+      ],
+      "notes": "User giữ (chat 'Ảnh: giữ hết, sửa M25-01', 2026-12-06)"
+    },
+    {
+      "created_at": "2026-12-06T06:24:47+00:00",
+      "updated_at": "2026-12-06T06:24:47+00:00",
+      "id": "CLIP-M29-01",
+      "type": "clip",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/CLIP-M29-01.mp4",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "Pexels License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/license-evidence/CLIP-M29-01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "bytes": 24875873,
+        "sha256": "471673bbe659fae4d458a9abf07f61653a82b1417c2216eee39bc3e3cdae351e"
+      },
+      "status": "cleared",
+      "uses": [
+        {
+          "scene_id": "M29",
+          "line_ids": [],
+          "note": ""
+        }
+      ],
+      "notes": "User chọn 31802320 (2026-12-06); bản 3D sáng/ấm, cần chỉnh màu tối đỏ"
+    },
+    {
+      "created_at": "2026-12-06T06:38:14+00:00",
+      "updated_at": "2026-12-06T06:38:14+00:00",
+      "id": "IMG-M25-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M25-01-a02.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M25-01-a02.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M25-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M25-01-a02.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "6c344ec4176fa0edc0dc19440c71f49c70e6532ecebd71169f0a70ac0d77d713",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M25",
+          "line_ids": [
+            "P04-M25-005"
+          ],
+          "note": "Chiếu tín hiệu lên tường xa của buồng, trong tầm ống kính quan sát của sink Khu B (H3); khung chiếu để trống để CapCut ghép huy hiệu 2140 vào"
+        }
+      ],
+      "notes": "User giữ (chat 'M25-01: giữ', 2026-12-06)"
+    },
+    {
+      "created_at": "2026-12-06T06:39:27+00:00",
+      "updated_at": "2026-12-06T06:39:27+00:00",
+      "id": "IMG-M25-W1",
+      "type": "image",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/IMG-M25-W1.png",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M25-W1.md",
+        "credit_text": null
+      },
+      "tech": {
+        "bytes": 178404,
+        "sha256": "6e21c8e11b8449a4818e8c357ff32b523d34dd57562f04be232d0b7194428813"
+      },
+      "status": "cleared",
+      "uses": [
+        {
+          "scene_id": "M25",
+          "line_ids": [],
+          "note": ""
+        }
+      ],
+      "notes": "SCP-2140 huy hiệu (Petrograd); font Necrofonticon chưa rõ license, user quyết dùng 2026-12-06"
+    },
+    {
+      "created_at": "2026-12-06T06:39:27+00:00",
+      "updated_at": "2026-12-06T07:15:46+00:00",
+      "id": "IMG-M25-W1-V1",
+      "type": "image",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/visuals/derived/IMG-M25-W1-V1.png",
+      "sidecar": null,
+      "parent_id": "IMG-M25-W1",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (adaptation)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M25-W1.md",
+        "credit_text": null
+      },
+      "tech": {
+        "bytes": 2493204,
+        "sha256": "4dbcb09a9a3a40eaff5d7ac041ab231897ab85cef84cd153c98b621b30c9f921"
+      },
+      "status": "cleared",
+      "uses": [
+        {
+          "scene_id": "M25",
+          "line_ids": [],
+          "note": ""
+        }
+      ],
+      "notes": "V1b (perspective warp) user OK 2026-12-06 'V1b: ok'"
+    },
+    {
+      "created_at": "2026-12-06T06:39:28+00:00",
+      "updated_at": "2026-12-06T06:39:28+00:00",
+      "id": "IMG-M25-W1-V2",
+      "type": "image",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/visuals/derived/IMG-M25-W1-V2.png",
+      "sidecar": null,
+      "parent_id": "IMG-M25-W1",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (adaptation)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M25-W1.md",
+        "credit_text": null
+      },
+      "tech": {
+        "bytes": 955605,
+        "sha256": "17cd3916a9152842cfcff625cc7aae8766b8c71a8353a69c04e40d1038a41859"
+      },
+      "status": "cleared",
+      "uses": [
+        {
+          "scene_id": "M25",
+          "line_ids": [],
+          "note": ""
+        }
+      ],
+      "notes": "Bản chuyển thể huy hiệu 2140 cho P04 M25, user giữ 2026-12-06"
+    },
+    {
+      "created_at": "2026-12-06T06:39:28+00:00",
+      "updated_at": "2026-12-06T06:39:28+00:00",
+      "id": "IMG-M25-W1-V3",
+      "type": "image",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/visuals/derived/IMG-M25-W1-V3.png",
+      "sidecar": null,
+      "parent_id": "IMG-M25-W1",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (adaptation)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M25-W1.md",
+        "credit_text": null
+      },
+      "tech": {
+        "bytes": 2530975,
+        "sha256": "1e9fd8b9c1547dad399932169ed335b1b85ff84a5fdcee1fe5dd471a3a372cbe"
+      },
+      "status": "cleared",
+      "uses": [
+        {
+          "scene_id": "M25",
+          "line_ids": [],
+          "note": ""
+        }
+      ],
+      "notes": "Bản chuyển thể huy hiệu 2140 cho P04 M25, user giữ 2026-12-06"
+    },
+    {
+      "created_at": "2026-12-06T06:39:29+00:00",
+      "updated_at": "2026-12-06T06:39:29+00:00",
+      "id": "IMG-M25-W1-V4",
+      "type": "image",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/visuals/derived/IMG-M25-W1-V4.png",
+      "sidecar": null,
+      "parent_id": "IMG-M25-W1",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (adaptation)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M25-W1.md",
+        "credit_text": null
+      },
+      "tech": {
+        "bytes": 2296464,
+        "sha256": "6dc74621accd6aaa6dc60cd254720142f45e07c0c7f4025801f565948a46653f"
+      },
+      "status": "cleared",
+      "uses": [
+        {
+          "scene_id": "M25",
+          "line_ids": [],
+          "note": ""
+        }
+      ],
+      "notes": "Bản chuyển thể huy hiệu 2140 cho P04 M25, user giữ 2026-12-06"
+    },
+    {
+      "created_at": "2026-12-06T07:36:57+00:00",
+      "updated_at": "2026-12-06T07:36:57+00:00",
+      "id": "IMG-M26-W1",
+      "type": "image",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/IMG-M26-W1.png",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "SCP Wiki",
+        "page_url": "https://scp-wiki.wikidot.com/scp-2521",
+        "file_url": null,
+        "creator": "LurkD"
+      },
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M26-W1.md",
+        "credit_text": "\"documents4.png\" by LurkD (SCP-2521), CC BY-SA 3.0"
+      },
+      "tech": {
+        "bytes": 43487,
+        "sha256": "3135ceefda21dc5f31f078e23651b03eac840d9bdd2af738b00d7c34d6cc6557"
+      },
+      "status": "cleared",
+      "uses": [
+        {
+          "scene_id": "M26",
+          "line_ids": [
+            "P04-M26-003"
+          ],
+          "note": ""
+        }
+      ],
+      "notes": "SCP-2521 documents4.png"
+    },
+    {
+      "created_at": "2026-12-06T07:36:57+00:00",
+      "updated_at": "2026-12-06T07:36:57+00:00",
+      "id": "IMG-M26-W2",
+      "type": "image",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/IMG-M26-W2.png",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "SCP Wiki",
+        "page_url": "https://scp-wiki.wikidot.com/scp-2521",
+        "file_url": null,
+        "creator": "LurkD"
+      },
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M26-W2.md",
+        "credit_text": "\"test_a3.png\" by LurkD (SCP-2521), CC BY-SA 3.0"
+      },
+      "tech": {
+        "bytes": 75009,
+        "sha256": "47ce2a92a75adbcf0e35539f43305059a519594d1bc8241600bb906fb747b8d9"
+      },
+      "status": "cleared",
+      "uses": [
+        {
+          "scene_id": "M26",
+          "line_ids": [
+            "P04-M26-003",
+            "P04-M26-004"
+          ],
+          "note": ""
+        }
+      ],
+      "notes": "SCP-2521 test_a3.png"
     }
   ],
-  "revision": 142
+  "revision": 180
 }

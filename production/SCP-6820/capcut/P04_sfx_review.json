@@ -1,0 +1,283 @@
+{
+  "title": "SCP-6820 P04 · Âm thanh",
+  "rounds": [
+    {
+      "id": "v1",
+      "date": "2026-12-06",
+      "heading": "P04 · 8 cue âm thanh, nghe ghép với giọng thật",
+      "context": "Mỗi file là đoạn giọng P04 thật (timeline 12:21,89) cộng một ứng viên, đặt ở chỗ dự định dùng. Mức âm chỉ là tạm (SFX −8 dB).\n- Dòng thời gian đầu mỗi player là lúc SFX vào; bấm để nhảy tới.\n- Chỉ lấy tối đa 9 s đầu của file gốc. Điểm cắt và âm lượng thật sẽ chỉnh lúc dựng.\n- Dùng lại không cần nghe: sting chữ đỏ SFX-P03-REDNOTE, nền AMB-P03-MACHINE, gầm SFX-INTRO-TITLE-ROAR ở M26.\n- License: ok = Mixkit/Commons dùng được; unverified = TiếngĐộng (không ghi license rõ). Chưa tải bản đầy đủ của ứng viên nào.",
+      "feedback": null,
+      "question": "Chọn 1 ứng viên cho mỗi cue (MARCH-WELD: 1 bước chân + 1 hàn), hoặc \"bỏ\" / \"tìm lại: ý\". Chọn xong tôi mới tải bản đầy đủ và đăng ký asset; câu trả lời không chốt mức âm hay điểm cắt cuối.",
+      "replies": [
+        "RATTLE C__ | MARCH C__ + WELD C__ | DRAG C__ | POWERDOWN C__ | CLOCKWORK C__ | TYPE C__ | EARTH C__ | TICK C__/bỏ"
+      ],
+      "groups": [],
+      "media": [
+        {
+          "label": "RATTLE · C20 · Submarine metal impact (ok)",
+          "file": "P04_sfx_review/P04-RATTLE-C20.mp3",
+          "note": "00:03,5 SFX vào — 00:52 trong P04, P04-M25-006 \"The panels on Section A's surface begin to flutter. Something is moving inside the core. M\"\nTấm vỏ lõi rung rồi bật mở. Cần tiếng kim loại nặng, vang buồng lớn, không quá \"điện ảnh\"."
+        },
+        {
+          "label": "RATTLE · C35 · Rubbing metal door (Gravity Sound).wav (ok)",
+          "file": "P04_sfx_review/P04-RATTLE-C35.mp3",
+          "note": "00:03,5 SFX vào — 00:52 trong P04, P04-M25-006 \"The panels on Section A's surface begin to flutter. Something is moving inside the core. M\"\nTấm vỏ lõi rung rồi bật mở. Cần tiếng kim loại nặng, vang buồng lớn, không quá \"điện ảnh\"."
+        },
+        {
+          "label": "RATTLE · C30 · Industrial metal sliding door (ok)",
+          "file": "P04_sfx_review/P04-RATTLE-C30.mp3",
+          "note": "00:03,5 SFX vào — 00:52 trong P04, P04-M25-006 \"The panels on Section A's surface begin to flutter. Something is moving inside the core. M\"\nTấm vỏ lõi rung rồi bật mở. Cần tiếng kim loại nặng, vang buồng lớn, không quá \"điện ảnh\"."
+        },
+        {
+          "label": "MARCH-WELD · C22 · Big army crowd marching (ok)",
+          "file": "P04_sfx_review/P04-MARCH-WELD-C22.mp3",
+          "note": "00:03,5 SFX vào — 01:00 trong P04, P04-M25-007 \"Out marches an organized force of tall, malformed, pale-skinned humanoid creatures. They w\"\nC22/C13/C20 = bước chân đều của đội áo cam; C07/C02 = tiếng hàn. Chọn 1 bước chân + 1 tiếng hàn (hoặc bỏ một vế)."
+        },
+        {
+          "label": "MARCH-WELD · C13 · Tiếng bước chân Binh Lính diễu hành trong quân đ (unverified)",
+          "file": "P04_sfx_review/P04-MARCH-WELD-C13.mp3",
+          "note": "00:03,5 SFX vào — 01:00 trong P04, P04-M25-007 \"Out marches an organized force of tall, malformed, pale-skinned humanoid creatures. They w\"\nC22/C13/C20 = bước chân đều của đội áo cam; C07/C02 = tiếng hàn. Chọn 1 bước chân + 1 tiếng hàn (hoặc bỏ một vế)."
+        },
+        {
+          "label": "MARCH-WELD · C20 · Footsteps in a tunnel loop (ok)",
+          "file": "P04_sfx_review/P04-MARCH-WELD-C20.mp3",
+          "note": "00:03,5 SFX vào — 01:00 trong P04, P04-M25-007 \"Out marches an organized force of tall, malformed, pale-skinned humanoid creatures. They w\"\nC22/C13/C20 = bước chân đều của đội áo cam; C07/C02 = tiếng hàn. Chọn 1 bước chân + 1 tiếng hàn (hoặc bỏ một vế)."
+        },
+        {
+          "label": "MARCH-WELD · C07 · Electric welding and sparkles (ok)",
+          "file": "P04_sfx_review/P04-MARCH-WELD-C07.mp3",
+          "note": "00:03,5 SFX vào — 01:11 trong P04, P04-M25-008 \"Each carries tools and supplies. Together they weld a massive insignia onto the side facin\"\nC22/C13/C20 = bước chân đều của đội áo cam; C07/C02 = tiếng hàn. Chọn 1 bước chân + 1 tiếng hàn (hoặc bỏ một vế)."
+        },
+        {
+          "label": "MARCH-WELD · C02 · Tiếng hàn cơ khí như TIG VÀ MIG, MAG (unverified)",
+          "file": "P04_sfx_review/P04-MARCH-WELD-C02.mp3",
+          "note": "00:03,5 SFX vào — 01:11 trong P04, P04-M25-008 \"Each carries tools and supplies. Together they weld a massive insignia onto the side facin\"\nC22/C13/C20 = bước chân đều của đội áo cam; C07/C02 = tiếng hàn. Chọn 1 bước chân + 1 tiếng hàn (hoặc bỏ một vế)."
+        },
+        {
+          "label": "DRAG · C01 · Tiếng Vỡ tan tần khối tường bê tông (unverified)",
+          "file": "P04_sfx_review/P04-DRAG-C01.mp3",
+          "note": "00:03,5 SFX vào — 03:50 trong P04, P04-M26-010 \"For about four hours, it doesn't respond. In that time, black, tentacle-like protrusions w\"\nTua đen kéo sink xuống đất: bê tông vỡ, rền nặng. Không tìm được tiếng kim loại rên đúng nghĩa; nếu không ổn có thể dùng lại ứng viên của EARTH."
+        },
+        {
+          "label": "DRAG · C22 · Bass rumble hum (ok)",
+          "file": "P04_sfx_review/P04-DRAG-C22.mp3",
+          "note": "00:03,5 SFX vào — 03:50 trong P04, P04-M26-010 \"For about four hours, it doesn't respond. In that time, black, tentacle-like protrusions w\"\nTua đen kéo sink xuống đất: bê tông vỡ, rền nặng. Không tìm được tiếng kim loại rên đúng nghĩa; nếu không ổn có thể dùng lại ứng viên của EARTH."
+        },
+        {
+          "label": "DRAG · C23 · Storm rumble starting (ok)",
+          "file": "P04_sfx_review/P04-DRAG-C23.mp3",
+          "note": "00:03,5 SFX vào — 03:50 trong P04, P04-M26-010 \"For about four hours, it doesn't respond. In that time, black, tentacle-like protrusions w\"\nTua đen kéo sink xuống đất: bê tông vỡ, rền nặng. Không tìm được tiếng kim loại rên đúng nghĩa; nếu không ổn có thể dùng lại ứng viên của EARTH."
+        },
+        {
+          "label": "POWERDOWN · C17 · Discovery - APU Shutdown.mp3 (ok)",
+          "file": "P04_sfx_review/P04-POWERDOWN-C17.mp3",
+          "note": "00:03,5 SFX vào — 08:03 trong P04, P04-M28-006 \"For sixteen minutes, the node lies dormant. Then it sets off an electromagnetic outage acr\"\nMất điện toàn Site rồi im. Sau tiếng này hình cắt đen."
+        },
+        {
+          "label": "POWERDOWN · C19 · Âm thanh Shutdown, Tắt nguồn máy tính (unverified)",
+          "file": "P04_sfx_review/P04-POWERDOWN-C19.mp3",
+          "note": "00:03,5 SFX vào — 08:03 trong P04, P04-M28-006 \"For sixteen minutes, the node lies dormant. Then it sets off an electromagnetic outage acr\"\nMất điện toàn Site rồi im. Sau tiếng này hình cắt đen."
+        },
+        {
+          "label": "POWERDOWN · C18 · Tiếng Máy tính mất tính hiệu, tắt màn hình (unverified)",
+          "file": "P04_sfx_review/P04-POWERDOWN-C18.mp3",
+          "note": "00:03,5 SFX vào — 08:03 trong P04, P04-M28-006 \"For sixteen minutes, the node lies dormant. Then it sets off an electromagnetic outage acr\"\nMất điện toàn Site rồi im. Sau tiếng này hình cắt đen."
+        },
+        {
+          "label": "POWERDOWN · C32 · Heavy electric shockwave impact (ok)",
+          "file": "P04_sfx_review/P04-POWERDOWN-C32.mp3",
+          "note": "00:03,5 SFX vào — 08:03 trong P04, P04-M28-006 \"For sixteen minutes, the node lies dormant. Then it sets off an electromagnetic outage acr\"\nMất điện toàn Site rồi im. Sau tiếng này hình cắt đen."
+        },
+        {
+          "label": "CLOCKWORK · C25 · Cogwheel loco Rigi vsb.ogg (ok)",
+          "file": "P04_sfx_review/P04-CLOCKWORK-C25.mp3",
+          "note": "00:03,5 SFX vào — 09:44 trong P04, P04-M29-006 \"Now the sphere's upper and lower halves turn independently, every so often, with the sound\"\nÂm của chính nguồn: \"sounds of clockwork machinery\". Cần to, nặng, cơ khí; C07 chỉ 1–2 s (phải lặp)."
+        },
+        {
+          "label": "CLOCKWORK · C11 · Clock ticking.ogg (ok)",
+          "file": "P04_sfx_review/P04-CLOCKWORK-C11.mp3",
+          "note": "00:03,5 SFX vào — 09:44 trong P04, P04-M29-006 \"Now the sphere's upper and lower halves turn independently, every so often, with the sound\"\nÂm của chính nguồn: \"sounds of clockwork machinery\". Cần to, nặng, cơ khí; C07 chỉ 1–2 s (phải lặp)."
+        },
+        {
+          "label": "CLOCKWORK · C07 · Clockwork mechanism sound (ok)",
+          "file": "P04_sfx_review/P04-CLOCKWORK-C07.mp3",
+          "note": "00:03,5 SFX vào — 09:44 trong P04, P04-M29-006 \"Now the sphere's upper and lower halves turn independently, every so often, with the sound\"\nÂm của chính nguồn: \"sounds of clockwork machinery\". Cần to, nặng, cơ khí; C07 chỉ 1–2 s (phải lặp)."
+        },
+        {
+          "label": "CLOCKWORK · C37 · Futuristic robotic mechanism (ok)",
+          "file": "P04_sfx_review/P04-CLOCKWORK-C37.mp3",
+          "note": "00:03,5 SFX vào — 09:44 trong P04, P04-M29-006 \"Now the sphere's upper and lower halves turn independently, every so often, with the sound\"\nÂm của chính nguồn: \"sounds of clockwork machinery\". Cần to, nặng, cơ khí; C07 chỉ 1–2 s (phải lặp)."
+        },
+        {
+          "label": "CLOCKWORK · C03 · Âm thanh tiếng đồng hồ chạy (unverified)",
+          "file": "P04_sfx_review/P04-CLOCKWORK-C03.mp3",
+          "note": "00:03,5 SFX vào — 09:44 trong P04, P04-M29-006 \"Now the sphere's upper and lower halves turn independently, every so often, with the sound\"\nÂm của chính nguồn: \"sounds of clockwork machinery\". Cần to, nặng, cơ khí; C07 chỉ 1–2 s (phải lặp)."
+        },
+        {
+          "label": "TYPE-SAVE · C10 · Typing - Model F 122 1984.ogg (ok)",
+          "file": "P04_sfx_review/P04-TYPE-SAVE-C10.mp3",
+          "note": "00:03,5 SFX vào — 11:03 trong P04, P04-M30-004 \"AKF-A, SCP-6820, and SCP-6820-A will immediately and entirely be removed from existence up\"\nGõ phím khi hai câu KATE hiện dần. Click \"lưu\" ở M30-005 sẽ lấy một nhát cuối của file gõ hoặc một tick của TICK."
+        },
+        {
+          "label": "TYPE-SAVE · C12 · Typing - Model M 1986.ogg (ok)",
+          "file": "P04_sfx_review/P04-TYPE-SAVE-C12.mp3",
+          "note": "00:03,5 SFX vào — 11:03 trong P04, P04-M30-004 \"AKF-A, SCP-6820, and SCP-6820-A will immediately and entirely be removed from existence up\"\nGõ phím khi hai câu KATE hiện dần. Click \"lưu\" ở M30-005 sẽ lấy một nhát cuối của file gõ hoặc một tick của TICK."
+        },
+        {
+          "label": "TYPE-SAVE · C07 · Hard laptop keyboard typing (ok)",
+          "file": "P04_sfx_review/P04-TYPE-SAVE-C07.mp3",
+          "note": "00:03,5 SFX vào — 11:03 trong P04, P04-M30-004 \"AKF-A, SCP-6820, and SCP-6820-A will immediately and entirely be removed from existence up\"\nGõ phím khi hai câu KATE hiện dần. Click \"lưu\" ở M30-005 sẽ lấy một nhát cuối của file gõ hoặc một tick của TICK."
+        },
+        {
+          "label": "TYPE-SAVE · C01 · Âm thanh Gõ Bàn Phím máy tính (unverified)",
+          "file": "P04_sfx_review/P04-TYPE-SAVE-C01.mp3",
+          "note": "00:03,5 SFX vào — 11:03 trong P04, P04-M30-004 \"AKF-A, SCP-6820, and SCP-6820-A will immediately and entirely be removed from existence up\"\nGõ phím khi hai câu KATE hiện dần. Click \"lưu\" ở M30-005 sẽ lấy một nhát cuối của file gõ hoặc một tick của TICK."
+        },
+        {
+          "label": "EARTH · C01 · Tiếng Sạt lở Đất đá (unverified)",
+          "file": "P04_sfx_review/P04-EARTH-C01.mp3",
+          "note": "00:03,5 SFX vào — 11:21 trong P04, P04-M30-006 \"Sections C through H of the chamber are violently, haphazardly replaced with soil. The hyp\"\nCác khu C–H bị đất lấp: sụp lớn, dầm gãy. Cú lớn nhất của part."
+        },
+        {
+          "label": "EARTH · C21 · Tiếng Sập Nhà (unverified)",
+          "file": "P04_sfx_review/P04-EARTH-C21.mp3",
+          "note": "00:03,5 SFX vào — 11:21 trong P04, P04-M30-006 \"Sections C through H of the chamber are violently, haphazardly replaced with soil. The hyp\"\nCác khu C–H bị đất lấp: sụp lớn, dầm gãy. Cú lớn nhất của part."
+        },
+        {
+          "label": "EARTH · C11 · Stone debris falling (ok)",
+          "file": "P04_sfx_review/P04-EARTH-C11.mp3",
+          "note": "00:03,5 SFX vào — 11:21 trong P04, P04-M30-006 \"Sections C through H of the chamber are violently, haphazardly replaced with soil. The hyp\"\nCác khu C–H bị đất lấp: sụp lớn, dầm gãy. Cú lớn nhất của part."
+        },
+        {
+          "label": "EARTH · C10 · Explosion with rocks debris (ok)",
+          "file": "P04_sfx_review/P04-EARTH-C10.mp3",
+          "note": "00:03,5 SFX vào — 11:21 trong P04, P04-M30-006 \"Sections C through H of the chamber are violently, haphazardly replaced with soil. The hyp\"\nCác khu C–H bị đất lấp: sụp lớn, dầm gãy. Cú lớn nhất của part."
+        },
+        {
+          "label": "TICK · C15 · Select click (ok)",
+          "file": "P04_sfx_review/P04-TICK-C15.mp3",
+          "note": "00:03,5 SFX vào — 05:39 trong P04, P04-M27-008 \"First, they aim the pointer at the weapon. It becomes inside. The weapon holds the title. \"\n(Tùy chọn) tick nhỏ khi từng dòng bảng/sơ đồ hiện. Phải rất kín đáo."
+        },
+        {
+          "label": "TICK · C16 · Sci fi click (ok)",
+          "file": "P04_sfx_review/P04-TICK-C16.mp3",
+          "note": "00:03,5 SFX vào — 05:39 trong P04, P04-M27-008 \"First, they aim the pointer at the weapon. It becomes inside. The weapon holds the title. \"\n(Tùy chọn) tick nhỏ khi từng dòng bảng/sơ đồ hiện. Phải rất kín đáo."
+        },
+        {
+          "label": "TICK · C18 · Cool interface click tone (ok)",
+          "file": "P04_sfx_review/P04-TICK-C18.mp3",
+          "note": "00:03,5 SFX vào — 05:39 trong P04, P04-M27-008 \"First, they aim the pointer at the weapon. It becomes inside. The weapon holds the title. \"\n(Tùy chọn) tick nhỏ khi từng dòng bảng/sơ đồ hiện. Phải rất kín đáo."
+        },
+        {
+          "label": "TICK · C05 · Âm thanh tiếng Bíp ngắn (unverified)",
+          "file": "P04_sfx_review/P04-TICK-C05.mp3",
+          "note": "00:03,5 SFX vào — 05:39 trong P04, P04-M27-008 \"First, they aim the pointer at the weapon. It becomes inside. The weapon holds the title. \"\n(Tùy chọn) tick nhỏ khi từng dòng bảng/sơ đồ hiện. Phải rất kín đáo."
+        }
+      ],
+      "at": null,
+      "verdict": "RATTLE C20 (nhỏ ~½) · WELD C02 (nền ~⅓ giọng, bỏ bước chân) · DRAG C22 (nhỏ ~½) · POWERDOWN C32 · CLOCKWORK tìm lại (bánh răng khổng lồ) · TYPE-SAVE → nền trầm nguy hiểm · EARTH C21 (nhỏ lại) · TICK C16 (user 2026-12-06)"
+    },
+    {
+      "id": "v2",
+      "date": "2026-12-06",
+      "heading": "P04 · bánh răng khổng lồ, nền trầm KATE, kiểm mức âm",
+      "context": "Phần LEVEL là file đã tải, ở mức mới tôi đề xuất (không cần chọn lại, chỉ xác nhận mức). CLOCKWORK để thấp hơn giọng khoảng 6 LU, nền KATE khoảng 12 LU; các mức này còn chỉnh lúc dựng.\n- Về nhạc: tôi không tải nhạc (quy tắc dự án: nhạc là phần bạn tự chọn). KATE-DREAD là âm nền/drone, không giai điệu. Nếu bạn muốn nhạc thật, bạn thả file vào assets/music/found/ như các lần trước.\n- License: ok = Mixkit/Commons; unverified = TiếngĐộng.",
+      "feedback": "User v1: RATTLE C20, DRAG C22 nhỏ khoảng ½; WELD C02 làm nền khoảng ⅓ giọng; POWERDOWN C32; EARTH C21 nhỏ lại; TICK C16. CLOCKWORK chưa hợp: phải là bánh răng/cỗ máy khổng lồ xoay nặng, trầm. TYPE-SAVE: thay tiếng gõ phím bằng âm nền trầm, nguy hiểm.\n- Đã tải 6 file đã chọn (SFX-P04-RATTLE/WELD/DRAG/POWERDOWN/EARTH/TICK).\n- CLOCKWORK: tìm lại theo hướng máy công nghiệp, cối xay, đường sắt răng cưa; có thêm 1 bản biến đổi làm chậm, trầm.\n- TYPE-SAVE bỏ; cue mới P04-KATE-DREAD (nền drone, cắt im đúng câu \"The file was then saved.\").",
+      "question": "Chọn 1 CLOCKWORK và 1 nền KATE (hoặc \"tìm lại: ý\"), và xác nhận mức của 6 file LEVEL (\"mức ok\" hoặc sửa từng cái).",
+      "replies": [
+        "CLOCKWORK C__ | DREAD C__ | mức ok",
+        "CLOCKWORK C__ | DREAD C__ | mức: RATTLE to hơn/nhỏ hơn …"
+      ],
+      "groups": [],
+      "media": [
+        {
+          "label": "CLOCKWORK · C69 · Houtzaag van Molen de Ster.ogg (ok)",
+          "file": "P04_sfx_review/v2-CLOCKWORK-C69.mp3",
+          "note": "00:03,5 SFX vào — 09:44 trong P04, P04-M29-006 \"Now the sphere's upper and lower halves turn independently, every so often, with\""
+        },
+        {
+          "label": "CLOCKWORK · C25 · Cogwheel loco Rigi vsb.ogg (ok)",
+          "file": "P04_sfx_review/v2-CLOCKWORK-C25.mp3",
+          "note": "00:03,5 SFX vào — 09:44 trong P04, P04-M29-006 \"Now the sphere's upper and lower halves turn independently, every so often, with\""
+        },
+        {
+          "label": "CLOCKWORK · C55 · WWS Compressingunit.ogg (ok)",
+          "file": "P04_sfx_review/v2-CLOCKWORK-C55.mp3",
+          "note": "00:03,5 SFX vào — 09:44 trong P04, P04-M29-006 \"Now the sphere's upper and lower halves turn independently, every so often, with\""
+        },
+        {
+          "label": "CLOCKWORK · C50 · Industrial machine engine hum loop (ok)",
+          "file": "P04_sfx_review/v2-CLOCKWORK-C50.mp3",
+          "note": "00:03,5 SFX vào — 09:44 trong P04, P04-M29-006 \"Now the sphere's upper and lower halves turn independently, every so often, with\""
+        },
+        {
+          "label": "CLOCKWORK · C37 · Futuristic robotic mechanism (ok)",
+          "file": "P04_sfx_review/v2-CLOCKWORK-C37.mp3",
+          "note": "00:03,5 SFX vào — 09:44 trong P04, P04-M29-006 \"Now the sphere's upper and lower halves turn independently, every so often, with\""
+        },
+        {
+          "label": "CLOCKWORK · C07 (chậm ½, trầm 1 quãng 8) · Clockwork mechanism sound (ok)",
+          "file": "P04_sfx_review/v2-CLOCKWORK-C07-slow.mp3",
+          "note": "00:03,5 SFX vào — 09:44 trong P04, P04-M29-006 \"Now the sphere's upper and lower halves turn independently, every so often, with\"\nBản biến đổi: lặp file 1 s, phát chậm một nửa nên trầm xuống một quãng tám → nghe như cơ cấu khổng lồ. Nếu chọn, lưu thành asset derived."
+        },
+        {
+          "label": "KATE-DREAD · C15 · Tactical drone ambience (ok)",
+          "file": "P04_sfx_review/v2-DREAD-C15.mp3",
+          "note": "00:02,0 SFX vào — 11:00 trong P04, P04-M30-003 \"Into that safeguarded file, they type two sentences.\"\nCắt im ở 22.1 s (đầu câu \"The file was then saved.\")."
+        },
+        {
+          "label": "KATE-DREAD · C27 · Creepy cavern ambience loop (ok)",
+          "file": "P04_sfx_review/v2-DREAD-C27.mp3",
+          "note": "00:02,0 SFX vào — 11:00 trong P04, P04-M30-003 \"Into that safeguarded file, they type two sentences.\"\nCắt im ở 22.1 s (đầu câu \"The file was then saved.\")."
+        },
+        {
+          "label": "KATE-DREAD · C26 · Creepy tomb ambience (ok)",
+          "file": "P04_sfx_review/v2-DREAD-C26.mp3",
+          "note": "00:02,0 SFX vào — 11:00 trong P04, P04-M30-003 \"Into that safeguarded file, they type two sentences.\"\nCắt im ở 22.1 s (đầu câu \"The file was then saved.\")."
+        },
+        {
+          "label": "KATE-DREAD · C22 · Âm thanh nền Rùng rợn, Ma quái (unverified)",
+          "file": "P04_sfx_review/v2-DREAD-C22.mp3",
+          "note": "00:02,0 SFX vào — 11:00 trong P04, P04-M30-003 \"Into that safeguarded file, they type two sentences.\"\nCắt im ở 22.1 s (đầu câu \"The file was then saved.\")."
+        },
+        {
+          "label": "KATE-DREAD · C41 · Guitar amp feedback - low rumble.ogg (ok)",
+          "file": "P04_sfx_review/v2-DREAD-C41.mp3",
+          "note": "00:02,0 SFX vào — 11:00 trong P04, P04-M30-003 \"Into that safeguarded file, they type two sentences.\"\nCắt im ở 22.1 s (đầu câu \"The file was then saved.\")."
+        },
+        {
+          "label": "LEVEL RATTLE · SFX-P04-RATTLE",
+          "file": "P04_sfx_review/v2-LEVEL-RATTLE.mp3",
+          "note": "00:03,5 SFX vào — 00:52 trong P04, P04-M25-006 \"The panels on Section A's surface begin to flutter. Something is moving inside t\"\nTrước: −8 dB (to hơn giọng ~5 LU). Nay: −18 dB (giảm 10 dB ≈ nghe nhỏ một nửa)."
+        },
+        {
+          "label": "LEVEL WELD · SFX-P04-WELD",
+          "file": "P04_sfx_review/v2-LEVEL-WELD.mp3",
+          "note": "00:03,5 SFX vào — 01:11 trong P04, P04-M25-008 \"Each carries tools and supplies. Together they weld a massive insignia onto the \"\nNay −24 dB: thấp hơn giọng ~16 LU ≈ nghe khoảng 1/3 giọng, làm nền."
+        },
+        {
+          "label": "LEVEL DRAG · SFX-P04-DRAG",
+          "file": "P04_sfx_review/v2-LEVEL-DRAG.mp3",
+          "note": "00:03,5 SFX vào — 03:50 trong P04, P04-M26-010 \"For about four hours, it doesn't respond. In that time, black, tentacle-like pro\"\nTrước: −8 dB. Nay: −18 dB (giảm 10 dB ≈ nhỏ một nửa)."
+        },
+        {
+          "label": "LEVEL EARTH · SFX-P04-EARTH",
+          "file": "P04_sfx_review/v2-LEVEL-EARTH.mp3",
+          "note": "00:03,5 SFX vào — 11:21 trong P04, P04-M30-006 \"Sections C through H of the chamber are violently, haphazardly replaced with soi\"\nTrước: −8 dB. Nay: −16 dB (vẫn là cú lớn nhất part nhưng không át giọng)."
+        },
+        {
+          "label": "LEVEL POWERDOWN · SFX-P04-POWERDOWN",
+          "file": "P04_sfx_review/v2-LEVEL-POWERDOWN.mp3",
+          "note": "00:03,5 SFX vào — 08:03 trong P04, P04-M28-006 \"For sixteen minutes, the node lies dormant. Then it sets off an electromagnetic \"\nGiữ mức như v1 (bạn không yêu cầu đổi)."
+        },
+        {
+          "label": "LEVEL TICK · SFX-P04-TICK",
+          "file": "P04_sfx_review/v2-LEVEL-TICK.mp3",
+          "note": "00:03,5 SFX vào — 05:39 trong P04, P04-M27-008 \"First, they aim the pointer at the weapon. It becomes inside. The weapon holds t\"\nMức đề xuất −20 dB, rất nhỏ."
+        }
+      ],
+      "at": null,
+      "verdict": "CLOCKWORK C69 (nhỏ lại) · KATE-DREAD C41 · mức: RATTLE/DRAG/TICK ok, WELD nhỏ thêm 30%, EARTH nhỏ thêm 20% (user 2026-12-06)"
+    }
+  ]
+}

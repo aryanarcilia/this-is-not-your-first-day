@@ -33,6 +33,12 @@
       "script_path": "scripts-en/SCP-6820/part03-review.md",
       "status": "approved",
       "note_vi": "User duyệt 2026-12-04 (chat: P03 duyệt theo bạn đề xuất)"
+    },
+    {
+      "part": "P04",
+      "script_path": "scripts-en/SCP-6820/part04-review.md",
+      "status": "approved",
+      "note_vi": "User 2026-12-05: M26-002 phương án A (tách SCP-2521.)"
     }
   ],
   "stages": {
@@ -84,6 +90,6 @@
   },
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-04T02:22:28+00:00",
-  "revision": 17
+  "updated_at": "2026-12-05T15:49:42+00:00",
+  "revision": 21
 }

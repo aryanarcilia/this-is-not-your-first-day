@@ -92,3 +92,13 @@ Nguồn: draft CapCut SCP-6747, cảnh họp 27:55–33:20.
 Phong cách các hình này là minh hoạ kiểu sticker, khác phong cách A ảnh thật
 của 6820. Nếu họ xuất hiện trong một tập phong cách A, giữ **đặc điểm nhận
 diện** (đồ vật, trang phục, tóc), không giữ nét vẽ.
+
+## SCP liên quan trong SCP-6820 P04 (tra 2026-12-06)
+
+| Đối tượng | Nguồn hình đã tìm | Đặc điểm canon (nguồn) | Quyết định |
+|---|---|---|---|
+| **SCP-079** | Trang SCP-079 (`research/SCP-6820/sources/linked/scp-079.txt`): **không có ảnh**, license box chỉ có văn bản (tác giả không ghi). Kênh: chưa dựng. Pexels "vintage computer": Apple II/Commodore có logo hãng | "an Exidy Sorcerer microcomputer built in 1978" (L11); đôi khi hiện "ASCII picture" chữ X đầy màn (L85) | AI `IMG-M28-01`: máy vi tính cuối thập niên 1970 dạng chung (bàn phím liền thân, CRT nhỏ), **không vẽ lại sản phẩm có thương hiệu, không logo**; màn trống. Ảnh giữ đầu tiên thành anchor cho tập sau |
+| **Thực thể áo cam trong SCP-6820** (không phải SCP riêng) | Wiki 6820: không có hình. Không có trang canon riêng | "tall, malformed, pale-skinned humanoid creatures in orange jumpsuits… carrying various tools… weld a massive insignia" (6820 L1216) | AI `IMG-M25-03/-04`, không lộ mặt (D3): nhìn từ trên hoặc sau lưng |
+| **SCP-2140** (huy hiệu) | Trang 2140: `Glyph3PetrogradFixed.png` (Petrograd, CC BY-SA 3.0; dùng font Necrofonticon của Juan Carlos Porcel, license font chưa rõ) | Biểu tượng; nhìn đủ thì thành người của Foundation | Dùng file wiki nếu user đồng ý về font; AI **không vẽ** huy hiệu (IMG-M25-01/-04 để trống/chói) |
+| **SCP-2521** | Trang 2521: `documents4.png`, `test_a3.png` (LurkD, CC BY-SA 3.0) | Hồ sơ gần như chỉ có hình vẽ | Dùng file wiki `IMG-M26-W1/-W2`; không AI |
+| **SCP-217** | Không dùng ảnh (brief cấm ảnh SCP-217) | Virus biến mô sống thành cơ cấu đồng hồ | Clip stock bánh răng `CLIP-M29-01` |

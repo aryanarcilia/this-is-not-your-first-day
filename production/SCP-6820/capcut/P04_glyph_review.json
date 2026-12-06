@@ -1,0 +1,68 @@
+{
+  "title": "SCP-6820 P04 · Huy hiệu SCP-2140",
+  "rounds": [
+    {
+      "id": "v1",
+      "date": "2026-12-06",
+      "heading": "P04 · 4 cách xử lý huy hiệu 2140 (M25-003 → M25-010)",
+      "context": "Cả 4 bản dựng từ file wiki Glyph3PetrogradFixed.png (Petrograd, CC BY-SA 3.0), không vẽ lại bằng AI: gateway ảnh chỉ nhận chữ, không nhận ảnh tham chiếu, và quy tắc dự án cấm để AI chép một tác phẩm cụ thể.\n- Đây là ảnh tĩnh; khi dựng sẽ thêm chuyển động CapCut (zoom chậm, nhấp nháy, glitch theo nhịp).\n- Có thể dùng nhiều bản ở các nhịp khác nhau, ví dụ V2 ở M25-003, V1 ở M25-005, V4 ở M25-008, V3 ở M25-009.\n- Mọi bản đều là bản chuyển thể: credit Petrograd + \"adapted\", theo CC BY-SA 3.0.",
+      "feedback": null,
+      "question": "Chọn bản cho từng nhịp (hoặc \"bỏ\"/\"sửa: ý\"). Câu trả lời chốt cách xử lý hình, chưa chốt thời lượng/hiệu ứng chuyển động.",
+      "replies": [
+        "M25-003 V_ | M25-005 V_ | M25-008 V_ | M25-009 V_"
+      ],
+      "groups": [],
+      "media": [
+        {
+          "label": "V1 · Chiếu lên tường buồng (ghép vào IMG-M25-01 bản 2)",
+          "file": "P04_glyph_review/V1-projected-wall.png",
+          "note": "Dự kiến M25-005: \"They project it onto the far wall of the chamber, in clear view of Section B's internal observation lens.\"\nHuy hiệu thành bóng tối trong khung sáng trên bê tông; kể đúng hành động chiếu."
+        },
+        {
+          "label": "V2 · Tín hiệu đỏ (phát sáng, quét dòng, lệch màu)",
+          "file": "P04_glyph_review/V2-red-signal.png",
+          "note": "Dự kiến M25-003: \"SCP-2140 is an emblem…\" hoặc M25-004 (\"They alter one version…\").\nNét sáng đỏ #C72E33 trên nền đen, có scanline, lệch màu R/B, vài dải bị xô."
+        },
+        {
+          "label": "V3 · Bản chưa ai thấy (vỡ, bị che)",
+          "file": "P04_glyph_review/V3-corrupted-unseen.png",
+          "note": "Dự kiến M25-009: \"One no member of the Foundation has ever seen.\"\nHuy hiệu vỡ thành dải, bị che từng khối, không đọc ra được; đúng production note M25 (không dùng nguyên hình)."
+        },
+        {
+          "label": "V4 · Hàn nổi trên vỏ lõi (vẫn còn nóng)",
+          "file": "P04_glyph_review/V4-welded-steel.png",
+          "note": "Dự kiến M25-008: \"Together they weld a massive insignia onto the side facing the camera…\"\nNét nổi kim loại, mép còn đỏ cam, nền là tấm vỏ tam giác của lõi (cắt từ IMG-M16-04 đã giữ)."
+        }
+      ],
+      "at": null,
+      "verdict": "Giữ cả 4, mỗi nhịp 1 bản (M25-003 V2, M25-005 V1, M25-008 V4, M25-009 V3); V1 lệch khung sáng → sửa (user 2026-12-06)"
+    },
+    {
+      "id": "v2",
+      "date": "2026-12-06",
+      "heading": "V1 sửa: huy hiệu khớp khung sáng máy chiếu",
+      "context": "So V1 cũ (lệch) và V1b mới. Các bản V2–V4 đã chốt, không đổi.",
+      "feedback": "User v1: giữ cả 4; V1 bị lệch so với khung ánh sáng.\n- Đo lại 4 góc khung sáng trên IMG-M25-01 bản 2 (khung nghiêng theo phối cảnh tường, cạnh phải cao hơn cạnh trái).\n- Uốn huy hiệu theo đúng 4 góc đó, căn giữa, chừa lề đều; trước đây dán phẳng thành hình chữ nhật nên lệch.",
+      "question": "V1b đã khớp khung chưa?",
+      "replies": [
+        "V1b: ok",
+        "V1b: sửa – ý"
+      ],
+      "groups": [],
+      "media": [
+        {
+          "label": "V1b · mới (uốn theo phối cảnh khung sáng)",
+          "file": "P04_glyph_review/V1b-projected-wall.png",
+          "note": "Nhìn vùng khung sáng trên tường phải: huy hiệu phải nằm gọn trong khung, nghiêng theo khung."
+        },
+        {
+          "label": "V1 · cũ (lệch)",
+          "file": "P04_glyph_review/V1-projected-wall.png",
+          "note": "Bản v1 để so."
+        }
+      ],
+      "at": null,
+      "verdict": null
+    }
+  ]
+}

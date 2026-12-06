@@ -1,0 +1,15 @@
+extracted English words: 2029  (~13.5 min at 150 wpm)
+     423 words | cum   2.8 min | M25 — Lần thử thứ nhất: hạ cấp vũ khí xuống D-Clas
+     296 words | cum   4.8 min | M26 — Lần thử thứ hai: mô tả một thứ không được ph
+     389 words | cum   7.4 min | M27 — Lần thử thứ ba: chỉ tay vào "bên trong"
+     274 words | cum   9.2 min | M28 — Lần thử thứ tư: nhờ một cỗ máy khác
+     295 words | cum  11.2 min | M29 — Lần thử thứ năm: virus trong axit
+     290 words | cum  13.1 min | M30 — Lần thử thứ sáu: một tệp được bấm lưu
+research/SCP-6820/notes.md: 1 secondary-only 5-grams
+    sanctuary of the holistic hansarp
+research/SCP-6820/SOURCE_DIGEST.md: 1 secondary-only 5-grams
+    sanctuary of the holistic hansarp
+research/SCP-6820/inbox/01-reddit-18uc3h4.md: 0 secondary-only 5-grams
+research/SCP-6820/sources/reddit/18uc3h4-retrieval-log.md: 0 secondary-only 5-grams
+research/SCP-6820/sources/reddit/R1-notes.md: 0 secondary-only 5-grams
+NOTE: lexical check only; ideas/structure need a separate review.

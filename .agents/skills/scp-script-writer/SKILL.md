@@ -147,6 +147,16 @@ shown to the user together. Never mark a row approved without their words.
    with images and turns that come from the source (narrator comparisons
    labelled). Accuracy wins every conflict. For an existing part, show the
    before/after table first.
+   **The pass is a file, not a claim** (user, 2026-12-05): write
+   `scripts-en/SCP-XXXX/partNN-style-pass.md` with one row per NARRATOR line
+   (100%: OK or flag + reason), and link it from the draft's QA section. A QA
+   line such as "read every line" without that table does not pass this gate.
+   Besides the E2 list, check every line against: the source's own term and
+   terms already approved in earlier parts (no stronger or different word for
+   effect, e.g. "die" for "terminated/destroyed"); scene openings across the
+   whole part (no repeated frame such as "The Nth attempt…" in a row); and
+   the previous part's closing lines (the opening must not restate them).
+   Do the pass as a separate read after drafting, in order, aloud.
 5. Read through by hand: coverage of every source unit (use the
    presentation-order map when units moved); causal logic and time jumps
    followable by ear; coherence at each type split and scene boundary;

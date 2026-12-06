@@ -250,3 +250,91 @@ Khi kiểm: nếu cú đè làm mất hẳn từ RAGE-STATE ở cả bốn chỗ
 
 **(Cũ) Mốc V01 (draft `SCP-6820-V01-r13`, 2026-12-04; cách B đã thay cách A ở trên):** clip chữ đỏ trên track `P03 Chữ đỏ (giọng sạch, chờ effect)`: H01 *Suffer.* 29:34,445 (0,51 s) · H02 *Anguish.* 30:04,685 (0,64 s) · H03 *Witness.* 30:14,633 (0,56 s) · H04 *Despair.* 34:20,941 (0,60 s) · H05 *Mutual.* 35:10,979 (0,51 s). Sting vào 0,33 s trước mỗi chữ.
 
+
+---
+
+## P04 — Chuẩn bị hình và âm thanh (user duyệt bản đủ 12 ảnh, 2026-12-06)
+
+Mốc từ timeline P04 12:21,89 (`subtitles/part04.map.md`, build 2026-12-05, 78/78 take duyệt), mốc trong part.
+Cung màu M25–M30 (Bible §2): **bất ổn, đỏ mạnh dần, có lúc phủ khung** (chữ đỏ H06–H11, mây đen M26, HATEFUL M28).
+Mở khoá theo danh sách cấm Bible §7: người cao nhợt áo cam + huy hiệu cổ tự (M25), tua đen/khói đen (M26), lõi lộn trái (M27), vỏ hợp kim/buồng không màu (M28), bánh răng (M29), đất lấp buồng (M30). **Vẫn cấm:** hình/tên SCP-682 (kể cả dòng 682 trong log 2719), ảnh SCP-217 (brief), nhện, mặt người, tên/hình Nakayama.
+Hình lõi (Bible H2): AI **không vẽ toàn thân lõi**. Các trạng thái S2–S5 của lõi chỉ vẽ **một phần** (cận nắp, cận xích đạo, bị mây che) hoặc dựng bằng ảnh wiki `IMG-M04-03` + lớp phủ CapCut.
+
+**Nguồn mới đề xuất (search trước, đã kiểm license box 2026-12-05):**
+- `IMG-M25-W1` = SCP-2140 `Glyph3PetrogradFixed.png` (Petrograd, CC BY-SA 3.0; ghi chú box: dùng logo SCP của far2 CC BY-SA và font Necrofonticon của Juan Carlos Porcel — **font chưa rõ license, cần user quyết**). Đã tải xem ở `research/SCP-6820/sources/linked/scp-2140-img/` (2005×1721, đen trên trắng). Dùng ở M25-003 (đảo màu sang trắng-đỏ trên đen). Bản "chưa ai thấy" M25-009: **không** dùng nguyên hình, chỉ crop mờ + nhiễu (production note M25).
+- `IMG-M26-W1` / `-W2` = hình trang SCP-2521 `documents4.png`, `test_a3.png` (LurkD, CC BY-SA 3.0, đúng tên trong box). Dùng ở M26-003 ("drawn in pictures"). Thay ý cũ "vẽ lại": dùng file có license tốt hơn vẽ lại (Bible §9 ưu tiên 2).
+- Stock (Pexels/Pixabay, kiểm từng file): `CLIP-M29-01` bánh răng đồng hồ cận, chuyển động chậm (video) cho M29-002/004.
+
+| Nhịp | Line (mốc) | Hình | Lớp chữ / VFX | Âm thanh (cue) |
+|---|---|---|---|---|
+| M25a | M25-001–002 (00:00–00:15) | `IMG-M04-03` lõi, khe đỏ → thẻ **"ADDENDUM 6820.IV: Termination Attempts"** | Thẻ nhỏ góc INTENTION / INTERACTION / RESULT cho từng lần thử (cả part, không đọc) | Nền máy `AMB-P03-MACHINE` vào nhỏ |
+| M25b | M25-003 (00:15–00:29) | **`IMG-M25-W1`** huy hiệu 2140 (đảo màu) | Chú thích "SCP-2140" | — |
+| M25c | M25-004–005 (00:29–00:52) | `IMG-M25-W1` crop + glitch đỏ ("one version… altered") → **`IMG-M25-01`** tường buồng có ánh chiếu, ống kính sink nhìn | Chữ "D-CLASS?" nhỏ | Tiếng máy chiếu bật (nhỏ) |
+| M25d | M25-006 (00:52–01:00) | **`IMG-M25-02`** cận vỏ lõi: tấm rung, nắp dưới hé, tối bên trong (S2, không người) | Shake nhẹ L3 (một lần) | Kim loại rung lạch cạch |
+| M25e | M25-007–008 (01:00–01:23) | **`IMG-M25-03`** đội hình người cao nhợt áo cam bước ra từ nắp, thấy lưng/bóng, không mặt → **`IMG-M25-04`** hàn huy hiệu lên vỏ, tia hàn | — | Bước chân đều + tiếng hàn |
+| M25f | M25-009–010 (01:23–01:43) | `IMG-M25-04` + `IMG-M25-W1` mờ, nhiễu, bị che ("chưa ai thấy") | Chữ "Archaic Daevite" | — |
+| H06 | M25-011 (01:43,2) | Chữ đỏ "invariable" | Như P03: glitch đỏ, chữ máy | Sting `SFX-P03-REDNOTE` |
+| M25g | M25-012–013 (01:44–02:09) | Thẻ metadata (sans) → **thẻ "O5-8"** + `IMG-M05-03` (tay O5-8, P01) → `IMG-M05-01` bàn đen | Gọi lại P01 | Nền phòng họp như P01 (nhỏ) |
+| M25h | M25-014–015 (02:09–02:34) | Thẻ thẻ ID trống "E-CLASS · CLEARANCE 0" → `IMG-M10-01` ghế trống | — | Nền cắt dần |
+| M26a | M26-001 (02:35–02:44) | `IMG-INTRO-02` sảnh dữ liệu | Thẻ góc INTENTION | Tick dữ liệu nhỏ |
+| M26b ⚑ | M26-002, M26-014 (02:44–02:53) | **Thẻ ký hiệu** ●●\|●●●●●\|●●\|● (CapCut), từng nhóm sáng theo "Two/Five/Two/One" → thẻ "SCP-2521" | — | Tick mỗi nhóm |
+| M26c | M26-003–004 (02:53–03:19) | **`IMG-M26-W1`** (documents4) → **`IMG-M26-W2`** (test_a3) | Zoom chậm vào bóng đen | — |
+| M26d | M26-005 (03:20–03:26) | `IMG-INTRO-02` crop khác | Chữ "60+ HOURS" | Tiếng tải lên |
+| M26e | M26-006–007 (03:27–03:39) | **`IMG-M26-01`** mây đen tuôn từ hai cực, che gần hết quả cầu | — | **`SFX-INTRO-TITLE-ROAR`** (gầm INTRO quay lại, user duyệt 2026-12-04) ở "vaguely-reptilian" |
+| M26f | M26-008 (03:39–03:46) | `IMG-M04-03` + thẻ lỗi "RAGE-STATE EVENT" (như P03 M24e) | Cắt kiểu B như P03 | — |
+| H07 | M26-009 (03:47,2) | Chữ đỏ "vain" | như H06 | như H06 |
+| M26g | M26-010 (03:48–04:00) | **`IMG-M26-02`** tua đen quấn sink PH-GOS kéo xuống đất | Shake nhẹ | Đất/kim loại bị kéo, rên |
+| M26h | M26-011 (04:01–04:11) | `IMG-M26-01` mờ dần → `IMG-M04-03` (mây tan) | Fade | Nền về |
+| M26i | M26-012–013 (04:11–04:31) | **Thẻ trang hồ sơ**: một câu bình thường mọc chú thích đỏ số nhỏ¹ và tô sáng (trả cơ chế chữ đỏ) | — | Sting nhỏ khi chú thích hiện |
+| M27a | M27-001–002 (04:32–04:48) | `IMG-M04-03` → **thẻ "SCP-2719 · POINTER"** | — | — |
+| M27b | M27-003–006 (04:49–05:22) | **Sơ đồ luật** (CapCut): nhãn **INSIDE** như vương miện; "becomes" = nhãn nhảy sang vật mới; "goes" = vật trượt vào vật đang giữ nhãn. Ba dòng log 2719 crop riêng (D-5802 / 2719-A / Chronology) | Không lộ dòng 682 | Tick khi nhãn nhảy |
+| M27c | M27-007 (05:22–05:38) | `IMG-M04-02` (trí quyển) **đảo màu** = Anti-Noosphere (Bible §6: tối trên sáng) | Chữ "Anti-Noösphere" | — |
+| M27d | M27-008–010 (05:39–06:07) | **Bảng POINTER / OUTCOME** 7 dòng hiện dần; ở dòng 3 nhãn INSIDE nhảy từ "SCP-6820" sang "Anti-Noösphere" (chỗ cần rõ nhất) | — | Tick |
+| M27e | M27-011–018 (06:07–06:24) | Bảng dòng 4–6; "Inside" viết hoa trong ngoặc phóng to | — | Nền tụt sâu |
+| M27f | M27-012 (06:25–06:33) | Chữ lớn **OUTSIDE** (class `bt st`) | — | — |
+| H08 | M27-013 (06:33,4) | Chữ đỏ "unwelcome" | như H06 | như H06 |
+| M27g | M27-014–015 (06:34–06:53) | **`IMG-M27-01`** lõi lộn trái: méo, bị che, không thành căn phòng dễ hiểu (S3) | Chromatic L3 (sửa thực tại) | Kim loại uốn rên |
+| M28a | M28-001 (06:55–07:09) | `IMG-M16-03` nhật ký cháy (hồ sơ hỏng) | — | — |
+| M28b | M28-002–004 (07:09–07:45) | **`IMG-M28-01`** máy vi tính cũ 1978 màn CRT đen trắng, không chữ; ổ cứng ngoài cạnh đó | Chú thích "SCP-079" | Tiếng quạt/CRT ù |
+| M28c | M28-005 (07:46–08:00) | `IMG-INTRO-02` + `IMG-M21-01` (chạy theo lịch, từng khu) | — | — |
+| M28d | M28-006 (08:01–08:13) | Thẻ "16 MIN" → **cắt đen** (mất điện) | — | Tiếng sập nguồn, rồi im |
+| M28e | M28-007–008 (08:13–08:36) | **`IMG-M28-02`** buồng dựng lại: vỏ hợp kim liền, ánh trắng chói, không màu (S4) → trắng chói + chữ **HATEFUL** đỏ | — | Nền trắng mỏng, không máy |
+| H09 | M28-009 (08:37,0) | Chữ đỏ "reunion" | như H06 | như H06 |
+| M28f | M28-010 (08:37–08:41) | `IMG-M28-01` tối | — | — |
+| M29a | M29-001–002 (08:42–09:01) | **`CLIP-M29-01`** bánh răng (stock), không hình SCP-217 | Chú thích "SCP-217" | Tiếng đồng hồ nhỏ |
+| M29b | M29-003 (09:01–09:13) | `IMG-M22-03` axit (P03) | — | Axit sôi (nhỏ) |
+| M29c | M29-004 (09:13–09:22) | `CLIP-M29-01` crop khác, tối đỏ | — | — |
+| M29d | M29-005–006 (09:22–09:45) | **`IMG-M29-01`** cận xích đạo: vòng răng cưa lớn, hạt phản quang trôi từ cực (S5); hai bán cầu xoay = keyframe xoay nhẹ hai lớp | — | **Tiếng máy đồng hồ** (âm của nguồn, lần đầu dùng) |
+| M29e | M29-007–009 (09:46–10:26) | Thẻ "GoI-004 · Church of the Broken God" → **thẻ năm nhánh** hiện theo lời → chữ "WAN" font máy chữ | — | — |
+| H10 | M29-010 (10:27,1) | Chữ đỏ "unbroken" | như H06 | như H06 |
+| M30a | M30-001–003 (10:29–11:03) | Thẻ "SCP-001 · KATE" → khung giấy trống | — | — |
+| M30b | M30-004–005 (11:03–11:21) | **Thẻ tệp KATE**: chữ gõ dần (font máy chữ, khối `papernote`); "The file was then saved." | — | Gõ phím; **click lưu**, im một nhịp |
+| M30c | M30-006 (11:22–11:42) | **`IMG-M30-01`** buồng ngầm bị đất lấp, dầm lộ ra | Shake L3 | **Đất sụp lớn** |
+| M30d | M30-007 (11:43–11:52) | **`IMG-M30-02`** máy xúc đào vào, vỏ lõi tối nguyên vẹn (một phần) | — | Máy xúc xa |
+| M30e | M30-008 (11:53–11:59) | `IMG-M30-01` crop đất cận | Chữ "minerals · organic compounds" | — |
+| M30f | M30-009 (12:00–12:10) | `IMG-INTRO-02` tắt đèn (DEEPWELL) | Glitch nhẹ | Dữ liệu hỏng |
+| H11 | M30-010 (12:10,7) | Chữ đỏ "abhorrent" | như H06 | như H06 |
+| M30g | M30-011 (12:11–12:21) | `IMG-M04-03` lõi còn nguyên → thẻ ngày **07/01/2022** (Black Fade) | — | Nền tắt |
+
+**Đếm (đủ):** 12 ảnh AI mới (M25 ×4, M26 ×2, M27 ×1, M28 ×2, M29 ×1, M30 ×2), 3 file wiki mới, 1 clip stock, khoảng 10 ảnh dùng lại, khoảng 12 thẻ/sơ đồ CapCut.
+**Phương án gọn (đề xuất):** bỏ `IMG-M25-01` (dùng `IMG-M04-01` + chữ chiếu đỏ CapCut) và `IMG-M30-02` (crop `IMG-M30-01`) → **10 ảnh AI**.
+
+**Cue âm thanh** (dùng lại: `SFX-P03-REDNOTE` cho 6 chữ đỏ, `AMB-P03-MACHINE`, `SFX-INTRO-TITLE-ROAR`). Mới cần tìm (scp-sound-finder, user chọn trước khi tải):
+`SFX-P04-RATTLE` (vỏ rung, M25d), `SFX-P04-MARCH-WELD` (bước đều + hàn, M25e), `SFX-P04-DRAG` (tua kéo sink xuống đất, M26g), `SFX-P04-POWERDOWN` (mất điện toàn Site, M28d), `SFX-P04-CLOCKWORK` (máy đồng hồ, M29d), `SFX-P04-TYPE-SAVE` (gõ phím + click lưu, M30b), `SFX-P04-EARTH` (đất sụp, M30c). Tùy chọn: `SFX-P04-TICK` (tick nhỏ cho sơ đồ/thẻ). Nhạc: thủ công; brief: drone bất ổn lên dần qua sáu lần thử, im ở "The file was then saved.", nổi lại nhỏ ở cảnh đất.
+
+**Tiến độ 2026-12-06:** user duyệt "Kế hoạch P04: duyệt (đủ 12)". 12 prompt `IMG-M25-01…IMG-M30-02` đã ghi vào `data/images.json` (status draft, chờ user duyệt lô; chưa gọi gateway). Glyph 2140 (`IMG-M25-W1`): **chưa có quyết định** về font Necrofonticon. SFX: 8 cue `P04-*` có shortlist (32 ứng viên) trên trang `capcut/P04_sfx_review.html` v1; chưa tải. Clip bánh răng `CLIP-M29-01`, ứng viên Pexels (chưa kiểm license từng file, chưa tải): [9966041](https://www.pexels.com/video/close-up-on-working-gears-9966041/) (cơ cấu đồng hồ, 8 s, 1080p), [4824781](https://www.pexels.com/video/close-up-view-of-rotating-cogwheels-4824781/) (bánh răng đồng, 10 s, 4K), [31802320](https://www.pexels.com/video/mesmerizing-close-up-of-industrial-gears-in-motion-31802320/) (bánh răng công nghiệp, 28 s).
+
+**SFX P04, user chọn v1 (2026-12-06), đã tải:** `SFX-P04-RATTLE` (Mixkit #783, M25d), `SFX-P04-WELD` (TiếngĐộng, M25e; **bỏ bước chân**), `SFX-P04-DRAG` (Mixkit #2297, M26g), `SFX-P04-POWERDOWN` (Mixkit #2599, M28d — cùng file với ARC đã bỏ ở P03, nay dùng cho mất điện), `SFX-P04-EARTH` (TiếngĐộng "Sập nhà", M30c; user chấp nhận rủi ro license), `SFX-P04-TICK` (Mixkit #900, M26b/M27b/M27d). Mức đề xuất (dB áp lên file gốc; giọng P04 −24,2 LUFS), đang chờ user xác nhận ở trang v2: RATTLE −18 (user: nhỏ ~½), WELD −24 (≈⅓ giọng, nền), DRAG −18 (nhỏ ~½), EARTH −16 (nhỏ lại), POWERDOWN −8, TICK −20. `P04-TYPE-SAVE` bỏ → cue `P04-KATE-DREAD` (nền drone trầm dưới M30-003–004, cắt im ở M30-005). `P04-CLOCKWORK` tìm lại (bánh răng khổng lồ, nặng, trầm). Cả hai ở trang v2.
+
+**SFX P04 chốt mức (user v2, 2026-12-06)** — dB áp lên file gốc, giọng P04 −24,2 LUFS; "nhỏ X%" hiểu theo độ to cảm nhận như vòng trước (user đã OK cách này ở RATTLE/DRAG):
+| Asset | Nhịp | Mức |
+|---|---|---|
+| `SFX-P04-RATTLE` | M25d | −18 dB (ok) |
+| `SFX-P04-WELD` | M25e (nền) | −29 dB (−24 rồi nhỏ thêm 30% ≈ −5 dB) |
+| `SFX-P04-DRAG` | M26g | −18 dB (ok) |
+| `SFX-P04-POWERDOWN` | M28d | −8 dB (giữ mức v1, user không đổi) |
+| `SFX-P04-CLOCKWORK` (C69, cối xay gỗ Commons CC0) | M29d (+ nhỏ ở M29a) | −19 dB (mức nghe thử −14,3 rồi "nhỏ lại" ≈ −5 dB) |
+| `AMB-P04-KATE-DREAD` (C41, Commons CC BY 4.0) | M30a–b, fade in 2 s, cắt im ở đầu M30-005 | −23,6 dB (như nghe thử) |
+| `SFX-P04-EARTH` | M30c | −19 dB (−16 rồi nhỏ thêm 20% ≈ −3 dB) |
+| `SFX-P04-TICK` | M26b, M27b, M27d | −20 dB (ok) |
+

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCP-6820 P04 · Huy hiệu SCP-2140</title>
+<style>
+/* scp-media-review template v2 (2026-12-03). Edit this file, then run
+   review_page.py <page> --rebuild for every page that should follow it. */
+:root {
+  color-scheme: dark;
+  --bg:#101316; --panel:#171c21; --panel2:#1d242a; --line:#2e3840;
+  --ink:#eceff1; --soft:#b9c3cb; --dim:#8a96a0;
+  --accent:#f2b35b; --ok:#7fcf9a; --ask:#2a2416;
+  font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size:17px; line-height:1.65;
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); }
+main { width:min(1000px, 100% - 32px); margin:0 auto; padding:40px 0 80px; }
+h1,h2,h3,p,ul,ol { margin:0; }
+h1 { font-size:1.9rem; line-height:1.25; font-weight:700; }
+.sub { color:var(--soft); margin-top:6px; }
+.toc { margin:22px 0 8px; display:flex; flex-wrap:wrap; gap:8px; }
+.toc a { color:var(--soft); text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:3px 12px; font-size:.85rem; }
+.toc a.latest { color:var(--bg); background:var(--accent); border-color:var(--accent); font-weight:600; }
+.toc a.done::after { content:" ✓"; color:var(--ok); }
+details { margin-top:18px; border:1px solid var(--line); border-radius:10px; background:var(--panel); }
+summary { cursor:pointer; padding:14px 20px; display:flex; flex-wrap:wrap; align-items:baseline; gap:10px; list-style:none; }
+summary::-webkit-details-marker { display:none; }
+summary::before { content:"▸"; color:var(--dim); }
+details[open] > summary::before { content:"▾"; }
+.rid { font-weight:700; color:var(--accent); }
+.date { color:var(--dim); font-size:.85rem; }
+.htitle { font-size:1.15rem; font-weight:600; flex:1 1 300px; }
+.verdict { font-size:.82rem; padding:2px 10px; border-radius:999px; background:#1f3327; color:var(--ok); }
+.verdict.wait { background:var(--ask); color:var(--accent); }
+.body { padding:4px 20px 22px; }
+.block { margin-top:16px; }
+.label { font-size:.78rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--dim); margin-bottom:4px; }
+.text { color:var(--soft); max-width:72ch; }
+.text p + p { margin-top:8px; }
+.text ul { padding-left:1.2em; }
+.feedback { border-left:3px solid var(--accent); padding-left:14px; }
+.ask { margin-top:20px; padding:16px 18px; border-radius:8px; background:var(--ask); border:1px solid #5a4a26; }
+.ask .label { color:var(--accent); }
+.ask.done { background:var(--panel2); border-color:var(--line); }
+.ask.done .label { color:var(--dim); }
+.ask.done p { color:var(--soft); }
+@media (min-width:900px) { .cues { grid-template-columns:1fr 1fr; column-gap:24px; } }
+.ask p { color:var(--ink); max-width:72ch; }
+.replies { margin-top:10px; display:flex; flex-wrap:wrap; gap:8px; }
+.reply { font:inherit; font-size:.9rem; color:var(--ink); background:#3a321e; border:1px solid #6b5a2e; border-radius:6px; padding:4px 10px; cursor:pointer; }
+.reply.copied { border-color:var(--ok); color:var(--ok); }
+.gnav { position:sticky; top:0; z-index:2; display:flex; flex-wrap:wrap; gap:6px; margin-top:18px; padding:10px 0; background:var(--panel, #111); }
+.gnav a { font-size:.85rem; color:var(--ink); text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:2px 10px; }
+.group { margin-top:34px; padding:18px 18px 6px; border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; scroll-margin-top:64px; }
+.gtitle { font-size:1.25rem; display:flex; gap:12px; align-items:baseline; }
+.gnum { font-size:.8rem; color:var(--dim); font-weight:600; }
+.gtext { margin-top:8px; }
+.group article { margin-top:14px; }
+article { margin-top:18px; padding:16px; border-radius:8px; background:var(--panel2); }
+article h3 { font-size:1.05rem; margin-bottom:10px; }
+video, audio, img { display:block; width:100%; border-radius:6px; background:#000; }
+video, img { aspect-ratio:16/9; object-fit:contain; }
+.cues { list-style:none; padding:0; margin-top:12px; display:grid; gap:4px; }
+.cues li { display:grid; grid-template-columns:5.2em 1fr; gap:10px; color:var(--soft); }
+.cues li.plain { grid-template-columns:1fr; }
+.cue { font:inherit; font-variant-numeric:tabular-nums; font-size:.9rem; color:var(--accent); background:none; border:1px solid var(--line); border-radius:5px; padding:0 6px; cursor:pointer; text-align:center; height:fit-content; }
+.cue:hover { border-color:var(--accent); }
+.open { display:inline-block; margin-top:10px; color:var(--dim); font-size:.85rem; }
+button:focus-visible, a:focus-visible, summary:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+@media (max-width:640px) { :root { font-size:16px; } .body, summary { padding-left:14px; padding-right:14px; } }
+</style>
+</head>
+<body><main>
+<header>
+<h1>SCP-6820 P04 · Huy hiệu SCP-2140</h1>
+<p class="sub">Vòng mới nhất ở trên cùng và đang mở; bấm vào vòng cũ để xem lại.</p>
+<nav class="toc"><a href="#round-v2" class="latest">v2</a><a href="#round-v1" class="done">v1</a></nav>
+</header>
+<!-- scp-media-review: rounds -->
+<details id="round-v2" open><summary><span class="rid">v2</span><span class="date">2026-12-06</span><span class="htitle">V1 sửa: huy hiệu khớp khung sáng máy chiếu</span><span class="verdict wait">Chờ trả lời</span></summary><div class="body"><div class="ask"><div class="label">Cần bạn trả lời</div><p>V1b đã khớp khung chưa?</p><div class="replies"><button type="button" class="reply" data-text="V1b: ok" title="Bấm để chép">V1b: ok</button><button type="button" class="reply" data-text="V1b: sửa – ý" title="Bấm để chép">V1b: sửa – ý</button></div></div><div class="block"><div class="label">Bối cảnh</div><div class="text"><p>So V1 cũ (lệch) và V1b mới. Các bản V2–V4 đã chốt, không đổi.</p></div></div><div class="block"><div class="label">Phản hồi trước &amp; đã đổi</div><div class="text feedback"><p>User v1: giữ cả 4; V1 bị lệch so với khung ánh sáng.</p><ul><li>Đo lại 4 góc khung sáng trên IMG-M25-01 bản 2 (khung nghiêng theo phối cảnh tường, cạnh phải cao hơn cạnh trái).</li><li>Uốn huy hiệu theo đúng 4 góc đó, căn giữa, chừa lề đều; trước đây dán phẳng thành hình chữ nhật nên lệch.</li></ul></div></div><article><h3>V1b · mới (uốn theo phối cảnh khung sáng)</h3><img src="P04_glyph_review/V1b-projected-wall.png" alt="V1b · mới (uốn theo phối cảnh khung sáng)" loading="lazy"><div class="block text"><p>Nhìn vùng khung sáng trên tường phải: huy hiệu phải nằm gọn trong khung, nghiêng theo khung.</p></div><a class="open" href="P04_glyph_review/V1b-projected-wall.png">Mở file riêng</a></article><article><h3>V1 · cũ (lệch)</h3><img src="P04_glyph_review/V1-projected-wall.png" alt="V1 · cũ (lệch)" loading="lazy"><div class="block text"><p>Bản v1 để so.</p></div><a class="open" href="P04_glyph_review/V1-projected-wall.png">Mở file riêng</a></article></div></details>
+<details id="round-v1"><summary><span class="rid">v1</span><span class="date">2026-12-06</span><span class="htitle">P04 · 4 cách xử lý huy hiệu 2140 (M25-003 → M25-010)</span><span class="verdict">Đã chốt: Giữ cả 4, mỗi nhịp 1 bản (M25-003 V2, M25-005 V1, M25-008 V4, M25-009 V3); V1 lệch khung sáng → sửa (user 2026-12-06)</span></summary><div class="body"><div class="ask done"><div class="label">Câu hỏi của vòng này</div><p>Chọn bản cho từng nhịp (hoặc &quot;bỏ&quot;/&quot;sửa: ý&quot;). Câu trả lời chốt cách xử lý hình, chưa chốt thời lượng/hiệu ứng chuyển động.</p><div class="replies"><button type="button" class="reply" data-text="M25-003 V_ | M25-005 V_ | M25-008 V_ | M25-009 V_" title="Bấm để chép">M25-003 V_ | M25-005 V_ | M25-008 V_ | M25-009 V_</button></div></div><div class="block"><div class="label">Bối cảnh</div><div class="text"><p>Cả 4 bản dựng từ file wiki Glyph3PetrogradFixed.png (Petrograd, CC BY-SA 3.0), không vẽ lại bằng AI: gateway ảnh chỉ nhận chữ, không nhận ảnh tham chiếu, và quy tắc dự án cấm để AI chép một tác phẩm cụ thể.</p><ul><li>Đây là ảnh tĩnh; khi dựng sẽ thêm chuyển động CapCut (zoom chậm, nhấp nháy, glitch theo nhịp).</li><li>Có thể dùng nhiều bản ở các nhịp khác nhau, ví dụ V2 ở M25-003, V1 ở M25-005, V4 ở M25-008, V3 ở M25-009.</li><li>Mọi bản đều là bản chuyển thể: credit Petrograd + &quot;adapted&quot;, theo CC BY-SA 3.0.</li></ul></div></div><article><h3>V1 · Chiếu lên tường buồng (ghép vào IMG-M25-01 bản 2)</h3><img src="P04_glyph_review/V1-projected-wall.png" alt="V1 · Chiếu lên tường buồng (ghép vào IMG-M25-01 bản 2)" loading="lazy"><div class="block text"><p>Dự kiến M25-005: &quot;They project it onto the far wall of the chamber, in clear view of Section B&#x27;s internal observation lens.&quot;</p><p>Huy hiệu thành bóng tối trong khung sáng trên bê tông; kể đúng hành động chiếu.</p></div><a class="open" href="P04_glyph_review/V1-projected-wall.png">Mở file riêng</a></article><article><h3>V2 · Tín hiệu đỏ (phát sáng, quét dòng, lệch màu)</h3><img src="P04_glyph_review/V2-red-signal.png" alt="V2 · Tín hiệu đỏ (phát sáng, quét dòng, lệch màu)" loading="lazy"><div class="block text"><p>Dự kiến M25-003: &quot;SCP-2140 is an emblem…&quot; hoặc M25-004 (&quot;They alter one version…&quot;).</p><p>Nét sáng đỏ #C72E33 trên nền đen, có scanline, lệch màu R/B, vài dải bị xô.</p></div><a class="open" href="P04_glyph_review/V2-red-signal.png">Mở file riêng</a></article><article><h3>V3 · Bản chưa ai thấy (vỡ, bị che)</h3><img src="P04_glyph_review/V3-corrupted-unseen.png" alt="V3 · Bản chưa ai thấy (vỡ, bị che)" loading="lazy"><div class="block text"><p>Dự kiến M25-009: &quot;One no member of the Foundation has ever seen.&quot;</p><p>Huy hiệu vỡ thành dải, bị che từng khối, không đọc ra được; đúng production note M25 (không dùng nguyên hình).</p></div><a class="open" href="P04_glyph_review/V3-corrupted-unseen.png">Mở file riêng</a></article><article><h3>V4 · Hàn nổi trên vỏ lõi (vẫn còn nóng)</h3><img src="P04_glyph_review/V4-welded-steel.png" alt="V4 · Hàn nổi trên vỏ lõi (vẫn còn nóng)" loading="lazy"><div class="block text"><p>Dự kiến M25-008: &quot;Together they weld a massive insignia onto the side facing the camera…&quot;</p><p>Nét nổi kim loại, mép còn đỏ cam, nền là tấm vỏ tam giác của lõi (cắt từ IMG-M16-04 đã giữ).</p></div><a class="open" href="P04_glyph_review/V4-welded-steel.png">Mở file riêng</a></article></div></details>
+</main>
+<script>
+const players = document.querySelectorAll('audio, video');
+for (const p of players) p.addEventListener('play', () => { for (const o of players) if (o !== p) o.pause(); });
+for (const b of document.querySelectorAll('[data-at]')) {
+  b.addEventListener('click', () => {
+    const p = b.closest('article').querySelector('audio, video');
+    if (!p) return;
+    const at = Number(b.dataset.at);
+    const go = () => { p.currentTime = Math.min(at, p.duration || at); p.play(); };
+    if (p.readyState) go(); else p.addEventListener('loadedmetadata', go, { once:true });
+  });
+}
+for (const r of document.querySelectorAll('.reply')) {
+  r.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(r.dataset.text); r.classList.add('copied'); setTimeout(() => r.classList.remove('copied'), 1200); } catch (e) {}
+  });
+}
+</script>
+</body></html>

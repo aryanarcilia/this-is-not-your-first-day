@@ -34,7 +34,11 @@ Các phần dưới là đơn vị soạn/review/thu âm, không mặc định c
 | File 2: header, thủ tục, mô tả (TXT L1021–1198) | M20–M24 (P03) | Không phải hội thoại | NARRATOR kể lại đủ ý; trích ngắn có báo nguyên văn các cụm giá trị. Chi tiết: `scripts-en/SCP-6820/part03-structure.md` mục 5 | **User duyệt 2026-12-04** |
 | File 2: 5 ghi chú đỏ H01–H05 (suffer, anguish, witness, despair, mutual) | M22, M24 (P03) | **1** (từng chữ, đúng vị trí) | Không có người nói được ghi; manh mối trả ở IV02. Ai đọc: quyết định 1 trong part03-structure (đề xuất B: giọng xâm nhập không tên, ID `ROLE_ENTITY`) | **User duyệt 2026-12-04** |
 | File 2: câu lạ "When perceived at the correct angle…" + "It must be destroyed." (L1193–1198) | M24 (P03) | **1** | NARRATOR đọc nguyên văn như trích dẫn; không gán giọng thực thể vì nội dung là đòi huỷ -A | **User duyệt 2026-12-04** |
-| Mọi đoạn hội thoại khác (Addendum IV trở đi, gồm Addendum V, log cuối) | | chưa phân loại | Phải đọc lại nguồn, lập bảng và được user duyệt trước khi viết phần chứa đoạn đó | Chờ |
+| Addendum IV: FOREWORD + sáu khối INTENTION/INTERACTION/RESULT (TXT L1207–1311) | M25–M30 (P04) | Không phải hội thoại | NARRATOR kể lại đủ ý từng chặng; trích ngắn có báo nguyên văn các cụm giá trị. Chi tiết: `scripts-en/SCP-6820/part04-structure.md` mục 5 | **User duyệt 2026-12-05** |
+| Addendum IV: bảng con trỏ IV03, 7 dòng (L1236–1272) | M27 (P04) | **2** + nguyên văn trên màn hình | Người dẫn giải từng bước bằng văn, trích chữ khoá; bảng đủ 7 dòng trên hình | **User duyệt 2026-12-05** (QĐ3 "kể lại") |
+| Addendum IV: tệp KATE + "The file was then saved." (L1301–1304) | M30 (P04) | **1** | NARRATOR đọc như trích dẫn; chữ font máy trên màn hình | **User duyệt 2026-12-05** |
+| Addendum IV: 6 ghi chú đỏ H06–H11 | M25–M30 (P04) | **1** (từng chữ, đúng vị trí) | Như P03: NARRATOR, dòng riêng, Glitchy + glitch đỏ | **User duyệt 2026-12-05** |
+| Mọi đoạn hội thoại khác (Addendum V trở đi, log cuối) | | chưa phân loại | Phải đọc lại nguồn, lập bảng và được user duyệt trước khi viết phần chứa đoạn đó | Chờ |
 
 | ID vai | Cảnh dùng | Chức năng và kiểm soát |
 |---|---|---|
@@ -251,6 +255,8 @@ suy ngày soạn từ dự báo 18 tuần. Nguồn F2H/P/D, NARRATOR là chính.
 - Dừng tự nhiên phần E: lý do huỷ máy đã được phát biểu; tiếp theo giữ đủ những gì họ thực sự thử.
 
 ## 8. Phần F — sáu thử nghiệm chống máy
+
+Bố cục P04: PA1 (thứ tự hồ sơ, M25–M30 một cảnh một lần thử), user duyệt 2026-12-05, `scripts-en/SCP-6820/part04-structure.md`. QĐ1 B (giới thiệu ngắn 6 SCP liên kết từ bài gốc, giấu chi tiết lộ 682), QĐ2 đếm chấm ra SCP-2521, QĐ3 kể lại bảng 2719 (loại 2, bảng nguyên văn trên màn hình), QĐ4 A, QĐ5 A. User: giảm độ dài so với ước 16 phút.
 
 Nguồn IV01–IV06, NARRATOR; không có ngày riêng. Mỗi cảnh bắt buộc đủ:
 mục đích → thiết lập → từng giai đoạn → kết quả → cái thay đổi sau đó.

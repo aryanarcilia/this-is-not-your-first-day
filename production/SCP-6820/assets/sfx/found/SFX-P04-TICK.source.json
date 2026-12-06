@@ -1,0 +1,20 @@
+{
+  "asset_id": "SFX-P04-TICK",
+  "cue_id": "P04-TICK",
+  "candidate_id": "C16",
+  "title": "Sci fi click",
+  "source": "mixkit",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/click/#sfx-900",
+  "source_audio_url": "https://assets.mixkit.co/active_storage/sfx/900/900.wav",
+  "original_url": "https://assets.mixkit.co/active_storage/sfx/900/900.wav",
+  "conversion_note": "",
+  "license": "Mixkit Sound Effects Free License",
+  "license_class": "ok",
+  "creator": "Mixkit",
+  "credit_text": null,
+  "content_type": "audio/wav",
+  "size_bytes": 184244,
+  "downloaded_at_utc": "2026-12-06T05:02:20+00:00",
+  "rights_status": "license text not machine-read; confirm Sound Effects Free License once in a browser",
+  "music": false
+}

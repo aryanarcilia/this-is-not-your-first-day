@@ -380,6 +380,7 @@ class Draft:
             "draft.extra", "*.bak", "template*.tmp", "crypto_key_store.dat*", "media"))
         os.makedirs(self.media, exist_ok=True)
         for dst, src in self.pending.items():
+            os.makedirs(os.path.dirname(dst), exist_ok=True)   # media/<part>/ subfolders
             shutil.copy2(src, dst)
         return self._write()
 
