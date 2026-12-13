@@ -32,6 +32,10 @@ Mặc định của kênh
   `[AUDIO_SCENE ID: ...]` đứng riêng một dòng).
 Riêng tập này
 - [Series / vị trí trong series, có cần đoạn giới thiệu series trước INTRO không]
+- [BỘ NHẬN DIỆN SERIES (production/SERIES_IDENTITY.md), hỏi ở bước 0, trước research: SCP độc lập
+  hay thuộc series? Nếu thuộc series: tiền tố title (vd [ADMONITION], [DELETED]), dạng tên
+  (vd chữ giãn B L A C K B O X), câu/thẻ mở đầu mọi video (vd "THIS DOCUMENT HAS BEEN MARKED
+  FOR DELETION"), logo, dấu trên thumbnail, âm ident. Series đã có trong registry thì chỉ xác nhận.]
 - [Hướng hình, màu, cảm giác âm thanh user muốn cho INTRO]
 - [Những gì INTRO không được lộ]
 - [Quyết định riêng về tiết lộ trong thân bài]
@@ -65,6 +69,8 @@ hướng dẫn của wiki.
 3. scripts-en/SCP-XXXX/outline.md: phần/cảnh, bố cục chọn theo production/STRUCTURE_DESIGN.md (không mặc
    định theo thứ tự hồ sơ; có bảng điểm và bản đồ thứ tự trình bày), chỗ dừng tự nhiên, BẢNG PHÂN LOẠI THOẠI
    (mọi đoạn hội thoại: vị trí nguồn, loại 1/2, lý do, ranh giới nếu tách); chưa có lời kể.
+   Thêm cột "cảm xúc" (thấp/vừa/cao/đỉnh) cho từng đoạn thoại loại 1, để lúc chọn giọng biết vai nào
+   có cao trào trong cả tập → dùng ElevenLabs từ đầu (scp-voice-caster §2b).
    Trình bảng này cho user duyệt; chưa duyệt thì chưa sang phiên 3.
 Trả lời user bằng tiếng Việt.
 ```

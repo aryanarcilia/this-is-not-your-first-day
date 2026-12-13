@@ -98,10 +98,15 @@
       "status": "unknown",
       "note_vi": "",
       "updated_at": null
+    },
+    "publish": {
+      "status": "in_progress",
+      "note_vi": "Gói YouTube V01 bản đầu 2026-12-13: 8 title, 3 cặp, 3 prompt thumbnail chờ duyệt, lịch đề xuất 19/12 22:00 VN; chờ export + quyết định của user",
+      "updated_at": "2026-12-13T10:38:52+00:00"
     }
   },
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-12T07:55:20+00:00",
-  "revision": 28
+  "updated_at": "2026-12-13T10:38:52+00:00",
+  "revision": 29
 }

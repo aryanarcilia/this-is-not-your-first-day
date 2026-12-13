@@ -34,7 +34,7 @@ import argparse, datetime, hashlib, json, os, re, shutil, subprocess, sys
 VIDEO_EXT = {".mp4", ".mov", ".m4v", ".webm"}
 MIN_DURATION_S = 10.0
 SPAN_TOLERANCE_S = 1.0
-SKIP_DIRS = {"data", "exports", "node_modules"}
+SKIP_DIRS = {"data", "exports", "handoff", "node_modules"}  # handoff/: hard link of the export, see youtube_tool.py
 
 
 def repo_root():

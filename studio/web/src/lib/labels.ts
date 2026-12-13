@@ -10,6 +10,7 @@ export const STAGE_LABEL: Record<string, string> = {
   sound: 'SFX',
   edit: 'CapCut',
   qa: 'QA',
+  publish: 'Đóng gói & đăng',
 };
 
 export const STAGE_STATUS_LABEL: Record<StageStatus, string> = {

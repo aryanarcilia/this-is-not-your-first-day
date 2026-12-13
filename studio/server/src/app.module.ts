@@ -17,9 +17,11 @@ import { DRIVE_API, SyncOpsService } from './sync/sync-ops.service';
 import { SyncStateService } from './sync/sync-state.service';
 import { SyncConfig } from './sync/sync.config';
 import { SyncController } from './sync/sync.controller';
+import { YoutubeController } from './youtube/youtube.controller';
+import { YoutubeService } from './youtube/youtube.service';
 
 @Module({
-  controllers: [ProjectsController, AssetsController, HandbookController, EventsController, SyncController],
+  controllers: [ProjectsController, AssetsController, HandbookController, EventsController, SyncController, YoutubeController],
   providers: [
     RepoService,
     AssetsService,
@@ -35,6 +37,7 @@ import { SyncController } from './sync/sync.controller';
     SyncStateService,
     SyncOpsService,
     SyncJobsService,
+    YoutubeService,
   ],
 })
 export class AppModule {}

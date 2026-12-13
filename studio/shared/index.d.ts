@@ -486,3 +486,128 @@ export interface SyncState {
   hashing: { running: boolean; done: number; total: number; current: string | null };
   busy: boolean;
 }
+
+// ---------------------------------------------------------------- YouTube (data/youtube.json)
+// Computed by tools/youtube/youtube_tool.py report --json; schema tools/studio/schemas/youtube.schema.json.
+
+export type YoutubeCheckStatus = 'pass' | 'warn' | 'needs_creator' | 'fail';
+export type YoutubeGateStatus = 'not_run' | 'blocked' | 'needs_creator' | 'ready_for_publish_approval';
+
+export interface YoutubeCheck {
+  id: string;
+  status: YoutubeCheckStatus;
+  detail_vi: string;
+  asset_ids?: string[];
+}
+
+export interface YoutubeDecision {
+  value: boolean | null;
+  by: 'user' | 'proposed' | null;
+  user_said: string | null;
+  at: string | null;
+}
+
+export interface YoutubeScheduleEntry {
+  id: string;
+  publish_at: string;
+  timezone: string;
+  status: 'proposed' | 'confirmed' | 'scheduled' | 'published' | 'cancelled';
+  reason_vi: string;
+  evidence: string;
+  created_at: string;
+  actual_published_at: string | null;
+  history: { at: string; status: string; source: string; reason_vi: string }[];
+}
+
+export interface YoutubeVideoRecord {
+  package: {
+    status: 'empty' | 'draft' | 'ready_for_selection' | 'selected';
+    source_work: { title: string; authors: string[]; url: string; license: string; license_url: string };
+    titles: { id: string; text: string; angle: string; promise_vi: string; status: 'candidate' | 'selected' | 'rejected' }[];
+    pairs: {
+      id: string; title_id: string; concept_vi: string; overlay: string; honesty_vi: string;
+      image_request_ids: string[]; status: 'candidate' | 'selected' | 'rejected';
+    }[];
+    description: string;
+    credits_block: string;
+    pinned_comment: string | null;
+    tags: string[];
+    chapters: { label: string; anchor: string; offset_s?: number }[];
+    thumbnail: { asset_id: string | null; mobile_qa: { at: string; result: 'pass' | 'fail'; note_vi: string } | null; style_vi?: string };
+    creator_decisions_vi?: string[];
+    updated_at: string | null;
+  };
+  upload_settings: { made_for_kids: YoutubeDecision; ai_disclosure: YoutubeDecision; language: string; category: string; captions: string | null };
+  rights: {
+    risk_acceptances: { asset_ids: string[]; decision_vi: string; user_said: string; at: string }[];
+    exclusions: { asset_id: string; reason_vi: string; user_said: string; at: string }[];
+  };
+  gate: {
+    status: YoutubeGateStatus;
+    checked_at: string | null;
+    render: { path: string; sha256: string; bytes: number; duration_s: number | null; draft: string | null; expected_duration_s: number | null } | null;
+    checks: YoutubeCheck[];
+    description_chars: number | null;
+  };
+  publication_approval: { status: 'none' | 'approved'; video_sha256: string | null; user_said: string | null; at: string | null };
+  schedule: YoutubeScheduleEntry[];
+  upload: { status: 'waiting_upload' | 'uploaded'; youtube_url: string | null; video_id: string | null; recorded_at: string | null };
+  observations: { window_hours: number; observed_at: string; source: string; metrics: Record<string, number> }[];
+  handoff: { generated_at: string | null; path: string | null; ready: boolean; problems_vi: string[] };
+}
+
+export interface YoutubeCredit {
+  asset_id: string;
+  type: string;
+  origin: string;
+  status: string;
+  license: string | null;
+  license_class: string | null;
+  kind: 'by-sa' | 'by' | 'generated' | 'site-credit' | 'free';
+  creators: string[];
+  evidence: string[];
+  via: string | null;
+}
+
+export interface YoutubeLive {
+  video: string;
+  status: Exclude<YoutubeGateStatus, 'not_run'>;
+  checks: YoutubeCheck[];
+  description: string;
+  description_chars: number;
+  chapters: { at_s: number; label: string }[];
+  credits: YoutubeCredit[];
+  thumbnail: { asset_id: string; path: string; width: number; height: number; bytes: number } | null;
+  thumbnail_candidates: YoutubeThumbCandidates[];
+}
+
+export interface YoutubeThumbCandidate {
+  /** mock = local mock-up in capcut/thumbnail-drafts; layer = AI image request; composed = IMG-THUMB asset */
+  kind: 'mock' | 'layer' | 'composed';
+  label: string;
+  status: string;
+  path: string | null;
+  small_path: string | null;
+  note_vi: string;
+  prompt?: string;
+}
+
+export interface YoutubeThumbCandidates {
+  pair: string;
+  items: YoutubeThumbCandidate[];
+}
+
+export interface YoutubeReport {
+  revision: number;
+  videos: Record<string, { record: YoutubeVideoRecord; live: YoutubeLive; handoff_problems_vi: string[]; schedule_label: string; title: string }>;
+}
+
+export type YoutubeAction =
+  | { action: 'select'; video: string; revision: number; pair: string; user_said?: string }
+  | { action: 'settings'; video: string; revision: number; made_for_kids?: boolean; ai_disclosure?: boolean; user_said?: string }
+  | { action: 'risk'; video: string; revision: number; asset_ids: string[]; decision_vi?: string; user_said?: string }
+  | { action: 'thumbnail-qa'; video: string; revision: number; result: 'pass' | 'fail'; note_vi?: string }
+  | { action: 'schedule-record'; video: string; revision: number; status: 'confirmed' | 'scheduled' | 'published' | 'cancelled'; reason_vi?: string; actual_published_at?: string; user_said?: string }
+  | { action: 'record-upload'; video: string; revision: number; url: string; user_said?: string }
+  | { action: 'approve-publication'; video: string; revision: number; user_said?: string }
+  | { action: 'gate' | 'handoff'; video: string; revision: number };

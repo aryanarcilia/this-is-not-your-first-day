@@ -17,6 +17,8 @@ import type {
   VoiceReviewUpdate,
   VoiceBulkReview,
   CastingUpdate,
+  YoutubeAction,
+  YoutubeReport,
 } from '@studio/shared';
 import { useEffect } from 'react';
 
@@ -54,6 +56,7 @@ export const keys = {
   projects: ['projects'] as const,
   project: (id: string) => ['project', id] as const,
   assets: (id: string) => ['assets', id] as const,
+  youtube: (id: string) => ['youtube', id] as const,
   handbook: ['handbook'] as const,
   file: (path: string) => ['file', path] as const,
   syncState: ['sync', 'state'] as const,
@@ -68,6 +71,8 @@ export const useProject = (id: string) =>
   useQuery({ queryKey: keys.project(id), queryFn: () => request<ProjectDetail>(`/api/projects/${encodeURIComponent(id)}`) });
 export const useAssets = (id: string) =>
   useQuery({ queryKey: keys.assets(id), queryFn: () => request<AssetLibrary>(`/api/projects/${encodeURIComponent(id)}/assets`) });
+export const useYoutube = (id: string) =>
+  useQuery({ queryKey: keys.youtube(id), queryFn: () => request<YoutubeReport>(`/api/projects/${encodeURIComponent(id)}/youtube`) });
 export const mediaUrl = (id: string, path: string) => `/api/projects/${encodeURIComponent(id)}/media?path=${encodeURIComponent(path)}`;
 export const useHandbook = () => useQuery({ queryKey: keys.handbook, queryFn: () => request<Handbook>('/api/handbook') });
 export const useFile = (path: string | null) =>
@@ -126,6 +131,8 @@ export const api = {
     request<ProjectDetail>(`/api/projects/${encodeURIComponent(id)}/parts/${part}`, { method: 'PUT', body: JSON.stringify(body) }),
   setAsset: (id: string, assetId: string, body: AssetUpdate) =>
     request<AssetLibrary>(`/api/projects/${encodeURIComponent(id)}/assets/${assetId}`, { method: 'PUT', body: JSON.stringify(body) }),
+  youtube: (id: string, body: YoutubeAction) =>
+    request<YoutubeReport>(`/api/projects/${encodeURIComponent(id)}/youtube`, { method: 'PUT', body: JSON.stringify(body) }),
   validate: (id: string) => request<ProjectDetail>(`/api/projects/${encodeURIComponent(id)}/validate`, { method: 'POST' }),
 };
 
@@ -140,6 +147,7 @@ export function useLiveRefresh() {
       data.projects.forEach((p) => {
         qc.invalidateQueries({ queryKey: keys.project(p) });
         qc.invalidateQueries({ queryKey: keys.assets(p) });
+        qc.invalidateQueries({ queryKey: keys.youtube(p) });
       });
       if (data.paths.some((p) => p.endsWith('.md') || p.startsWith('.agents/'))) qc.invalidateQueries({ queryKey: keys.handbook });
       data.paths.forEach((p) => qc.invalidateQueries({ queryKey: keys.file(p) }));

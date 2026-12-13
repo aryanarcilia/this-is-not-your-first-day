@@ -7,6 +7,14 @@ Structured data for every stage: `production/SCP-XXXX/data/` per
 with `studio.py validate`).
 Previous workflow preserved in `production/archive/WORKFLOW_before_narrative_correction.md`.
 
+## 0. Series identity (ask before research; user, 2026-12-13)
+
+Ask whether the SCP is standalone or part of a series, and confirm or create
+the series' identity kit in `production/SERIES_IDENTITY.md`: title prefix and
+name form, opening line/card, logo, thumbnail mark, palette, sound ident,
+preamble. Record it in `EPISODE_BRIEF.md`. INTRO/ident, CapCut opening, title
+and thumbnail all use it. Standalone: title `SCP-XXXX: <Official name>`.
+
 ## 1. Research the complete dossier
 
 First read `knowledge/README.md` and `knowledge/STYLE_SYNTHESIS.md`, then
@@ -63,7 +71,11 @@ The research → outline/INTRO → script-writing process is unchanged.
 Follow `production/VOICE_WORKFLOW.md` and `.agents/skills/scp-voice-caster/SKILL.md`:
 narrator defaults to `orbit` (recastable); roles cast from stable Aryice voices or, for new roles
 from SCP-6820 P05 on, ElevenLabs voices found with `el search` at this stage (caster skill "Second
-provider"; spending approved in chat by preview code), user-approved, then
+provider"; spending approved in chat by preview code), user-approved.
+Before choosing a role's provider, scan the role's emotional moments across the
+WHOLE episode (`voice/EMOTION_MAP.md`, caster skill §2b): any high/peak moment →
+ElevenLabs from the role's first line, so no voiced part has to be re-rendered
+later. Quality before credits (user, 2026-12-13). After casting, use
 `.agents/skills/scp-voice-producer/SKILL.md` (spine → synth → review, takes in
 `data/voice/partNN.json`); the user listens to every take.
 Keep dry takes, role assignments, pronunciation and retake records.
@@ -112,8 +124,33 @@ Do not claim app testing, playback, generated assets or rendering without doing 
 
 Check complete source coverage, chronology/reveals, dialogue fidelity,
 pronunciation, readable review text, audiovisual continuity and credits.
-Credits and licence checks: `production/SCP-XXXX/CREDITS.md` (description block + table).
+Licence table for the user: `production/SCP-XXXX/CREDITS.md`; the publishable
+credit block and its automatic checks: step 8.
 Verify real asset/voice permissions and rendered output before release claims.
 No implicit purchase, upload or publication authorization.
 Track unresolved checks and actual production effort; older throughput estimates
 are not a reason to cut the story.
+
+## 8. YouTube package, final gate, handoff, upload record (2026-12-13)
+
+Skills: `.agents/skills/scp-youtube-packaging/SKILL.md` then
+`.agents/skills/scp-youtube-upload-handoff/SKILL.md`. Data:
+`data/youtube.json` through `tools/youtube/youtube_tool.py`; Studio page
+`/projects/SCP-XXXX/youtube`. Nothing here uploads, schedules or publishes.
+
+1. **Trigger:** the user approves the CapCut draft containing a video's last
+   part → learning pass (step 6) → in the same turn the initial package:
+   English titles and 2–3 title+thumbnail pairs, thumbnail base prompts as
+   drafts (approval before any gateway call), description + chapters from
+   `exports/spans.json`, credit block checked against `assets.json`
+   (CC BY-SA share-alike, every author, AI images, AI voices, unverified
+   licences need the user's risk acceptance), proposed settings and date,
+   draft handoff.
+2. The user chooses a pair, approves prompts, decides settings and date; the
+   thumbnail is composed locally and checked at 320×180.
+3. **Export** from CapCut to `exports/<VIDEO>.production.mp4` → final gate
+   (bound to the export's sha256, duration = draft, SRT, thumbnail, credits,
+   settings) → regenerate the handoff `production/SCP-XXXX/handoff/<VIDEO>/`.
+4. The user approves publication of that export and sends the handoff; after
+   upload, record the link; record `scheduled` / `published` when reported.
+   `studio.py stage --stage publish` tracks the stage.

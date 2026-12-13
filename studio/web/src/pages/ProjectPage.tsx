@@ -45,6 +45,11 @@ function TodoList({ project, todos }: { project: string; todos: Todo[] }) {
           </div>
           <div className="flex shrink-0 flex-col items-end gap-1 pt-0.5">
             <span className="font-mono text-[10px] text-ink-500">{t.area}</span>
+            {t.area === 'youtube' && (
+              <Link to={`/projects/${project}/youtube`} className="text-[11px] text-sky-300 hover:underline">
+                Mở YouTube →
+              </Link>
+            )}
             {ASSET_TAB[t.area] && (
               <Link to={`/projects/${project}/assets?tab=${ASSET_TAB[t.area]}`} className="text-[11px] text-sky-300 hover:underline">
                 Mở Assets →
@@ -157,6 +162,9 @@ export function ProjectPage() {
           {p.revision !== null && <span className="font-mono text-[11px] text-ink-500">rev {p.revision}</span>}
           <Link to={`/projects/${p.id}/assets`} className="ml-auto rounded border border-ink-700 px-3 py-1 text-sm text-ink-100 hover:bg-ink-800">
             Assets →
+          </Link>
+          <Link to={`/projects/${p.id}/youtube`} className="rounded border border-ink-700 px-3 py-1 text-sm text-ink-100 hover:bg-ink-800">
+            YouTube →
           </Link>
         </div>
         <div className="mt-3 flex items-center gap-3">

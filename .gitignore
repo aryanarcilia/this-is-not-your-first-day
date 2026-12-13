@@ -56,3 +56,7 @@ production/*/capcut/**/*.mov
 
 #tmp
 .tmp/*
+# YouTube upload handoff (tools/youtube/youtube_tool.py handoff): regenerated package;
+# the video is a hard link of exports/<VIDEO>.production.mp4
+production/*/handoff/
+/.cache/

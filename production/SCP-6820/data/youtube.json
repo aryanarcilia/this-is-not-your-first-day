@@ -1,0 +1,502 @@
+{
+  "schema_version": 1,
+  "episode": "SCP-6820",
+  "updated_at": "2026-12-13T14:12:55+00:00",
+  "videos": {
+    "V01": {
+      "package": {
+        "status": "selected",
+        "source_work": {
+          "title": "SCP-6820",
+          "authors": [
+            "Placeholder McD",
+            "Liryn",
+            "syuzhet"
+          ],
+          "url": "https://scp-wiki.wikidot.com/scp-6820",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        "titles": [
+          {
+            "id": "T01",
+            "text": "SCP-6820: The Foundation Built a Machine to Kill an Idea",
+            "angle": "core concept",
+            "promise_vi": "Foundation chế một cỗ máy để giết một khái niệm. Đúng với cơ chế (đẩy khái niệm của -A ra khỏi tư duy con người), được giải thích ở P01 M06–M09.",
+            "status": "rejected"
+          },
+          {
+            "id": "T02",
+            "text": "SCP-6820: The Weapon That Erased Its Target from Reality | Full Story",
+            "angle": "event",
+            "promise_vi": "Vũ khí xoá mục tiêu khỏi thực tại. Đúng với File 1 (M04); 'Full Story' đúng vì video kể toàn bộ hồ sơ.",
+            "status": "rejected"
+          },
+          {
+            "id": "T03",
+            "text": "They Erased It from Every Mind. It Survived Inside the Machine | SCP-6820",
+            "angle": "twist",
+            "promise_vi": "Lộ cú lật của P03 (-A sống trong cỗ máy). Đúng nhưng tiết lộ nửa sau; chỉ chọn nếu chấp nhận spoil.",
+            "status": "rejected"
+          },
+          {
+            "id": "T04",
+            "text": "SCP-6820: A File Sent from a Timeline That Didn't Survive",
+            "angle": "opening hook",
+            "promise_vi": "Hồ sơ gửi từ một dòng thời gian đã kết thúc. Trả ngay ở câu NOTICE đầu tiên sau INTRO (~1:40) và khép lại ở cuối.",
+            "status": "rejected"
+          },
+          {
+            "id": "T05",
+            "text": "SCP-6820 \"Termination Attempt\" | ADMONITION Episode I, Fully Narrated",
+            "angle": "series / search",
+            "promise_vi": "Tên chính thức + vị trí trong series. An toàn nhất, ít tò mò nhất; hợp người đã biết ADMONITION.",
+            "status": "rejected"
+          },
+          {
+            "id": "T06",
+            "text": "Half a Century of Trying to Kill It. Then They Built SCP-6820",
+            "angle": "history",
+            "promise_vi": "Hơn nửa thế kỷ (ANTIKILL từ 1968 đến 2021) cố giết -A rồi mới chế máy. Đúng với F1D và Add. I.",
+            "status": "rejected"
+          },
+          {
+            "id": "T07",
+            "text": "SCP-6820: How Do You Kill Something That Cannot Die?",
+            "angle": "question",
+            "promise_vi": "Câu hỏi trung tâm của Add. I (M05–M09): -A bất tử vì khái niệm của nó; video trả lời bằng kế hoạch của Genevieve và hậu quả.",
+            "status": "rejected"
+          },
+          {
+            "id": "T08",
+            "text": "The Machine Beneath Site-01 | SCP-6820 Full Narration",
+            "angle": "place",
+            "promise_vi": "Cỗ máy dưới Site-01. Đúng (AKF-A); trung tính, không hứa cú lật.",
+            "status": "rejected"
+          },
+          {
+            "id": "T09",
+            "text": "[ADMONITION] SCP-6820: Termination Attempt",
+            "angle": "official title (user)",
+            "promise_vi": "Tên chính thức của hồ sơ, giữ giọng tài liệu lạnh. User chọn 2026-12-13: các title kiểu kể chuyện làm hồ sơ xa lạ, rời phong cách giả tài liệu. User 2026-12-13: SCP thuộc series thì mở đầu bằng tên series trong ngoặc vuông.",
+            "status": "selected"
+          }
+        ],
+        "pairs": [
+          {
+            "id": "P01",
+            "title_id": "T04",
+            "concept_vi": "Nhìn thẳng xuống giếng AKF-A, đáy đỏ rực, một bóng người tí hon ở lan can. Title nói chuyện 'dòng thời gian không còn', ảnh nói quy mô và cái nằm ở đáy.",
+            "overlay": "SENT FROM\nA DEAD TIMELINE",
+            "honesty_vi": "NOTICE (câu đọc đầu tiên sau INTRO, ~1:40) nói hồ sơ được gửi đi sau một sự kiện XK không thể cứu vãn. Giếng và đáy đỏ là cảnh thật của tập (H1). Không hứa thêm gì video không có.",
+            "image_request_ids": [
+              "IMG-THUMB-V01-01"
+            ],
+            "status": "rejected"
+          },
+          {
+            "id": "P02",
+            "title_id": "T01",
+            "concept_vi": "Một trụ PH-GOS cao bốn tầng đứng một mình, kỹ thuật viên nhỏ ở chân trụ. Title nói 'giết một ý niệm', chữ trên ảnh nói 'nó không thể chết'.",
+            "overlay": "IT CANNOT\nDIE",
+            "honesty_vi": "Add. I (P01) nêu -A không giết được suốt hơn 50 năm; trụ sink là bộ phận thật của vũ khí (khu B). Overlay đúng với tiền đề, không tiết lộ kết.",
+            "image_request_ids": [
+              "IMG-THUMB-V01-02"
+            ],
+            "status": "rejected"
+          },
+          {
+            "id": "P03",
+            "title_id": "T07",
+            "concept_vi": "Cận vỏ lõi máy, khe giữa các tấm phát đỏ như có gì sống bên trong. Title là câu hỏi, chữ trên ảnh là câu trả lời của Foundation.",
+            "overlay": "ERASE IT\nFROM REALITY",
+            "honesty_vi": "Đúng kế hoạch của vũ khí (M04, M09). Ánh đỏ 'sống' trong vỏ là ẩn dụ đã dùng trong INTRO, khớp cú lật ở P03 mà không nói ra.",
+            "image_request_ids": [
+              "IMG-THUMB-V01-03"
+            ],
+            "status": "rejected"
+          },
+          {
+            "id": "P04",
+            "title_id": "T09",
+            "concept_vi": "Ảnh gốc của hồ sơ (SCP-6820 Section A, ảnh wiki của syuzhet) chỉnh màu sang RAGE-STATE đỏ-đen; bóng mờ chồng lớp (double exposure) của SCP-3125 (cấu trúc đỏ năm cánh, sau lưng lõi), SCP-079 (máy tính cũ, góc trái) và SCP-682 (bóng bò sát, chờ ảnh); chữ SCP-6820 lớn + nhãn TERMINATION ATTEMPT.",
+            "overlay": "SCP-6820\nTERMINATION ATTEMPT",
+            "honesty_vi": "Lõi là cỗ máy thật trong hồ sơ, RAGE-STATE có trong hồ sơ (L1166 'Section A in RAGE-STATE'). 079, 3125, 682 đều xuất hiện trong tập (P04–P06). Lưu ý: 682 là tiết lộ cuối tập; user chủ động muốn đưa vào.",
+            "image_request_ids": [
+              "IMG-THUMB-V01-04"
+            ],
+            "status": "selected"
+          }
+        ],
+        "description": "The Foundation spent more than half a century trying to kill one thing. Then it built a weapon to erase that thing from reality, and from every human mind.\n\nThis is a complete narrative retelling of SCP-6820, \"Termination Attempt\", the first episode of the ADMONITION series on the SCP Wiki. It covers the whole file in order: the notice that opens it, the 2006 meeting where the weapon was proposed, the machine dug beneath Site-01, what happened after it was switched on, and the last attempts to stop it. Dialogue from the original file is performed by a cast of voices.\n\nSCP-6820 is collaborative horror fiction. Nothing in this video is real.",
+        "credits_block": "SOURCE\n\"SCP-6820\" by Placeholder McD, Liryn and syuzhet - https://scp-wiki.wikidot.com/scp-6820\nLicensed under CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0/\nThis video and its narration script are released under CC BY-SA 3.0 (third-party music and sound effects remain under their own licenses).\n\nIMAGES FROM THE SCP WIKI (CC BY-SA 3.0; cropped, recoloured, animated or composited)\nSCP-6820 machine image, PH-GOS Mk. II animation and RAGE-STATE footage by syuzhet; \"Erasure.jpg\" by Liryn, HarryBlank and Placeholder McD, derived from an image by OccultistMave (CC BY-SA 3.0) and from \"Beached humpback whale at Kincaid Park. Anchorage, Alaska\" by Paxson Woelber (CC BY 2.0); AKF-A diagram by EstrellaYoshte and HarryBlank; Drygioni icon by HarryBlank (scp-6820). SCP-2140 insignia \"Glyph3PetrogradFixed.png\" by Petrograd, using the SCP Foundation logo by far2 (scp-2140). \"documents4.png\" and \"test_a3.png\" by LurkD (scp-2521). Diagram and Thaumiel icon from scp-5382; Apollyon icon from scp-5618. Anomaly Classification icons by Woedenaz et al. (component:anomaly-class-bar). SCP Foundation logo by far2.\n\nTHUMBNAIL\nSCP-6820 machine image by syuzhet (CC BY-SA 3.0), recoloured and composited with AI-generated silhouettes; the thumbnail is shared under CC BY-SA 3.0.\n\nOTHER IMAGES\nPhotos from Pexels: Mathias Reding, Tima Miroshnichenko, cottonbro studio. Video from Pexels: Dominik Zítka.\nSome illustrations are AI-generated and are not part of the original article.\n\nMUSIC (YouTube Audio Library)\n\"Final Boss\" by Myuu. \"Impending Doom Film Trailer\" by Doug Maxwell/Media Right Productions.\n\nSOUND EFFECTS\nMixkit (mixkit.co), Mixkit Sound Effects Free License. TiengDong.com.\nWikimedia Commons: \"Guitar amp feedback - low rumble.ogg\" by Skimel, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), trimmed and level edited; \"Houtzaag van Molen de Ster.ogg\" by Mayhooom (CC0); \"Hydraulic elevator ride.ogg\" by stephan (public domain).\n\nNarration and character voices: synthetic (AI) voices.\nFull per-file credits are in the pinned comment.",
+        "pinned_comment": "Full credits, per file:\n\nSCP Wiki (CC BY-SA 3.0):\n- SCP-6820 machine image by syuzhet, cropped and colour-graded - scp-wiki.wikidot.com/scp-6820\n- Thumbnail: SCP-6820 machine image by syuzhet, recoloured, composited with AI-generated silhouettes and text (CC BY-SA 3.0)\n- PH-GOS Mk. II animation and RAGE-STATE footage by syuzhet, upscaled, slowed and colour-graded\n- AKF-A diagram by EstrellaYoshte and HarryBlank, cropped, recoloured, partly obscured and labelled\n- \"Erasure.jpg\" by Liryn, HarryBlank and Placeholder McD; derivative of an image by OccultistMave (CC BY-SA 3.0), itself derived from \"Beached humpback whale at Kincaid Park. Anchorage, Alaska\" by Paxson Woelber (CC BY 2.0)\n- SCP-2140 insignia \"Glyph3PetrogradFixed.png\" by Petrograd (uses the SCP logo by far2), recoloured, distorted, composited - scp-wiki.wikidot.com/scp-2140\n- \"documents4.png\" and \"test_a3.png\" by LurkD - scp-wiki.wikidot.com/scp-2521\n- Diagram and Thaumiel icon from SCP-5382 - scp-wiki.wikidot.com/scp-5382\n- Apollyon icon from SCP-5618 - scp-wiki.wikidot.com/scp-5618\n- Anomaly Classification bar icons (Ekhi, Caution, Amida, Critical) by Woedenaz et al., recoloured - scp-wiki.wikidot.com/component:anomaly-class-bar\n- Drygioni icon by HarryBlank, from SCP-6820\n- SCP Foundation logo by far2 (also on Wikimedia Commons)\n\nPexels (Pexels License): photos by Mathias Reding, Tima Miroshnichenko, cottonbro studio; gears video by Dominik Zítka, colour-graded.\n\nMusic (YouTube Audio Library): \"Final Boss\" by Myuu; \"Impending Doom Film Trailer\" by Doug Maxwell/Media Right Productions.\n\nMixkit (Mixkit Sound Effects Free License): #2951 Digital glitch break, #1033 Glitch roar, #2504 Industrial machine hum, #2749 Drone terror ambience, #788 Big cinematic impact, #780 Cinematic impact echo, #783 Submarine metal impact, #2297 Bass rumble hum, #2599 Heavy electric shockwave impact, #900 Sci fi click, #2563 Broken radio frequency signal, #1082 Censorship beep, #2574 Software interface start, #3080 Cinematic room tone, #2129 Microphone distortion, and the intro sounds.\n\nWikimedia Commons: \"Guitar amp feedback - low rumble.ogg\" by Skimel (CC BY 4.0, trimmed, level edited); \"Houtzaag van Molen de Ster.ogg\" by Mayhooom (CC0); \"Hydraulic elevator ride.ogg\" by stephan (public domain).\n\nTiengDong.com: woman's maniacal laugh, elevator door, mouse click, women's screams, recording beep, metal impact, siren, welding, building collapse.\n\nSome illustrations are AI-generated (not part of the original article). Narration and character voices are synthetic (AI).",
+        "tags": [
+          "SCP-6820",
+          "SCP 6820",
+          "ADMONITION",
+          "Termination Attempt",
+          "SCP Foundation",
+          "SCP",
+          "SCP Wiki",
+          "SCP narration",
+          "SCP story",
+          "SCP full story",
+          "antimemetics",
+          "eigenweapon",
+          "O5 Council",
+          "SCP horror",
+          "creepypasta",
+          "horror story"
+        ],
+        "chapters": [
+          {
+            "label": "ADMONITION",
+            "anchor": "start"
+          },
+          {
+            "label": "Intro",
+            "anchor": "V01-INTRO"
+          },
+          {
+            "label": "A notice from another timeline and the 2006 meeting",
+            "anchor": "V01-P01"
+          },
+          {
+            "label": "The proposal, the machine, and the first report",
+            "anchor": "V01-P02"
+          },
+          {
+            "label": "The second file",
+            "anchor": "V01-P03"
+          },
+          {
+            "label": "Addendum IV: six attempts",
+            "anchor": "V01-P04"
+          },
+          {
+            "label": "Addendum V: the emergency conference",
+            "anchor": "V01-P05"
+          },
+          {
+            "label": "Addendum VI: the last attempt",
+            "anchor": "V01-P06"
+          }
+        ],
+        "thumbnail": {
+          "asset_id": "IMG-THUMB-V01-P04",
+          "mobile_qa": {
+            "at": "2026-12-13T14:05:05+00:00",
+            "result": "pass",
+            "note_vi": "Trợ lý đã xem bản 320x180: SCP-6820 đọc rõ; nhãn TERMINATION ATTEMPT nhỏ nhưng đọc được; lõi đỏ là điểm nhìn chính"
+          },
+          "style_vi": "User 2026-12-13: nền là ảnh lõi gốc của hồ sơ (IMG-M04-03, CC BY-SA 3.0, syuzhet) chỉnh màu RAGE-STATE, thêm bóng mờ các thực thể liên quan (682, 3125, 079) chồng lớp; chữ SCP-6820 Bebas Neue trắng ngà + nhãn đỏ TERMINATION ATTEMPT. Ảnh ghép là tác phẩm phái sinh CC BY-SA 3.0."
+        },
+        "creator_decisions_vi": [
+          "Chọn một cặp P01/P02/P03 (title + thumbnail).",
+          "Duyệt 3 prompt nền thumbnail IMG-THUMB-V01-01..03 trước khi gọi gateway.",
+          "Khai báo AI (Altered or synthetic content): Có hay Không.",
+          "Xác nhận 'Not made for kids'.",
+          "Spoiler: description và tags không nhắc SCP-682; credit Erasure.jpg nêu OccultistMave mà không nêu tên bài 682 (đủ điều kiện ghi công). Đồng ý giữ như vậy?",
+          "Chốt ngày giờ đăng đề xuất.",
+          "2026-12-13: chọn P04 — user: “tôi muốn đơn thuần title là: SCP-6820: Termination attempt thôi. Ảnh thumbnail nên là 1 thứ gì đó liên quan đến hồ sơ gốc như ảnh cỗ máy hình càu trong trạng thái rage-stage nhưng phải thiết kế thêm chữ SCP-6820 và có thể là bóng mờ của các thưc thể liên quan như 682 , 3125 079 lẫn vào đó”"
+        ],
+        "updated_at": "2026-12-13T14:05:19+00:00"
+      },
+      "upload_settings": {
+        "made_for_kids": {
+          "value": false,
+          "by": "user",
+          "user_said": "duyệt prompt 682; AI: có; trẻ em: không; lịch: ok",
+          "at": "2026-12-13T14:01:21+00:00"
+        },
+        "ai_disclosure": {
+          "value": true,
+          "by": "user",
+          "user_said": "duyệt prompt 682; AI: có; trẻ em: không; lịch: ok",
+          "at": "2026-12-13T14:01:21+00:00"
+        },
+        "language": "English",
+        "category": "Entertainment",
+        "captions": null
+      },
+      "rights": {
+        "risk_acceptances": [
+          {
+            "asset_ids": [
+              "SFX-P03-ALARM",
+              "SFX-P04-EARTH",
+              "SFX-P04-WELD",
+              "SFX-P05-CAMERA-LAUGH",
+              "SFX-P05-ELEVATOR-STOP",
+              "SFX-P06-CLICK",
+              "SFX-P06-SCREAM",
+              "SFX-INTRO-HB-B-C02",
+              "SFX-REC-BEEP"
+            ],
+            "decision_vi": "Kênh bật kiếm tiền; chấp nhận rủi ro SFX TiengDong.com không có license rõ ràng. Nếu YouTube báo Content ID: thay bằng Mixkit theo CREDITS.md.",
+            "user_said": "3. Có (Chấp nhận rũi ro)",
+            "at": "2026-12-13T10:26:56+00:00"
+          }
+        ],
+        "exclusions": []
+      },
+      "gate": {
+        "status": "ready_for_publish_approval",
+        "checked_at": "2026-12-13T14:08:10+00:00",
+        "render": {
+          "path": "production/SCP-6820/exports/SCP-6820-V01-r33.mov",
+          "sha256": "f6848ba3dc64233134d9c9bee61b83d7ad3a6b934e4e9aa405ae4403874ffcbd",
+          "bytes": 6149763087,
+          "duration_s": 3742.476,
+          "draft": "SCP-6820-V01-r33",
+          "expected_duration_s": 3742.327,
+          "width": 1920,
+          "height": 1080
+        },
+        "checks": [
+          {
+            "id": "chapters",
+            "status": "pass",
+            "detail_vi": "8 chương lấy từ exports/spans.json"
+          },
+          {
+            "id": "description-length",
+            "status": "pass",
+            "detail_vi": "Mô tả (kèm chương + credit) 2992/5000 ký tự"
+          },
+          {
+            "id": "title",
+            "status": "pass",
+            "detail_vi": "Title 42/100 ký tự"
+          },
+          {
+            "id": "tags",
+            "status": "pass",
+            "detail_vi": "Tags 207/500 ký tự, 16 thẻ"
+          },
+          {
+            "id": "source-work",
+            "status": "pass",
+            "detail_vi": "Bài gốc: Placeholder McD, Liryn, syuzhet, CC BY-SA 3.0, có link bài và link license"
+          },
+          {
+            "id": "share-alike",
+            "status": "pass",
+            "detail_vi": "Có dòng share-alike"
+          },
+          {
+            "id": "synthetic-voice",
+            "status": "pass",
+            "detail_vi": "Có dòng giọng đọc tổng hợp (AI)"
+          },
+          {
+            "id": "ai-illustrations",
+            "status": "pass",
+            "asset_ids": [
+              "IMG-INTRO-01",
+              "IMG-INTRO-02",
+              "IMG-INTRO-03",
+              "IMG-INTRO-04",
+              "IMG-INTRO-05",
+              "IMG-M04-01",
+              "IMG-M05-01",
+              "IMG-M05-02",
+              "IMG-M05-03",
+              "IMG-M07-01",
+              "IMG-M10-01",
+              "IMG-M11-01",
+              "IMG-M11-02",
+              "IMG-M15-01",
+              "IMG-M15-02",
+              "IMG-M16-01",
+              "IMG-M16-02",
+              "IMG-M16-03",
+              "IMG-M16-04",
+              "IMG-M17-01",
+              "IMG-M18-01",
+              "IMG-M19-01",
+              "IMG-M19-02",
+              "IMG-M20-01",
+              "IMG-M21-01",
+              "IMG-M21-02",
+              "IMG-M22-01",
+              "IMG-M22-02",
+              "IMG-M22-03",
+              "IMG-M23-01",
+              "IMG-M23-02",
+              "IMG-M24-01",
+              "IMG-M24-02",
+              "IMG-M25-01",
+              "IMG-M25-02",
+              "IMG-M25-03",
+              "IMG-M25-04",
+              "IMG-M26-01",
+              "IMG-M26-02",
+              "IMG-M27-01",
+              "IMG-M28-01",
+              "IMG-M28-02",
+              "IMG-M29-01",
+              "IMG-M30-01",
+              "IMG-M30-02",
+              "IMG-M31-01",
+              "IMG-M32-01",
+              "IMG-M32-02",
+              "IMG-M32-03",
+              "IMG-M33-01",
+              "IMG-M33-02",
+              "IMG-M34-01",
+              "IMG-M34-02",
+              "IMG-M34-03",
+              "IMG-M34-04",
+              "IMG-M34-05",
+              "IMG-M35-01",
+              "IMG-M44-01",
+              "IMG-M44-02",
+              "IMG-THUMB-V01-04"
+            ],
+            "detail_vi": "60 ảnh AI; đã có câu khai báo ảnh minh hoạ AI"
+          },
+          {
+            "id": "attribution",
+            "status": "pass",
+            "asset_ids": [],
+            "detail_vi": "Mọi asset CC BY/CC BY-SA có tên tác giả và license trong khối credit"
+          },
+          {
+            "id": "unverified-licence",
+            "status": "pass",
+            "asset_ids": [],
+            "detail_vi": "Mọi asset license chưa rõ đã được user chấp nhận rủi ro (ghi trong rights.risk_acceptances)"
+          },
+          {
+            "id": "rights-cleared",
+            "status": "warn",
+            "asset_ids": [
+              "AMB-P03-M22-BED",
+              "AMB-P03-MACHINE",
+              "AMB-P04-KATE-DREAD",
+              "AMB-P05-BUNKER",
+              "AMB-P05-ELEVATOR",
+              "IMG-M42-W1",
+              "SFX-P01-ANTIKILL-HIT",
+              "SFX-P03-OVERKILL-HIT",
+              "SFX-P03-REDNOTE",
+              "SFX-P04-CLOCKWORK",
+              "SFX-P04-DRAG",
+              "SFX-P04-POWERDOWN",
+              "SFX-P04-RATTLE",
+              "SFX-P04-TICK",
+              "SFX-P05-BLEEP",
+              "SFX-P05-NOTIFY",
+              "SFX-P05-SIGNAL-LOSS",
+              "SFX-P06-LOOP-ERROR",
+              "SFX-P06-MIC"
+            ],
+            "detail_vi": "19 asset tìm được chưa ở trạng thái cleared (xác nhận quyền ở Studio → Assets)"
+          },
+          {
+            "id": "not-detected",
+            "status": "warn",
+            "asset_ids": [
+              "IMG-INTRO-03",
+              "IMG-INTRO-04",
+              "IMG-M02-02",
+              "IMG-M02-03",
+              "IMG-M02-03-PNG",
+              "IMG-M02-04",
+              "IMG-M02-04-PNG",
+              "IMG-M02-05",
+              "IMG-M02-05-PNG",
+              "IMG-M02-06",
+              "IMG-M02-07",
+              "IMG-M02-08",
+              "IMG-M25-01",
+              "IMG-M25-W1",
+              "IMG-P00-SCP-LOGO",
+              "IMG-THUMB-V01-04",
+              "IMG-THUMB-V01-P04",
+              "SFX-INTRO-HB-A",
+              "SFX-INTRO-HB-B-C02",
+              "SFX-REDACTION-C10"
+            ],
+            "detail_vi": "Có trong assets.json (có uses) nhưng không thấy trong builder/draft; vẫn được tính credit. Nếu chắc chắn không có trong video, ghi exclude."
+          },
+          {
+            "id": "render",
+            "status": "pass",
+            "detail_vi": "production/SCP-6820/exports/SCP-6820-V01-r33.mov 3742.48 s khớp draft SCP-6820-V01-r33 (3742.33 s), 1920×1080"
+          },
+          {
+            "id": "subtitles",
+            "status": "pass",
+            "detail_vi": "production/SCP-6820/subtitles/V01.en.srt: 1178 cue, cue cuối kết thúc 3735.21 s"
+          },
+          {
+            "id": "thumbnail",
+            "status": "pass",
+            "detail_vi": "production/SCP-6820/assets/images/thumbnails/IMG-THUMB-V01-P04.jpg 1920×1080, kiểm cỡ nhỏ đạt"
+          },
+          {
+            "id": "made_for_kids",
+            "status": "pass",
+            "detail_vi": "Dành cho trẻ em: Không (user chốt)"
+          },
+          {
+            "id": "ai_disclosure",
+            "status": "pass",
+            "detail_vi": "Khai báo nội dung AI: Có (user chốt)"
+          }
+        ],
+        "description_chars": 2992
+      },
+      "publication_approval": {
+        "status": "approved",
+        "video_sha256": "f6848ba3dc64233134d9c9bee61b83d7ad3a6b934e4e9aa405ae4403874ffcbd",
+        "user_said": "duyệt đăng",
+        "at": "2026-12-13T14:12:53+00:00"
+      },
+      "schedule": [
+        {
+          "id": "S01",
+          "publish_at": "2026-12-19T22:00+07:00",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "status": "confirmed",
+          "reason_vi": "Đề xuất thử nghiệm: khán giả tiếng Anh chưa xác định vùng (user 2026-12-13: châu Âu, châu Mỹ, các nước nói tiếng Anh). 15:00 UTC cuối tuần = 10:00 New York, 15:00 London, 22:00 Việt Nam. Chưa có Analytics; chừa 3+ ngày để tạo thumbnail, export và bàn giao.",
+          "evidence": "Yêu cầu user 2026-12-13 (cần lịch đăng); youtube_tool POLICY",
+          "created_at": "2026-12-13T10:26:58+00:00",
+          "actual_published_at": null,
+          "history": [
+            {
+              "at": "2026-12-13T10:26:58+00:00",
+              "status": "proposed",
+              "source": "Yêu cầu user 2026-12-13 (cần lịch đăng); youtube_tool POLICY",
+              "reason_vi": "Đề xuất thử nghiệm: khán giả tiếng Anh chưa xác định vùng (user 2026-12-13: châu Âu, châu Mỹ, các nước nói tiếng Anh). 15:00 UTC cuối tuần = 10:00 New York, 15:00 London, 22:00 Việt Nam. Chưa có Analytics; chừa 3+ ngày để tạo thumbnail, export và bàn giao."
+            },
+            {
+              "at": "2026-12-13T14:02:02+00:00",
+              "status": "confirmed",
+              "source": "user trong chat 2026-12-13: 'duyệt prompt 682; AI: có; trẻ em: không; lịch: ok'",
+              "reason_vi": "user chốt lịch đề xuất"
+            }
+          ]
+        }
+      ],
+      "upload": {
+        "status": "waiting_upload",
+        "youtube_url": null,
+        "video_id": null,
+        "recorded_at": null
+      },
+      "observations": [],
+      "handoff": {
+        "generated_at": "2026-12-13T14:12:55+00:00",
+        "path": "production/SCP-6820/handoff/V01/index.html",
+        "ready": true,
+        "problems_vi": [],
+        "video_sha256": "f6848ba3dc64233134d9c9bee61b83d7ad3a6b934e4e9aa405ae4403874ffcbd"
+      }
+    }
+  },
+  "revision": 23
+}

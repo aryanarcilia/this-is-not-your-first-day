@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-12T09:13:05+00:00",
+  "updated_at": "2026-12-13T14:04:48+00:00",
   "visual_bible": null,
   "requests": [
     {
@@ -2372,7 +2372,82 @@
       "notes": "",
       "created_at": "2026-12-12T08:26:17+00:00",
       "updated_at": "2026-12-12T08:54:56+00:00"
+    },
+    {
+      "id": "IMG-THUMB-V01-01",
+      "scene_id": null,
+      "line_ids": [],
+      "purpose_vi": "Nền thumbnail cặp P01 (title T04 'file gửi từ dòng thời gian không còn'): nhìn thẳng xuống giếng AKF-A, đáy đỏ là điểm sáng nhất, một bóng người nhỏ ở lan can cho thấy quy mô; 1/3 trái tối để ghép chữ",
+      "search_note": "Thumbnail: kho tập có IMG-M04-01 (H1) nhưng góc ngang, đáy mờ, không có điểm nhấn đủ mạnh ở cỡ 320×180; user chọn nền AI cho thumbnail (2026-12-13)",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal view looking straight down into the shaft from the top ring, 24 mm lens. A colossal vertical cylindrical shaft excavated in dark raw rock, lined with tall curved concrete ribs, encircled by many stacked ring catwalks with steel grating and pipe handrails, vertical service ladders between levels, thick cable bundles running down along the ribs, small rectangular white wall lamps on each ring, the bottom lost in haze with a faint deep red glow. The deep red glow at the very bottom is the brightest point of the frame and pulls the eye down the centre of the shaft. One small human silhouette in grey overalls stands at the pipe handrail of the nearest catwalk in the lower right, seen from behind, tiny against the scale of the shaft. Strong contrast between the black rock and the red light, one clear focal point, readable at very small size; the left third of the frame stays dark and calm. No creatures, no black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "rejected",
+      "attempts": [],
+      "asset_id": null,
+      "notes": "user 2026-12-13 bỏ hướng P01–P03; thumbnail dùng ảnh lõi gốc + bóng mờ thực thể (P04)",
+      "created_at": "2026-12-13T10:25:20+00:00",
+      "updated_at": "2026-12-13T13:44:39+00:00"
+    },
+    {
+      "id": "IMG-THUMB-V01-02",
+      "scene_id": null,
+      "line_ids": [],
+      "purpose_vi": "Nền thumbnail cặp P02 (title T01 'cỗ máy để giết một ý niệm'): một trụ sink PH-GOS (H3) đứng một mình, kỹ thuật viên nhỏ xíu ở chân trụ; 1/3 phải tối để ghép chữ",
+      "search_note": "Thumbnail: IMG-M21-0x có dãy sink nhưng nhiều trụ, rối ở cỡ nhỏ; cần một chủ thể đơn",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal low-angle wide shot, 28 mm lens, from the floor of a dark concrete bay. A tall industrial reality-anchor column, about four storeys high, a cylindrical steel core wrapped in stacked copper coil rings, braced by four angled support legs bolted to a concrete pad, a single large round observation lens set in its upper housing, cable trunks connecting it to the chamber wall, small red status lamps along its base. The column stands alone, sharply silhouetted against red-lit haze behind it; its small red status lamps are the only other coloured light. The observation lens is dark glass and does not glow. One technician in grey overalls stands at its base seen from behind, very small against the column, one hand on a railing. One clear focal subject, high contrast, readable at very small size; the right third of the frame stays dark and empty. No eye shapes, no creatures, no black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "rejected",
+      "attempts": [],
+      "asset_id": null,
+      "notes": "user 2026-12-13 bỏ hướng P01–P03; thumbnail dùng ảnh lõi gốc + bóng mờ thực thể (P04)",
+      "created_at": "2026-12-13T10:25:21+00:00",
+      "updated_at": "2026-12-13T13:44:39+00:00"
+    },
+    {
+      "id": "IMG-THUMB-V01-03",
+      "scene_id": null,
+      "line_ids": [],
+      "purpose_vi": "Nền thumbnail cặp P03 (title T07 'giết thứ không thể chết thế nào'): cận tấm vỏ lõi máy (H2-AI, chỉ cận bề mặt, không vẽ toàn thân lõi), khe giữa các tấm phát đỏ như có gì sống bên trong; góc dưới trái tối để ghép chữ",
+      "search_note": "Thumbnail: ảnh lõi wiki IMG-M04-03 là toàn cảnh mờ sương, không có khe đỏ cận; theo D2 AI chỉ vẽ cận bề mặt",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal extreme close-up, 85 mm lens, of the surface of a gigantic dark metal spheroid: overlapping rectangular armour plates with narrow seams between them, every seam glowing deep red (#C72E33) from within, the glow strongest along one diagonal seam that runs through the centre of the frame; heavy bolts, fine scratches and cold condensation on the dark metal. Shallow depth of field, the edges falling into near-black. One clear focal line, high contrast, readable at very small size; the lower left of the frame stays dark. No eyes, no creature shapes, no organic texture, no black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "rejected",
+      "attempts": [],
+      "asset_id": null,
+      "notes": "user 2026-12-13 bỏ hướng P01–P03; thumbnail dùng ảnh lõi gốc + bóng mờ thực thể (P04)",
+      "created_at": "2026-12-13T10:25:22+00:00",
+      "updated_at": "2026-12-13T13:44:40+00:00"
+    },
+    {
+      "id": "IMG-THUMB-V01-04",
+      "scene_id": null,
+      "line_ids": [],
+      "purpose_vi": "Lớp bóng mờ SCP-682 cho thumbnail P04: chỉ để ghép chồng (screen) lên ảnh lõi RAGE-STATE, nằm phía phải sau lõi; nền đen tuyệt đối để ghép sạch",
+      "search_note": "Kênh chưa có ảnh 682; Visual Bible chỉ cho ảnh/hình 682 ở tài liệu cuối, user chủ động yêu cầu bóng mờ 682 trên thumbnail (2026-12-13). Trang SCP-682 không có ảnh dùng được; canon: 'large, vaguely reptile-like creature'",
+      "aspect_ratio": "16:9",
+      "prompt": "A ghostly silhouette of a colossal, vaguely reptilian creature emerging from thick black smoke, seen in three-quarter profile: a long heavy head with an open jaw of uneven teeth, a thick armoured neck and one massive clawed forelimb, its hide rough, scarred and irregular, proportions slightly wrong and asymmetrical. The creature is only partly visible, its edges dissolving into smoke and darkness, lit only by a dim deep red (#C72E33) rim light from behind so that just its outline and a few ridges catch light. Pure black background, no environment, no floor, high contrast, the silhouette fills the right two thirds of the frame. Photoreal cinematic film still, low-key, fine film grain, no eyes glowing, no people, no text, no letters, no numbers, no logos, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "A ghostly silhouette of a colossal, vaguely reptilian creature emerging from thick black smoke, seen in three-quarter profile: a long heavy head with an open jaw of uneven teeth, a thick armoured neck and one massive clawed forelimb, its hide rough, scarred and irregular, proportions slightly wrong and asymmetrical. The creature is only partly visible, its edges dissolving into smoke and darkness, lit only by a dim deep red (#C72E33) rim light from behind so that just its outline and a few ridges catch light. Pure black background, no environment, no floor, high contrast, the silhouette fills the right two thirds of the frame. Photoreal cinematic film still, low-key, fine film grain, no eyes glowing, no people, no text, no letters, no numbers, no logos, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-THUMB-V01-04-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-THUMB-V01-04-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "8dfc3476f1f9f23a1ae7ec3b1d0355521c066d16c44b8d2226834ab98a6113f3",
+          "created_at": "2026-12-13T14:01:48+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "user 2026-12-13 chọn 'V01-P04-mock-v3' (có lớp 682 này); lớp bóng mờ trong thumbnail V01"
+        }
+      ],
+      "asset_id": "IMG-THUMB-V01-04",
+      "notes": "",
+      "created_at": "2026-12-13T13:44:40+00:00",
+      "updated_at": "2026-12-13T14:01:48+00:00"
     }
   ],
-  "revision": 297
+  "revision": 307
 }

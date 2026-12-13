@@ -5,7 +5,8 @@
   "exclude": [
     "*.production.*",
     "production/*/exports/",
-    "production/*/capcut/"
+    "production/*/capcut/",
+    "production/*/handoff/*.mp4"
   ],
   "exclude_note": "Video hoàn chỉnh/export và bản render không lên Drive (user 2026-12-02). Sửa ở trang Đồng bộ → Không đồng bộ.",
   "sync_scopes": []

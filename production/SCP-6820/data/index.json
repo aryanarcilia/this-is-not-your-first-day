@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-12T09:47:35+00:00",
+  "updated_at": "2026-12-13T14:12:55+00:00",
   "videos": [
     {
       "id": "V01",
@@ -232,7 +232,8 @@
   },
   "images": {
     "requests": {
-      "kept": 59
+      "kept": 60,
+      "rejected": 3
     }
   },
   "sounds": {
@@ -246,7 +247,7 @@
   "assets": {
     "by_type": {
       "sfx": 43,
-      "image": 93,
+      "image": 95,
       "music": 4,
       "clip": 3,
       "ambience": 5
@@ -254,9 +255,17 @@
     "by_status": {
       "rejected": 7,
       "cleared": 58,
-      "inspected": 82,
+      "inspected": 84,
       "candidate": 1
     }
   },
-  "revision": 2053
+  "youtube": {
+    "V01": {
+      "gate": "ready_for_publish_approval",
+      "upload": "waiting_upload",
+      "package": "selected",
+      "schedule": "confirmed"
+    }
+  },
+  "revision": 2091
 }

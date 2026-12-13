@@ -41,7 +41,7 @@ const data = (over: Partial<ProjectData> = {}): ProjectData => ({
 describe('progress', () => {
   it('weights stage statuses and finds the first unfinished stage', () => {
     const list = stageList(episode({ stages: stages({ research: 'done', outline: 'review', intro: 'in_progress' }) as any }));
-    expect(progressOf(list)).toBeCloseTo((1 + 0.75 + 0.4) / 9, 3);
+    expect(progressOf(list)).toBeCloseTo((1 + 0.75 + 0.4) / 10, 3); // 10 stages incl. publish
     expect(nextStage(list)).toBe('outline');
   });
   it('treats a missing episode as all unknown', () => {

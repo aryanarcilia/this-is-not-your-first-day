@@ -48,6 +48,28 @@ export class PythonService {
     return next;
   }
 
+  /** Run a read-only domain tool that prints one JSON document (e.g. youtube_tool.py report --json). */
+  readTool<T>(script: string, args: string[]): Promise<T> {
+    const run = () =>
+      new Promise<T>((resolve, reject) => {
+        execFile(
+          this.python,
+          [path.join(this.repo.root, script), ...args],
+          { cwd: this.repo.root, timeout: 120_000, maxBuffer: 32 * 1024 * 1024, env: { ...process.env, PYTHONIOENCODING: 'utf-8' } },
+          (err, stdout, stderr) => {
+            try {
+              resolve(JSON.parse(stdout) as T);
+            } catch {
+              reject(new UnprocessableEntityException({ statusCode: 422, message: `${script}: ${(stderr || err?.message || 'no output').slice(0, 500)}` }));
+            }
+          },
+        );
+      });
+    const next = this.queue.then(run, run);
+    this.queue = next.catch(() => undefined);
+    return next;
+  }
+
   /** Run a write command; maps failures to HTTP 409 (conflict) / 422 (rejected). */
   async write(args: string[]): Promise<StudioResult> {
     const res = await this.raw(args);

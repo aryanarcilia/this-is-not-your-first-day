@@ -28,7 +28,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import studio_store as store  # noqa: E402
 
-STAGES = ["research", "outline", "intro", "script", "voice", "visuals", "sound", "edit", "qa"]
+STAGES = ["research", "outline", "intro", "script", "voice", "visuals", "sound", "edit", "qa", "publish"]
 LINE = re.compile(r"^\*\*(NARRATOR|ROLE_[A-Z0-9_]+):\*\*\s*(.+?)\s*$")
 SCENE = re.compile(r"^##\s+([A-Z]+[0-9]+[A-Za-z]?)\b\s*(?:[—–-]\s*)?(.*)$")
 SCENE_NOTE = re.compile(r"^\*\*(Giải thích cảnh|Coverage):\*\*\s*(.+)$")
@@ -475,6 +475,16 @@ def cmd_voice_casting(args):
     cmd_casting(args)
 
 
+def cmd_youtube(args):
+    # Studio's YouTube page: one revision-checked action through the domain tool (never calls YouTube).
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "youtube"))
+    from youtube_tool import apply_payload
+    try:
+        apply_payload(args.episode, json.loads(args.payload))
+    except (KeyError, ValueError) as exc:
+        raise store.DataError(f"payload không hợp lệ: {exc}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--json", action="store_true",
@@ -555,6 +565,9 @@ def main():
     p = sub.add_parser("voice-casting", help="offline casting proposals, approvals, audition plans and verdicts")
     p.add_argument("--episode", required=True)
     p.add_argument("--payload", required=True, help="JSON mutation with cast and script revisions")
+    p = sub.add_parser("youtube", help="YouTube package/gate/schedule/upload-record action via youtube_tool")
+    p.add_argument("--episode", required=True)
+    p.add_argument("--payload", required=True, help='JSON {"action", "video", "revision", ...}')
     for name in ("index", "show"):
         p = sub.add_parser(name)
         p.add_argument("--episode", required=True)
@@ -563,7 +576,7 @@ def main():
                "sync-script": cmd_sync_script, "asset": cmd_asset, "asset-bulk-clear": cmd_asset_bulk_clear,
                "validate": cmd_validate, "index": cmd_index, "show": cmd_show,
                "voice-review": cmd_voice_review, "voice-bulk-review": cmd_voice_bulk_review,
-               "voice-casting": cmd_voice_casting}[args.command]
+               "voice-casting": cmd_voice_casting, "youtube": cmd_youtube}[args.command]
     if not args.json:
         try:
             command(args)

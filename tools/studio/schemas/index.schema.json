@@ -54,6 +54,10 @@
       "items": {
         "type": "object"
       }
+    },
+    "youtube": {
+      "type": "object",
+      "description": "Per video: package / gate / upload / current schedule status (from youtube.json)"
     }
   },
   "$id": "index.schema.json"

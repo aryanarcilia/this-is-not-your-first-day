@@ -35,6 +35,7 @@ KINDS = {
     "sounds": ("sounds.schema.json", "sounds.json"),
     "assets": ("assets.schema.json", "assets.json"),
     "timeline": ("timeline.schema.json", "timeline/part{part:02d}.json"),
+    "youtube": ("youtube.schema.json", "youtube.json"),
     "index": ("index.schema.json", "index.json"),
 }
 
@@ -204,6 +205,7 @@ def empty(kind, episode):
         "sounds": {"cues": []},
         "assets": {"assets": []},
         "voice_cast": {"allow_shared_voices": False, "roles": {}, "pronunciations": {}},
+        "youtube": {"videos": {}},
     }[kind]}
 
 
@@ -360,6 +362,10 @@ def build_index(episode, repo=None):
         "sounds": {"cues": _count(sounds["cues"], "status"),
                    "candidates": sum(len(c["candidates"]) for c in sounds["cues"])},
         "assets": {"by_type": _count(assets["assets"], "type"), "by_status": _count(assets["assets"], "status")},
+        "youtube": {vid: {"gate": v["gate"]["status"], "upload": v["upload"]["status"],
+                          "package": v["package"]["status"],
+                          "schedule": next((e["status"] for e in reversed(v["schedule"]) if e["status"] != "cancelled"), None)}
+                    for vid, v in load(episode, "youtube", repo=repo, default=empty("youtube", episode))["videos"].items()},
     }
 
 

@@ -116,6 +116,10 @@ Lines of a role with `provider: elevenlabs` never go through `--confirm` alone:
 2. `synth --dry-run` writes the preview `data/voice_runs/partNN/preview-vN.json`
    (+ `.md`: exact text sent, characters, credit estimate, approval code) and
    prints the part budget (default **10,000 credits per part**, user 2026-12-06).
+   **Quality before credits** (user, 2026-12-13): if a part needs more for
+   proper emotion (tags, retakes of peak lines), propose a higher ceiling
+   (`trần <N>`) with the reason; never cut tags, downgrade a line or move a
+   role back to Aryice to save credits. The approval-by-code gate stays.
 3. **Approval in chat (user, 2026-12-06: "xác nhận trong chat cho gọn").** Show
    the user, in Vietnamese, the preview's table (lines, tagged text, characters,
    credits, part budget) and its **code**, with the reply format

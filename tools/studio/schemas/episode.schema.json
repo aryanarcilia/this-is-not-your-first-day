@@ -344,6 +344,35 @@
               ]
             }
           }
+        },
+        "publish": {
+          "type": "object",
+          "required": [
+            "status",
+            "note_vi",
+            "updated_at"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "unknown",
+                "not_started",
+                "in_progress",
+                "review",
+                "done",
+                "blocked"
+              ]
+            },
+            "note_vi": {
+              "type": "string"
+            },
+            "updated_at": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
         }
       }
     },

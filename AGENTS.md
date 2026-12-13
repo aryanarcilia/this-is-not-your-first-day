@@ -122,6 +122,13 @@ and sample scripts do not override it.
   preview the user approves in chat by quoting its code (`duyệt <CODE>`;
   user, 2026-12-06), recorded verbatim with `el approve --code --user-said`;
   ceiling 10,000 credits per part. Voice search/shortlist: caster skill "Second provider".
+  **Provider by emotional range, whole episode (user, 2026-12-13):** before
+  casting a role, scan every moment it has across the whole episode (caster
+  skill §2b, `voice/EMOTION_MAP.md`). Any high/peak emotion (scream, breakdown,
+  panic, sobbing, rage...) → ElevenLabs for that role from its first line, so
+  finished parts never need re-rendering. **Quality before credits:** cost is
+  never a reason to choose Aryice or cut tags; propose a higher part ceiling
+  instead (the approval-by-code gate stays).
 - Timeline is a default step (user, 2026-11-29): once every line of a part has
   a take, or the timeline is `STALE`, run `tools/timeline/timeline_tool.py
   build` without being asked (producer skill, step 6). CapCut voice presets per
@@ -136,6 +143,27 @@ and sample scripts do not override it.
   (`templates/CAPCUT_EDIT_TEMPLATE.md`); check actual picture/video, voice,
   SFX, music and effects against it before saving. An unresolved placeholder
   is not coverage (user, 2026-12-03).
+- **YouTube package and upload handoff (user, 2026-12-13):** when the user
+  approves the CapCut draft containing a video's last part, after the learning
+  pass, build the package with `.agents/skills/scp-youtube-packaging/SKILL.md`
+  (titles, thumbnail pairs, description, chapters, credit block checked against
+  `assets.json`; copyright and credits are the critical part), then the
+  uploader handoff with `.agents/skills/scp-youtube-upload-handoff/SKILL.md`
+  (another person uploads; the handoff page is the video's final result).
+  Data `data/youtube.json` via `tools/youtube/youtube_tool.py`; Studio page
+  `/projects/SCP-XXXX/youtube`. Thumbnail bases are AI-generated after prompt
+  approval; required attributions stay in the description, per-file credits in
+  the pinned comment. Never upload, schedule or publish.
+  **Title and thumbnail taste (user, 2026-12-13):** title is the file's own
+  name in its series form (`[ADMONITION] SCP-6820: Termination Attempt`,
+  `[DELETED] B L A C K B O X`; standalone `SCP-XXXX: <Name>`), never a
+  story-hook title. Thumbnail is file key art: the SCP's own image in its most
+  threatening state, ghost double-exposure of related entities, `SCP-XXXX`
+  large + name + series mark.
+- **Series identity kit, step 0 of every new SCP (user, 2026-12-13):** ask
+  standalone or series and confirm the kit in `production/SERIES_IDENTITY.md`
+  (title prefix/form, opening line or card, logo, thumbnail mark, ident) before
+  research; every video of that series uses it.
 - Active workflow: `production/WORKFLOW.md`. Aryice Voice, then whole-episode
   visual/VFX/SFX preparation, then CapCut. Never imply media has been made.
 - `progress/CURRENT_STATE.md` records decisions and actual completion.

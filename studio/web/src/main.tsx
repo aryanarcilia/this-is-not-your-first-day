@@ -11,6 +11,7 @@ import { HandbookPage } from './pages/HandbookPage';
 import { ProjectPage } from './pages/ProjectPage';
 import { ProjectsPage } from './pages/ProjectsPage';
 import { SyncPage } from './pages/SyncPage';
+import { YoutubePage } from './pages/YoutubePage';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
@@ -21,6 +22,7 @@ createRoot(document.getElementById('root')!).render(
             <Route index element={<ProjectsPage />} />
             <Route path="projects/:id" element={<ProjectPage />} />
             <Route path="projects/:id/assets" element={<AssetsPage />} />
+            <Route path="projects/:id/youtube" element={<YoutubePage />} />
             <Route path="sync" element={<SyncPage />} />
             <Route path="handbook" element={<HandbookPage />} />
             <Route path="file" element={<FilePage />} />

@@ -14,7 +14,10 @@ Updated: 2026-11-29.
   voice), proposed per character by the `scp-voice-caster` skill and approved by
   the user in `production/SCP-XXXX/data/voice_cast.json`. ElevenLabs voice search
   happens at casting, after the part's script is synced (role inventory);
-  spending is approved in chat by preview code. Plan:
+  spending is approved in chat by preview code. Provider per role is decided
+  from an emotional peak scan of the whole episode (`voice/EMOTION_MAP.md`,
+  caster skill §2b): any high/peak moment → ElevenLabs for the whole episode;
+  quality before credits (user, 2026-12-13). Plan:
   `production/ELEVENLABS_INTEGRATION_PLAN.md`.
 - Production: `scp-voice-producer` skill. Data per the studio contract
   (`scp-studio-data`): line spine `data/script/partNN.json`, takes/review

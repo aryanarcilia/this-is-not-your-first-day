@@ -60,6 +60,38 @@ checked in the `VOICE_LIBRARY.md` registry first. **Reuse** a voice already
 approved in an earlier episode unless the continuity is different. If you
 change it, give the reason.
 
+## 2b. Emotional peak scan, whole episode, before any provider choice (user, 2026-12-13)
+
+Aryice voices cannot carry strong emotion (screaming, breakdown, panic,
+sobbing, rage, desperate pleading, terrified whisper, manic laughter). A role
+cast on Aryice that later hits such a peak forces a recast **and a re-render
+of every part already voiced**. So the provider is decided once per role,
+from the role's **whole-episode arc**, not from the current part's lines.
+
+1. When a role is first cast (normally the first part it speaks in), read
+   every scene it appears in across the **whole episode**: approved parts'
+   scripts, `scripts-en/SCP-XXXX/outline.md` (including its dialogue table),
+   `research/SCP-XXXX/SOURCE_DIGEST.md` and the primary spans of its exchanges.
+   Later parts not yet written still count: judge from the source.
+2. Write or update `production/SCP-XXXX/voice/EMOTION_MAP.md`: one block per
+   role with each emotional moment (part/scene or source span, what happens,
+   intensity **thấp / vừa / cao / đỉnh**, the delivery it needs, e.g. hét,
+   khóc, run giọng, cười điên, thì thầm sợ hãi).
+3. Provider rule:
+   - Any **cao/đỉnh** moment anywhere in the episode → **ElevenLabs for that
+     role from its first line**, kept for the whole episode.
+   - Uncertain whether a moment is high → treat it as high (ElevenLabs).
+   - Aryice only for roles whose whole arc stays thấp/vừa (calm, clinical,
+     bureaucratic, document voices).
+   - **Quality before credits** (user, 2026-12-13): credit cost is never a
+     reason to choose Aryice, a weaker voice or to skip tags. Report the cost;
+     do not optimise against it.
+4. NARRATOR: if the scan finds narrator peaks that `orbit` cannot carry, tell
+   the user and propose an audition; never change the narrator without them.
+5. Show the map's summary (vai → đỉnh cảm xúc → nhà cung cấp đề xuất) in the
+   casting table. Rescan when a later outline/script change adds a peak to an
+   Aryice role, and say so before that role renders more lines.
+
 ## 3. Match voices
 
 The pool is every stable voice; the narrator's current voice may be auditioned
@@ -89,8 +121,8 @@ python3 tools/voice/voice_tool.py cast --episode SCP-XXXX --role ROLE_X --voice 
 ```
 
 A role set this way stays `proposed`. Show the user, in Vietnamese, a table with
-these columns: vai, hồ sơ ngắn, giọng đề xuất, lý do, giọng dự phòng, cảnh đối
-thoại, độ tương phản. Offer an audition for any role that is uncertain. Use the
+these columns: vai, hồ sơ ngắn, đỉnh cảm xúc trong cả tập (§2b), nhà cung cấp,
+giọng đề xuất, lý do, giọng dự phòng, cảnh đối thoại, độ tương phản. Offer an audition for any role that is uncertain. Use the
 role's most characteristic line, and state the number of jobs:
 
 ```sh
@@ -120,8 +152,10 @@ default `eleven_v4`). Plan and reasons: `production/ELEVENLABS_INTEGRATION_PLAN.
   orbit, O5-8, Gears, Genevieve, PHMD). The tool refuses a provider change for
   a role with rendered takes unless the user asks (`--force-recast`, then every
   part with that role is re-rendered).
-- New roles from P05 on: propose from **both pools**. Prefer ElevenLabs when
-  Aryice cannot give enough contrast or emotion; say why. Audition the
+- New roles from P05 on: the provider follows the §2b emotional peak scan
+  (any high/peak moment in the episode → ElevenLabs for the whole episode;
+  quality before credits). Also prefer ElevenLabs when Aryice cannot give
+  enough contrast; say why. Audition the
   ElevenLabs voice **next to the narrator's orbit** (provider colour can clash).
 - **Audio tags only for ElevenLabs roles.** Aryice cannot perform them. Tags
   live in `production/SCP-XXXX/voice/delivery/partNN.md`, never in the script;

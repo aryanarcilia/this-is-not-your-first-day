@@ -34,6 +34,9 @@ export function Layout() {
                 <NavLink to={`/projects/${p.id}/assets`} className={({ isActive }) => `${nav({ isActive })} pl-6 text-xs`}>
                   Assets
                 </NavLink>
+                <NavLink to={`/projects/${p.id}/youtube`} className={({ isActive }) => `${nav({ isActive })} pl-6 text-xs`}>
+                  YouTube
+                </NavLink>
               </div>
             ))}
           </div>

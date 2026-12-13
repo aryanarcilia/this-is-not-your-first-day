@@ -1,0 +1,266 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "youtube",
+  "description": "data/youtube.json. YouTube packaging, rights gate, publication schedule, uploader handoff and upload record of each video (V01...) of one project. Written only by tools/youtube/youtube_tool.py (directly or via studio.py youtube). Never uploads, schedules or publishes on YouTube: every status here is a local record of a decision or of what the creator reported.",
+  "type": "object",
+  "required": ["schema_version", "episode", "updated_at", "videos"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "episode": {"type": "string", "pattern": "^SCP-[A-Za-z0-9-]+$"},
+    "updated_at": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T"},
+    "revision": {"type": "integer", "minimum": 1},
+    "videos": {
+      "type": "object",
+      "propertyNames": {"type": "string", "pattern": "^V\\d{2}$"},
+      "additionalProperties": {"$ref": "#/$defs/video"}
+    }
+  },
+  "$defs": {
+    "decision": {
+      "type": "object",
+      "description": "A creator decision. value null = not decided. by 'user' only on the user's own word (user_said quotes it); 'proposed' = assistant proposal.",
+      "required": ["value", "by", "user_said", "at"],
+      "properties": {
+        "value": {"type": ["boolean", "null"]},
+        "by": {"enum": ["user", "proposed", null]},
+        "user_said": {"type": ["string", "null"]},
+        "at": {"type": ["string", "null"]},
+        "note_vi": {"type": "string"}
+      }
+    },
+    "title": {
+      "type": "object",
+      "required": ["id", "text", "angle", "promise_vi", "status"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^T\\d{2}$"},
+        "text": {"type": "string"},
+        "angle": {"type": "string"},
+        "promise_vi": {"type": "string"},
+        "status": {"enum": ["candidate", "selected", "rejected"]}
+      }
+    },
+    "pair": {
+      "type": "object",
+      "required": ["id", "title_id", "concept_vi", "overlay", "honesty_vi", "image_request_ids", "status"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^P\\d{2}$"},
+        "title_id": {"type": "string", "pattern": "^T\\d{2}$"},
+        "concept_vi": {"type": "string"},
+        "overlay": {"type": "string", "description": "English text composed locally on the thumbnail; empty = no overlay"},
+        "honesty_vi": {"type": "string", "description": "Where the video pays off this promise (first minute + full video)"},
+        "image_request_ids": {"type": "array", "items": {"type": "string"}},
+        "status": {"enum": ["candidate", "selected", "rejected"]}
+      }
+    },
+    "chapter": {
+      "type": "object",
+      "required": ["label", "anchor"],
+      "properties": {
+        "label": {"type": "string"},
+        "anchor": {"type": "string", "description": "'start' (0:00), a span label from exports/spans.json (e.g. V01-P03), or 'at:<seconds>' verified by the user"},
+        "offset_s": {"type": "number"}
+      }
+    },
+    "check": {
+      "type": "object",
+      "required": ["id", "status", "detail_vi"],
+      "properties": {
+        "id": {"type": "string"},
+        "status": {"enum": ["pass", "warn", "needs_creator", "fail"]},
+        "detail_vi": {"type": "string"},
+        "asset_ids": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "schedule_entry": {
+      "type": "object",
+      "required": ["id", "publish_at", "timezone", "status", "reason_vi", "evidence", "created_at", "history"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^S\\d{2}$"},
+        "publish_at": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?[+-]\\d{2}:\\d{2}$"},
+        "timezone": {"type": "string"},
+        "status": {"enum": ["proposed", "confirmed", "scheduled", "published", "cancelled"]},
+        "reason_vi": {"type": "string"},
+        "evidence": {"type": "string"},
+        "created_at": {"type": "string"},
+        "actual_published_at": {"type": ["string", "null"]},
+        "history": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["at", "status", "source", "reason_vi"],
+            "properties": {
+              "at": {"type": "string"},
+              "status": {"enum": ["proposed", "confirmed", "scheduled", "published", "cancelled"]},
+              "source": {"type": "string"},
+              "reason_vi": {"type": "string"}
+            }
+          }
+        }
+      }
+    },
+    "video": {
+      "type": "object",
+      "required": ["package", "upload_settings", "rights", "gate", "publication_approval", "schedule", "upload", "observations", "handoff"],
+      "properties": {
+        "package": {
+          "type": "object",
+          "required": ["status", "source_work", "titles", "pairs", "description", "credits_block", "pinned_comment", "tags", "chapters", "thumbnail", "updated_at"],
+          "properties": {
+            "status": {"enum": ["empty", "draft", "ready_for_selection", "selected"]},
+            "source_work": {
+              "type": "object",
+              "required": ["title", "authors", "url", "license", "license_url"],
+              "properties": {
+                "title": {"type": "string"},
+                "authors": {"type": "array", "items": {"type": "string"}},
+                "url": {"type": "string"},
+                "license": {"type": "string"},
+                "license_url": {"type": "string"}
+              }
+            },
+            "titles": {"type": "array", "items": {"$ref": "#/$defs/title"}},
+            "pairs": {"type": "array", "items": {"$ref": "#/$defs/pair"}},
+            "description": {"type": "string", "description": "Viewer-facing opening of the description (English). Chapters and credits are appended by the tool."},
+            "credits_block": {"type": "string", "description": "English attribution block appended to the description; checked against assets.json by the rights gate"},
+            "pinned_comment": {"type": ["string", "null"], "description": "Full per-file credit list or other pinned text (English)"},
+            "tags": {"type": "array", "items": {"type": "string"}},
+            "chapters": {"type": "array", "items": {"$ref": "#/$defs/chapter"}},
+            "thumbnail": {
+              "type": "object",
+              "required": ["asset_id", "mobile_qa"],
+              "properties": {
+                "asset_id": {"type": ["string", "null"]},
+                "mobile_qa": {
+                  "type": ["object", "null"],
+                  "required": ["at", "result", "note_vi"],
+                  "properties": {
+                    "at": {"type": "string"},
+                    "result": {"enum": ["pass", "fail"]},
+                    "note_vi": {"type": "string"}
+                  }
+                },
+                "style_vi": {"type": "string"}
+              }
+            },
+            "creator_decisions_vi": {"type": "array", "items": {"type": "string"}},
+            "updated_at": {"type": ["string", "null"]}
+          }
+        },
+        "upload_settings": {
+          "type": "object",
+          "required": ["made_for_kids", "ai_disclosure", "language", "category"],
+          "properties": {
+            "made_for_kids": {"$ref": "#/$defs/decision"},
+            "ai_disclosure": {"$ref": "#/$defs/decision"},
+            "language": {"type": "string"},
+            "category": {"type": "string"},
+            "captions": {"type": ["string", "null"]}
+          }
+        },
+        "rights": {
+          "type": "object",
+          "required": ["risk_acceptances", "exclusions"],
+          "properties": {
+            "risk_acceptances": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["asset_ids", "decision_vi", "user_said", "at"],
+                "properties": {
+                  "asset_ids": {"type": "array", "items": {"type": "string"}},
+                  "decision_vi": {"type": "string"},
+                  "user_said": {"type": "string"},
+                  "at": {"type": "string"}
+                }
+              }
+            },
+            "exclusions": {
+              "type": "array",
+              "description": "Registered assets the user confirmed are NOT in this video (so they need no credit)",
+              "items": {
+                "type": "object",
+                "required": ["asset_id", "reason_vi", "user_said", "at"],
+                "properties": {
+                  "asset_id": {"type": "string"},
+                  "reason_vi": {"type": "string"},
+                  "user_said": {"type": "string"},
+                  "at": {"type": "string"}
+                }
+              }
+            }
+          }
+        },
+        "gate": {
+          "type": "object",
+          "required": ["status", "checked_at", "render", "checks"],
+          "properties": {
+            "status": {"enum": ["not_run", "blocked", "needs_creator", "ready_for_publish_approval"]},
+            "checked_at": {"type": ["string", "null"]},
+            "render": {
+              "type": ["object", "null"],
+              "required": ["path", "sha256", "bytes", "duration_s", "draft", "expected_duration_s"],
+              "properties": {
+                "path": {"type": "string"},
+                "sha256": {"type": "string"},
+                "bytes": {"type": "integer"},
+                "duration_s": {"type": ["number", "null"]},
+                "draft": {"type": ["string", "null"]},
+                "expected_duration_s": {"type": ["number", "null"]},
+                "width": {"type": ["integer", "null"]},
+                "height": {"type": ["integer", "null"]}
+              }
+            },
+            "checks": {"type": "array", "items": {"$ref": "#/$defs/check"}},
+            "description_chars": {"type": ["integer", "null"]}
+          }
+        },
+        "publication_approval": {
+          "type": "object",
+          "required": ["status", "video_sha256", "user_said", "at"],
+          "properties": {
+            "status": {"enum": ["none", "approved"]},
+            "video_sha256": {"type": ["string", "null"]},
+            "user_said": {"type": ["string", "null"]},
+            "at": {"type": ["string", "null"]}
+          }
+        },
+        "schedule": {"type": "array", "items": {"$ref": "#/$defs/schedule_entry"}},
+        "upload": {
+          "type": "object",
+          "required": ["status", "youtube_url", "video_id", "recorded_at"],
+          "properties": {
+            "status": {"enum": ["waiting_upload", "uploaded"]},
+            "youtube_url": {"type": ["string", "null"]},
+            "video_id": {"type": ["string", "null"]},
+            "recorded_at": {"type": ["string", "null"]},
+            "user_said": {"type": ["string", "null"]}
+          }
+        },
+        "observations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["window_hours", "observed_at", "source", "metrics"],
+            "properties": {
+              "window_hours": {"enum": [24, 168, 672]},
+              "observed_at": {"type": "string"},
+              "source": {"type": "string"},
+              "metrics": {"type": "object", "additionalProperties": {"type": "number"}}
+            }
+          }
+        },
+        "handoff": {
+          "type": "object",
+          "required": ["generated_at", "path", "ready", "problems_vi"],
+          "properties": {
+            "generated_at": {"type": ["string", "null"]},
+            "path": {"type": ["string", "null"]},
+            "ready": {"type": "boolean"},
+            "problems_vi": {"type": "array", "items": {"type": "string"}},
+            "video_sha256": {"type": ["string", "null"]}
+          }
+        }
+      }
+    }
+  }
+}

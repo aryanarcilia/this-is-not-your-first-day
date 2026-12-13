@@ -1,8 +1,16 @@
 # SCP-6820 V01: credit và license
 
-Ngày lập: 2026-12-02. Cập nhật cho draft `SCP-6820-V01-r9` (phần mở ADMONITION + P00 +
-INTRO + P01 + P02). Khi thêm part mới, bổ sung asset của part đó vào cả hai mục dưới.
+Ngày lập: 2026-12-02. Cập nhật đến draft `SCP-6820-V01-r33` (P00–P06).
 Nguồn dữ liệu: `data/assets.json` (chỉ asset không bị loại).
+
+**Từ 2026-12-13:** khối credit đăng YouTube nằm trong `data/youtube.json`
+(`credits_block` trong mô tả: mọi ghi công bắt buộc, gọn theo nguồn;
+`pinned_comment`: danh sách chi tiết từng file), được
+`tools/youtube/youtube_tool.py check` đối chiếu với `assets.json`. Khối tiếng
+Anh ở mục 1 dưới đây là bản gốc để soạn khối đó, giữ làm lịch sử. Mục 2 (bảng
+kiểm license) vẫn cập nhật ở đây. Rủi ro TiengDong.com: user chấp nhận cho V01
+ngày 2026-12-13 ("3. Có (Chấp nhận rủi ro)"), ghi trong `youtube.json` →
+`rights.risk_acceptances`.
 
 ## 1. Khối dán vào description YouTube (tiếng Anh)
 

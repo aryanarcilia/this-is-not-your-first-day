@@ -3,7 +3,7 @@
 // data files on every request (data contract rule 6: derive, don't duplicate).
 import type { EpisodeDoc, StageProgress, StageStatus, Todo, TodoSeverity, Video } from '@studio/shared';
 
-export const STAGE_ORDER = ['research', 'outline', 'intro', 'script', 'voice', 'visuals', 'sound', 'edit', 'qa'];
+export const STAGE_ORDER = ['research', 'outline', 'intro', 'script', 'voice', 'visuals', 'sound', 'edit', 'qa', 'publish'];
 
 export const STAGE_LABEL_VI: Record<string, string> = {
   research: 'Nghiên cứu',
@@ -15,6 +15,7 @@ export const STAGE_LABEL_VI: Record<string, string> = {
   sound: 'SFX/Âm thanh',
   edit: 'Dựng CapCut',
   qa: 'QA',
+  publish: 'Đóng gói & đăng',
 };
 
 const WEIGHT: Record<StageStatus, number> = {
@@ -110,7 +111,7 @@ export function deriveTodos(d: ProjectData): Todo[] {
 
   // Documents
   const docs = d.episode?.docs ?? {};
-  const doneOrLater = (key: string) => STAGE_ORDER.indexOf(next ?? 'qa') > STAGE_ORDER.indexOf(key) || next === null;
+  const doneOrLater = (key: string) => STAGE_ORDER.indexOf(next ?? 'publish') > STAGE_ORDER.indexOf(key) || next === null;
   if (d.episode && !docs.brief) add('todo', 'docs', 'brief', 'Chưa có EPISODE_BRIEF.md', [`production/${d.id}`]);
   if (d.episode && !docs.research_notes && !doneOrLater('research'))
     add('todo', 'docs', 'research', 'Chưa có research notes', [`research/${d.id}`]);
@@ -176,6 +177,20 @@ export function deriveTodos(d: ProjectData): Todo[] {
   if (missing) add('todo', 'assets', 'missing', `${missing} asset đã đăng ký nhưng chưa có file`, [`${data}/assets.json`], { count: missing });
   const rights = count(assets, (a) => ['downloaded', 'generated', 'inspected'].includes(a.status));
   if (rights) add('review', 'assets', 'rights', `${rights} asset chưa xác nhận quyền sử dụng`, [`${data}/assets.json`], { count: rights });
+
+  // YouTube (index.youtube: per video gate / upload / schedule, from data/youtube.json)
+  const GATE_VI: Record<string, string> = {
+    not_run: 'chưa chạy final gate (cần export)', blocked: 'final gate đang bị chặn',
+    needs_creator: 'final gate chờ quyết định của bạn', ready_for_publish_approval: 'gói đã đạt gate, chờ bạn duyệt đăng',
+  };
+  for (const [vid, y] of Object.entries<any>(d.index?.youtube ?? {})) {
+    if (y.upload === 'uploaded') continue;
+    const sev: TodoSeverity = y.gate === 'ready_for_publish_approval' || y.package === 'ready_for_selection' ? 'review' : 'todo';
+    const what = y.package === 'ready_for_selection' ? 'gói YouTube chờ bạn chọn title + thumbnail' : GATE_VI[y.gate] ?? y.gate;
+    add(sev, 'youtube', vid, `${vid}: ${what}`, [`${data}/youtube.json`], {
+      detail_vi: y.schedule ? `Lịch đăng: ${y.schedule}` : 'Chưa có lịch đăng',
+    });
+  }
 
   const order: Record<TodoSeverity, number> = { blocker: 0, review: 1, todo: 2, info: 3 };
   return todos.sort((a, b) => order[a.severity] - order[b.severity]);

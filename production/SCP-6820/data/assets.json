@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-12T09:27:21+00:00",
+  "updated_at": "2026-12-13T14:05:03+00:00",
   "assets": [
     {
       "created_at": "2026-11-30T12:15:18+00:00",
@@ -1521,7 +1521,7 @@
     },
     {
       "created_at": "2026-12-02T04:53:28+00:00",
-      "updated_at": "2026-12-03T01:36:05+00:00",
+      "updated_at": "2026-12-13T10:23:56+00:00",
       "id": "IMG-P00-SCP-LOGO",
       "type": "image",
       "origin": "found",
@@ -1533,7 +1533,7 @@
         "site": "Wikimedia Commons",
         "page_url": "https://commons.wikimedia.org/wiki/File:SCP_Foundation_(emblem).svg",
         "file_url": null,
-        "creator": "SCP Foundation logo (Commons: designed by far2)"
+        "creator": "far2"
       },
       "license": {
         "name": "Commons ghi Public domain; SCP Wiki licensing guide ghi logo SCP là CC BY-SA 3.0 — credit như CC BY-SA 3.0 cho an toàn",
@@ -4661,7 +4661,7 @@
     },
     {
       "created_at": "2026-12-06T06:24:47+00:00",
-      "updated_at": "2026-12-06T06:24:47+00:00",
+      "updated_at": "2026-12-13T10:23:56+00:00",
       "id": "CLIP-M29-01",
       "type": "clip",
       "origin": "found",
@@ -4670,16 +4670,16 @@
       "parent_id": null,
       "request": null,
       "source": {
-        "site": null,
-        "page_url": null,
+        "site": "Pexels",
+        "page_url": "https://www.pexels.com/video/mesmerizing-close-up-of-industrial-gears-in-motion-31802320/",
         "file_url": null,
-        "creator": null
+        "creator": "Dominik Zítka"
       },
       "license": {
         "name": "Pexels License",
         "class": "ok",
         "evidence": "production/SCP-6820/assets/license-evidence/CLIP-M29-01.md",
-        "credit_text": null
+        "credit_text": "Video: Dominik Zítka / Pexels"
       },
       "tech": {
         "bytes": 24875873,
@@ -4742,7 +4742,7 @@
     },
     {
       "created_at": "2026-12-06T06:39:27+00:00",
-      "updated_at": "2026-12-06T06:39:27+00:00",
+      "updated_at": "2026-12-13T10:23:55+00:00",
       "id": "IMG-M25-W1",
       "type": "image",
       "origin": "found",
@@ -4751,16 +4751,16 @@
       "parent_id": null,
       "request": null,
       "source": {
-        "site": null,
-        "page_url": null,
+        "site": "SCP Wiki",
+        "page_url": "https://scp-wiki.wikidot.com/scp-2140",
         "file_url": null,
-        "creator": null
+        "creator": "Petrograd"
       },
       "license": {
         "name": "CC BY-SA 3.0",
         "class": "sharealike",
         "evidence": "production/SCP-6820/assets/license-evidence/IMG-M25-W1.md",
-        "credit_text": null
+        "credit_text": "\"Glyph3PetrogradFixed.png\" by Petrograd (SCP-2140), CC BY-SA 3.0; uses the SCP Foundation logo by far2"
       },
       "tech": {
         "bytes": 178404,
@@ -6383,7 +6383,90 @@
         }
       ],
       "notes": "User 'log ok' (v4, 2026-12-12)"
+    },
+    {
+      "created_at": "2026-12-13T14:04:48+00:00",
+      "updated_at": "2026-12-13T14:04:48+00:00",
+      "id": "IMG-THUMB-V01-04",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-THUMB-V01-04-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-THUMB-V01-04-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-THUMB-V01-04"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-THUMB-V01-04-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "8dfc3476f1f9f23a1ae7ec3b1d0355521c066d16c44b8d2226834ab98a6113f3",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": null,
+          "line_ids": [],
+          "note": "Lớp bóng mờ SCP-682 cho thumbnail P04: chỉ để ghép chồng (screen) lên ảnh lõi RAGE-STATE, nằm phía phải sau lõi; nền đen tuyệt đối để ghép sạch"
+        }
+      ],
+      "notes": "user 2026-12-13 chọn 'V01-P04-mock-v3' (có lớp 682 này); lớp bóng mờ trong thumbnail V01"
+    },
+    {
+      "created_at": "2026-12-13T14:05:03+00:00",
+      "updated_at": "2026-12-13T14:05:03+00:00",
+      "id": "IMG-THUMB-V01-P04",
+      "type": "image",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/images/thumbnails/IMG-THUMB-V01-P04.jpg",
+      "sidecar": null,
+      "parent_id": "IMG-M04-03",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "CC BY-SA 3.0 (adaptation)",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M04-03.md",
+        "credit_text": "Thumbnail: SCP-6820 core image by syuzhet (scp-wiki.wikidot.com/scp-6820), CC BY-SA 3.0; recoloured and composited with AI-generated layers; text added"
+      },
+      "tech": {
+        "mime": "image/jpeg",
+        "bytes": 278097,
+        "sha256": "c7d092472b9584d16618482c95155b39f09b2a18f850b66e41d015f06c0c5f67",
+        "width": 1920,
+        "height": 1080,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": null,
+          "line_ids": [],
+          "note": "YouTube thumbnail V01 P04"
+        }
+      ],
+      "notes": "User chọn 'V01-P04-mock-v3' (2026-12-13). Ghép local bằng production/SCP-6820/capcut/thumbnail-drafts/V01-P04-mock.py: nền IMG-M04-03 (CC BY-SA 3.0, syuzhet) chỉnh màu RAGE-STATE; lớp bóng mờ IMG-M34-04 (SCP-3125, AI), IMG-M28-01 (SCP-079, AI), IMG-THUMB-V01-04 (SCP-682, AI); chữ Bebas Neue (SIL OFL). Bản 320x180: production/SCP-6820/assets/images/thumbnails/IMG-THUMB-V01-P04.320x180.jpg"
     }
   ],
-  "revision": 226
+  "revision": 231
 }

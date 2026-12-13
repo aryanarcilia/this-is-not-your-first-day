@@ -207,6 +207,11 @@ Every episode has `production/SCP-XXXX/CREDITS.md` with:
    is unverified, what the user still has to do.
 3. Rejected assets (no credit needed).
 
+From 2026-12-13 the publishable block lives in `data/youtube.json`
+(`credits_block` + `pinned_comment`) and is checked against `assets.json` by
+`tools/youtube/youtube_tool.py check` (`scp-youtube-packaging`); the block in
+CREDITS.md is the history it was built from. Keep the Vietnamese table current.
+
 Whenever an asset is kept/downloaded or a part is added to the video, add it to
 both the block and the table in the same turn (sound-finder, image-prompter and
 voice work point here). Build the list from `data/assets.json` (non-rejected
@@ -231,3 +236,5 @@ same turn, without being asked, run the part's full learning pass:
    --part N --phase script|voice|edit --summary "<Vietnamese>"`.
 5. `learning_audit.py audit` must show the part `OK` with 0 open signals;
    include a short Vietnamese summary of what was learned in the reply.
+6. If that part is the **last part of a video**, continue in the same turn with
+   the YouTube package (`scp-youtube-packaging`, trigger 1).

@@ -52,6 +52,7 @@ production/SCP-XXXX/
 │   ├── sounds.json               sound cues → candidates → selection
 │   ├── assets.json               every media file: provenance, license, status, uses
 │   ├── timeline/partNN.json      line timings, gaps, subtitle cues of the assembled voice
+│   ├── youtube.json              per video: package, rights decisions, gate, schedule, handoff, upload record
 │   └── index.json                DERIVED summary for dashboards (never edit)
 ├── assets/ voice/raw/ voice/auditions/ voice/assembled/   ← media binaries (git-ignored)
 ├── subtitles/partNN.en.srt, partNN.map.md   ← exports generated from data/timeline (tracked)
@@ -122,7 +123,9 @@ for human readers.
    - `images.approve` (draft → approved);
    - `voice_cast` role `approved`;
    - voice `review` with `actor: user`;
-   - sound `select`.
+   - sound `select`;
+   - youtube pair `select`, settings, risk acceptance, exclusions, publication
+     approval, schedule confirmation, upload record (`user_said` quotes the user).
    The AI may record a verdict the user gave in chat. It must never invent one.
 9. **Paths** are repository-relative POSIX. **Times** are UTC ISO-8601.
    Fields meant for the user in Vietnamese end in `_vi`; audience English has no suffix.
@@ -149,6 +152,10 @@ for human readers.
 | sound candidate | candidate · rejected · selected · downloaded · failed | — |
 | asset | candidate · missing · downloaded · generated · inspected · cleared · rejected | user clears the rights |
 | timeline (derived) | provisional (estimated) · current · stale (`inputs_hash` mismatch) | none (rebuild) |
+| youtube package | empty · draft · ready_for_selection · selected | user selects a title+thumbnail pair |
+| youtube gate | not_run · blocked · needs_creator · ready_for_publish_approval | user approves publication of that export (sha256) |
+| youtube schedule entry | proposed · confirmed · scheduled · published · cancelled | user confirms; scheduled/published as reported |
+| youtube upload | waiting_upload · uploaded | user reports the link |
 
 Voice records may include optional `review_history[]`: append-only snapshots
 of the schema-validated `review` object. The Studio voice review endpoint calls
@@ -178,7 +185,9 @@ Domain tools:
 - `tools/voice/voice_tool.py` for cast, audition, synth, review and report;
 - `tools/image-generation/image_tool.py` for request, approve, generate, review and list;
 - `tools/audio-library/sfx_tool.py` for cue, search, select, reject, fetch and list;
-- `tools/timeline/timeline_tool.py` for build and show (assembled voice, SRT, time map).
+- `tools/timeline/timeline_tool.py` for build and show (assembled voice, SRT, time map);
+- `tools/youtube/youtube_tool.py` for the YouTube package, credit checks, gate, schedule,
+  handoff and upload record (`scp-youtube-packaging`, `scp-youtube-upload-handoff`).
 
 Run `validate` after any multi-step session and before reporting a stage as
 done.
