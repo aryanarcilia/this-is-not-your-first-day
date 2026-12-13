@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "preview": "preview-v3.json",
+  "preview_sha256": "93d8503549f783d8a1bcea94da364002c68811e24b1a50c043816adb8ffc900e",
+  "entries": {
+    "P05-M32-007": {
+      "status": "done",
+      "fingerprint": "d6f0afd253a7a40a56dcd0921ab93651f335208eeb7878c1a90d8c1b8c0afacc",
+      "characters": 19,
+      "credits_estimate": 19,
+      "quota_before": 3138,
+      "started_at": "2026-12-08T14:40:14+00:00",
+      "request_id": "tNoxWMyvULDAcXLaxr5Q",
+      "finished_at": "2026-12-08T14:40:15+00:00",
+      "note": "take 2, 1.84 s",
+      "quota_after": 3138
+    },
+    "P05-M32-010": {
+      "status": "done",
+      "fingerprint": "a7aed3da364fe7c90b3281cae728bc92f5bdf0fe0e11ecaa1fa8fcb802187f3d",
+      "characters": 45,
+      "credits_estimate": 45,
+      "quota_before": 3138,
+      "started_at": "2026-12-08T14:40:22+00:00",
+      "request_id": "SGfQsXUI3bVU6GyilQzt",
+      "finished_at": "2026-12-08T14:40:23+00:00",
+      "note": "take 2, 2.32 s",
+      "quota_after": 3138
+    },
+    "P05-M32-012": {
+      "status": "done",
+      "fingerprint": "fd8d2e49c957376dfd78ca6953cc573369bc074d13e256371b55b886d364cd6a",
+      "characters": 43,
+      "credits_estimate": 43,
+      "quota_before": 3138,
+      "started_at": "2026-12-08T14:40:30+00:00",
+      "request_id": "iWUUqXAlHmFpOTAqoeXn",
+      "finished_at": "2026-12-08T14:40:31+00:00",
+      "note": "take 2, 2.0 s",
+      "quota_after": 3138
+    },
+    "P05-M33-001": {
+      "status": "done",
+      "fingerprint": "27893c2db421f271469f3acf158be66992d34e376b610b6d0d2d6762b04ad4c0",
+      "characters": 55,
+      "credits_estimate": 55,
+      "quota_before": 3138,
+      "started_at": "2026-12-08T14:40:38+00:00",
+      "request_id": "lEINtotuMbWBXHlByJ60",
+      "finished_at": "2026-12-08T14:40:39+00:00",
+      "note": "take 2, 3.52 s",
+      "quota_after": 3138
+    },
+    "P05-M34-005": {
+      "status": "done",
+      "fingerprint": "17aad2a04d40a9d227ce17b8ff57571437f733e9f89e99fc69d9b668a4041909",
+      "characters": 78,
+      "credits_estimate": 78,
+      "quota_before": 3138,
+      "started_at": "2026-12-08T14:40:46+00:00",
+      "request_id": "Jr8aTEE6aLQXig7MJfgy",
+      "finished_at": "2026-12-08T14:40:48+00:00",
+      "note": "take 2, 4.64 s",
+      "quota_after": 3300
+    },
+    "P05-M35-002": {
+      "status": "done",
+      "fingerprint": "e885ad8868fff0a201b6ac165b0420dcc20e714d29f598725c5ccca109abc7fa",
+      "characters": 55,
+      "credits_estimate": 55,
+      "quota_before": 3300,
+      "started_at": "2026-12-08T14:40:54+00:00",
+      "request_id": "WTaD33BczJLQVkA84lwE",
+      "finished_at": "2026-12-08T14:40:56+00:00",
+      "note": "take 2, 3.44 s",
+      "quota_after": 3300
+    }
+  }
+}

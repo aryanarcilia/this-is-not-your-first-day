@@ -230,14 +230,42 @@ def effective_spoken_text(text, cast):
         text = re.sub(rf"(?<!\w){re.escape(written)}(?!\w)", lambda _m: spoken, text)
     return text
 
-def take_matches(line, take, cast=None):
+ELEVENLABS_DEFAULT_MODEL = "eleven_v4"
+
+
+def role_provider(entry):
+    """'aryice' (default, also for every legacy entry) or 'elevenlabs'."""
+    return (entry or {}).get("provider") or "aryice"
+
+
+def role_model(entry, cast=None):
+    return (entry or {}).get("model_id") or ((cast or {}).get("elevenlabs") or {}).get("default_model") \
+        or ELEVENLABS_DEFAULT_MODEL
+
+
+def take_matches(line, take, cast=None, voice_line=None):
+    """A take is current when text, approved provider + voice (+ model, settings and
+    tagged delivery for ElevenLabs) and the effective spoken text all still match.
+    Mirrored by takeMatches() in studio/server/src/assets/media.ts."""
     if take["text_hash"] != line["text_hash"]:
         return False
     if cast is None:
         return True  # Legacy callers without a cast document.
     entry = cast.get("roles", {}).get(line["role"], {})
-    return (entry.get("status") == "approved" and take.get("voice") == entry.get("voice")
-            and (take.get("spoken_text") or line["text"]) == effective_spoken_text(line["text"], cast))
+    spoken = effective_spoken_text(line["text"], cast)
+    if not (entry.get("status") == "approved" and take.get("voice") == entry.get("voice")
+            and (take.get("spoken_text") or line["text"]) == spoken):
+        return False
+    provider = role_provider(entry)
+    if (take.get("provider") or "aryice") != provider:
+        return False
+    if provider == "elevenlabs":
+        if take.get("model_id") != role_model(entry, cast) or take.get("voice_settings") != entry.get("voice_settings"):
+            return False
+        expected = ((voice_line or {}).get("delivery") or {}).get("text") or spoken
+        if (take.get("delivery_text") or spoken) != expected:
+            return False
+    return True
 
 def voice_state(line, voice_line, cast=None):
     """Derived state of one script line's voice: not_rendered|stale|rendered|needs_retake|approved."""
@@ -251,7 +279,7 @@ def voice_state(line, voice_line, cast=None):
     if current:
         return "rendered"
     if voice_line["takes"]:
-        return "stale" if any(not take_matches(line, t, cast) for t in voice_line["takes"]) else "not_rendered"
+        return "stale" if any(not take_matches(line, t, cast, voice_line) for t in voice_line["takes"]) else "not_rendered"
     return "not_rendered"
 
 
@@ -272,7 +300,7 @@ def timeline_inputs_hash(lines, voice, settings, cast=None):
 
 def current_take(line, voice_line, cast=None):
     takes = [t for t in (voice_line or {}).get("takes", [])
-             if t["status"] in {"generated", "chosen"} and take_matches(line, t, cast)]
+             if t["status"] in {"generated", "chosen"} and take_matches(line, t, cast, voice_line)]
     chosen = [t for t in takes if t["status"] == "chosen"]
     return (chosen or takes or [None])[-1]
 

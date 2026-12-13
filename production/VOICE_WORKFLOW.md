@@ -9,9 +9,13 @@ Updated: 2026-11-29.
 - This replaces Read Aloud as the active production-tool label.
 - Editor: CapCut.
 - Narrator voice: default **`orbit`**, recastable (user decision 2026-11-29).
-- Other roles: stable Aryice voices only, proposed per character by the
-  `scp-voice-caster` skill and approved by the user in
-  `production/SCP-XXXX/data/voice_cast.json`.
+- Other roles: stable Aryice voices, or ElevenLabs `eleven_v4` voices for new
+  roles from SCP-6820 P05 on (user 2026-12-06; roles already voiced keep their
+  voice), proposed per character by the `scp-voice-caster` skill and approved by
+  the user in `production/SCP-XXXX/data/voice_cast.json`. ElevenLabs voice search
+  happens at casting, after the part's script is synced (role inventory);
+  spending is approved in chat by preview code. Plan:
+  `production/ELEVENLABS_INTEGRATION_PLAN.md`.
 - Production: `scp-voice-producer` skill. Data per the studio contract
   (`scp-studio-data`): line spine `data/script/partNN.json`, takes/review
   `data/voice/partNN.json`; schemas in `tools/studio/schemas/`.

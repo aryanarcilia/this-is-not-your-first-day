@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "preview": "preview-v5.json",
+  "preview_sha256": "351c1ded2785ead65071b3939fced22f86ceb41c86543f1f6275269e2f6d1b9d",
+  "entries": {
+    "ROLE_O5_12:P05-M33-007:eaNNqnkhfRYVtX7U7VLj": {
+      "status": "done",
+      "fingerprint": "bcf82bed5b85b95ed59711d1922af874cd61332a426458f5652d41069d5c5a5e",
+      "characters": 35,
+      "credits_estimate": 35,
+      "quota_before": 1006,
+      "started_at": "2026-12-08T13:14:27+00:00",
+      "request_id": "ifVkyPHrIQsGHdImZF8Z",
+      "finished_at": "2026-12-08T13:14:29+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_O5_12/ROLE_O5_12-EL-Clara-Emotional-Dramatic-and-P-eaNNqnkh-preview-v5.wav",
+      "quota_after": 1006
+    },
+    "ROLE_O5_12:P05-M33-007:30Bu3NdpCkBMOF2yyBwC": {
+      "status": "done",
+      "fingerprint": "f2eb5314ccfa80f83879e31ef041355f56a066d5abce556d5aab7f71d4337773",
+      "characters": 35,
+      "credits_estimate": 35,
+      "quota_before": 1006,
+      "started_at": "2026-12-08T13:14:37+00:00",
+      "request_id": "lyBFPVpC5t0NE9e1FDXA",
+      "finished_at": "2026-12-08T13:14:40+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_O5_12/ROLE_O5_12-EL-Natasha-Upset-Clear-and-Seriou-30Bu3Ndp-preview-v5.wav",
+      "quota_after": 1006
+    },
+    "ROLE_O5_12:P05-M33-007:dAlhI9qAHVIjXuVppzhW": {
+      "status": "done",
+      "fingerprint": "2514dbafdba24736577bb611f0a4e2aea92436cabc6c60247a8d0fc40915f018",
+      "characters": 35,
+      "credits_estimate": 35,
+      "quota_before": 1006,
+      "started_at": "2026-12-08T13:14:46+00:00",
+      "request_id": "Xl6tkUOsjPOHMJcgY1aS",
+      "finished_at": "2026-12-08T13:14:49+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_O5_12/ROLE_O5_12-EL-Tamsin-Engaging-British-storyt-dAlhI9qA-preview-v5.wav",
+      "quota_after": 1006
+    }
+  }
+}

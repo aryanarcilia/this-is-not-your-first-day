@@ -1,0 +1,17 @@
+extracted English words: 1160  (~7.7 min at 150 wpm)
+      92 words | cum   0.6 min | M37 — Kế hoạch của Genevieve
+      47 words | cum   0.9 min | M38 — Dữ liệu bị mất
+      33 words | cum   1.1 min | M41 — Một tệp khác
+      74 words | cum   1.6 min | M42 — Perfect
+     365 words | cum   4.1 min | M43 — Hồ sơ bị lật
+     230 words | cum   5.6 min | M44 — Addendum B
+      95 words | cum   6.2 min | M45 — Lời cảnh báo
+     206 words | cum   7.6 min | M39 — Kết quả (đặt cuối part theo PA-B)
+research/SCP-6820/notes.md: 0 secondary-only 5-grams
+research/SCP-6820/SOURCE_DIGEST.md: 0 secondary-only 5-grams
+research/SCP-6820/inbox/01-reddit-18uc3h4.md: 0 secondary-only 5-grams
+research/SCP-6820/inbox/02-user-paste-2719-explainer.md: 0 secondary-only 5-grams
+research/SCP-6820/sources/reddit/18uc3h4-retrieval-log.md: 0 secondary-only 5-grams
+research/SCP-6820/sources/reddit/R1-notes.md: 0 secondary-only 5-grams
+research/SCP-6820/sources/declass/scpexplained-2719-notes.md: 0 secondary-only 5-grams
+NOTE: lexical check only; ideas/structure need a separate review.

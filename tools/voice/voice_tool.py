@@ -12,6 +12,14 @@ Writes  data/voice/partNN.json    (takes + review per line ID)
   synth     render lines with the APPROVED cast
   review    record the user's verdict (choose take, needs_retake, approved, note)
   report    voice progress per part/role
+  delivery  lint + compile audio-tag delivery (ElevenLabs roles only) into data/voice/partNN.json
+  el        ElevenLabs: preflight, search (Voice Library, free), shortlist, add, approve, status
+
+Providers (user 2026-12-06): a role is "aryice" (default) or "elevenlabs".
+Aryice cannot perform audio tags: tags live only in voice/delivery/partNN.md for
+ElevenLabs roles, and the Aryice path refuses any bracketed tag. ElevenLabs
+renders run only from a preview the USER approved in a terminal (el approve),
+with a credit ceiling (default 10,000 per part).
 
 Rules (user, 2026-11-28/29): NARRATOR defaults to orbit but can be recast like any
 role; stable (supported) voices only; no two roles (narrator included) share a
@@ -31,11 +39,15 @@ import time
 import urllib.error
 import urllib.request
 import uuid
+import wave
 from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "studio"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import studio_store as store  # noqa: E402
+import elevenlabs as el  # noqa: E402
+import delivery as dl  # noqa: E402
 
 NARRATOR_ROLE = "NARRATOR"
 NARRATOR_VOICE = "orbit"
@@ -130,6 +142,9 @@ def stable_voices():
 
 
 def tts(text, voice, retries=2):
+    problem = dl.aryice_tag_problem(text)
+    if problem:
+        raise AryiceError(0, "TAGS", problem)
     body = {"text": text, "voice": voice, "format": "aac", "strict": True, "save": False}
     for attempt in range(retries + 1):
         try:
@@ -261,19 +276,30 @@ def role_tag(role):
 
 # ------------------------------------------------------------------ cast
 
+def voice_ok(provider, voice, voices):
+    if provider == "elevenlabs":
+        return bool(el.VOICE_ID_RE.match(voice or ""))
+    return voice in voices
+
+
 def validate_cast(cast, voices):
     problems, used = [], {}
     roles = cast.get("roles") or {}
     for role, entry in roles.items():
         voice = entry.get("voice", "")
-        if voice not in voices:
-            problems.append(f"{role}: '{voice}' is not a stable (supported) Aryice voice")
-        used.setdefault(voice, []).append(role)
-        for candidate in entry.get("alternates", []) + [c["voice"] for c in entry.get("candidates", [])]:
-            if candidate not in voices:
+        provider = store.role_provider(entry)
+        if not voice_ok(provider, voice, voices):
+            problems.append(f"{role}: '{voice}' is not " + ("an ElevenLabs voice ID" if provider == "elevenlabs"
+                                                             else "a stable (supported) Aryice voice"))
+        used.setdefault((provider, voice), []).append(role)
+        for candidate in entry.get("alternates", []):
+            if candidate not in voices and not el.VOICE_ID_RE.match(candidate):
                 problems.append(f"{role}: invalid candidate '{candidate}'")
+        for c in entry.get("candidates", []):
+            if not voice_ok(c.get("provider") or "aryice", c["voice"], voices):
+                problems.append(f"{role}: invalid candidate '{c['voice']}'")
     if not cast.get("allow_shared_voices"):
-        for voice, names in used.items():
+        for (_provider, voice), names in used.items():
             if len(names) > 1:
                 problems.append(f"voice '{voice}' shared by {', '.join(names)} (set allow_shared_voices to permit)")
     return problems
@@ -354,6 +380,8 @@ def cmd_casting(args):
                     or not isinstance(c.get("rationale_vi"), str)):
                 raise store.DataError("Candidate needs a stable character voice and rationale_vi")
         old = cast["roles"].get(role, {})
+        if store.role_provider(old) == "elevenlabs":
+            raise store.DataError("This role uses ElevenLabs; change it with voice_tool.py cast (CLI), not Studio")
         entry = copy.deepcopy(old)
         entry.update(voice=voice, status="proposed", approved_at=None)
         for key in ("profile_vi", "rationale_vi", "display_name"):
@@ -415,6 +443,20 @@ def cmd_casting(args):
     print(f"Saved casting: {action} {role}; no audio generated")
 
 
+EL_FIELDS = ("voice_name", "model_id", "voice_settings", "public_owner_id", "library_voice_id", "rate", "words_per_second")
+
+
+def role_has_takes(episode, role):
+    """True when any part already has a rendered take for this role (its voice is then locked)."""
+    for number in store.script_parts(episode):
+        script = store.load(episode, "script_part", number)
+        voice = store.load(episode, "voice_part", number, default={"lines": {}})
+        ids = {l["id"] for l in script["lines"] + script.get("removed", []) if l["role"] == role}
+        if any(t["status"] != "failed" for lid in ids for t in voice["lines"].get(lid, {}).get("takes", [])):
+            return True
+    return False
+
+
 def cmd_cast(args):
     voices = STABLE_FALLBACK
     cast = load_cast(args.episode, voices)
@@ -428,24 +470,57 @@ def cmd_cast(args):
     if args.role:
         if not re.fullmatch(r"(NARRATOR|ROLE_[A-Z0-9_]+)", args.role):
             sys.exit("role must be NARRATOR or ROLE_<NAME>")
+        exists = args.role in cast["roles"]
         entry = cast["roles"].setdefault(args.role, {"voice": args.voice or "", "status": "proposed"})
+        provider = getattr(args, "provider", None)
+        if provider and exists and provider != store.role_provider(entry):
+            # User 2026-12-06: roles already voiced keep their provider and voice.
+            if role_has_takes(args.episode, args.role) and not getattr(args, "force_recast", False):
+                sys.exit(f"{args.role} already has rendered takes with {store.role_provider(entry)}; it stays as cast "
+                         "(user 2026-12-06). Only the user can ask to recast it (--force-recast), and every part "
+                         "with this role must then be re-rendered.")
+        if provider:
+            entry["provider"] = provider
+            if provider == "aryice":
+                for key in EL_FIELDS:
+                    entry.pop(key, None)
         if args.voice:
+            if args.voice != entry.get("voice"):
+                for key in ("voice_name", "public_owner_id", "library_voice_id", "rate"):
+                    entry.pop(key, None)
             entry["voice"] = args.voice
+            if store.role_provider(entry) == "elevenlabs":
+                # Fill library metadata from the shortlist when the voice came from `el shortlist`.
+                found = next((c for c in entry.get("candidates", []) if c["voice"] == args.voice), None)
+                for key in ("voice_name", "public_owner_id", "rate", "model_id"):
+                    if found and found.get(key) is not None and key not in entry:
+                        entry[key] = found[key]
         for key in ("profile_vi", "rationale_vi", "display_name"):
             if getattr(args, key) is not None:
                 entry[key] = getattr(args, key)
+        if store.role_provider(entry) == "elevenlabs":
+            for key, attr in (("voice_name", "voice_name"), ("model_id", "model"), ("rate", "rate"),
+                              ("words_per_second", "wps"), ("public_owner_id", "owner")):
+                if getattr(args, attr, None) is not None:
+                    entry[key] = getattr(args, attr)
+            if getattr(args, "voice_settings", None) is not None:
+                entry["voice_settings"] = json.loads(args.voice_settings)   # 'null' = do not send
+            entry.setdefault("model_id", (cast.get("elevenlabs") or {}).get("default_model") or el.DEFAULT_MODEL)
+        elif any(getattr(args, a, None) is not None for a in ("voice_name", "model", "rate", "wps", "owner", "voice_settings")):
+            sys.exit("ElevenLabs options need --provider elevenlabs")
         if args.alternates is not None:
             entry["alternates"] = args.alternates
         if args.approve:
             entry["status"], entry["approved_at"] = "approved", store.now()
-        elif args.voice:
+        elif args.voice or provider:
             entry["status"], entry["approved_at"] = "proposed", None
     problems = validate_cast(cast, voices)
     if problems:
         sys.exit("Not saved:\n  " + "\n  ".join(problems))
     store.save(args.episode, "voice_cast", cast)
     for role, entry in sorted(cast["roles"].items()):
-        print(f"  {role:<20} {entry['voice']:<8} {entry['status']}")
+        label = entry.get("voice_name") or entry["voice"]
+        print(f"  {role:<20} {store.role_provider(entry):<10} {label:<20} {entry['status']}")
 
 
 # ------------------------------------------------------------------ data
@@ -463,7 +538,514 @@ def voice_line(voice, line_id):
 
 # ------------------------------------------------------------------ commands
 
+# ------------------------------------------------------------------ ElevenLabs
+
+def run_dir(episode, scope):
+    return store.episode_dir(episode) / "data" / "voice_runs" / scope
+
+
+def part_scope(part):
+    return f"part{int(part):02d}"
+
+
+def el_settings(cast):
+    return (cast or {}).get("elevenlabs") or {}
+
+
+def part_ceiling(cast):
+    return el_settings(cast).get("part_credit_ceiling", el.PART_CREDIT_CEILING)
+
+
+def model_multiplier(cast, model):
+    return ((el_settings(cast).get("models") or {}).get(model) or {}).get("multiplier") or 1.0
+
+
+def is_el(cast, role):
+    return store.role_provider((cast.get("roles") or {}).get(role)) == "elevenlabs"
+
+
+def neighbours_of(script, line_id, cast):
+    lines = script["lines"]
+    i = next(n for n, l in enumerate(lines) if l["id"] == line_id)
+    prev = spoken_text(lines[i - 1]["text"], cast) if i > 0 else None
+    nxt = spoken_text(lines[i + 1]["text"], cast) if i + 1 < len(lines) else None
+    return prev, nxt
+
+
+def el_line_item(script, line, record, cast):
+    """The ElevenLabs request for one production line, from CURRENT data."""
+    entry = cast["roles"][line["role"]]
+    spoken = spoken_text(line["text"], cast)
+    tagged = ((record or {}).get("delivery") or {}).get("text") or spoken
+    cfg = el_settings(cast)
+    prev, nxt = neighbours_of(script, line["id"], cast) if cfg.get("context_text") else (None, None)
+    model = store.role_model(entry, cast)
+    req = el.build_request(tagged, entry["voice"], model, entry.get("voice_settings"), cfg.get("language_code"),
+                           cfg.get("seed"), prev, nxt)
+    return {**req, "target": line["id"], "line_id": line["id"], "role": line["role"], "voice_id": entry["voice"],
+            "voice_name": entry.get("voice_name"), "spoken_text": spoken,
+            "credits_estimate": el.credit_estimate(req["characters"], model_multiplier(cast, model), entry.get("rate"))}
+
+
+def delivery_fresh(episode, part, voice):
+    path = dl.path_for(store.episode_dir(episode), part)
+    current = dl.sha_of(path) if path.is_file() else None
+    stored = voice.get("delivery_source_sha256")
+    if current != stored:
+        return (f"{store.rel(path)} changed since it was compiled; run "
+                f"`voice_tool.py delivery --episode {episode} --part {part}` first")
+    return ""
+
+
+def wav_duration(path):
+    with wave.open(str(path), "rb") as handle:
+        return round(handle.getnframes() / handle.getframerate(), 3)
+
+
+def store_el_take(episode, part, item, pcm, alignment, request_id, preview_name):
+    """Save one ElevenLabs production take; same record shape as an Aryice take."""
+    raw_dir = store.episode_dir(episode) / "voice" / "raw"
+    raw_dir.mkdir(parents=True, exist_ok=True)
+    for attempt in range(5):
+        script, voice = load_part(episode, part)
+        cast = store.load(episode, "voice_cast", default={})
+        line = next(l for l in script["lines"] if l["id"] == item["line_id"])
+        record = voice_line(voice, line["id"])
+        number = 1 + max([t["take"] for t in record["takes"]] or [0])
+        wav_path = raw_dir / f"VO-{role_tag(line['role'])}-{line['id']}-t{number:02d}.wav"
+        align_path = wav_path.with_suffix(".align.json")
+        if wav_path.exists():
+            raise el.ELError(f"{store.rel(wav_path)} already exists")
+        el.pcm_to_wav(pcm, wav_path)
+        el.write_json(align_path, alignment or {})
+        entry = cast["roles"][line["role"]]
+        spoken = item["spoken_text"]
+        take = {"take": number, "voice": item["voice_id"], "text_hash": line["text_hash"],
+                "spoken_text": spoken if spoken != line["text"] else None, "file": store.rel(wav_path),
+                "wav": store.rel(wav_path), "duration_s": wav_duration(wav_path), "text_match": None, "chunks": None,
+                "created_at": store.now(), "status": "generated", "error": None, "notes": "",
+                "provider": "elevenlabs", "model_id": item["body"]["model_id"],
+                "voice_settings": entry.get("voice_settings"),
+                "delivery_text": item["body"]["text"] if item["body"]["text"] != spoken else None,
+                "fingerprint": item["fingerprint"], "request_id": request_id, "characters": item["characters"],
+                "credits_estimate": item["credits_estimate"], "alignment": store.rel(align_path), "preview": preview_name}
+        take["qc"] = audio_qc(wav_path, spoken)
+        if record["review"].get("reviewed_at") and "review_history" not in record:
+            record["review_history"] = [copy.deepcopy(record["review"])]
+        for previous in record["takes"]:
+            if previous["status"] == "chosen":
+                previous["status"] = "generated"
+        record["review"].update(status="pending", chosen_take=None, reviewed_at=None, actor=None)
+        record["takes"].append(take)
+        try:
+            store.save(episode, "voice_part", voice, part=part)
+        except store.ConflictError:
+            wav_path.unlink(missing_ok=True)
+            align_path.unlink(missing_ok=True)
+            if attempt == 4:
+                raise
+            continue
+        flags = set(take["qc"]["flags"]) & BAD_QC
+        note = f"take {number}, {take['duration_s']} s" + (f", QC {'/'.join(sorted(flags)).upper()}: retake" if flags else "")
+        print(f"   saved {take['wav']} ({note})")
+        return note
+
+
+def el_synth_preview(args, script, voice, cast, el_queue):
+    items = [el_line_item(script, l, voice["lines"].get(l["id"]), cast) for l in el_queue]
+    scope_dir = run_dir(args.episode, part_scope(args.part))
+    spent, ceiling = el.ledgers_spent(scope_dir), part_ceiling(cast)
+    notes = [f"Trần part: đã dùng/giữ {spent}/{ceiling} credit"]
+    path, new = el.write_preview(scope_dir, "synth", script["part"], items, notes)
+    total = sum(i["credits_estimate"] for i in items)
+    print(f"ElevenLabs: {len(items)} request(s), {sum(i['characters'] for i in items)} chars, ~{total} credits "
+          f"(part {spent}/{ceiling} used). Preview {'written' if new else 'unchanged'}: {store.rel(path)}")
+    if spent + total > ceiling:
+        print(f"  WARNING over the part ceiling ({spent} + {total} > {ceiling}); narrow the scope or the user raises it",
+              file=sys.stderr)
+    code = el.preview_code(el.file_sha(path))
+    print(f"  Approval code {code}. Show the user the preview .md; record ONLY the user's own chat reply quoting it:\n"
+          f"    python3 tools/voice/voice_tool.py el approve --episode {args.episode} --preview {store.rel(path)} "
+          f"--code {code} --user-said \"<user's message>\"\n"
+          f"  then, when they ask for the render:\n"
+          f"    python3 tools/voice/voice_tool.py synth --episode {args.episode} --part {args.part} "
+          f"--preview {store.rel(path)} --confirm")
+
+
+def el_synth_execute(args):
+    preview_path = store.REPO / args.preview if not Path(args.preview).is_absolute() else Path(args.preview)
+    if preview_path.parent != run_dir(args.episode, part_scope(args.part)):
+        sys.exit("This preview does not belong to that part")
+    if not args.confirm:
+        sys.exit("Production batch requires explicit render consent (--confirm)")
+
+    def rebuild(item):
+        script, voice = load_part(args.episode, args.part)
+        cast = store.load(args.episode, "voice_cast")
+        problem = delivery_fresh(args.episode, args.part, voice)
+        if problem:
+            raise el.ELError(problem)
+        line = next((l for l in script["lines"] if l["id"] == item["line_id"]), None)
+        entry = cast["roles"].get(item["role"], {})
+        if not line or entry.get("status") != "approved" or not is_el(cast, item["role"]):
+            raise el.ELError(f"{item['target']}: line removed or role no longer an approved ElevenLabs role")
+        return el_line_item(script, line, voice["lines"].get(line["id"]), cast)
+
+    cast = store.load(args.episode, "voice_cast")
+    try:
+        el.execute(preview_path, rebuild,
+                   lambda item, pcm, alignment, rid: store_el_take(args.episode, args.part, item, pcm, alignment, rid,
+                                                                  preview_path.name),
+                   part_ceiling=part_ceiling(cast), pause=args.pause)
+    except el.ELError as exc:
+        sys.exit(f"STOPPED: {exc}")
+    print("Done. The user listens to every take; record verdicts with `review`. Rendered is not approved.")
+
+
+def el_audition(args):
+    if not args.episode or not args.role:
+        sys.exit("ElevenLabs audition needs --episode and --role")
+    scope_dir = run_dir(args.episode, "auditions")
+    if args.preview:
+        return el_audition_execute(args, scope_dir)
+    if args.confirm:
+        sys.exit("ElevenLabs auditions run from an approved preview: make it (no --confirm), the user runs "
+                 "`el approve`, then pass --preview ... --confirm")
+    cast = load_cast(args.episode, STABLE_FALLBACK)
+    items = el_audition_items(args.episode, args.part, args.role, args.line, args.voices, args.delivery, cast)
+    if len(items) > el.AUDITION_MAX_ITEMS:
+        sys.exit(f"At most {el.AUDITION_MAX_ITEMS} audition requests per preview")
+    path, new = el.write_preview(scope_dir, "audition", f"{args.role} {args.line}", items)
+    print(f"ElevenLabs audition: {len(items)} request(s), ~{sum(i['credits_estimate'] for i in items)} credits. "
+          f"Preview {'written' if new else 'unchanged'}: {store.rel(path)}")
+    code = el.preview_code(el.file_sha(path))
+    print(f"  Approval code {code}; record only the user's chat reply quoting it: python3 tools/voice/voice_tool.py "
+          f"el approve --preview {store.rel(path)} --code {code} --user-said \"<user's message>\"\n"
+          f"  then: python3 tools/voice/voice_tool.py audition --episode {args.episode} --role {args.role} "
+          f"--preview {store.rel(path)} --confirm")
+
+
+def el_audition_items(episode, part, role, line_id, voices_arg, delivery_text, cast):
+    if not (part and line_id and voices_arg):
+        sys.exit("--part, --line and --voices (ElevenLabs IDs from the role's shortlist) are required")
+    script, voice = load_part(episode, part)
+    line = next((l for l in script["lines"] if l["id"] == line_id), None)
+    if not line or line["role"] != role:
+        sys.exit("Sample line not found or not of this role")
+    entry = cast["roles"].get(role) or {}
+    shortlist = {c["voice"]: c for c in entry.get("candidates", []) if c.get("provider") == "elevenlabs"}
+    if entry.get("provider") == "elevenlabs":
+        shortlist.setdefault(entry["voice"], {"voice": entry["voice"], "voice_name": entry.get("voice_name"),
+                                              "model_id": entry.get("model_id"), "rate": entry.get("rate")})
+    wanted = [v.strip() for v in voices_arg.split(",") if v.strip()]
+    missing = [v for v in wanted if v not in shortlist]
+    if missing:
+        sys.exit(f"Not on {role}'s ElevenLabs shortlist: {', '.join(missing)} (use `el shortlist` first)")
+    spoken = spoken_text(line["text"], cast)
+    tagged = delivery_text or ((voice["lines"].get(line_id) or {}).get("delivery") or {}).get("text") or spoken
+    if dl.norm(el.strip_tags(tagged)) != dl.norm(spoken):
+        sys.exit(f"--delivery words differ from the spoken line:\n  spoken: {spoken}\n  sent:   {el.strip_tags(tagged)}")
+    cfg, items = el_settings(cast), []
+    for vid in wanted:
+        c = shortlist[vid]
+        model = c.get("model_id") or cfg.get("default_model") or el.DEFAULT_MODEL
+        req = el.build_request(dl.norm(tagged), vid, model, None, cfg.get("language_code"), cfg.get("seed"))
+        items.append({**req, "target": f"{role}:{line_id}:{vid}", "line_id": line_id, "role": role, "voice_id": vid,
+                      "voice_name": c.get("voice_name"), "spoken_text": spoken,
+                      "credits_estimate": el.credit_estimate(req["characters"], model_multiplier(cast, model), c.get("rate"))})
+    return items
+
+
+def el_audition_execute(args, scope_dir):
+    preview_path = store.REPO / args.preview if not Path(args.preview).is_absolute() else Path(args.preview)
+    if preview_path.parent != scope_dir:
+        sys.exit("Not an audition preview of this episode")
+    if not args.confirm:
+        sys.exit("Audition needs explicit consent (--confirm) for this approved preview")
+    preview = el.read_json(preview_path)
+    first = preview["items"][0]
+    part = int(first["line_id"][1:3])
+    out_dir = store.episode_dir(args.episode) / "voice" / "auditions" / first["role"]
+    out_dir.mkdir(parents=True, exist_ok=True)
+    audition = {"id": f"AUD-EL-{preview_path.stem}-{el.file_sha(preview_path)[:6]}", "role": first["role"],
+                "line_id": first["line_id"], "text": first["spoken_text"], "created_at": store.now(), "results": []}
+
+    def rebuild(item):
+        cast = store.load(args.episode, "voice_cast")
+        return next(i for i in el_audition_items(args.episode, part, item["role"], item["line_id"], item["voice_id"],
+                                                 item["body"]["text"], cast))
+
+    def on_result(item, pcm, alignment, request_id):
+        slug = re.sub(r"[^A-Za-z0-9]+", "-", item.get("voice_name") or item["voice_id"]).strip("-")[:30]
+        path = out_dir / f"{item['role']}-EL-{slug}-{item['voice_id'][:8]}-{preview_path.stem}.wav"
+        el.pcm_to_wav(pcm, path)
+        audition["results"].append({
+            "voice": item["voice_id"], "provider": "elevenlabs", "voice_name": item.get("voice_name") or "",
+            "model_id": item["body"]["model_id"], "file": store.rel(path), "wav": store.rel(path),
+            "duration_s": wav_duration(path), "text_match": None, "verdict": None, "notes": "",
+            "delivery_text": item["body"]["text"] if item["body"]["text"] != item["spoken_text"] else None,
+            "request_id": request_id, "credits_estimate": item["credits_estimate"]})
+        record_audition(args.episode, audition)
+        print(f"   saved {store.rel(path)}")
+        return store.rel(path)
+
+    try:
+        el.execute(preview_path, rebuild, on_result, pause=args.pause)
+    except el.ELError as exc:
+        sys.exit(f"STOPPED: {exc}")
+    print(f"Recorded {audition['id']} in voice_cast.json; the user listens and gives verdicts.")
+
+
+def cmd_delivery(args):
+    script, voice = load_part(args.episode, args.part)
+    cast = load_cast(args.episode, STABLE_FALLBACK)
+    path = dl.path_for(store.episode_dir(args.episode), args.part)
+    if not path.is_file():
+        stale = [lid for lid, rec in voice["lines"].items() if rec.get("delivery")]
+        if not stale and not voice.get("delivery_source_sha256"):
+            print(f"No {store.rel(path)}; ElevenLabs lines are sent without tags.")
+            return
+        errors, warnings, compiled = [], [], {}
+    else:
+        errors, warnings, compiled = dl.lint(path, script, cast, spoken_text)
+    for w in warnings:
+        print("  WARNING " + w)
+    for e in errors:
+        print("  ERROR " + e)
+    if errors:
+        sys.exit(f"{len(errors)} error(s): nothing compiled")
+    print(f"{len(compiled)} delivery line(s) OK, {len(warnings)} warning(s)")
+    if args.check:
+        return
+    changed = 0
+    for lid, rec in voice["lines"].items():
+        if rec.get("delivery") and lid not in compiled:
+            rec.pop("delivery")
+            changed += 1
+    for lid, text in compiled.items():
+        rec = voice_line(voice, lid)
+        if (rec.get("delivery") or {}).get("text") != text:
+            rec["delivery"] = {"text": text, "compiled_at": store.now()}
+            changed += 1
+    voice["delivery_source_sha256"] = dl.sha_of(path) if path.is_file() else None
+    store.save(args.episode, "voice_part", voice, part=args.part)
+    print(f"Compiled into data/voice/part{args.part:02d}.json ({changed} line(s) changed; their takes become stale)")
+
+
+# ------------------------------------------------------------------ el subcommands
+
+def el_used_ids(cast, except_role=None):
+    return {e["voice"] for r, e in (cast.get("roles") or {}).items()
+            if r != except_role and store.role_provider(e) == "elevenlabs"}
+
+
+def cmd_el(args):
+    try:
+        {"preflight": el_preflight, "search": el_search, "shortlist": el_shortlist, "add": el_add,
+         "approve": el_approve, "status": el_status}[args.el_command](args)
+    except el.ELError as exc:
+        sys.exit(f"STOPPED: {exc}")
+
+
+def el_preflight(args):
+    cast = load_cast(args.episode, STABLE_FALLBACK) if args.episode else {}
+    model_id = args.model or el_settings(cast).get("default_model") or el.DEFAULT_MODEL
+    models = el.models()
+    print("TTS models:", ", ".join(sorted(models)))
+    m = models.get(model_id)
+    if not m:
+        raise el.ELError(f"Model {model_id} is not available for TTS on this key")
+    info = {"max_characters": m.get("maximum_text_length_per_request"),
+            "multiplier": (m.get("model_rates") or {}).get("character_cost_multiplier") or 1.0,
+            "checked_at": store.now()}
+    print(f"{model_id}: max {info['max_characters']} chars/request, credit multiplier {info['multiplier']}")
+    used, limit = el.subscription()
+    print(f"quota: {used}/{limit} credits used ({limit - used} left)")
+    voice_ids = list(args.voice or [])
+    for role, entry in (cast.get("roles") or {}).items():
+        if store.role_provider(entry) == "elevenlabs":
+            voice_ids.append(entry["voice"])
+    for vid in dict.fromkeys(voice_ids):
+        try:
+            v = el.voice(vid)
+            hq = model_id in (v.get("high_quality_base_model_ids") or [])
+            print(f"  voice {vid}: {v.get('name')} ({v.get('category')}) in account; "
+                  f"{'optimised' if hq else 'not listed as optimised'} for {model_id}")
+        except el.ELError as exc:
+            print(f"  voice {vid}: NOT usable yet ({exc}); a Voice Library voice must be added (`el add`)")
+    if args.episode:
+        cast.setdefault("elevenlabs", {}).setdefault("models", {})[model_id] = info
+        store.save(args.episode, "voice_cast", cast)
+        print("Recorded model check in voice_cast.json (no key stored).")
+
+
+def el_search(args):
+    cast = load_cast(args.episode, STABLE_FALLBACK)
+    used = el_used_ids(cast, args.role)
+    query = {k: getattr(args, k) for k in ("gender", "age", "accent", "language", "search", "category", "sort")}
+    query["use_cases"], query["descriptives"] = args.use_case or [], args.descriptive or []
+    if args.account:
+        raw = el.account_voices(args.search)
+        voices = [{"voice_id": v["voice_id"], "name": v.get("name"), "category": v.get("category"),
+                   "description": v.get("description"), "preview_url": v.get("preview_url"),
+                   **{k: (v.get("labels") or {}).get(k) for k in ("gender", "age", "accent", "descriptive", "use_case")},
+                   "in_account": True} for v in raw]
+    else:
+        voices, raw_more = [], True
+        for page in range(args.pages):
+            batch, raw_more = el.search_library(page_size=args.limit, page=page, **query)
+            voices += [el.compact_library_voice(v) for v in batch]
+            if not raw_more:
+                break
+    for v in voices:
+        v["score"] = el.score_library_voice(v, args.descriptive or [], used)
+        v["used_by_other_role"] = v["voice_id"] in used
+    voices.sort(key=lambda v: -v["score"])
+    out_dir = store.episode_dir(args.episode) / "voice" / "el_search"
+    stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
+    if args.previews:
+        prev_dir = out_dir / "previews"
+        prev_dir.mkdir(parents=True, exist_ok=True)
+        for v in voices[: args.previews]:
+            url = v.get("preview_url")
+            target = prev_dir / f"{v['voice_id']}.mp3"
+            if url and not target.exists() and url.startswith("https://"):
+                try:   # public sample file: plain GET, the API key is never sent to another host
+                    with urllib.request.urlopen(url, timeout=60) as resp:
+                        target.write_bytes(resp.read())
+                except (urllib.error.URLError, TimeoutError) as exc:
+                    print(f"  preview {v['voice_id']}: {exc}", file=sys.stderr)
+            if target.exists():
+                v["preview_file"] = store.rel(target)
+    path = out_dir / f"{args.role}-{stamp}.json"
+    el.write_json(path, {"schema_version": 1, "role": args.role, "created_at": store.now(),
+                         "query": {**query, "account": args.account}, "voices": voices})
+    print(f"{len(voices)} voice(s) → {store.rel(path)} (free; no credits used)")
+    print(f"{'voice_id':<22} {'name':<28} {'g/age/accent':<26} {'descriptive/use':<26} rate notice  score")
+    for v in voices[: args.show]:
+        ga = "/".join(str(v.get(k) or "-") for k in ("gender", "age", "accent"))
+        du = "/".join(str(v.get(k) or "-") for k in ("descriptive", "use_case"))
+        print(f"{v['voice_id']:<22} {str(v.get('name'))[:27]:<28} {ga[:25]:<26} {du[:25]:<26} "
+              f"{v.get('rate') or 1:<4} {str(v.get('notice_period') if v.get('notice_period') is not None else '-'):<7} "
+              f"{v['score']}{'  USED' if v['used_by_other_role'] else ''}")
+
+
+def el_shortlist(args):
+    cast = load_cast(args.episode, STABLE_FALLBACK)
+    check_revision(cast, getattr(args, "revision", None), "Casting")
+    found = {}
+    for f in args.search:
+        doc = el.read_json(store.REPO / f if not Path(f).is_absolute() else f)
+        for v in doc["voices"]:
+            found.setdefault(v["voice_id"], {**v, "_search": store.rel(store.REPO / f if not Path(f).is_absolute() else Path(f))})
+    why = dict(w.split("=", 1) for w in args.why or [] if "=" in w)
+    picks = [p.strip() for p in args.pick.split(",") if p.strip()]
+    missing = [p for p in picks if p not in found]
+    if missing:
+        sys.exit(f"Not in the given search results: {', '.join(missing)}")
+    used = el_used_ids(cast, args.role)
+    if any(p in used for p in picks):
+        sys.exit("A picked voice is already cast for another role")
+    cast_history(cast, "el-shortlist")
+    entry = cast["roles"].get(args.role)
+    if entry is None:
+        if not args.propose:
+            sys.exit(f"{args.role} has no cast entry yet: give --propose <one picked ID>")
+        entry = cast["roles"][args.role] = {"voice": args.propose, "status": "proposed", "provider": "elevenlabs",
+                                            "approved_at": None}
+    cands = {c["voice"]: c for c in entry.get("candidates", [])}
+    for p in picks:
+        v = found[p]
+        cands[p] = {"voice": p, "provider": "elevenlabs", "voice_name": v.get("name") or p,
+                    "rationale_vi": why.get(p, cands.get(p, {}).get("rationale_vi", "")),
+                    "public_owner_id": v.get("public_owner_id") or "", "rate": v.get("rate"),
+                    "preview_file": v.get("preview_file"), "search": v["_search"],
+                    "meta": {k: v.get(k) for k in ("gender", "age", "accent", "descriptive", "use_case", "category",
+                                                    "notice_period", "language") if v.get(k) is not None}}
+        if not cands[p]["public_owner_id"]:
+            cands[p].pop("public_owner_id")
+    entry["candidates"] = list(cands.values())
+    if args.propose:
+        if args.propose not in picks and args.propose not in cands:
+            sys.exit("--propose must be one of the picked voices")
+        if role_has_takes(args.episode, args.role) and store.role_provider(entry) != "elevenlabs":
+            sys.exit(f"{args.role} already has rendered takes with Aryice; it stays as cast (user 2026-12-06)")
+        c = cands[args.propose]
+        entry.update(provider="elevenlabs", voice=args.propose, voice_name=c["voice_name"], status="proposed",
+                     approved_at=None)
+        entry.setdefault("model_id", el_settings(cast).get("default_model") or el.DEFAULT_MODEL)
+        for key in ("public_owner_id", "rate"):
+            if c.get(key) is not None:
+                entry[key] = c[key]
+    problems = validate_cast(cast, STABLE_FALLBACK)
+    if problems:
+        sys.exit("Not saved:\n  " + "\n  ".join(problems))
+    store.save(args.episode, "voice_cast", cast)
+    print(f"{args.role}: {len(picks)} ElevenLabs candidate(s) saved"
+          + (f"; proposed {args.propose}" if args.propose else "") + ". No audio generated, no credits used.")
+
+
+def el_add(args):
+    if not args.confirm:
+        sys.exit("Adding a Voice Library voice uses a voice slot of the account: needs the user's --confirm")
+    cast = load_cast(args.episode, STABLE_FALLBACK)
+    entry = cast["roles"].get(args.role) or {}
+    cand = next((c for c in entry.get("candidates", []) if c["voice"] == args.voice and c.get("provider") == "elevenlabs"), None)
+    if not cand or not cand.get("public_owner_id"):
+        sys.exit("Voice must be on the role's ElevenLabs shortlist with a public_owner_id (from el search)")
+    new_id = el.add_library_voice(cand["public_owner_id"], args.voice, cand.get("voice_name") or args.voice)
+    cast_history(cast, "el-add")
+    if new_id != args.voice:
+        cand["library_voice_id"] = args.voice
+        cand["voice"] = new_id
+        if entry.get("voice") == args.voice:
+            entry.update(voice=new_id, library_voice_id=args.voice)
+    store.save(args.episode, "voice_cast", cast)
+    print(f"Added to the account as {new_id} (no credits used).")
+
+
+def el_approve(args):
+    path = store.REPO / args.preview if not Path(args.preview).is_absolute() else Path(args.preview)
+    preview = el.read_json(path)
+    ceiling = args.ceiling
+    if ceiling is None:
+        ceiling = preview["credits_estimate"]
+        if preview["kind"] == "synth":
+            cast = store.load(args.episode, "voice_cast") if args.episode else {}
+            remaining = part_ceiling(cast) - el.ledgers_spent(path.parent)
+            if remaining < ceiling:
+                raise el.ELError(f"Estimate {ceiling} exceeds what is left of the part ceiling ({remaining}); "
+                                 "narrow the batch or pass --ceiling explicitly")
+    if args.code:
+        result = el.approve_chat(path, ceiling, args.code, args.user_said, reject=args.reject)
+        print(f"Recorded: {result} (user-chat, ceiling {ceiling}). Render runs only when the user asks.")
+    else:
+        el.approve_interactive(path, ceiling, reject=args.reject)
+
+
+def el_status(args):
+    root = store.episode_dir(args.episode) / "data" / "voice_runs"
+    cast = store.load(args.episode, "voice_cast", default={})
+    if not root.is_dir():
+        print("No ElevenLabs runs yet.")
+        return
+    for scope in sorted(p for p in root.iterdir() if p.is_dir()):
+        spent = el.ledgers_spent(scope)
+        cap = part_ceiling(cast) if scope.name.startswith("part") else None
+        print(f"{scope.name}: {spent} credits charged/reserved" + (f" of {cap}" if cap else ""))
+        for prev in sorted(scope.glob("preview-v*.json"), key=lambda p: int(re.search(r"v(\d+)", p.stem).group(1))):
+            doc = el.read_json(prev)
+            dec = el.effective_approval(prev)
+            ledger = scope / f"ledger-v{doc['version']}.json"
+            done = sum(1 for e in el.read_json(ledger)["entries"].values() if e["status"] == "done") if ledger.exists() else 0
+            print(f"  {prev.name}: {len(doc['items'])} req, ~{doc['credits_estimate']} cr, "
+                  f"{'approved ≤' + str(dec['credit_ceiling']) if dec else 'NOT approved'}, done {done}/{len(doc['items'])}"
+                  f", code {el.preview_code(el.file_sha(prev))}")
+
+
 def cmd_audition(args):
+    if getattr(args, "provider", None) == "elevenlabs" or getattr(args, "preview", None):
+        return el_audition(args)
     plan = None
     if args.plan:
         if not args.episode:
@@ -540,6 +1122,8 @@ def cmd_audition(args):
 
 
 def cmd_synth(args):
+    if getattr(args, "preview", None):
+        return el_synth_execute(args)
     voices = stable_voices()
     cast = load_cast(args.episode, voices)
     roles = cast["roles"]
@@ -570,14 +1154,31 @@ def cmd_synth(args):
     if not queue:
         print("Nothing to render.")
         return
-    print(f"{len(queue)} line(s), {sum(l['chars'] for l in queue)} chars, {len(queue)} gateway request(s).")
+    el_queue = [l for l in queue if is_el(cast, l["role"])]
+    tagged = [l["id"] for l in queue if not is_el(cast, l["role"]) and (voice["lines"].get(l["id"]) or {}).get("delivery")]
+    if tagged:
+        sys.exit("Aryice cannot perform audio tags, but these Aryice lines carry a compiled delivery: "
+                 + ", ".join(tagged) + ". Remove their blocks from the delivery file and run `delivery` again.")
+    if el_queue and delivery_fresh(args.episode, args.part, voice):
+        sys.exit(delivery_fresh(args.episode, args.part, voice))
+    aryice_n = len(queue) - len(el_queue)
+    print(f"{len(queue)} line(s), {sum(l['chars'] for l in queue)} chars: {aryice_n} gateway request(s)"
+          + (f", {len(el_queue)} ElevenLabs request(s)" if el_queue else "") + ".")
     for line in queue[:10]:
         state = store.voice_state(line, voice["lines"].get(line["id"]), cast)
-        print(f"  {line['id']} {line['role']} -> {roles[line['role']]['voice']} [{state}]: {line['text'][:60]}")
+        entry = roles[line["role"]]
+        label = (f"EL {entry.get('voice_name') or entry['voice']}" if is_el(cast, line["role"]) else entry["voice"])
+        print(f"  {line['id']} {line['role']} -> {label} [{state}]: {line['text'][:60]}")
     if len(queue) > 10:
         print(f"  ... {len(queue) - 10} more")
     if args.dry_run:
+        if el_queue:
+            el_synth_preview(args, script, voice, cast, el_queue)
         return
+    if el_queue:
+        sys.exit(f"{len(el_queue)} ElevenLabs line(s) in scope need a preview the user approved: run --dry-run, the "
+                 "user runs `el approve`, then `--preview <file> --confirm`. To render only Aryice lines now, "
+                 "narrow the scope with --role/--only.")
     if not args.confirm:
         sys.exit("Production batch requires explicit render consent (--confirm)")
     preflight()
@@ -662,7 +1263,7 @@ def cmd_review(args):
         target = next((t for t in record["takes"] if t["take"] == args.choose), None)
         if not target or target["status"] == "failed" or not (target["file"] or target.get("wav")):
             sys.exit(f"Take {args.choose} has no audio for {line['id']}")
-        if not store.take_matches(line, target, cast):
+        if not store.take_matches(line, target, cast, record):
             sys.exit(f"Take {args.choose} was rendered from older text/casting/pronunciation; re-render instead.")
         for take in record["takes"]:
             if take["status"] in {"generated", "chosen"}:
@@ -804,6 +1405,63 @@ def main():
     c.add_argument("--rationale-vi", dest="rationale_vi")
     c.add_argument("--pronounce", help="WRITTEN=SPOKEN pronunciation override")
     c.add_argument("--display-name", dest="display_name", help="name shown in subtitles, e.g. 'O5-8'")
+    c.add_argument("--provider", choices=["aryice", "elevenlabs"])
+    c.add_argument("--voice-name", dest="voice_name")
+    c.add_argument("--model", help="ElevenLabs model pinned for the role (default eleven_v4)")
+    c.add_argument("--owner", help="Voice Library public_owner_id")
+    c.add_argument("--rate", type=float, help="Voice Library credit multiplier")
+    c.add_argument("--wps", type=float, help="measured words per second")
+    c.add_argument("--voice-settings", dest="voice_settings", help="JSON object, or null = not sent")
+    c.add_argument("--force-recast", dest="force_recast", action="store_true",
+                   help="only when the USER asks to change the provider of a role that already has takes")
+    d = sub.add_parser("delivery", help="lint + compile voice/delivery/partNN.md (ElevenLabs tags)")
+    d.add_argument("--episode", required=True)
+    d.add_argument("--part", type=int, required=True)
+    d.add_argument("--check", action="store_true", help="lint only")
+    e = sub.add_parser("el", help="ElevenLabs helpers")
+    es = e.add_subparsers(dest="el_command", required=True)
+    e1 = es.add_parser("preflight", help="GET models/voices/quota (free)")
+    e1.add_argument("--episode")
+    e1.add_argument("--model")
+    e1.add_argument("--voice", action="append")
+    e2 = es.add_parser("search", help="search the Voice Library (free) for one role")
+    e2.add_argument("--episode", required=True)
+    e2.add_argument("--role", required=True)
+    for flag in ("gender", "age", "accent", "search", "category"):
+        e2.add_argument(f"--{flag}")
+    e2.add_argument("--language", default="en")
+    e2.add_argument("--sort", default="usage_character_count_1y",
+                    choices=["created_date", "usage_character_count_1y", "trending", "cloned_by_count"])
+    e2.add_argument("--use-case", dest="use_case", action="append")
+    e2.add_argument("--descriptive", action="append")
+    e2.add_argument("--limit", type=int, default=30)
+    e2.add_argument("--pages", type=int, default=1)
+    e2.add_argument("--show", type=int, default=20)
+    e2.add_argument("--previews", type=int, default=0, help="download N free sample MP3s for listening")
+    e2.add_argument("--account", action="store_true", help="search voices already in the account instead")
+    e3 = es.add_parser("shortlist", help="save picked voices as candidates of a role")
+    e3.add_argument("--episode", required=True)
+    e3.add_argument("--role", required=True)
+    e3.add_argument("--search", nargs="+", required=True, help="el search result file(s)")
+    e3.add_argument("--pick", required=True, help="comma list of voice IDs")
+    e3.add_argument("--why", action="append", help="ID=lý do (Vietnamese)")
+    e3.add_argument("--propose", help="one picked ID as the proposed voice")
+    e3.add_argument("--revision", type=int)
+    e4 = es.add_parser("add", help="add a shortlisted Voice Library voice to the account (voice slot)")
+    e4.add_argument("--episode", required=True)
+    e4.add_argument("--role", required=True)
+    e4.add_argument("--voice", required=True)
+    e4.add_argument("--confirm", action="store_true")
+    e5 = es.add_parser("approve", help="record the USER's approval of a preview + credit ceiling "
+                                      "(chat: --code + --user-said; or interactive terminal)")
+    e5.add_argument("--code", help="preview code quoted by the user in chat")
+    e5.add_argument("--user-said", dest="user_said", help="the user's chat message, verbatim")
+    e5.add_argument("--preview", required=True)
+    e5.add_argument("--episode")
+    e5.add_argument("--ceiling", type=int)
+    e5.add_argument("--reject", action="store_true")
+    e6 = es.add_parser("status", help="previews, approvals, ledgers and part budget")
+    e6.add_argument("--episode", required=True)
     a = sub.add_parser("audition")
     a.add_argument("--voices", help="comma list or 'all'")
     a.add_argument("--plan", help="explicitly approved audition plan ID")
@@ -814,6 +1472,9 @@ def main():
     a.add_argument("--line")
     a.add_argument("--role")
     a.add_argument("--pause", type=float, default=3)
+    a.add_argument("--provider", choices=["aryice", "elevenlabs"], help="elevenlabs: --voices are IDs from the shortlist")
+    a.add_argument("--preview", help="approved ElevenLabs audition preview to run (with --confirm)")
+    a.add_argument("--delivery", help="tagged sample text for an ElevenLabs audition (words must match the line)")
     y = sub.add_parser("synth")
     y.add_argument("--episode", required=True)
     y.add_argument("--part", type=int, required=True)
@@ -823,6 +1484,7 @@ def main():
     y.add_argument("--dry-run", action="store_true")
     y.add_argument("--confirm", action="store_true", help="user requested this exact production batch")
     y.add_argument("--pause", type=float, default=3)
+    y.add_argument("--preview", help="run an ElevenLabs preview the user approved (with --confirm)")
     r = sub.add_parser("review")
     r.add_argument("--episode", required=True)
     r.add_argument("--part", type=int, required=True)
@@ -843,7 +1505,8 @@ def main():
     args = parser.parse_args()
     try:
         {"status": cmd_status, "cast": cmd_cast, "audition": cmd_audition, "synth": cmd_synth,
-         "review": cmd_review, "report": cmd_report, "qc": cmd_qc}[args.command](args)
+         "review": cmd_review, "report": cmd_report, "qc": cmd_qc, "delivery": cmd_delivery,
+         "el": cmd_el}[args.command](args)
     except store.DataError as exc:
         sys.exit(f"ERROR: {exc}")
 

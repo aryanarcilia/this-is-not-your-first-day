@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "kind": "synth",
+  "scope": "P05",
+  "version": 1,
+  "created_at": "2026-12-08T13:23:57+00:00",
+  "output_format": "pcm_24000",
+  "items": [
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/L1aJrPa7pLJEyYlh3Ilq/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[serious] Any word from the maintenance teams? How quickly can we repair the Sinks?",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "83c5a17e561ba03ffd44bc029599c052b5c09c73109fbfac393b39120d51da71",
+      "fingerprint": "039cad57b866c27554eb308288b172f71fa40190b6b7018bc068c3b0946ba6db",
+      "characters": 83,
+      "target": "P05-M32-002",
+      "line_id": "P05-M32-002",
+      "role": "ROLE_O5_7",
+      "voice_id": "L1aJrPa7pLJEyYlh3Ilq",
+      "voice_name": "Oliver - Clean, British and Steady",
+      "spoken_text": "Any word from the maintenance teams? How quickly can we repair the Sinks?",
+      "credits_estimate": 83
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/2ajXGJNYBR0iNHpS4VZb/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[nervous] Oh... me.",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "a777483e8d1a2c6b09c57eb67caed43f683e9b214f89fc3bfa648e924c17ced5",
+      "fingerprint": "e05dc14a237caf4ddb26765d1f25be1574d4041bb7529206d730e3e447406446",
+      "characters": 19,
+      "target": "P05-M32-007",
+      "line_id": "P05-M32-007",
+      "role": "ROLE_O5_10",
+      "voice_id": "2ajXGJNYBR0iNHpS4VZb",
+      "voice_name": "Rob - Tough & Calloused",
+      "spoken_text": "Oh... me.",
+      "credits_estimate": 19
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/J64VNrjLE6uKFBKlxfSJ/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[firm] Tell me there's a rescue operation.",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "afe2247ad9aabbdc93ff7df5448370fa53ecf02b4e045fc88cc14d6ee402239c",
+      "fingerprint": "e2c221812c63f5f03db6990d8493ea9297083250fb3e2d3a1e1d36931176d42b",
+      "characters": 42,
+      "target": "P05-M32-010",
+      "line_id": "P05-M32-010",
+      "role": "ROLE_O5_3",
+      "voice_id": "J64VNrjLE6uKFBKlxfSJ",
+      "voice_name": "Cate - Resonant, Deep and Elegant",
+      "spoken_text": "Tell me there's a rescue operation.",
+      "credits_estimate": 42
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/J64VNrjLE6uKFBKlxfSJ/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[frustrated] We have to get them out of there!",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "cf5ffdecdd93d479fe169fa515d847f4c9f5fa94ee43e6e4618a4163196dca22",
+      "fingerprint": "fe45f18798f9fdae86c7bcc903269e1ad11016e06649c2bc1f6e28983aa626fd",
+      "characters": 46,
+      "target": "P05-M32-012",
+      "line_id": "P05-M32-012",
+      "role": "ROLE_O5_3",
+      "voice_id": "J64VNrjLE6uKFBKlxfSJ",
+      "voice_name": "Cate - Resonant, Deep and Elegant",
+      "spoken_text": "We have to get them out of there!",
+      "credits_estimate": 46
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/J64VNrjLE6uKFBKlxfSJ/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[frustrated] What… what does it want? What are they doing?",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "e8e2ff16a2298b787e20f40fbd05a1bdfbbe4c7241e954827c5584f3e4853aa5",
+      "fingerprint": "4025538b440677597c80d18414de1ff389a28626b0e3531c150b3ca014c35dbb",
+      "characters": 58,
+      "target": "P05-M33-001",
+      "line_id": "P05-M33-001",
+      "role": "ROLE_O5_3",
+      "voice_id": "J64VNrjLE6uKFBKlxfSJ",
+      "voice_name": "Cate - Resonant, Deep and Elegant",
+      "spoken_text": "What… what does it want? What are they doing?",
+      "credits_estimate": 58
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/eaNNqnkhfRYVtX7U7VLj/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[panicked] What the hell do we do?!",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "3c4902b954d025c1354f93126617c41447749ae1e08d080c2aa168b8e2caff32",
+      "fingerprint": "bcf82bed5b85b95ed59711d1922af874cd61332a426458f5652d41069d5c5a5e",
+      "characters": 35,
+      "target": "P05-M33-007",
+      "line_id": "P05-M33-007",
+      "role": "ROLE_O5_12",
+      "voice_id": "eaNNqnkhfRYVtX7U7VLj",
+      "voice_name": "Clara - Emotional, Dramatic and Polished",
+      "spoken_text": "What the hell do we do?!",
+      "credits_estimate": 35
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/2ajXGJNYBR0iNHpS4VZb/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[nervous] Another hostile concept? Is this one responsible for the rage-state?",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "63351b48613a9dc74ae8e7a14dcc7f824d02330184e8b7eaf7330ee564bbd40c",
+      "fingerprint": "b4bde52cb5ee2a187d51aae7ec671079b13e741d828a1746816e4faf62afd9e8",
+      "characters": 78,
+      "target": "P05-M34-005",
+      "line_id": "P05-M34-005",
+      "role": "ROLE_O5_10",
+      "voice_id": "2ajXGJNYBR0iNHpS4VZb",
+      "voice_name": "Rob - Tough & Calloused",
+      "spoken_text": "Another hostile concept? Is this one responsible for the rage-state?",
+      "credits_estimate": 78
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/J64VNrjLE6uKFBKlxfSJ/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[firm] No. We need to activate the on-site warheads.",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "c251da26818cc144f5be1692dd9822e4200ee1e044465b3c944b127885a699f4",
+      "fingerprint": "5f744d853c344df3d79cb09829e621f50e696f3161e7870a4419f00f87b44cd6",
+      "characters": 52,
+      "target": "P05-M35-002",
+      "line_id": "P05-M35-002",
+      "role": "ROLE_O5_3",
+      "voice_id": "J64VNrjLE6uKFBKlxfSJ",
+      "voice_name": "Cate - Resonant, Deep and Elegant",
+      "spoken_text": "No. We need to activate the on-site warheads.",
+      "credits_estimate": 52
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/J64VNrjLE6uKFBKlxfSJ/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[serious] There are a few things only some of us get to know about, so technically",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "0cb18952ddde95bb46a5fb4fb20f9e51b3b621c784e66d961180d77ed8c03a5d",
+      "fingerprint": "e51ec8c7f2c4bd473da954790af3481a9422f60bfe777fc8995ca32273af569c",
+      "characters": 82,
+      "target": "P05-M36-003",
+      "line_id": "P05-M36-003",
+      "role": "ROLE_O5_3",
+      "voice_id": "J64VNrjLE6uKFBKlxfSJ",
+      "voice_name": "Cate - Resonant, Deep and Elegant",
+      "spoken_text": "There are a few things only some of us get to know about, so technically",
+      "credits_estimate": 82
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/J64VNrjLE6uKFBKlxfSJ/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[serious] Yes, there's one here, though it's not very well known. For obvious reasons.",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "7540db53b6085929cedbde660691be0e887e5b563c374397dde7bbad7227cd89",
+      "fingerprint": "58e36c93c9b17c518a087117ec97e6c183bffe34b7c9b4454ec6b8bf255d37ef",
+      "characters": 86,
+      "target": "P05-M36-005",
+      "line_id": "P05-M36-005",
+      "role": "ROLE_O5_3",
+      "voice_id": "J64VNrjLE6uKFBKlxfSJ",
+      "voice_name": "Cate - Resonant, Deep and Elegant",
+      "spoken_text": "Yes, there's one here, though it's not very well known. For obvious reasons.",
+      "credits_estimate": 86
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/J64VNrjLE6uKFBKlxfSJ/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[serious] And how are we supposed to do that?",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "c3e8b8c2f440fe515150abe824cf25223ee2c91562c8c498fa9a157b1cfc2cf4",
+      "fingerprint": "eb4eeffd23979209b4f9fb4751d9d86b355d3c037c2c5dbb138bfc11d8224bbd",
+      "characters": 45,
+      "target": "P05-M36-017",
+      "line_id": "P05-M36-017",
+      "role": "ROLE_O5_3",
+      "voice_id": "J64VNrjLE6uKFBKlxfSJ",
+      "voice_name": "Cate - Resonant, Deep and Elegant",
+      "spoken_text": "And how are we supposed to do that?",
+      "credits_estimate": 45
+    }
+  ],
+  "characters": 626,
+  "credits_estimate": 626,
+  "notes": [
+    "Trần part: đã dùng/giữ 0/10000 credit"
+  ]
+}

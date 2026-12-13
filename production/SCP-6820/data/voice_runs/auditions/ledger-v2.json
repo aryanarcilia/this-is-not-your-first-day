@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "preview": "preview-v2.json",
+  "preview_sha256": "f3abd9af062a066cd25c8229d3fd7128207e358feaa6705bd69aba9391795a3a",
+  "entries": {
+    "ROLE_O5_3:P05-M33-001:J64VNrjLE6uKFBKlxfSJ": {
+      "status": "done",
+      "fingerprint": "4025538b440677597c80d18414de1ff389a28626b0e3531c150b3ca014c35dbb",
+      "characters": 58,
+      "credits_estimate": 58,
+      "quota_before": 166,
+      "started_at": "2026-12-08T13:12:36+00:00",
+      "request_id": "NiUalP9Vanmj6CHPeTCT",
+      "finished_at": "2026-12-08T13:12:38+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_O5_3/ROLE_O5_3-EL-Cate-Resonant-Deep-and-Elegant-J64VNrjL-preview-v2.wav",
+      "quota_after": 166
+    },
+    "ROLE_O5_3:P05-M33-001:RILOU7YmBhvwJGDGjNmP": {
+      "status": "done",
+      "fingerprint": "c86cb862aae7f096328da7eed7b27ee8b415298b9d18ccd47582285bdd576aa3",
+      "characters": 58,
+      "credits_estimate": 58,
+      "quota_before": 166,
+      "started_at": "2026-12-08T13:12:47+00:00",
+      "request_id": "lIb2ZGkX2MuBp9wIPi2v",
+      "finished_at": "2026-12-08T13:12:49+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_O5_3/ROLE_O5_3-EL-Jane-Professional-Audiobook-Re-RILOU7Ym-preview-v2.wav",
+      "quota_after": 166
+    },
+    "ROLE_O5_3:P05-M33-001:XW70ikSsadUbinwLMZ5w": {
+      "status": "done",
+      "fingerprint": "8baa8c57cddbc27ef61aa6d543ae727086f6b14c672db59864322b02813e99d2",
+      "characters": 58,
+      "credits_estimate": 58,
+      "quota_before": 166,
+      "started_at": "2026-12-08T13:12:56+00:00",
+      "request_id": "U4ITKjRvQ9nN6v1pnAiZ",
+      "finished_at": "2026-12-08T13:12:58+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_O5_3/ROLE_O5_3-EL-Annie-K-Grounded-Narrator-XW70ikSs-preview-v2.wav",
+      "quota_after": 166
+    },
+    "ROLE_O5_3:P05-M33-001:qSeXEcewz7tA0Q0qk9fH": {
+      "status": "done",
+      "fingerprint": "5371092756bc366dccdc7d3a875427b756d692249427dac36342bb4eee8c01af",
+      "characters": 58,
+      "credits_estimate": 58,
+      "quota_before": 166,
+      "started_at": "2026-12-08T13:13:07+00:00",
+      "request_id": "msEOkI1FBcDkcTktkOf1",
+      "finished_at": "2026-12-08T13:13:10+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_O5_3/ROLE_O5_3-EL-Victoria-Warm-Trustworthy-and--qSeXEcew-preview-v2.wav",
+      "quota_after": 166
+    }
+  }
+}

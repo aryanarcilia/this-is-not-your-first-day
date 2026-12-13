@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "kind": "audition",
+  "scope": "ROLE_O5_7 P05-M32-002",
+  "version": 1,
+  "created_at": "2026-12-08T13:08:27+00:00",
+  "output_format": "pcm_24000",
+  "items": [
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/L1aJrPa7pLJEyYlh3Ilq/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[serious] Any word from the maintenance teams? How quickly can we repair the Sinks?",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "83c5a17e561ba03ffd44bc029599c052b5c09c73109fbfac393b39120d51da71",
+      "fingerprint": "039cad57b866c27554eb308288b172f71fa40190b6b7018bc068c3b0946ba6db",
+      "characters": 83,
+      "target": "ROLE_O5_7:P05-M32-002:L1aJrPa7pLJEyYlh3Ilq",
+      "line_id": "P05-M32-002",
+      "role": "ROLE_O5_7",
+      "voice_id": "L1aJrPa7pLJEyYlh3Ilq",
+      "voice_name": "Oliver - Clean, British and Steady",
+      "spoken_text": "Any word from the maintenance teams? How quickly can we repair the Sinks?",
+      "credits_estimate": 83
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/wAGzRVkxKEs8La0lmdrE/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[serious] Any word from the maintenance teams? How quickly can we repair the Sinks?",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "83c5a17e561ba03ffd44bc029599c052b5c09c73109fbfac393b39120d51da71",
+      "fingerprint": "b07c220d95171078bb1b69e78981e0046fb642c00218c1e4e7799c0ee3d7544f",
+      "characters": 83,
+      "target": "ROLE_O5_7:P05-M32-002:wAGzRVkxKEs8La0lmdrE",
+      "line_id": "P05-M32-002",
+      "role": "ROLE_O5_7",
+      "voice_id": "wAGzRVkxKEs8La0lmdrE",
+      "voice_name": "Sully - Mature, Deep and Intriguing",
+      "spoken_text": "Any word from the maintenance teams? How quickly can we repair the Sinks?",
+      "credits_estimate": 83
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/ppLqTilh7rH7fbUVlXsf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[serious] Any word from the maintenance teams? How quickly can we repair the Sinks?",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "83c5a17e561ba03ffd44bc029599c052b5c09c73109fbfac393b39120d51da71",
+      "fingerprint": "45b2bfc7e308212deec11c1482074b85059b82b978e4399cca5e02732a442f13",
+      "characters": 83,
+      "target": "ROLE_O5_7:P05-M32-002:ppLqTilh7rH7fbUVlXsf",
+      "line_id": "P05-M32-002",
+      "role": "ROLE_O5_7",
+      "voice_id": "ppLqTilh7rH7fbUVlXsf",
+      "voice_name": "David - Documentary ",
+      "spoken_text": "Any word from the maintenance teams? How quickly can we repair the Sinks?",
+      "credits_estimate": 83
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/gVh6lddROTbOaOz9AAnY/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[serious] Any word from the maintenance teams? How quickly can we repair the Sinks?",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "83c5a17e561ba03ffd44bc029599c052b5c09c73109fbfac393b39120d51da71",
+      "fingerprint": "7208e1fe808371edb0d9271071108c6b025238deabd9a14909dc028f0d05d8f7",
+      "characters": 83,
+      "target": "ROLE_O5_7:P05-M32-002:gVh6lddROTbOaOz9AAnY",
+      "line_id": "P05-M32-002",
+      "role": "ROLE_O5_7",
+      "voice_id": "gVh6lddROTbOaOz9AAnY",
+      "voice_name": "Thaddeus - Strong and Authoritative",
+      "spoken_text": "Any word from the maintenance teams? How quickly can we repair the Sinks?",
+      "credits_estimate": 83
+    }
+  ],
+  "characters": 332,
+  "credits_estimate": 332,
+  "notes": []
+}

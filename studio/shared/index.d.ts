@@ -251,6 +251,11 @@ export interface VoiceTakeView {
   duration_s: number | null;
   text_match: number | null;
   qc_flags: string[];
+  /** 'aryice' or 'elevenlabs'. */
+  provider: string;
+  model_id: string | null;
+  /** Tagged text sent to ElevenLabs, when it differs from the spoken line. */
+  delivery_text: string | null;
   current: boolean;
   matches_text: boolean;
   matches_cast: boolean;
@@ -266,6 +271,11 @@ export interface VoiceLineView {
   /** The line with the redaction noise, as built into the part's voice track. */
   redacted_preview: { file: FileRef; take: number; stale: boolean } | null;
   planned_voice: string | null;
+  /** 'aryice' (default) or 'elevenlabs'; ElevenLabs voices are IDs, so show the name. */
+  planned_provider: string;
+  planned_voice_name: string | null;
+  /** Compiled audio-tag delivery (ElevenLabs roles only). */
+  delivery: string | null;
   casting_status: 'unassigned' | 'proposed' | 'approved';
   state: VoiceState;
   review: { status: string; chosen_take: number | null; notes: string; actor: string | null };

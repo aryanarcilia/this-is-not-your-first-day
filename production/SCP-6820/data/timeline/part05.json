@@ -1,0 +1,2118 @@
+{
+  "part": "P05",
+  "built_at": "2026-12-08T14:41:03+00:00",
+  "provisional": false,
+  "inputs_hash": "e7cd888613936f54",
+  "settings": {
+    "gap_same_speaker_s": 0.3,
+    "gap_speaker_change_s": 0.45,
+    "gap_scene_s": 1.2,
+    "aligner": "proportional+pauses",
+    "max_line_chars": 42,
+    "max_lines": 2,
+    "min_cue_s": 0.8,
+    "max_cue_s": 7.0,
+    "redaction_text": "█████",
+    "speaker_labels": true,
+    "estimate_cps": 15.0,
+    "trim_head_pad_s": 0.05,
+    "trim_tail_pad_s": 0.12,
+    "subtitle_masks": {
+      "fuck": "f***",
+      "shit": "s***"
+    }
+  },
+  "audio": {
+    "file": "production/SCP-6820/voice/assembled/part05.wav",
+    "sample_rate": 24000,
+    "duration_s": 409.791,
+    "sha256": "1094fc6d6f3e87b742e6772f74b5622e3e4cc06893aedbb2158bb7134dde75c3",
+    "stems": [
+      {
+        "role": "NARRATOR",
+        "file": "production/SCP-6820/voice/assembled/stems/part05/part05.NARRATOR.wav",
+        "sha256": "24b35080d7d07e40d9aff3a806ca77d5c323e2cb8383ce61669cf5ad10845749"
+      },
+      {
+        "role": "ROLE_O5_7",
+        "file": "production/SCP-6820/voice/assembled/stems/part05/part05.ROLE_O5_7.wav",
+        "sha256": "c308c622b883d243bdba7b40d89fa396e9f97fbae4dbde68d165ff4ee94e4980"
+      },
+      {
+        "role": "ROLE_O5_10",
+        "file": "production/SCP-6820/voice/assembled/stems/part05/part05.ROLE_O5_10.wav",
+        "sha256": "9332a2ffac16b6768f04cd093cc083e9cd8dd7126c7e709c911c0975c4a1e8c4"
+      },
+      {
+        "role": "ROLE_GEARS",
+        "file": "production/SCP-6820/voice/assembled/stems/part05/part05.ROLE_GEARS.wav",
+        "sha256": "9dfbbc447870e223ec19bf76caa49b23697564f72f3ae8f3e86e174f891424ac"
+      },
+      {
+        "role": "ROLE_O5_3",
+        "file": "production/SCP-6820/voice/assembled/stems/part05/part05.ROLE_O5_3.wav",
+        "sha256": "bd28e3a17eb0bb1f6549476d7964859f1254476320fe09ad8419e46a582b00d0"
+      },
+      {
+        "role": "ROLE_O5_12",
+        "file": "production/SCP-6820/voice/assembled/stems/part05/part05.ROLE_O5_12.wav",
+        "sha256": "bf4d90d116810b2f64c71419531fba6598a6d95b038e45ab347529f698b3dbdd"
+      },
+      {
+        "role": "ROLE_GENEVIEVE",
+        "file": "production/SCP-6820/voice/assembled/stems/part05/part05.ROLE_GENEVIEVE.wav",
+        "sha256": "b0f2ac06ee2243669044e42b98205e697831397de32d87c3686b2a7b27b62f12"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "line_id": "P05-M31-001",
+      "scene": "M31",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 0.0,
+      "end_s": 2.04,
+      "speech_start_s": 0.0,
+      "speech_end_s": 1.92
+    },
+    {
+      "line_id": "P05-M31-002",
+      "scene": "M31",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 2.34,
+      "end_s": 2.937,
+      "speech_start_s": 2.34,
+      "speech_end_s": 2.937
+    },
+    {
+      "line_id": "P05-M31-003",
+      "scene": "M31",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 3.237,
+      "end_s": 5.977,
+      "speech_start_s": 3.237,
+      "speech_end_s": 5.857
+    },
+    {
+      "line_id": "P05-M31-004",
+      "scene": "M31",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 6.277,
+      "end_s": 10.917,
+      "speech_start_s": 6.277,
+      "speech_end_s": 10.797
+    },
+    {
+      "line_id": "P05-M31-005",
+      "scene": "M31",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 11.217,
+      "end_s": 19.297,
+      "speech_start_s": 11.217,
+      "speech_end_s": 19.177
+    },
+    {
+      "line_id": "P05-M31-006",
+      "scene": "M31",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 19.597,
+      "end_s": 26.517,
+      "speech_start_s": 19.597,
+      "speech_end_s": 26.397
+    },
+    {
+      "line_id": "P05-M31-007",
+      "scene": "M31",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 26.817,
+      "end_s": 35.537,
+      "speech_start_s": 26.817,
+      "speech_end_s": 35.417
+    },
+    {
+      "line_id": "P05-M31-008",
+      "scene": "M31",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 35.837,
+      "end_s": 39.937,
+      "speech_start_s": 35.837,
+      "speech_end_s": 39.817
+    },
+    {
+      "line_id": "P05-M31-009",
+      "scene": "M31",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 40.237,
+      "end_s": 47.497,
+      "speech_start_s": 40.237,
+      "speech_end_s": 47.377
+    },
+    {
+      "line_id": "P05-M31-010",
+      "scene": "M31",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 47.797,
+      "end_s": 58.397,
+      "speech_start_s": 47.797,
+      "speech_end_s": 58.277
+    },
+    {
+      "line_id": "P05-M32-001",
+      "scene": "M32",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 59.597,
+      "end_s": 60.937,
+      "speech_start_s": 59.597,
+      "speech_end_s": 60.817
+    },
+    {
+      "line_id": "P05-M32-002",
+      "scene": "M32",
+      "role": "ROLE_O5_7",
+      "take": 1,
+      "estimated": false,
+      "start_s": 61.387,
+      "end_s": 65.717,
+      "speech_start_s": 61.437,
+      "speech_end_s": 65.597,
+      "post": {
+        "level_db": -21.0,
+        "normalize_db": 3.0,
+        "fade_in_ms": 8,
+        "fade_out_ms": 40
+      }
+    },
+    {
+      "line_id": "P05-M32-003",
+      "scene": "M32",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 66.167,
+      "end_s": 71.367,
+      "speech_start_s": 66.167,
+      "speech_end_s": 71.247
+    },
+    {
+      "line_id": "P05-M32-004",
+      "scene": "M32",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 71.667,
+      "end_s": 77.647,
+      "speech_start_s": 71.667,
+      "speech_end_s": 77.527
+    },
+    {
+      "line_id": "P05-M32-005",
+      "scene": "M32",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 77.947,
+      "end_s": 85.547,
+      "speech_start_s": 77.947,
+      "speech_end_s": 85.427
+    },
+    {
+      "line_id": "P05-M32-006",
+      "scene": "M32",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 85.847,
+      "end_s": 91.607,
+      "speech_start_s": 85.847,
+      "speech_end_s": 91.487
+    },
+    {
+      "line_id": "P05-M32-007",
+      "scene": "M32",
+      "role": "ROLE_O5_10",
+      "take": 2,
+      "estimated": false,
+      "start_s": 92.057,
+      "end_s": 93.607,
+      "speech_start_s": 92.107,
+      "speech_end_s": 93.487,
+      "post": {
+        "level_db": -25.0,
+        "normalize_db": 6.0,
+        "fade_in_ms": 8,
+        "fade_out_ms": 40
+      }
+    },
+    {
+      "line_id": "P05-M32-008",
+      "scene": "M32",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 94.057,
+      "end_s": 95.057,
+      "speech_start_s": 94.057,
+      "speech_end_s": 94.937
+    },
+    {
+      "line_id": "P05-M32-009",
+      "scene": "M32",
+      "role": "ROLE_GEARS",
+      "take": 1,
+      "estimated": false,
+      "start_s": 95.507,
+      "end_s": 98.407,
+      "speech_start_s": 95.507,
+      "speech_end_s": 98.287
+    },
+    {
+      "line_id": "P05-M32-010",
+      "scene": "M32",
+      "role": "ROLE_O5_3",
+      "take": 2,
+      "estimated": false,
+      "start_s": 98.857,
+      "end_s": 101.017,
+      "speech_start_s": 98.857,
+      "speech_end_s": 100.897,
+      "post": {
+        "level_db": -22.3,
+        "normalize_db": 4.0,
+        "fade_in_ms": 8,
+        "fade_out_ms": 40
+      }
+    },
+    {
+      "line_id": "P05-M32-011",
+      "scene": "M32",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 101.467,
+      "end_s": 104.367,
+      "speech_start_s": 101.467,
+      "speech_end_s": 104.247
+    },
+    {
+      "line_id": "P05-M32-012",
+      "scene": "M32",
+      "role": "ROLE_O5_3",
+      "take": 2,
+      "estimated": false,
+      "start_s": 104.817,
+      "end_s": 106.677,
+      "speech_start_s": 104.817,
+      "speech_end_s": 106.557,
+      "post": {
+        "level_db": -19.1,
+        "normalize_db": 1.6,
+        "fade_in_ms": 8,
+        "fade_out_ms": 40
+      }
+    },
+    {
+      "line_id": "P05-M32-013",
+      "scene": "M32",
+      "role": "ROLE_GEARS",
+      "take": 1,
+      "estimated": false,
+      "start_s": 107.127,
+      "end_s": 110.067,
+      "speech_start_s": 107.127,
+      "speech_end_s": 109.947
+    },
+    {
+      "line_id": "P05-M32-014",
+      "scene": "M32",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 110.517,
+      "end_s": 115.177,
+      "speech_start_s": 110.517,
+      "speech_end_s": 115.057
+    },
+    {
+      "line_id": "P05-M33-001",
+      "scene": "M33",
+      "role": "ROLE_O5_3",
+      "take": 2,
+      "estimated": false,
+      "start_s": 116.377,
+      "end_s": 119.607,
+      "speech_start_s": 116.427,
+      "speech_end_s": 119.487,
+      "post": {
+        "level_db": -16.8,
+        "normalize_db": -0.1,
+        "fade_in_ms": 8,
+        "fade_out_ms": 40
+      }
+    },
+    {
+      "line_id": "P05-M33-002",
+      "scene": "M33",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 120.057,
+      "end_s": 131.637,
+      "speech_start_s": 120.057,
+      "speech_end_s": 131.517
+    },
+    {
+      "line_id": "P05-M33-003",
+      "scene": "M33",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 131.937,
+      "end_s": 139.857,
+      "speech_start_s": 131.937,
+      "speech_end_s": 139.737
+    },
+    {
+      "line_id": "P05-M33-004",
+      "scene": "M33",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 140.157,
+      "end_s": 145.397,
+      "speech_start_s": 140.157,
+      "speech_end_s": 145.277
+    },
+    {
+      "line_id": "P05-M33-005",
+      "scene": "M33",
+      "role": "ROLE_GEARS",
+      "take": 1,
+      "estimated": false,
+      "start_s": 145.847,
+      "end_s": 154.127,
+      "speech_start_s": 145.847,
+      "speech_end_s": 154.007
+    },
+    {
+      "line_id": "P05-M33-006",
+      "scene": "M33",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 154.577,
+      "end_s": 157.097,
+      "speech_start_s": 154.577,
+      "speech_end_s": 156.977
+    },
+    {
+      "line_id": "P05-M33-007",
+      "scene": "M33",
+      "role": "ROLE_O5_12",
+      "take": 2,
+      "estimated": false,
+      "start_s": 157.547,
+      "end_s": 159.337,
+      "speech_start_s": 157.597,
+      "speech_end_s": 159.217,
+      "post": {
+        "level_db": -16.7,
+        "normalize_db": -0.2,
+        "fade_in_ms": 8,
+        "fade_out_ms": 40
+      }
+    },
+    {
+      "line_id": "P05-M34-001",
+      "scene": "M34",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 160.537,
+      "end_s": 161.717,
+      "speech_start_s": 160.537,
+      "speech_end_s": 161.597
+    },
+    {
+      "line_id": "P05-M34-002",
+      "scene": "M34",
+      "role": "ROLE_GENEVIEVE",
+      "take": 1,
+      "estimated": false,
+      "start_s": 162.167,
+      "end_s": 163.747,
+      "speech_start_s": 162.167,
+      "speech_end_s": 163.627
+    },
+    {
+      "line_id": "P05-M34-003",
+      "scene": "M34",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 164.197,
+      "end_s": 170.307,
+      "speech_start_s": 164.247,
+      "speech_end_s": 170.187
+    },
+    {
+      "line_id": "P05-M34-004",
+      "scene": "M34",
+      "role": "ROLE_GENEVIEVE",
+      "take": 1,
+      "estimated": false,
+      "start_s": 170.757,
+      "end_s": 177.669,
+      "speech_start_s": 170.757,
+      "speech_end_s": 177.557
+    },
+    {
+      "line_id": "P05-M34-005",
+      "scene": "M34",
+      "role": "ROLE_O5_10",
+      "take": 2,
+      "estimated": false,
+      "start_s": 178.119,
+      "end_s": 182.699,
+      "speech_start_s": 178.119,
+      "speech_end_s": 182.579,
+      "post": {
+        "level_db": -19.9,
+        "normalize_db": 2.2,
+        "fade_in_ms": 8,
+        "fade_out_ms": 40
+      }
+    },
+    {
+      "line_id": "P05-M34-006",
+      "scene": "M34",
+      "role": "ROLE_GENEVIEVE",
+      "take": 1,
+      "estimated": false,
+      "start_s": 183.149,
+      "end_s": 206.329,
+      "speech_start_s": 183.149,
+      "speech_end_s": 206.209
+    },
+    {
+      "line_id": "P05-M34-007",
+      "scene": "M34",
+      "role": "ROLE_GEARS",
+      "take": 1,
+      "estimated": false,
+      "start_s": 206.779,
+      "end_s": 213.639,
+      "speech_start_s": 206.779,
+      "speech_end_s": 213.519
+    },
+    {
+      "line_id": "P05-M34-008",
+      "scene": "M34",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 214.089,
+      "end_s": 221.469,
+      "speech_start_s": 214.089,
+      "speech_end_s": 221.349
+    },
+    {
+      "line_id": "P05-M34-009",
+      "scene": "M34",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 221.769,
+      "end_s": 232.079,
+      "speech_start_s": 221.819,
+      "speech_end_s": 231.959
+    },
+    {
+      "line_id": "P05-M34-010",
+      "scene": "M34",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 232.379,
+      "end_s": 240.809,
+      "speech_start_s": 232.429,
+      "speech_end_s": 240.689
+    },
+    {
+      "line_id": "P05-M34-011",
+      "scene": "M34",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 241.109,
+      "end_s": 249.789,
+      "speech_start_s": 241.109,
+      "speech_end_s": 249.669
+    },
+    {
+      "line_id": "P05-M34-012",
+      "scene": "M34",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 250.089,
+      "end_s": 255.429,
+      "speech_start_s": 250.089,
+      "speech_end_s": 255.309
+    },
+    {
+      "line_id": "P05-M34-013",
+      "scene": "M34",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 255.729,
+      "end_s": 260.519,
+      "speech_start_s": 255.779,
+      "speech_end_s": 260.399
+    },
+    {
+      "line_id": "P05-M34-014",
+      "scene": "M34",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 260.819,
+      "end_s": 268.859,
+      "speech_start_s": 260.819,
+      "speech_end_s": 268.739
+    },
+    {
+      "line_id": "P05-M34-015",
+      "scene": "M34",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 269.159,
+      "end_s": 274.139,
+      "speech_start_s": 269.159,
+      "speech_end_s": 274.019
+    },
+    {
+      "line_id": "P05-M34-016",
+      "scene": "M34",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 274.439,
+      "end_s": 284.479,
+      "speech_start_s": 274.439,
+      "speech_end_s": 284.359
+    },
+    {
+      "line_id": "P05-M34-017",
+      "scene": "M34",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 284.779,
+      "end_s": 289.619,
+      "speech_start_s": 284.779,
+      "speech_end_s": 289.499
+    },
+    {
+      "line_id": "P05-M35-001",
+      "scene": "M35",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 290.819,
+      "end_s": 293.119,
+      "speech_start_s": 290.819,
+      "speech_end_s": 292.999
+    },
+    {
+      "line_id": "P05-M35-002",
+      "scene": "M35",
+      "role": "ROLE_O5_3",
+      "take": 2,
+      "estimated": false,
+      "start_s": 293.569,
+      "end_s": 296.989,
+      "speech_start_s": 293.569,
+      "speech_end_s": 296.869,
+      "post": {
+        "level_db": -17.4,
+        "normalize_db": 0.3,
+        "fade_in_ms": 8,
+        "fade_out_ms": 40
+      }
+    },
+    {
+      "line_id": "P05-M35-003",
+      "scene": "M35",
+      "role": "ROLE_GEARS",
+      "take": 1,
+      "estimated": false,
+      "start_s": 297.439,
+      "end_s": 306.639,
+      "speech_start_s": 297.439,
+      "speech_end_s": 306.519
+    },
+    {
+      "line_id": "P05-M35-004",
+      "scene": "M35",
+      "role": "ROLE_GENEVIEVE",
+      "take": 1,
+      "estimated": false,
+      "start_s": 307.089,
+      "end_s": 313.629,
+      "speech_start_s": 307.089,
+      "speech_end_s": 313.509
+    },
+    {
+      "line_id": "P05-M35-005",
+      "scene": "M35",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 314.079,
+      "end_s": 315.519,
+      "speech_start_s": 314.079,
+      "speech_end_s": 315.399
+    },
+    {
+      "line_id": "P05-M36-001",
+      "scene": "M36",
+      "role": "ROLE_GENEVIEVE",
+      "take": 1,
+      "estimated": false,
+      "start_s": 316.719,
+      "end_s": 321.499,
+      "speech_start_s": 316.719,
+      "speech_end_s": 321.379
+    },
+    {
+      "line_id": "P05-M36-002",
+      "scene": "M36",
+      "role": "ROLE_GEARS",
+      "take": 1,
+      "estimated": false,
+      "start_s": 321.949,
+      "end_s": 325.229,
+      "speech_start_s": 321.949,
+      "speech_end_s": 325.109
+    },
+    {
+      "line_id": "P05-M36-003",
+      "scene": "M36",
+      "role": "ROLE_O5_3",
+      "take": 1,
+      "estimated": false,
+      "start_s": 325.679,
+      "end_s": 330.819,
+      "speech_start_s": 325.679,
+      "speech_end_s": 330.699,
+      "post": {
+        "level_db": -20.5,
+        "normalize_db": 2.6,
+        "fade_in_ms": 8,
+        "fade_out_ms": 40
+      }
+    },
+    {
+      "line_id": "P05-M36-004",
+      "scene": "M36",
+      "role": "ROLE_GENEVIEVE",
+      "take": 1,
+      "estimated": false,
+      "start_s": 331.269,
+      "end_s": 337.109,
+      "speech_start_s": 331.269,
+      "speech_end_s": 336.989
+    },
+    {
+      "line_id": "P05-M36-005",
+      "scene": "M36",
+      "role": "ROLE_O5_3",
+      "take": 1,
+      "estimated": false,
+      "start_s": 337.559,
+      "end_s": 342.769,
+      "speech_start_s": 337.609,
+      "speech_end_s": 342.649,
+      "post": {
+        "level_db": -19.9,
+        "normalize_db": 1.6,
+        "fade_in_ms": 8,
+        "fade_out_ms": 40
+      }
+    },
+    {
+      "line_id": "P05-M36-006",
+      "scene": "M36",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 343.219,
+      "end_s": 348.659,
+      "speech_start_s": 343.219,
+      "speech_end_s": 348.539
+    },
+    {
+      "line_id": "P05-M36-007",
+      "scene": "M36",
+      "role": "ROLE_GEARS",
+      "take": 1,
+      "estimated": false,
+      "start_s": 349.109,
+      "end_s": 351.285,
+      "speech_start_s": 349.109,
+      "speech_end_s": 351.285
+    },
+    {
+      "line_id": "P05-M36-008",
+      "scene": "M36",
+      "role": "ROLE_GENEVIEVE",
+      "take": 1,
+      "estimated": false,
+      "start_s": 351.735,
+      "end_s": 353.783,
+      "speech_start_s": 351.735,
+      "speech_end_s": 353.783
+    },
+    {
+      "line_id": "P05-M36-009",
+      "scene": "M36",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 354.233,
+      "end_s": 358.933,
+      "speech_start_s": 354.233,
+      "speech_end_s": 358.813
+    },
+    {
+      "line_id": "P05-M36-010",
+      "scene": "M36",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 359.233,
+      "end_s": 363.913,
+      "speech_start_s": 359.233,
+      "speech_end_s": 363.793
+    },
+    {
+      "line_id": "P05-M36-011",
+      "scene": "M36",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 364.213,
+      "end_s": 371.573,
+      "speech_start_s": 364.213,
+      "speech_end_s": 371.453
+    },
+    {
+      "line_id": "P05-M36-012",
+      "scene": "M36",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 371.873,
+      "end_s": 376.273,
+      "speech_start_s": 371.873,
+      "speech_end_s": 376.153
+    },
+    {
+      "line_id": "P05-M36-013",
+      "scene": "M36",
+      "role": "ROLE_GEARS",
+      "take": 1,
+      "estimated": false,
+      "start_s": 376.723,
+      "end_s": 379.103,
+      "speech_start_s": 376.723,
+      "speech_end_s": 378.983
+    },
+    {
+      "line_id": "P05-M36-014",
+      "scene": "M36",
+      "role": "ROLE_GENEVIEVE",
+      "take": 1,
+      "estimated": false,
+      "start_s": 379.553,
+      "end_s": 384.953,
+      "speech_start_s": 379.553,
+      "speech_end_s": 384.833
+    },
+    {
+      "line_id": "P05-M36-015",
+      "scene": "M36",
+      "role": "ROLE_GEARS",
+      "take": 1,
+      "estimated": false,
+      "start_s": 385.403,
+      "end_s": 389.143,
+      "speech_start_s": 385.403,
+      "speech_end_s": 389.023
+    },
+    {
+      "line_id": "P05-M36-016",
+      "scene": "M36",
+      "role": "ROLE_GENEVIEVE",
+      "take": 1,
+      "estimated": false,
+      "start_s": 389.593,
+      "end_s": 400.873,
+      "speech_start_s": 389.593,
+      "speech_end_s": 400.753
+    },
+    {
+      "line_id": "P05-M36-017",
+      "scene": "M36",
+      "role": "ROLE_O5_3",
+      "take": 1,
+      "estimated": false,
+      "start_s": 401.323,
+      "end_s": 403.483,
+      "speech_start_s": 401.323,
+      "speech_end_s": 403.483,
+      "post": {
+        "level_db": -23.6,
+        "normalize_db": 5.0,
+        "fade_in_ms": 8,
+        "fade_out_ms": 40
+      }
+    },
+    {
+      "line_id": "P05-M36-018",
+      "scene": "M36",
+      "role": "ROLE_GENEVIEVE",
+      "take": 1,
+      "estimated": false,
+      "start_s": 403.933,
+      "end_s": 405.341,
+      "speech_start_s": 403.933,
+      "speech_end_s": 405.341
+    },
+    {
+      "line_id": "P05-M36-019",
+      "scene": "M36",
+      "role": "NARRATOR",
+      "take": 1,
+      "estimated": false,
+      "start_s": 405.791,
+      "end_s": 409.791,
+      "speech_start_s": 405.791,
+      "speech_end_s": 409.671
+    }
+  ],
+  "gaps": [
+    {
+      "kind": "scene_break",
+      "label": "M31→M32",
+      "start_s": 58.397,
+      "end_s": 59.597
+    },
+    {
+      "kind": "scene_break",
+      "label": "M32→M33",
+      "start_s": 115.177,
+      "end_s": 116.377
+    },
+    {
+      "kind": "scene_break",
+      "label": "M33→M34",
+      "start_s": 159.337,
+      "end_s": 160.537
+    },
+    {
+      "kind": "scene_break",
+      "label": "M34→M35",
+      "start_s": 289.619,
+      "end_s": 290.819
+    },
+    {
+      "kind": "scene_break",
+      "label": "M35→M36",
+      "start_s": 315.519,
+      "end_s": 316.719
+    }
+  ],
+  "subtitles": [
+    {
+      "line_id": "P05-M31-001",
+      "start_s": 0.0,
+      "end_s": 1.92,
+      "text": "A RAGE-STATE EVENT erupts on its own.",
+      "cps": 19.3,
+      "n": 1
+    },
+    {
+      "line_id": "P05-M31-002",
+      "start_s": 2.34,
+      "end_s": 3.14,
+      "text": "Epiphany.",
+      "cps": 11.3,
+      "n": 2
+    },
+    {
+      "line_id": "P05-M31-003",
+      "start_s": 3.237,
+      "end_s": 5.857,
+      "text": "Nine of the thirteen Sinks\nfail at the same time.",
+      "cps": 18.7,
+      "n": 3
+    },
+    {
+      "line_id": "P05-M31-004",
+      "start_s": 6.277,
+      "end_s": 8.247,
+      "text": "Nine of thirteen is more than half.",
+      "cps": 17.8,
+      "n": 4
+    },
+    {
+      "line_id": "P05-M31-004",
+      "start_s": 8.327,
+      "end_s": 10.797,
+      "text": "The second file has\na rule for exactly this.",
+      "cps": 17.8,
+      "n": 5
+    },
+    {
+      "line_id": "P05-M31-005",
+      "start_s": 11.217,
+      "end_s": 12.517,
+      "text": "Abandon the facility.",
+      "cps": 16.2,
+      "n": 6
+    },
+    {
+      "line_id": "P05-M31-005",
+      "start_s": 12.597,
+      "end_s": 15.927,
+      "text": "Turn the valves, and flood\nthe weapon's central node with acid.",
+      "cps": 18.9,
+      "n": 7
+    },
+    {
+      "line_id": "P05-M31-005",
+      "start_s": 16.007,
+      "end_s": 19.177,
+      "text": "Whether anyone turns them,\nthis record does not say.",
+      "cps": 16.4,
+      "n": 8
+    },
+    {
+      "line_id": "P05-M31-006",
+      "start_s": 19.597,
+      "end_s": 22.497,
+      "text": "The OVERKILL maintenance crew\nsends out a distress signal,",
+      "cps": 20.0,
+      "n": 9
+    },
+    {
+      "line_id": "P05-M31-006",
+      "start_s": 22.577,
+      "end_s": 26.397,
+      "text": "and the whole site begins evacuating\neveryone who isn't essential.",
+      "cps": 17.3,
+      "n": 10
+    },
+    {
+      "line_id": "P05-M31-007",
+      "start_s": 26.817,
+      "end_s": 30.377,
+      "text": "Then the access shaft is sealed.\nNo one can explain how.",
+      "cps": 15.7,
+      "n": 11
+    },
+    {
+      "line_id": "P05-M31-007",
+      "start_s": 30.457,
+      "end_s": 31.697,
+      "text": "Back in August, Gears suspected the weapon",
+      "cps": 33.9,
+      "n": 12
+    },
+    {
+      "line_id": "P05-M31-007",
+      "start_s": 31.777,
+      "end_s": 35.417,
+      "text": "of erasing the way\ninto its chamber once before.",
+      "cps": 13.2,
+      "n": 13
+    },
+    {
+      "line_id": "P05-M31-008",
+      "start_s": 35.837,
+      "end_s": 38.157,
+      "text": "The people still underground\nare trapped there.",
+      "cps": 20.3,
+      "n": 14
+    },
+    {
+      "line_id": "P05-M31-008",
+      "start_s": 38.237,
+      "end_s": 39.817,
+      "text": "Then the line goes dead.",
+      "cps": 15.2,
+      "n": 15
+    },
+    {
+      "line_id": "P05-M31-009",
+      "start_s": 40.237,
+      "end_s": 42.697,
+      "text": "They meet inside a large\nelevator carriage,",
+      "cps": 17.5,
+      "n": 16
+    },
+    {
+      "line_id": "P05-M31-009",
+      "start_s": 42.777,
+      "end_s": 47.377,
+      "text": "sinking toward the command bunker.\nThe file calls that bunker omni-secure.",
+      "cps": 16.1,
+      "n": 17
+    },
+    {
+      "line_id": "P05-M31-010",
+      "start_s": 47.797,
+      "end_s": 51.197,
+      "text": "Six people stand inside.\nFour members of the Overseer Council:",
+      "cps": 18.2,
+      "n": 18
+    },
+    {
+      "line_id": "P05-M31-010",
+      "start_s": 51.277,
+      "end_s": 54.707,
+      "text": "O5-Three, O5-Seven, O5-Ten and O5-Twelve.",
+      "cps": 12.0,
+      "n": 19
+    },
+    {
+      "line_id": "P05-M31-010",
+      "start_s": 54.787,
+      "end_s": 58.277,
+      "text": "Project Director Gears.\nAnd Genevieve, director of Essophysics.",
+      "cps": 18.1,
+      "n": 20
+    },
+    {
+      "line_id": "P05-M32-001",
+      "start_s": 59.597,
+      "end_s": 60.817,
+      "text": "O5-Seven speaks first.",
+      "cps": 18.0,
+      "n": 21
+    },
+    {
+      "line_id": "P05-M32-002",
+      "start_s": 61.437,
+      "end_s": 63.397,
+      "text": "O5-7: Any word from the maintenance teams?",
+      "cps": 21.4,
+      "n": 22
+    },
+    {
+      "line_id": "P05-M32-002",
+      "start_s": 63.477,
+      "end_s": 65.597,
+      "text": "How quickly can we repair the Sinks?",
+      "cps": 17.0,
+      "n": 23
+    },
+    {
+      "line_id": "P05-M32-003",
+      "start_s": 66.167,
+      "end_s": 68.637,
+      "text": "Gears presses a few\nbuttons on his worktablet,",
+      "cps": 18.6,
+      "n": 24
+    },
+    {
+      "line_id": "P05-M32-003",
+      "start_s": 68.717,
+      "end_s": 71.247,
+      "text": "and projects a video\nfeed onto the far wall.",
+      "cps": 17.4,
+      "n": 25
+    },
+    {
+      "line_id": "P05-M32-004",
+      "start_s": 71.667,
+      "end_s": 75.137,
+      "text": "The service hallways are dark,\nlit everywhere by a red glow.",
+      "cps": 17.3,
+      "n": 26
+    },
+    {
+      "line_id": "P05-M32-004",
+      "start_s": 75.217,
+      "end_s": 77.527,
+      "text": "Somewhere, muffled, people are screaming.",
+      "cps": 17.7,
+      "n": 27
+    },
+    {
+      "line_id": "P05-M32-005",
+      "start_s": 77.947,
+      "end_s": 79.907,
+      "text": "Then comes distorted laughter,",
+      "cps": 15.3,
+      "n": 28
+    },
+    {
+      "line_id": "P05-M32-005",
+      "start_s": 79.987,
+      "end_s": 83.077,
+      "text": "and a technician from Project\nOVERKILL steps into view.",
+      "cps": 17.8,
+      "n": 29
+    },
+    {
+      "line_id": "P05-M32-005",
+      "start_s": 83.157,
+      "end_s": 85.427,
+      "text": "Her jumpsuit is spattered\nwith a dark liquid.",
+      "cps": 19.8,
+      "n": 30
+    },
+    {
+      "line_id": "P05-M32-006",
+      "start_s": 85.847,
+      "end_s": 88.327,
+      "text": "She raises her hand,\nand waves to the camera.",
+      "cps": 18.1,
+      "n": 31
+    },
+    {
+      "line_id": "P05-M32-006",
+      "start_s": 88.407,
+      "end_s": 91.487,
+      "text": "The hand has no fingers.\nIt is covered in blood.",
+      "cps": 15.6,
+      "n": 32
+    },
+    {
+      "line_id": "P05-M32-007",
+      "start_s": 92.107,
+      "end_s": 93.487,
+      "text": "O5-10: Oh, f*** me.",
+      "cps": 13.8,
+      "n": 33
+    },
+    {
+      "line_id": "P05-M32-008",
+      "start_s": 94.057,
+      "end_s": 94.937,
+      "text": "O5-Ten retches.",
+      "cps": 17.0,
+      "n": 34
+    },
+    {
+      "line_id": "P05-M32-009",
+      "start_s": 95.507,
+      "end_s": 98.287,
+      "text": "GEARS: Something — possibly 6820-A —\nis controlling them.",
+      "cps": 20.5,
+      "n": 35
+    },
+    {
+      "line_id": "P05-M32-010",
+      "start_s": 98.857,
+      "end_s": 100.897,
+      "text": "O5-3: Tell me there's a rescue operation.",
+      "cps": 20.1,
+      "n": 36
+    },
+    {
+      "line_id": "P05-M32-011",
+      "start_s": 101.467,
+      "end_s": 104.247,
+      "text": "The recording goes silent.\nNo one answers O5-Three.",
+      "cps": 18.3,
+      "n": 37
+    },
+    {
+      "line_id": "P05-M32-012",
+      "start_s": 104.817,
+      "end_s": 106.557,
+      "text": "O5-3: We have to get them out of there!",
+      "cps": 22.4,
+      "n": 38
+    },
+    {
+      "line_id": "P05-M32-013",
+      "start_s": 107.127,
+      "end_s": 108.586,
+      "text": "GEARS: Sophia, look at them. They're gone.",
+      "cps": 28.8,
+      "n": 39
+    },
+    {
+      "line_id": "P05-M32-013",
+      "start_s": 108.666,
+      "end_s": 109.947,
+      "text": "They're not human anymore.",
+      "cps": 20.3,
+      "n": 40
+    },
+    {
+      "line_id": "P05-M32-014",
+      "start_s": 110.517,
+      "end_s": 115.057,
+      "text": "O5-Seven walks out of frame.\nNo one sees or hears from O5-Seven again.",
+      "cps": 15.4,
+      "n": 41
+    },
+    {
+      "line_id": "P05-M33-001",
+      "start_s": 116.427,
+      "end_s": 119.487,
+      "text": "O5-3: What… what does it want?\nWhat are they doing?",
+      "cps": 16.7,
+      "n": 42
+    },
+    {
+      "line_id": "P05-M33-002",
+      "start_s": 120.057,
+      "end_s": 124.157,
+      "text": "More service personnel pour\ninto the frame from the hallways nearby.",
+      "cps": 16.6,
+      "n": 43
+    },
+    {
+      "line_id": "P05-M33-002",
+      "start_s": 124.237,
+      "end_s": 127.507,
+      "text": "Several of them are working\nat the base of one of the Sinks,",
+      "cps": 18.3,
+      "n": 44
+    },
+    {
+      "line_id": "P05-M33-002",
+      "start_s": 127.587,
+      "end_s": 131.517,
+      "text": "moving its open wires around,\nwith no protective equipment.",
+      "cps": 15.0,
+      "n": 45
+    },
+    {
+      "line_id": "P05-M33-003",
+      "start_s": 131.937,
+      "end_s": 134.567,
+      "text": "Soon a mass of technicians\nblocks them from view.",
+      "cps": 18.6,
+      "n": 46
+    },
+    {
+      "line_id": "P05-M33-003",
+      "start_s": 134.647,
+      "end_s": 136.447,
+      "text": "Their uniforms are bloodied.",
+      "cps": 15.6,
+      "n": 47
+    },
+    {
+      "line_id": "P05-M33-003",
+      "start_s": 136.527,
+      "end_s": 139.737,
+      "text": "Every one of them is missing fingers,\nor whole hands.",
+      "cps": 16.5,
+      "n": 48
+    },
+    {
+      "line_id": "P05-M33-004",
+      "start_s": 140.157,
+      "end_s": 144.037,
+      "text": "They are smiling. They reach upward,\nand smother the camera in limbs.",
+      "cps": 17.8,
+      "n": 49
+    },
+    {
+      "line_id": "P05-M33-004",
+      "start_s": 144.117,
+      "end_s": 145.277,
+      "text": "The feed cuts out.",
+      "cps": 15.5,
+      "n": 50
+    },
+    {
+      "line_id": "P05-M33-005",
+      "start_s": 145.847,
+      "end_s": 149.479,
+      "text": "GEARS: There goes the last camera.\nThey're certainly not making repairs —",
+      "cps": 20.1,
+      "n": 51
+    },
+    {
+      "line_id": "P05-M33-005",
+      "start_s": 149.559,
+      "end_s": 151.838,
+      "text": "it looks like they're either recalibrating",
+      "cps": 18.4,
+      "n": 52
+    },
+    {
+      "line_id": "P05-M33-005",
+      "start_s": 151.918,
+      "end_s": 154.007,
+      "text": "or entirely rewiring the Sinks.",
+      "cps": 14.8,
+      "n": 53
+    },
+    {
+      "line_id": "P05-M33-006",
+      "start_s": 154.577,
+      "end_s": 156.977,
+      "text": "O5-Twelve hasn't said a word until now.",
+      "cps": 16.2,
+      "n": 54
+    },
+    {
+      "line_id": "P05-M33-007",
+      "start_s": 157.597,
+      "end_s": 159.217,
+      "text": "O5-12: What the hell do we do?!",
+      "cps": 19.1,
+      "n": 55
+    },
+    {
+      "line_id": "P05-M34-001",
+      "start_s": 160.537,
+      "end_s": 161.597,
+      "text": "Genevieve speaks up.",
+      "cps": 18.9,
+      "n": 56
+    },
+    {
+      "line_id": "P05-M34-002",
+      "start_s": 162.167,
+      "end_s": 163.627,
+      "text": "GENEVIEVE: Hey — you need to see this.",
+      "cps": 26.0,
+      "n": 57
+    },
+    {
+      "line_id": "P05-M34-003",
+      "start_s": 164.247,
+      "end_s": 167.137,
+      "text": "Notifications arrive\non every worktablet in the carriage.",
+      "cps": 19.7,
+      "n": 58
+    },
+    {
+      "line_id": "P05-M34-003",
+      "start_s": 167.217,
+      "end_s": 170.187,
+      "text": "Each of them looks down. O5-Twelve gasps.",
+      "cps": 13.8,
+      "n": 59
+    },
+    {
+      "line_id": "P05-M34-004",
+      "start_s": 170.757,
+      "end_s": 172.68,
+      "text": "GENEVIEVE:\nThey're reporting the re-emergence",
+      "cps": 23.4,
+      "n": 60
+    },
+    {
+      "line_id": "P05-M34-004",
+      "start_s": 172.76,
+      "end_s": 174.617,
+      "text": "of a highly aggressive memeplex,",
+      "cps": 17.2,
+      "n": 61
+    },
+    {
+      "line_id": "P05-M34-004",
+      "start_s": 174.697,
+      "end_s": 177.557,
+      "text": "one that caused an XK a few decades back.",
+      "cps": 14.3,
+      "n": 62
+    },
+    {
+      "line_id": "P05-M34-005",
+      "start_s": 178.119,
+      "end_s": 180.079,
+      "text": "O5-10: Another hostile concept?",
+      "cps": 15.8,
+      "n": 63
+    },
+    {
+      "line_id": "P05-M34-005",
+      "start_s": 180.159,
+      "end_s": 182.579,
+      "text": "Is this one responsible\nfor the rage-state?",
+      "cps": 17.8,
+      "n": 64
+    },
+    {
+      "line_id": "P05-M34-006",
+      "start_s": 183.149,
+      "end_s": 183.939,
+      "text": "GENEVIEVE: Negative.",
+      "cps": 25.3,
+      "n": 65
+    },
+    {
+      "line_id": "P05-M34-006",
+      "start_s": 184.019,
+      "end_s": 187.864,
+      "text": "It appears that the signal\ndetected in the maintenance",
+      "cps": 14.0,
+      "n": 66
+    },
+    {
+      "line_id": "P05-M34-006",
+      "start_s": 187.944,
+      "end_s": 191.479,
+      "text": "hallways is a mutation\nof 6820-A's memetic structure,",
+      "cps": 15.0,
+      "n": 67
+    },
+    {
+      "line_id": "P05-M34-006",
+      "start_s": 191.559,
+      "end_s": 195.119,
+      "text": "with elements of the 3125-concept\nembedded in it.",
+      "cps": 13.8,
+      "n": 68
+    },
+    {
+      "line_id": "P05-M34-006",
+      "start_s": 195.199,
+      "end_s": 199.689,
+      "text": "If this were 3125 in full form,\nwe'd all be dead already —",
+      "cps": 12.9,
+      "n": 69
+    },
+    {
+      "line_id": "P05-M34-006",
+      "start_s": 199.769,
+      "end_s": 201.311,
+      "text": "I'd guess that the adaptation-meme",
+      "cps": 22.0,
+      "n": 70
+    },
+    {
+      "line_id": "P05-M34-006",
+      "start_s": 201.391,
+      "end_s": 203.849,
+      "text": "encountered it outside the Noösphere",
+      "cps": 14.6,
+      "n": 71
+    },
+    {
+      "line_id": "P05-M34-006",
+      "start_s": 203.929,
+      "end_s": 206.209,
+      "text": "and was forced to, well, adapt.",
+      "cps": 13.6,
+      "n": 72
+    },
+    {
+      "line_id": "P05-M34-007",
+      "start_s": 206.779,
+      "end_s": 210.029,
+      "text": "GEARS: It may even have\nsubsumed the entity entirely.",
+      "cps": 16.3,
+      "n": 73
+    },
+    {
+      "line_id": "P05-M34-007",
+      "start_s": 210.109,
+      "end_s": 213.519,
+      "text": "We need to get those Sinks online\nbefore this thing gains control.",
+      "cps": 19.4,
+      "n": 74
+    },
+    {
+      "line_id": "P05-M34-008",
+      "start_s": 214.089,
+      "end_s": 215.805,
+      "text": "SCP-3125, by its own file,",
+      "cps": 15.2,
+      "n": 75
+    },
+    {
+      "line_id": "P05-M34-008",
+      "start_s": 215.885,
+      "end_s": 221.349,
+      "text": "is a vast and highly aggressive complex\nof ideas from outside our reality.",
+      "cps": 13.5,
+      "n": 76
+    },
+    {
+      "line_id": "P05-M34-009",
+      "start_s": 221.819,
+      "end_s": 224.639,
+      "text": "A meme is an idea\nthat spreads from mind to mind.",
+      "cps": 17.4,
+      "n": 77
+    },
+    {
+      "line_id": "P05-M34-009",
+      "start_s": 224.719,
+      "end_s": 229.439,
+      "text": "3125 spreads like one.\nBut it also hides like an antimeme:",
+      "cps": 12.3,
+      "n": 78
+    },
+    {
+      "line_id": "P05-M34-009",
+      "start_s": 229.519,
+      "end_s": 231.959,
+      "text": "an idea that keeps\nitself from being known.",
+      "cps": 17.6,
+      "n": 79
+    },
+    {
+      "line_id": "P05-M34-010",
+      "start_s": 232.429,
+      "end_s": 235.229,
+      "text": "Those it takes over stop\nthinking for themselves.",
+      "cps": 17.5,
+      "n": 80
+    },
+    {
+      "line_id": "P05-M34-010",
+      "start_s": 235.309,
+      "end_s": 238.169,
+      "text": "They exist only to serve it,\nand to spread it.",
+      "cps": 16.1,
+      "n": 81
+    },
+    {
+      "line_id": "P05-M34-010",
+      "start_s": 238.249,
+      "end_s": 240.689,
+      "text": "And they stop being recognisable as human.",
+      "cps": 17.2,
+      "n": 82
+    },
+    {
+      "line_id": "P05-M34-011",
+      "start_s": 241.109,
+      "end_s": 243.719,
+      "text": "Anyone who learns too\nmuch about it is attacked.",
+      "cps": 18.4,
+      "n": 83
+    },
+    {
+      "line_id": "P05-M34-011",
+      "start_s": 243.799,
+      "end_s": 245.989,
+      "text": "The attack is, at least in part, physical.",
+      "cps": 19.2,
+      "n": 84
+    },
+    {
+      "line_id": "P05-M34-011",
+      "start_s": 246.069,
+      "end_s": 249.669,
+      "text": "And it reaches the people\nwho think most like them too.",
+      "cps": 15.3,
+      "n": 85
+    },
+    {
+      "line_id": "P05-M34-012",
+      "start_s": 250.089,
+      "end_s": 252.539,
+      "text": "Afterwards, every trace of what they knew,",
+      "cps": 17.1,
+      "n": 86
+    },
+    {
+      "line_id": "P05-M34-012",
+      "start_s": 252.619,
+      "end_s": 255.309,
+      "text": "and of the attack itself,\nis wiped from the world.",
+      "cps": 18.6,
+      "n": 87
+    },
+    {
+      "line_id": "P05-M34-013",
+      "start_s": 255.779,
+      "end_s": 258.229,
+      "text": "The only place it is safe even to write",
+      "cps": 15.9,
+      "n": 88
+    },
+    {
+      "line_id": "P05-M34-013",
+      "start_s": 258.309,
+      "end_s": 260.399,
+      "text": "about it is a sealed\nroom at Site Forty-One.",
+      "cps": 21.1,
+      "n": 89
+    },
+    {
+      "line_id": "P05-M34-014",
+      "start_s": 260.819,
+      "end_s": 263.839,
+      "text": "Then something reaches\nO5-Ten and O5-Twelve.",
+      "cps": 14.6,
+      "n": 90
+    },
+    {
+      "line_id": "P05-M34-014",
+      "start_s": 263.919,
+      "end_s": 264.989,
+      "text": "Appendages, pentagonal and red,",
+      "cps": 29.0,
+      "n": 91
+    },
+    {
+      "line_id": "P05-M34-014",
+      "start_s": 265.069,
+      "end_s": 268.739,
+      "text": "coming from somewhere\noutside the camera's view.",
+      "cps": 13.1,
+      "n": 92
+    },
+    {
+      "line_id": "P05-M34-015",
+      "start_s": 269.159,
+      "end_s": 271.819,
+      "text": "They strike from behind,\nimpaling each Overseer.",
+      "cps": 18.0,
+      "n": 93
+    },
+    {
+      "line_id": "P05-M34-015",
+      "start_s": 271.899,
+      "end_s": 274.019,
+      "text": "Both of them disappear, without a sound.",
+      "cps": 18.9,
+      "n": 94
+    },
+    {
+      "line_id": "P05-M34-016",
+      "start_s": 274.439,
+      "end_s": 277.709,
+      "text": "And on the page itself,\nthree names could never be seen.",
+      "cps": 17.1,
+      "n": 95
+    },
+    {
+      "line_id": "P05-M34-016",
+      "start_s": 277.789,
+      "end_s": 280.925,
+      "text": "From the list of those present onward,\nO5-Seven,",
+      "cps": 15.3,
+      "n": 96
+    },
+    {
+      "line_id": "P05-M34-016",
+      "start_s": 281.005,
+      "end_s": 284.359,
+      "text": "O5-Ten and O5-Twelve\nare written in invisible text.",
+      "cps": 15.2,
+      "n": 97
+    },
+    {
+      "line_id": "P05-M34-017",
+      "start_s": 284.779,
+      "end_s": 287.029,
+      "text": "The elevator creaks, slows, and stops.",
+      "cps": 16.9,
+      "n": 98
+    },
+    {
+      "line_id": "P05-M34-017",
+      "start_s": 287.109,
+      "end_s": 289.499,
+      "text": "It opens onto the bunker's\ncentral chamber.",
+      "cps": 18.0,
+      "n": 99
+    },
+    {
+      "line_id": "P05-M35-001",
+      "start_s": 290.819,
+      "end_s": 292.999,
+      "text": "Only one Overseer is left in the carriage.",
+      "cps": 19.3,
+      "n": 100
+    },
+    {
+      "line_id": "P05-M35-002",
+      "start_s": 293.569,
+      "end_s": 296.869,
+      "text": "O5-3: No. We need to activate\nthe on-site warheads.",
+      "cps": 15.5,
+      "n": 101
+    },
+    {
+      "line_id": "P05-M35-003",
+      "start_s": 297.439,
+      "end_s": 300.349,
+      "text": "GEARS: You think they — we —\nnever tried bombing the thing?",
+      "cps": 20.3,
+      "n": 102
+    },
+    {
+      "line_id": "P05-M35-003",
+      "start_s": 300.429,
+      "end_s": 302.689,
+      "text": "If we didn't,\nit was probably for good reason.",
+      "cps": 20.4,
+      "n": 103
+    },
+    {
+      "line_id": "P05-M35-003",
+      "start_s": 302.769,
+      "end_s": 306.519,
+      "text": "Jesus Christ… think of how it\nmight adapt to energy weapons.",
+      "cps": 16.0,
+      "n": 104
+    },
+    {
+      "line_id": "P05-M35-004",
+      "start_s": 307.089,
+      "end_s": 308.539,
+      "text": "GENEVIEVE: Nobody's bombing anything.",
+      "cps": 25.5,
+      "n": 105
+    },
+    {
+      "line_id": "P05-M35-004",
+      "start_s": 308.619,
+      "end_s": 310.779,
+      "text": "We solve problems, not obliterate them.",
+      "cps": 18.1,
+      "n": 106
+    },
+    {
+      "line_id": "P05-M35-004",
+      "start_s": 310.859,
+      "end_s": 313.509,
+      "text": "It always adapts to us,\nso how can we adapt to it?",
+      "cps": 18.9,
+      "n": 107
+    },
+    {
+      "line_id": "P05-M35-005",
+      "start_s": 314.079,
+      "end_s": 315.399,
+      "text": "For a moment, no one speaks.",
+      "cps": 21.2,
+      "n": 108
+    },
+    {
+      "line_id": "P05-M36-001",
+      "start_s": 316.719,
+      "end_s": 319.107,
+      "text": "GENEVIEVE: Come on. You're\ncleared to know about everything",
+      "cps": 24.7,
+      "n": 109
+    },
+    {
+      "line_id": "P05-M36-001",
+      "start_s": 319.187,
+      "end_s": 321.379,
+      "text": "the Foundation has at its disposal.",
+      "cps": 16.0,
+      "n": 110
+    },
+    {
+      "line_id": "P05-M36-002",
+      "start_s": 321.949,
+      "end_s": 325.109,
+      "text": "GEARS: Well, it'd help if we could\nremember what we've already tried.",
+      "cps": 21.8,
+      "n": 111
+    },
+    {
+      "line_id": "P05-M36-003",
+      "start_s": 325.679,
+      "end_s": 328.133,
+      "text": "O5-3: There are a few\nthings only some of us",
+      "cps": 17.9,
+      "n": 112
+    },
+    {
+      "line_id": "P05-M36-003",
+      "start_s": 328.213,
+      "end_s": 330.699,
+      "text": "get to know about, so technically —",
+      "cps": 14.1,
+      "n": 113
+    },
+    {
+      "line_id": "P05-M36-004",
+      "start_s": 331.269,
+      "end_s": 332.519,
+      "text": "GENEVIEVE: Wait, s*** — remembering —",
+      "cps": 29.6,
+      "n": 114
+    },
+    {
+      "line_id": "P05-M36-004",
+      "start_s": 332.599,
+      "end_s": 335.039,
+      "text": "we're dealing with an antimemetic threat.",
+      "cps": 16.8,
+      "n": 115
+    },
+    {
+      "line_id": "P05-M36-004",
+      "start_s": 335.119,
+      "end_s": 336.989,
+      "text": "We have other antimemes, don't we?",
+      "cps": 18.2,
+      "n": 116
+    },
+    {
+      "line_id": "P05-M36-005",
+      "start_s": 337.609,
+      "end_s": 341.179,
+      "text": "O5-3: Yes, there's one here,\nthough it's not very well known.",
+      "cps": 17.1,
+      "n": 117
+    },
+    {
+      "line_id": "P05-M36-005",
+      "start_s": 341.259,
+      "end_s": 342.649,
+      "text": "For obvious reasons.",
+      "cps": 14.4,
+      "n": 118
+    },
+    {
+      "line_id": "P05-M36-006",
+      "start_s": 343.219,
+      "end_s": 345.839,
+      "text": "O5-Three presses a button\non her worktablet,",
+      "cps": 16.8,
+      "n": 119
+    },
+    {
+      "line_id": "P05-M36-006",
+      "start_s": 345.919,
+      "end_s": 348.539,
+      "text": "and forwards a document\nto Gears and Genevieve.",
+      "cps": 17.9,
+      "n": 120
+    },
+    {
+      "line_id": "P05-M36-007",
+      "start_s": 349.109,
+      "end_s": 351.285,
+      "text": "GEARS: Wait, what? There is no SCP-055.",
+      "cps": 17.9,
+      "n": 121
+    },
+    {
+      "line_id": "P05-M36-008",
+      "start_s": 351.735,
+      "end_s": 353.783,
+      "text": "GENEVIEVE:\nGold star for missing the point.",
+      "cps": 21.0,
+      "n": 122
+    },
+    {
+      "line_id": "P05-M36-009",
+      "start_s": 354.233,
+      "end_s": 357.853,
+      "text": "SCP-055 is what its file\ncalls a self-keeping secret.",
+      "cps": 14.6,
+      "n": 123
+    },
+    {
+      "line_id": "P05-M36-009",
+      "start_s": 357.933,
+      "end_s": 358.813,
+      "text": "An antimeme.",
+      "cps": 13.6,
+      "n": 124
+    },
+    {
+      "line_id": "P05-M36-010",
+      "start_s": 359.233,
+      "end_s": 361.703,
+      "text": "Anyone can walk into its room\nand look at it.",
+      "cps": 18.2,
+      "n": 125
+    },
+    {
+      "line_id": "P05-M36-010",
+      "start_s": 361.783,
+      "end_s": 363.793,
+      "text": "Afterwards, the memory leaks away.",
+      "cps": 16.9,
+      "n": 126
+    },
+    {
+      "line_id": "P05-M36-011",
+      "start_s": 364.213,
+      "end_s": 368.003,
+      "text": "Asked about it, the staff say they\ndon't think there is a fifty-five.",
+      "cps": 18.2,
+      "n": 127
+    },
+    {
+      "line_id": "P05-M36-011",
+      "start_s": 368.083,
+      "end_s": 371.453,
+      "text": "The only thing anyone can\nhold on to is what it is not.",
+      "cps": 16.3,
+      "n": 128
+    },
+    {
+      "line_id": "P05-M36-012",
+      "start_s": 371.873,
+      "end_s": 376.153,
+      "text": "It is the antimeme the Foundation's\nwhole study of antimemes starts from.",
+      "cps": 17.1,
+      "n": 129
+    },
+    {
+      "line_id": "P05-M36-013",
+      "start_s": 376.723,
+      "end_s": 378.983,
+      "text": "GEARS: Okay, fine.\nTell me how it's going to help us.",
+      "cps": 23.5,
+      "n": 130
+    },
+    {
+      "line_id": "P05-M36-014",
+      "start_s": 379.553,
+      "end_s": 381.843,
+      "text": "GENEVIEVE: Why did 6820 originally fail?",
+      "cps": 17.5,
+      "n": 131
+    },
+    {
+      "line_id": "P05-M36-014",
+      "start_s": 381.923,
+      "end_s": 384.833,
+      "text": "How did 6820-A come back into reality?",
+      "cps": 13.1,
+      "n": 132
+    },
+    {
+      "line_id": "P05-M36-015",
+      "start_s": 385.403,
+      "end_s": 387.724,
+      "text": "GEARS: Because it only\neliminated -A from human thought,",
+      "cps": 24.1,
+      "n": 133
+    },
+    {
+      "line_id": "P05-M36-015",
+      "start_s": 387.804,
+      "end_s": 389.023,
+      "text": "not its own thought.",
+      "cps": 16.4,
+      "n": 134
+    },
+    {
+      "line_id": "P05-M36-016",
+      "start_s": 389.593,
+      "end_s": 392.943,
+      "text": "GENEVIEVE: Right; it must've still\nhad a copy inside its memory.",
+      "cps": 19.1,
+      "n": 135
+    },
+    {
+      "line_id": "P05-M36-016",
+      "start_s": 393.023,
+      "end_s": 395.285,
+      "text": "If we get the AI to understand that, it'll",
+      "cps": 18.6,
+      "n": 136
+    },
+    {
+      "line_id": "P05-M36-016",
+      "start_s": 395.365,
+      "end_s": 398.58,
+      "text": "have to erase itself —\nif we can keep the adaptation-meme",
+      "cps": 17.7,
+      "n": 137
+    },
+    {
+      "line_id": "P05-M36-016",
+      "start_s": 398.66,
+      "end_s": 400.753,
+      "text": "away from it for long enough.",
+      "cps": 13.9,
+      "n": 138
+    },
+    {
+      "line_id": "P05-M36-017",
+      "start_s": 401.323,
+      "end_s": 403.483,
+      "text": "O5-3: And how are we supposed to do that?",
+      "cps": 19.0,
+      "n": 139
+    },
+    {
+      "line_id": "P05-M36-018",
+      "start_s": 403.933,
+      "end_s": 405.341,
+      "text": "GENEVIEVE: I've got an anti-idea.",
+      "cps": 23.4,
+      "n": 140
+    },
+    {
+      "line_id": "P05-M36-019",
+      "start_s": 405.791,
+      "end_s": 409.671,
+      "text": "The transcript ends there.\nIts afterword says only: see Addendum Six.",
+      "cps": 17.8,
+      "n": 141
+    }
+  ],
+  "exports": {
+    "srt": "production/SCP-6820/subtitles/part05.en.srt",
+    "map": "production/SCP-6820/subtitles/part05.map.md"
+  },
+  "warnings": [
+    "cue 12 (P05-M31-007) reads at 33.9 chars/s",
+    "cue 22 (P05-M32-002) reads at 21.4 chars/s",
+    "cue 38 (P05-M32-012) reads at 22.4 chars/s",
+    "cue 39 (P05-M32-013) reads at 28.8 chars/s",
+    "cue 57 (P05-M34-002) reads at 26.0 chars/s",
+    "cue 60 (P05-M34-004) reads at 23.4 chars/s",
+    "cue 65 (P05-M34-006) reads at 25.3 chars/s",
+    "cue 70 (P05-M34-006) reads at 22.0 chars/s",
+    "cue 89 (P05-M34-013) reads at 21.1 chars/s",
+    "cue 91 (P05-M34-014) reads at 29.0 chars/s",
+    "cue 105 (P05-M35-004) reads at 25.5 chars/s",
+    "cue 108 (P05-M35-005) reads at 21.2 chars/s",
+    "cue 109 (P05-M36-001) reads at 24.7 chars/s",
+    "cue 111 (P05-M36-002) reads at 21.8 chars/s",
+    "cue 114 (P05-M36-004) reads at 29.6 chars/s",
+    "cue 130 (P05-M36-013) reads at 23.5 chars/s",
+    "cue 133 (P05-M36-015) reads at 24.1 chars/s",
+    "cue 140 (P05-M36-018) reads at 23.4 chars/s"
+  ],
+  "schema_version": 1,
+  "episode": "SCP-6820",
+  "updated_at": "2026-12-08T14:41:03+00:00",
+  "revision": 4
+}

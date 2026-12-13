@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-06T07:38:17+00:00",
+  "updated_at": "2026-12-12T09:27:21+00:00",
   "assets": [
     {
       "created_at": "2026-11-30T12:15:18+00:00",
@@ -2064,7 +2064,7 @@
     },
     {
       "created_at": "2026-12-03T07:59:57+00:00",
-      "updated_at": "2026-12-03T07:59:57+00:00",
+      "updated_at": "2026-12-12T08:54:37+00:00",
       "id": "MUS-P02-IMPENDING",
       "type": "music",
       "origin": "found",
@@ -2079,24 +2079,32 @@
         "creator": "Doug Maxwell/Media Right Productions"
       },
       "license": {
-        "name": "YouTube: không cần ghi công (người dùng xác nhận)",
+        "name": "YouTube Audio Library: không cần ghi công",
         "class": "ok",
-        "evidence": "production/SCP-6820/assets/license-evidence/MUS-P02-M19-user.md",
+        "evidence": "production/SCP-6820/assets/license-evidence/MUS-P06-FINALE-user.md",
         "credit_text": null
       },
       "tech": {
         "bytes": 5767873,
         "sha256": "1ce2a6964fa163abc29823eef76977121f8569bb65c90d68c295abaf0d14579f"
       },
-      "status": "candidate",
+      "status": "cleared",
       "uses": [
         {
           "scene_id": "M19",
           "line_ids": [],
           "note": "Ứng viên nghe thử tại mẫu 4 v2, chưa duyệt đưa vào CapCut."
+        },
+        {
+          "scene_id": "M39",
+          "line_ids": [
+            "P06-M39-015",
+            "P06-M39-014"
+          ],
+          "note": "MUS-P06-FINALE: cao trào thơ, cắt trước 'true'"
         }
       ],
-      "notes": "Doug Maxwell_Media Right Productions - Impending Doom Film Trailer.mp3"
+      "notes": "User 2026-12-12 chọn làm nhạc P06 (cue P06-FINALE)"
     },
     {
       "created_at": "2026-12-03T10:00:19+00:00",
@@ -4988,7 +4996,1394 @@
         }
       ],
       "notes": "SCP-2521 test_a3.png"
+    },
+    {
+      "created_at": "2026-12-10T09:28:30+00:00",
+      "updated_at": "2026-12-10T09:28:30+00:00",
+      "id": "IMG-M33-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M33-01-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M33-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M33-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M33-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "5cf64d2c3aecbb4471810849bb3eb2428ddd296f9aeb145dae0419ff29f68707",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M33",
+          "line_ids": [
+            "P05-M33-002"
+          ],
+          "note": "Nhìn qua vai các kỹ thuật viên để thấy họ đang di chuyển dây hở ở chân trụ."
+        }
+      ],
+      "notes": "Người dùng: Giữ M33-01, sửa hai ảnh còn lại. Ảnh trụ PH-GOS làm mốc bố cục."
+    },
+    {
+      "created_at": "2026-12-10T09:43:04+00:00",
+      "updated_at": "2026-12-10T09:43:04+00:00",
+      "id": "IMG-M33-02",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M33-02-a02.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M33-02-a02.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M33-02"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M33-02-a02.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "f62f9d03a826fd556769e9fcd0925bc845a1dab55180c23ea04cc1437d2e8762",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M33",
+          "line_ids": [
+            "P05-M33-003",
+            "P05-M33-004"
+          ],
+          "note": "Đám đông tràn lên che ống kính; còn một khe sáng để cắt tín hiệu đúng câu thoại."
+        }
+      ],
+      "notes": "Người dùng giữ M33-02 bản 2: tay áo áp sát ống kính."
+    },
+    {
+      "created_at": "2026-12-10T14:14:37+00:00",
+      "updated_at": "2026-12-10T14:14:37+00:00",
+      "id": "IMG-M32-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M32-01-a03.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M32-01-a03.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M32-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M32-01-a03.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "522b90cd6d6693701cd3283f0d070a6c92e5554442e869ebd40bd77b459a5ef8",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M32",
+          "line_ids": [
+            "P05-M32-005",
+            "P05-M32-006"
+          ],
+          "note": "Nữ kỹ thuật viên vẫy về phía camera, nhận ra hình dáng bàn tay từ xa."
+        }
+      ],
+      "notes": "Người dùng: Giữ M32-01 bản 3. Dùng góc toàn cho P05-M32-005–006."
+    },
+    {
+      "created_at": "2026-12-10T14:26:16+00:00",
+      "updated_at": "2026-12-10T14:41:54+00:00",
+      "id": "SFX-P05-CAMERA-LAUGH",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P05-CAMERA-LAUGH.mp3",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P05-CAMERA-LAUGH.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P05-CAMERA-LAUGH"
+      },
+      "source": {
+        "site": "tiengdong",
+        "page_url": "https://tiengdong.com/tieng-cuoi-dien-dai-cua-nguoi-phu-nu",
+        "file_url": "https://tiengdong.com/wp-content/uploads/Tieng-cuoi-dien-dai-cua-nguoi-phu-nu-www_tiengdong_com.mp3",
+        "creator": "TiengDong.com"
+      },
+      "license": {
+        "name": "TiengDong.com terms (no explicit license; credit requested)",
+        "class": "unverified",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P05-CAMERA-LAUGH.source.json",
+        "credit_text": "Download hiệu ứng âm thanh miễn phí: https://TiengDong.com"
+      },
+      "tech": {
+        "mime": "audio/mpeg",
+        "bytes": 467744,
+        "sha256": "d9473fdce88d12dbad70dc9134ddfb34bc92ae9ce1f22b18397e0478d83873ee",
+        "width": null,
+        "height": null,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M32",
+          "line_ids": [
+            "P05-M32-005"
+          ],
+          "note": "Tiếng cười người điên loạn, bật thành tràng dồn dập, nhịp mất kiểm soát; qua loa camera ngay trước lúc thấy kỹ thuật viên. Khoảng 1–2 giây."
+        }
+      ],
+      "notes": "User nghe trên P05_sfx_review v5, chốt mức C (2026-12-10): tiếng cười giảm 8 dB so với mẫu vòng 2; trích 0,045 s trong 2,25 s, lọc loa camera, vào 78,100 s P05"
+    },
+    {
+      "created_at": "2026-12-10T15:07:33+00:00",
+      "updated_at": "2026-12-10T15:28:25+00:00",
+      "id": "AMB-P05-ELEVATOR",
+      "type": "ambience",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/ambience/found/AMB-P05-ELEVATOR.mp3",
+      "sidecar": "production/SCP-6820/assets/ambience/found/AMB-P05-ELEVATOR.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P05-ELEVATOR"
+      },
+      "source": {
+        "site": "commons",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Hydraulic_elevator_ride.ogg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2e/Hydraulic_elevator_ride.ogg/Hydraulic_elevator_ride.ogg.mp3",
+        "creator": "stephan"
+      },
+      "license": {
+        "name": "Public domain",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/license-evidence/AMB-P05-ELEVATOR.commons.json",
+        "credit_text": "\"Hydraulic elevator ride.ogg\" by stephan, Public domain, via Wikimedia Commons"
+      },
+      "tech": {
+        "mime": "audio/mpeg",
+        "bytes": 1997080,
+        "sha256": "443c26e512141e3f02073201a5b2c116a911baf747f4be31f379cf0b85cb651e",
+        "width": null,
+        "height": null,
+        "duration_s": 75.4
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M31",
+          "line_ids": [
+            "P05-M31-009",
+            "P05-M31-010"
+          ],
+          "note": "Nền buồng thang hàng đang xuống: cáp và động cơ chạy đều, lặp được khoảng 4 phút, rất nhỏ dưới giọng; tắt hẳn ở M34-015. Tránh tiếng chuông thang khách, nhạc, giọng người."
+        }
+      ],
+      "notes": "User chọn trên P05_sfx_review v6 (2026-12-10); mức theo bản nghe thử v6, chỉnh khi dựng"
+    },
+    {
+      "created_at": "2026-12-10T15:07:37+00:00",
+      "updated_at": "2026-12-10T15:28:26+00:00",
+      "id": "SFX-P05-SIGNAL-LOSS",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P05-SIGNAL-LOSS.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P05-SIGNAL-LOSS.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P05-SIGNAL-LOSS"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/static/#sfx-2563",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/2563/2563.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P05-SIGNAL-LOSS.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 1245450,
+        "sha256": "85c27d23c4adb161796acca506fa1b58e76b1c74c899adba67762e389ecfa314",
+        "width": null,
+        "height": null,
+        "duration_s": 6.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M31",
+          "line_ids": [
+            "P05-M31-008",
+            "P05-M33-004"
+          ],
+          "note": "Mất tín hiệu: nhiễu radio/video ngắn rồi tắt hẳn, 1–2 s; một file cho cả 'the line goes dead' và 'The feed cuts out'. Khác tiếng nhiễu redaction cố định."
+        }
+      ],
+      "notes": "User chọn trên P05_sfx_review v6 (2026-12-10); mức theo bản nghe thử v6, chỉnh khi dựng"
+    },
+    {
+      "created_at": "2026-12-10T15:07:40+00:00",
+      "updated_at": "2026-12-10T15:28:27+00:00",
+      "id": "SFX-P05-BLEEP",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P05-BLEEP.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P05-BLEEP.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P05-BLEEP"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/beep/#sfx-1082",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/1082/1082.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P05-BLEEP.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 406108,
+        "sha256": "4872a4eb99e5de1d13b0ec4964ef2b1bb5116d402a33bf862a02aa68d7ea4c3d",
+        "width": null,
+        "height": null,
+        "duration_s": 1.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M32",
+          "line_ids": [
+            "P05-M32-007",
+            "P05-M36-004"
+          ],
+          "note": "Bleep kiểm duyệt kiểu truyền hình (sóng sin ~1 kHz), khoảng 0,3–0,6 s, đặt vào khoảng trống đã chừa ở 'fuck' (O5-10) và 'shit' (Genevieve)."
+        }
+      ],
+      "notes": "User chọn trên P05_sfx_review v6 (2026-12-10); mức theo bản nghe thử v6, chỉnh khi dựng"
+    },
+    {
+      "created_at": "2026-12-10T15:07:46+00:00",
+      "updated_at": "2026-12-10T15:28:21+00:00",
+      "id": "SFX-P05-NOTIFY",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P05-NOTIFY.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P05-NOTIFY.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P05-NOTIFY"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/notification/#sfx-2574",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/2574/2574.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P05-NOTIFY.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 414076,
+        "sha256": "7323c6ced9605a9b8a406cd088550d06d1a39dc8d37c9abfe52b536482468ad5",
+        "width": null,
+        "height": null,
+        "duration_s": 2.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M34",
+          "line_ids": [
+            "P05-M34-003"
+          ],
+          "note": "Thông báo máy tính bảng tới cùng lúc, một tiếng chime/ping ngắn trung tính, chồng vài lần lệch nhau trong CapCut. Tránh nhạc chuông điện thoại nhận ra được."
+        }
+      ],
+      "notes": "User chốt v8 (2026-12-10): mức −8 dB so với mẫu v6 (preview: trung bình −38 dB, 4 tiếng lệch nhau ở M34-003)"
+    },
+    {
+      "created_at": "2026-12-10T15:08:00+00:00",
+      "updated_at": "2026-12-10T15:28:23+00:00",
+      "id": "SFX-P05-ELEVATOR-STOP",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P05-ELEVATOR-STOP.mp3",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P05-ELEVATOR-STOP.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P05-ELEVATOR-STOP"
+      },
+      "source": {
+        "site": "tiengdong",
+        "page_url": "https://tiengdong.com/tieng-thang-may-mo-cua",
+        "file_url": "https://tiengdong.com/wp-content/uploads/tieng-thang-may-mo-cua-www_tiengdong_com.mp3",
+        "creator": "TiengDong.com"
+      },
+      "license": {
+        "name": "TiengDong.com terms (no explicit license; credit requested)",
+        "class": "unverified",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P05-ELEVATOR-STOP.source.json",
+        "credit_text": "Download hiệu ứng âm thanh miễn phí: https://TiengDong.com"
+      },
+      "tech": {
+        "mime": "audio/mpeg",
+        "bytes": 114624,
+        "sha256": "bd03981cb0dc3054c85510a099814a85d344053efabba6bf5194796382f6b58b",
+        "width": null,
+        "height": null,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M34",
+          "line_ids": [
+            "P05-M34-017"
+          ],
+          "note": "Thang hàng kẽo kẹt, chậm lại, dừng kịch, rồi cửa lưới/cửa sắt mở; 4–8 s, gần, kim loại nặng."
+        }
+      ],
+      "notes": "User chốt v8 (2026-12-10): mức −8 dB so với mẫu v6 (preview: trung bình −38 dB), vào M34-017"
+    },
+    {
+      "created_at": "2026-12-10T15:08:07+00:00",
+      "updated_at": "2026-12-12T08:54:39+00:00",
+      "id": "AMB-P05-BUNKER",
+      "type": "ambience",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/ambience/found/AMB-P05-BUNKER.wav",
+      "sidecar": "production/SCP-6820/assets/ambience/found/AMB-P05-BUNKER.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P05-BUNKER"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/room-tone/#sfx-3080",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/3080/3080.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/ambience/found/AMB-P05-BUNKER.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 10584730,
+        "sha256": "6b61483c078056dd0be56b2a30bb0dc88682ecaff85a6b8cb05fb3b54613edd6",
+        "width": null,
+        "height": null,
+        "duration_s": 60.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M35",
+          "line_ids": [
+            "P05-M35-001",
+            "P05-M36-001"
+          ],
+          "note": "Nền phòng kín dưới đất: quạt thông gió trầm, đều, lặp được, rất nhỏ; M34-017 tới hết M36, tắt ở thẻ END. Tránh tiếng máy móc nhịp như AMB-P03-MACHINE."
+        },
+        {
+          "scene_id": "M44",
+          "line_ids": [
+            "P06-M44-003",
+            "P06-M44-016"
+          ],
+          "note": "Nền buồng giam log (user chọn C09 = cùng file Mixkit #3080)"
+        }
+      ],
+      "notes": "User chọn trên P05_sfx_review v6 (2026-12-10); mức theo bản nghe thử v6, chỉnh khi dựng"
+    },
+    {
+      "created_at": "2026-12-10T15:17:47+00:00",
+      "updated_at": "2026-12-10T15:17:47+00:00",
+      "id": "IMG-M31-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M31-01-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M31-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M31-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M31-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "6d006106bc375e7b3cd5d3ea36ee840f8bb9b60af95dd5021801800bc20ef859",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M31",
+          "line_ids": [
+            "P05-M31-009",
+            "P05-M31-010",
+            "P05-M32-001",
+            "P05-M32-002",
+            "P05-M33-006",
+            "P05-M33-007"
+          ],
+          "note": "Buồng thang đang xuống với sáu người quay lưng (H6 v2): ba O5 chìm trong bóng tối không lộ giới tính, O5-3, Gears, Genevieve; nền cho danh sách người dự và các câu thoại trong thang"
+        }
+      ],
+      "notes": "User 2026-12-10: chỉ yêu cầu sửa M34-02 và đổi M35-01; giữ a01"
+    },
+    {
+      "created_at": "2026-12-10T15:17:48+00:00",
+      "updated_at": "2026-12-10T15:17:48+00:00",
+      "id": "IMG-M32-02",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M32-02-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M32-02-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M32-02"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M32-02-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "915b1bc4843486eb2a3444a06599c7dea6e3b3742f672e7af6c600009a0b96d3",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M32",
+          "line_ids": [
+            "P05-M32-003"
+          ],
+          "note": "Gears chiếu feed lên vách thang từ máy tính bảng; ô chiếu sáng để trống để ghép hình camera M32–M33 vào"
+        }
+      ],
+      "notes": "User 2026-12-10: chỉ yêu cầu sửa M34-02 và đổi M35-01; giữ a01"
+    },
+    {
+      "created_at": "2026-12-10T15:17:50+00:00",
+      "updated_at": "2026-12-10T15:17:50+00:00",
+      "id": "IMG-M32-03",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M32-03-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M32-03-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M32-03"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M32-03-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "2441b0719baa2f98cbccb7f00131c4f96c6657ee0c25bd850a785376f31529c4",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M32",
+          "line_ids": [
+            "P05-M32-014"
+          ],
+          "note": "O5-7 rời khung: góc thang trống chìm trong tối, không người, không dấu vết; dùng lại khi O5-10, O5-12 biến mất (M34-015)"
+        }
+      ],
+      "notes": "User 2026-12-10: chỉ yêu cầu sửa M34-02 và đổi M35-01; giữ a01"
+    },
+    {
+      "created_at": "2026-12-10T15:17:51+00:00",
+      "updated_at": "2026-12-10T15:17:51+00:00",
+      "id": "IMG-M34-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M34-01-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M34-01-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M34-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M34-01-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "3fb6d57f475e384a91ffef87d4378ec4e1a20a6203ad75497fd26034424e0748",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M34",
+          "line_ids": [
+            "P05-M34-003",
+            "P05-M36-006"
+          ],
+          "note": "Thông báo tới mọi máy tính bảng: nhìn từ trên xuống năm cặp tay cầm tablet sáng, màn trống (chữ dựng CapCut)"
+        }
+      ],
+      "notes": "User 2026-12-10: chỉ yêu cầu sửa M34-02 và đổi M35-01; giữ a01"
+    },
+    {
+      "created_at": "2026-12-10T15:17:52+00:00",
+      "updated_at": "2026-12-10T15:17:52+00:00",
+      "id": "IMG-M34-03",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M34-03-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M34-03-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M34-03"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M34-03-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "2808edbddd61aa9e3a2e0cd743e1356535db6d79ec8c950fde8b2888dc2b8b10",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M34",
+          "line_ids": [
+            "P05-M34-017"
+          ],
+          "note": "Thang dừng, cửa lưới mở ra buồng trung tâm bunker tối (anchor H8 mới)"
+        }
+      ],
+      "notes": "User 2026-12-10: chỉ yêu cầu sửa M34-02 và đổi M35-01; giữ a01"
+    },
+    {
+      "created_at": "2026-12-10T15:28:13+00:00",
+      "updated_at": "2026-12-10T15:28:13+00:00",
+      "id": "IMG-M34-02",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M34-02-a03.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M34-02-a03.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M34-02"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M34-02-a03.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "0f36cc74e80e4161a95b78a8642abd42fdb629b7b923e787844aa293a247cccf",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M34",
+          "line_ids": [
+            "P05-M34-014",
+            "P05-M34-015"
+          ],
+          "note": "Chi đỏ hình ngũ giác vươn vào từ ngoài khung về phía lưng O5-10, O5-12; không cảnh xuyên, không máu, không thấy thân thực thể"
+        }
+      ],
+      "notes": "User 2026-12-10: giữ a03"
+    },
+    {
+      "created_at": "2026-12-10T15:28:18+00:00",
+      "updated_at": "2026-12-10T15:28:18+00:00",
+      "id": "IMG-M35-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M35-01-a03.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M35-01-a03.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M35-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M35-01-a03.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "ead1f58d272b25c204abc2e57a7b95e9a3b3a571c39af8a9675b7c9905ce7322",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M35",
+          "line_ids": [
+            "P05-M35-001",
+            "P05-M35-002",
+            "P05-M35-003",
+            "P05-M35-004",
+            "P05-M35-005",
+            "P05-M36-001"
+          ],
+          "note": "Buồng trung tâm bunker (H8), ba người còn lại quay vào nhau bàn bạc (user 2026-12-10), nhìn từ trên cao để không lộ mặt; nền chính cho M35–M36"
+        }
+      ],
+      "notes": "User 2026-12-10: giữ a03 (ba người quay vào nhau, nhìn từ trên)"
+    },
+    {
+      "created_at": "2026-12-12T03:31:26+00:00",
+      "updated_at": "2026-12-12T03:31:26+00:00",
+      "id": "IMG-M34-04",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M34-04-a02.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M34-04-a02.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M34-04"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M34-04-a02.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "040911875a74dc26def7924c4297778f46b1957d4239723b7581acf8729094cc",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M34",
+          "line_ids": [
+            "P05-M34-008",
+            "P05-M34-009"
+          ],
+          "note": "SCP-3125: cấu trúc đỏ đối xứng năm cánh, khổng lồ, ngoài thực tại; nhiều phần bị 'trượt khỏi mắt' (antimeme), thay thẻ chữ SCP-3125 + MEME/ANTIMEME"
+        }
+      ],
+      "notes": "user 2026-12-12: giữ M34-04 (a02)"
+    },
+    {
+      "created_at": "2026-12-12T03:31:27+00:00",
+      "updated_at": "2026-12-12T03:31:27+00:00",
+      "id": "IMG-M34-05",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M34-05-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M34-05-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M34-05"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M34-05-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "725b722d3eb3b08010ccc1e71d037bc6016e2b328b3865c88874cdb9e77c9b72",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M34",
+          "line_ids": [
+            "P05-M34-011",
+            "P05-M34-012"
+          ],
+          "note": "Ai biết quá nhiều về 3125 bị tấn công, mọi dấu vết bị xoá: bàn hồ sơ bỏ trống, mực trên giấy tan dần, bóng đỏ năm cạnh đổ lên bàn; thay thẻ chữ 'attacked · at least partially physical'"
+        }
+      ],
+      "notes": "user 2026-12-12: giữ M34-05"
+    },
+    {
+      "created_at": "2026-12-12T08:54:47+00:00",
+      "updated_at": "2026-12-12T08:55:01+00:00",
+      "id": "SFX-P06-CLICK",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P06-CLICK.mp3",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P06-CLICK.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P06-CLICK"
+      },
+      "source": {
+        "site": "tiengdong",
+        "page_url": "https://tiengdong.com/tieng-click-chuot",
+        "file_url": "https://tiengdong.com/wp-content/uploads/Tieng-click-chuot-www_tiengdong_com.mp3",
+        "creator": "TiengDong.com"
+      },
+      "license": {
+        "name": "TiengDong.com terms (no explicit license; credit requested)",
+        "class": "unverified",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P06-CLICK.source.json",
+        "credit_text": "Download hiệu ứng âm thanh miễn phí: https://TiengDong.com"
+      },
+      "tech": {
+        "mime": "audio/mpeg",
+        "bytes": 338295,
+        "sha256": "46a52b2dbeb1ceaf0b4567bd569e110df50ff42d0727198f1b0818f7583c5127",
+        "width": null,
+        "height": null,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M41",
+          "line_ids": [
+            "P06-M41-002"
+          ],
+          "note": "Tiếng bấm chuột khô, gần, rất nhỏ, khi con trỏ bấm dòng ERR"
+        }
+      ],
+      "notes": "User nghe bản ghép thử P06_sfx_review v1 và chọn (2026-12-12)"
+    },
+    {
+      "created_at": "2026-12-12T08:54:50+00:00",
+      "updated_at": "2026-12-12T08:55:03+00:00",
+      "id": "SFX-P06-LOOP-ERROR",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P06-LOOP-ERROR.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P06-LOOP-ERROR.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P06-LOOP-ERROR"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/digital-glitch/#sfx-2951",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/2951/2951.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P06-LOOP-ERROR.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 188792,
+        "sha256": "17f28a9bca1cb520d80d49c5bc32a1bffa4801fce658905570d3e74e6af17c83",
+        "width": null,
+        "height": null,
+        "duration_s": 1.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M43",
+          "line_ids": [
+            "P06-M43-002"
+          ],
+          "note": "Lỗi lặp số: glitch/stutter điện tử dồn nhanh ~3–4 s dưới 10 dòng thủ tục; không giọng, không nhạc"
+        }
+      ],
+      "notes": "User nghe bản ghép thử P06_sfx_review v1 và chọn (2026-12-12)"
+    },
+    {
+      "created_at": "2026-12-12T08:54:52+00:00",
+      "updated_at": "2026-12-12T08:55:05+00:00",
+      "id": "SFX-P06-MIC",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P06-MIC.wav",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P06-MIC.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P06-MIC"
+      },
+      "source": {
+        "site": "mixkit",
+        "page_url": "https://mixkit.co/free-sound-effects/discover/microphone/#sfx-2129",
+        "file_url": "https://assets.mixkit.co/active_storage/sfx/2129/2129.wav",
+        "creator": "Mixkit"
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P06-MIC.source.json",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": "audio/wav",
+        "bytes": 704740,
+        "sha256": "90b6fc8ad952afe19b9748d665c7280013fbaa3a19076cc51896df09db78c92c",
+        "width": null,
+        "height": null,
+        "duration_s": 3.0
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M44",
+          "line_ids": [
+            "P06-M44-019"
+          ],
+          "note": "Micro bị cầm/đưa lại gần: sột soạt, thump nhẹ, có thể hú ngắn"
+        }
+      ],
+      "notes": "User nghe bản ghép thử P06_sfx_review v1 và chọn (2026-12-12)"
+    },
+    {
+      "created_at": "2026-12-12T08:54:55+00:00",
+      "updated_at": "2026-12-12T08:55:06+00:00",
+      "id": "SFX-P06-SCREAM",
+      "type": "sfx",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/sfx/found/SFX-P06-SCREAM.mp3",
+      "sidecar": "production/SCP-6820/assets/sfx/found/SFX-P06-SCREAM.source.json",
+      "parent_id": null,
+      "request": {
+        "kind": "sound",
+        "id": "P06-SCREAM"
+      },
+      "source": {
+        "site": "tiengdong",
+        "page_url": "https://tiengdong.com/tong-hop-cac-tieng-la-het-giong-phu-nu",
+        "file_url": "https://tiengdong.com/wp-content/uploads/Tong-hop-cac-tieng-la-het-giong-phu-nu-www_tiengdong_com.mp3",
+        "creator": "TiengDong.com"
+      },
+      "license": {
+        "name": "TiengDong.com terms (no explicit license; credit requested)",
+        "class": "unverified",
+        "evidence": "production/SCP-6820/assets/sfx/found/SFX-P06-SCREAM.source.json",
+        "credit_text": "Download hiệu ứng âm thanh miễn phí: https://TiengDong.com"
+      },
+      "tech": {
+        "mime": "audio/mpeg",
+        "bytes": 1083801,
+        "sha256": "a8e07039b8311c528690256d0842b28875d03a74d1ce61974469c1e6a0a5f507",
+        "width": null,
+        "height": null,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M44",
+          "line_ids": [
+            "P06-M44-016"
+          ],
+          "note": "Tiếng thét nữ (Genevieve), sẽ làm nghẹt như qua micro, cắt cụt ở đen; tránh tiếng thét kinh dị phim/meme"
+        }
+      ],
+      "notes": "User nghe bản ghép thử P06_sfx_review v1 và chọn (2026-12-12)"
+    },
+    {
+      "created_at": "2026-12-12T08:57:46+00:00",
+      "updated_at": "2026-12-12T08:57:46+00:00",
+      "id": "IMG-M42-W1",
+      "type": "image",
+      "origin": "found",
+      "path": "production/SCP-6820/assets/visuals/found/IMG-M42-W1.png",
+      "sidecar": null,
+      "parent_id": null,
+      "request": null,
+      "source": {
+        "site": "SCP Wiki",
+        "page_url": "https://scp-wiki.wikidot.com/scp-6820",
+        "file_url": null,
+        "creator": "Liryn, HarryBlank, Placeholder McD"
+      },
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "class": "sharealike",
+        "evidence": "production/SCP-6820/assets/license-evidence/IMG-M42-W1.md",
+        "credit_text": "\"Erasure.jpg\" by Liryn, HarryBlank and Placeholder McD (SCP-6820), CC BY-SA 3.0; derivative of SCP-682's image by OccultistMave (CC BY-SA 3.0), itself derived from \"Beached humpback whale at Kincaid Park\" by Paxson Woelber (CC BY 2.0)"
+      },
+      "tech": {
+        "bytes": 288439,
+        "sha256": "644f7d79697537444a2ea01bfbafd30027ee60b67041b396213064817ab1f63f"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M42",
+          "line_ids": [
+            "P06-M42-002",
+            "P06-M43-014"
+          ],
+          "note": ""
+        }
+      ],
+      "notes": "Ảnh bờ biển trống (682 bị xoá); 500×333, đặt trong khung tài liệu"
+    },
+    {
+      "created_at": "2026-12-12T09:13:05+00:00",
+      "updated_at": "2026-12-12T09:13:05+00:00",
+      "id": "IMG-M44-01",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M44-01-a02.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M44-01-a02.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M44-01"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M44-01-a02.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "82ec17ff16551ecd23636db81892d16ee070bbeb43759633b4f5d108ea64d256",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M44",
+          "line_ids": [
+            "P06-M44-003",
+            "P06-M44-005",
+            "P06-M44-007",
+            "P06-M44-009",
+            "P06-M44-011",
+            "P06-M44-019"
+          ],
+          "note": "Log Addendum B: Genevieve (quay lưng) đứng trong buồng giam tối, chìa micro về phía bóng tối; ba chấm sáng sẽ vẽ trong CapCut"
+        }
+      ],
+      "notes": "user 2026-12-12: giữ M44-01 (a02)"
+    },
+    {
+      "created_at": "2026-12-12T09:13:05+00:00",
+      "updated_at": "2026-12-12T09:13:05+00:00",
+      "id": "IMG-M44-02",
+      "type": "image",
+      "origin": "generated",
+      "path": "production/SCP-6820/assets/visuals/generated/IMG-M44-02-a01.png",
+      "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M44-02-a01.md",
+      "parent_id": null,
+      "request": {
+        "kind": "image",
+        "id": "IMG-M44-02"
+      },
+      "source": {
+        "site": "9router (local gateway)",
+        "page_url": null,
+        "file_url": null,
+        "creator": "cx/gpt-image-2.6-sunburst"
+      },
+      "license": {
+        "name": "AI-generated; provider terms not verified",
+        "class": "generated",
+        "evidence": "production/SCP-6820/assets/visuals/generated/IMG-M44-02-a01.md",
+        "credit_text": null
+      },
+      "tech": {
+        "mime": null,
+        "bytes": null,
+        "sha256": "a50481cbaeb3325b8c8865d9970b383410ba20c917c932ce63013fbe6ffc336b",
+        "width": 1672,
+        "height": 941,
+        "duration_s": null
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M44",
+          "line_ids": [
+            "P06-M44-016"
+          ],
+          "note": "Buồng ngập axit, micro rơi đang tan; không người (cùng buồng H9 với IMG-M44-01)"
+        }
+      ],
+      "notes": "user 2026-12-12: giữ M44-02 (a01)"
+    },
+    {
+      "created_at": "2026-12-12T09:13:20+00:00",
+      "updated_at": "2026-12-12T09:13:20+00:00",
+      "id": "SFX-INTRO-TITLE-ROAR-P06-M44-006",
+      "type": "sfx",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/sfx/derived/SFX-INTRO-TITLE-ROAR-P06-M44-006.wav",
+      "sidecar": null,
+      "parent_id": "SFX-INTRO-TITLE-ROAR",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": null,
+        "credit_text": null
+      },
+      "tech": {
+        "bytes": 601958,
+        "sha256": "7ff44bbe899be126bba62cfc9de08d2ef5136195fc78806fd044b3f24ccd40b2"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M44",
+          "line_ids": [
+            "P06-M44-006"
+          ],
+          "note": "Thay take ROLE_ENTITY trong CapCut; thêm glitch khi dựng"
+        }
+      ],
+      "notes": "User 2026-12-12: roar A (−8 dB), bỏ giọng người, chỉ giữ gầm"
+    },
+    {
+      "created_at": "2026-12-12T09:13:20+00:00",
+      "updated_at": "2026-12-12T09:13:20+00:00",
+      "id": "SFX-INTRO-TITLE-ROAR-P06-M44-008",
+      "type": "sfx",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/sfx/derived/SFX-INTRO-TITLE-ROAR-P06-M44-008.wav",
+      "sidecar": null,
+      "parent_id": "SFX-INTRO-TITLE-ROAR",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": null,
+        "credit_text": null
+      },
+      "tech": {
+        "bytes": 596618,
+        "sha256": "b678c0a966f615b64c5e8b3a0e470e7a3bc07a642b3f19848836d3169ea228ca"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M44",
+          "line_ids": [
+            "P06-M44-008"
+          ],
+          "note": "Thay take ROLE_ENTITY trong CapCut; thêm glitch khi dựng"
+        }
+      ],
+      "notes": "User 2026-12-12: roar A (−8 dB), bỏ giọng người, chỉ giữ gầm"
+    },
+    {
+      "created_at": "2026-12-12T09:13:21+00:00",
+      "updated_at": "2026-12-12T09:13:21+00:00",
+      "id": "SFX-INTRO-TITLE-ROAR-P06-M44-012",
+      "type": "sfx",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/sfx/derived/SFX-INTRO-TITLE-ROAR-P06-M44-012.wav",
+      "sidecar": null,
+      "parent_id": "SFX-INTRO-TITLE-ROAR",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": null,
+        "credit_text": null
+      },
+      "tech": {
+        "bytes": 773090,
+        "sha256": "c74243c6650f8cff917ac588fd0bc723d60ad1168f4673ce72fea64f443fe8a1"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M44",
+          "line_ids": [
+            "P06-M44-012"
+          ],
+          "note": "Thay take ROLE_ENTITY trong CapCut; thêm glitch khi dựng"
+        }
+      ],
+      "notes": "User 2026-12-12: roar A (−8 dB), bỏ giọng người, chỉ giữ gầm; giữ \\\"You are…\\\" 0–1,17 s của take t01 Branok"
+    },
+    {
+      "created_at": "2026-12-12T09:22:05+00:00",
+      "updated_at": "2026-12-12T09:27:20+00:00",
+      "id": "SFX-INTRO-TITLE-ROAR-P06-M44-004",
+      "type": "sfx",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/sfx/derived/SFX-INTRO-TITLE-ROAR-P06-M44-004.wav",
+      "sidecar": null,
+      "parent_id": "SFX-INTRO-TITLE-ROAR",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": null,
+        "credit_text": null
+      },
+      "tech": {
+        "bytes": 432078,
+        "sha256": "df9aeceefd4b55f2e597da8422d08d804642ae25789d847d8d6e147928f80f8a"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M44",
+          "line_ids": [
+            "P06-M44-004"
+          ],
+          "note": "Thay take thở '(No verbal communication)'; glitch khi dựng"
+        }
+      ],
+      "notes": "User 'log ok' (v4, 2026-12-12)"
+    },
+    {
+      "created_at": "2026-12-12T09:22:05+00:00",
+      "updated_at": "2026-12-12T09:27:21+00:00",
+      "id": "SFX-INTRO-TITLE-ROAR-P06-M44-010",
+      "type": "sfx",
+      "origin": "derived",
+      "path": "production/SCP-6820/assets/sfx/derived/SFX-INTRO-TITLE-ROAR-P06-M44-010.wav",
+      "sidecar": null,
+      "parent_id": "SFX-INTRO-TITLE-ROAR",
+      "request": null,
+      "source": {
+        "site": null,
+        "page_url": null,
+        "file_url": null,
+        "creator": null
+      },
+      "license": {
+        "name": "Mixkit Sound Effects Free License",
+        "class": "ok",
+        "evidence": null,
+        "credit_text": null
+      },
+      "tech": {
+        "bytes": 429554,
+        "sha256": "5b0a0afc88dc44013946979e7f8081e0cd506b8bc2724989d590b8c5fa5638e5"
+      },
+      "status": "inspected",
+      "uses": [
+        {
+          "scene_id": "M44",
+          "line_ids": [
+            "P06-M44-010"
+          ],
+          "note": "Thay take thở '(No verbal communication)'; glitch khi dựng"
+        }
+      ],
+      "notes": "User 'log ok' (v4, 2026-12-12)"
     }
   ],
-  "revision": 180
+  "revision": 226
 }

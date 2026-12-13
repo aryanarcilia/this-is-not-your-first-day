@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "preview": "preview-v2.json",
+  "preview_sha256": "047c71e0cb5f86356169bb632a18c81da99b7f991514242e49d90ddc01798a9e",
+  "entries": {
+    "P05-M33-007": {
+      "status": "done",
+      "fingerprint": "950847b85e6589fe6e36022d9f1c749e498805f35e5c226b0f9fae5282c5e508",
+      "characters": 34,
+      "credits_estimate": 34,
+      "quota_before": 3026,
+      "started_at": "2026-12-08T14:33:08+00:00",
+      "request_id": "z791ZcoJc7jxh4pGHNvc",
+      "finished_at": "2026-12-08T14:33:09+00:00",
+      "note": "take 2, 2.16 s",
+      "quota_after": 3026
+    }
+  }
+}

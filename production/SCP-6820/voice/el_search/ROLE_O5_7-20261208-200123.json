@@ -1,0 +1,1174 @@
+{
+  "schema_version": 1,
+  "role": "ROLE_O5_7",
+  "created_at": "2026-12-08T13:01:23+00:00",
+  "query": {
+    "gender": "male",
+    "age": "old",
+    "accent": null,
+    "language": "en",
+    "search": "crisp",
+    "category": null,
+    "sort": "usage_character_count_1y",
+    "use_cases": [],
+    "descriptives": [],
+    "account": false
+  },
+  "voices": [
+    {
+      "voice_id": "U5UjeJMsOvyhYhXfZdvZ",
+      "public_owner_id": "751e6916d6bff1264667b343c7f8e26abae82993b855c1d5aef615063d60d0d3",
+      "name": "Adam - Classic Scottish Storyteller",
+      "gender": "male",
+      "age": "old",
+      "accent": "scottish",
+      "descriptive": "crisp",
+      "use_case": "narrative_story",
+      "language": "en",
+      "locale": "en-GB",
+      "category": "high_quality",
+      "description": "A deep, gravelly, and seasoned Scottish male voice. Robert sounds like a wise historian or a clan elder imparting ancient knowledge. The accent is distinctive yet clear, with a rich, \"earthy\" texture that adds significant gravitas to the reading. Perfect for historical documentaries, fantasy lore videos, and strategic narration. It evokes feelings of tradition, strength, and experience.",
+      "preview_url": "https://api.us.elevenlabs.io/v1/voices/U5UjeJMsOvyhYhXfZdvZ/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiZGh3Mlp6V1J2d2JRa2g3dVBJS1FFRDJxY25sMiIsImZpbGVuYW1lIjoicUJaemlUQ3JhM1liSWlGV0NjbEgubXAzIiwidGltZXN0YW1wIjoxNzk2NzM0ODAwMDAwMDAwfQ%3D%3D",
+      "rate": 1.0,
+      "fiat_rate": null,
+      "free_users_allowed": true,
+      "notice_period": 730,
+      "cloned_by_count": 58292,
+      "usage_character_count_1y": 68789737,
+      "live_moderation_enabled": false,
+      "is_added_by_user": true,
+      "verified_languages": [
+        {
+          "language": "en",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "scottish",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4",
+          "accent": "scottish",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_eval",
+          "accent": "scottish",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_exp",
+          "accent": "scottish",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_hq",
+          "accent": "scottish",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_post_trained",
+          "accent": "scottish",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_turbo",
+          "accent": "scottish",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_turbo_exp",
+          "accent": "scottish",
+          "locale": "en-GB"
+        },
+        {
+          "language": "it",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "it-standard",
+          "locale": "it-IT"
+        },
+        {
+          "language": "it",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "it-standard",
+          "locale": "it-IT"
+        },
+        {
+          "language": "it",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "it-standard",
+          "locale": "it-IT"
+        },
+        {
+          "language": "tr",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "tr-istanbul",
+          "locale": "tr-TR"
+        },
+        {
+          "language": "tr",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "tr-istanbul",
+          "locale": "tr-TR"
+        },
+        {
+          "language": "ar",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "ar-modern-standard",
+          "locale": null
+        },
+        {
+          "language": "ar",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "ar-modern-standard",
+          "locale": null
+        },
+        {
+          "language": "ar",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "ar-modern-standard",
+          "locale": null
+        },
+        {
+          "language": "es",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "es-mexican",
+          "locale": "es-ES"
+        },
+        {
+          "language": "es",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "es-mexican",
+          "locale": "es-ES"
+        },
+        {
+          "language": "es",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "es-mexican",
+          "locale": "es-ES"
+        },
+        {
+          "language": "nl",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "nl-standard",
+          "locale": "nl-NL"
+        },
+        {
+          "language": "nl",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "nl-flemish",
+          "locale": "nl-NL"
+        },
+        {
+          "language": "nl",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "nl-limburgish",
+          "locale": "nl-NL"
+        },
+        {
+          "language": "ko",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "ko-standard",
+          "locale": "ko-KR"
+        },
+        {
+          "language": "ko",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "ko-standard",
+          "locale": "ko-KR"
+        },
+        {
+          "language": "ko",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "ko-standard",
+          "locale": "ko-KR"
+        },
+        {
+          "language": "fr",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "fr-swiss",
+          "locale": "fr-FR"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "en-british",
+          "locale": "en-US"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "en-british",
+          "locale": "en-US"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "en-british",
+          "locale": "en-US"
+        },
+        {
+          "language": "hr",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "hr-standard",
+          "locale": "hr-HR"
+        },
+        {
+          "language": "hr",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "hr-standard",
+          "locale": "hr-HR"
+        },
+        {
+          "language": "no",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "no-oslo",
+          "locale": null
+        },
+        {
+          "language": "no",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "no-oslo",
+          "locale": null
+        },
+        {
+          "language": "cs",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "cs-standard",
+          "locale": null
+        },
+        {
+          "language": "cs",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "cs-standard",
+          "locale": null
+        },
+        {
+          "language": "vi",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "vi-standard",
+          "locale": null
+        },
+        {
+          "language": "vi",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "vi-standard",
+          "locale": null
+        },
+        {
+          "language": "ru",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "ru-standard",
+          "locale": "ru-RU"
+        },
+        {
+          "language": "ru",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "ru-standard",
+          "locale": "ru-RU"
+        },
+        {
+          "language": "ru",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "ru-standard",
+          "locale": "ru-RU"
+        },
+        {
+          "language": "ro",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "ro-standard",
+          "locale": "ro-RO"
+        },
+        {
+          "language": "ro",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "ro-standard",
+          "locale": "ro-RO"
+        },
+        {
+          "language": "de",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "de-standard",
+          "locale": "de-DE"
+        },
+        {
+          "language": "de",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "other",
+          "locale": "de-DE"
+        },
+        {
+          "language": "de",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "other",
+          "locale": "de-DE"
+        },
+        {
+          "language": "pt",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "pt-brazilian",
+          "locale": "pt-BR"
+        },
+        {
+          "language": "pt",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "pt-brazilian",
+          "locale": "pt-BR"
+        },
+        {
+          "language": "hi",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "hi-standard",
+          "locale": null
+        },
+        {
+          "language": "hi",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "hi-standard",
+          "locale": null
+        },
+        {
+          "language": "hi",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "hi-standard",
+          "locale": null
+        },
+        {
+          "language": "pl",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "pl-standard",
+          "locale": "pl-PL"
+        },
+        {
+          "language": "pl",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "pl-standard",
+          "locale": "pl-PL"
+        }
+      ],
+      "score": 10.22,
+      "used_by_other_role": false
+    },
+    {
+      "voice_id": "PLfpgtLkFW07fDYbUiRJ",
+      "public_owner_id": "219e2c24fb2ce1f2a9727325609ced8e5548e2320fdd30d5f0e774c19e0604f8",
+      "name": "Bongpal - Cheerful, Clear and Measured",
+      "gender": "male",
+      "age": "old",
+      "accent": "standard",
+      "descriptive": "crisp",
+      "use_case": "characters_animation",
+      "language": "ko",
+      "locale": "ko-KR",
+      "category": "high_quality",
+      "description": "A cheerful and funny old man's voice",
+      "preview_url": "https://api.us.elevenlabs.io/v1/voices/PLfpgtLkFW07fDYbUiRJ/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiaFNXWGFVb21jU05oOTJEQmRWaW1OZWR3QkZCMiIsImZpbGVuYW1lIjoiYjI3MGVjZjktYTU2ZC00NGMzLWIzYTgtNjViMWI1Y2FlYmRiLm1wMyIsInRpbWVzdGFtcCI6MTc5NjczNDgwMDAwMDAwMH0%3D",
+      "rate": 1.0,
+      "fiat_rate": null,
+      "free_users_allowed": true,
+      "notice_period": 730,
+      "cloned_by_count": 11897,
+      "usage_character_count_1y": 6763700,
+      "live_moderation_enabled": false,
+      "is_added_by_user": false,
+      "verified_languages": [
+        {
+          "language": "ko",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "standard",
+          "locale": "ko-KR"
+        },
+        {
+          "language": "ko",
+          "model_id": "eleven_multilingual_sts_v2",
+          "accent": "standard",
+          "locale": "ko-KR"
+        },
+        {
+          "language": "ko",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "standard",
+          "locale": "ko-KR"
+        },
+        {
+          "language": "ko",
+          "model_id": "eleven_v2_5_flash",
+          "accent": "standard",
+          "locale": "ko-KR"
+        },
+        {
+          "language": "ko",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "standard",
+          "locale": "ko-KR"
+        },
+        {
+          "language": "ko",
+          "model_id": "eleven_v4",
+          "accent": "standard",
+          "locale": "ko-KR"
+        },
+        {
+          "language": "ko",
+          "model_id": "eleven_v4_eval",
+          "accent": "standard",
+          "locale": "ko-KR"
+        },
+        {
+          "language": "ko",
+          "model_id": "eleven_v4_exp",
+          "accent": "standard",
+          "locale": "ko-KR"
+        },
+        {
+          "language": "ko",
+          "model_id": "eleven_v4_hq",
+          "accent": "standard",
+          "locale": "ko-KR"
+        },
+        {
+          "language": "ko",
+          "model_id": "eleven_v4_post_trained",
+          "accent": "standard",
+          "locale": "ko-KR"
+        },
+        {
+          "language": "ko",
+          "model_id": "eleven_v4_turbo",
+          "accent": "standard",
+          "locale": "ko-KR"
+        },
+        {
+          "language": "ko",
+          "model_id": "eleven_v4_turbo_exp",
+          "accent": "standard",
+          "locale": "ko-KR"
+        },
+        {
+          "language": "id",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "id-standard",
+          "locale": "id-ID"
+        },
+        {
+          "language": "id",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "id-standard",
+          "locale": "id-ID"
+        },
+        {
+          "language": "id",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "id-standard",
+          "locale": "id-ID"
+        },
+        {
+          "language": "ro",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "ro-standard",
+          "locale": "ro-RO"
+        },
+        {
+          "language": "es",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "es-latin-american",
+          "locale": "es-ES"
+        },
+        {
+          "language": "es",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "es-peninsular",
+          "locale": "es-ES"
+        },
+        {
+          "language": "es",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "es-peninsular",
+          "locale": "es-ES"
+        },
+        {
+          "language": "pt",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "pt-brazilian",
+          "locale": "pt-BR"
+        },
+        {
+          "language": "pt",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "pt-brazilian",
+          "locale": "pt-BR"
+        },
+        {
+          "language": "pt",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "pt-brazilian",
+          "locale": "pt-BR"
+        },
+        {
+          "language": "de",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "other",
+          "locale": "de-DE"
+        },
+        {
+          "language": "de",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "other",
+          "locale": "de-DE"
+        },
+        {
+          "language": "de",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "other",
+          "locale": "de-DE"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "en-spanish",
+          "locale": "en-US"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "en-spanish",
+          "locale": "en-US"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "en-spanish",
+          "locale": "en-US"
+        },
+        {
+          "language": "no",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "no-sørlandsk",
+          "locale": null
+        },
+        {
+          "language": "no",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "no-standard",
+          "locale": null
+        },
+        {
+          "language": "no",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "no-standard",
+          "locale": null
+        },
+        {
+          "language": "cs",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "cs-standard",
+          "locale": null
+        },
+        {
+          "language": "cs",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "cs-standard",
+          "locale": null
+        },
+        {
+          "language": "cs",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "cs-standard",
+          "locale": null
+        },
+        {
+          "language": "ru",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "ru-standard",
+          "locale": "ru-RU"
+        },
+        {
+          "language": "ru",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "ru-standard",
+          "locale": "ru-RU"
+        },
+        {
+          "language": "ru",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "ru-standard",
+          "locale": "ru-RU"
+        }
+      ],
+      "score": 8.87,
+      "used_by_other_role": false
+    },
+    {
+      "voice_id": "ttNi9wVM8M97tsxE7PFZ",
+      "public_owner_id": "9b177c40010aa8845eb4c86e5a49a736707982eb75caf442262f6bdee6a16e09",
+      "name": "Victor - Eloquent Evil Villain",
+      "gender": "male",
+      "age": "old",
+      "accent": "british",
+      "descriptive": "intense",
+      "use_case": "narrative_story",
+      "language": "en",
+      "locale": "en-GB",
+      "category": "professional",
+      "description": "A raspy posh villain voice. A stately and eloquent villain, with a crisp tone.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/vQGdphDj24f0Uuh3BdJ041Xkez93/voices/ttNi9wVM8M97tsxE7PFZ/nZXsCW6D1Xg2mdJdckyT.mp3",
+      "rate": 1.0,
+      "fiat_rate": null,
+      "free_users_allowed": true,
+      "notice_period": 90,
+      "cloned_by_count": 7180,
+      "usage_character_count_1y": 4510584,
+      "live_moderation_enabled": false,
+      "is_added_by_user": false,
+      "verified_languages": [
+        {
+          "language": "en",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v2_5_flash",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_turbo_v2",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v2_flash",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_flash_v2",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_multilingual_sts_v2",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_eval",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_exp",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_hq",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_post_trained",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_turbo",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_turbo_exp",
+          "accent": "british",
+          "locale": "en-GB"
+        }
+      ],
+      "score": 8.58,
+      "used_by_other_role": false
+    },
+    {
+      "voice_id": "BqrxDT5WoicVMMk115Ui",
+      "public_owner_id": "f545d9d652e132edf57605b25bd642060b625f5b16dae28d9b8b045e13ed2ea5",
+      "name": "Shelton",
+      "gender": "male",
+      "age": "old",
+      "accent": "american",
+      "descriptive": "crisp",
+      "use_case": "informative_educational",
+      "language": "en",
+      "locale": "en-US",
+      "category": "professional",
+      "description": "An educated Southern U.S. male voice with a resonant tone, clear articulation, and a confident, engaging delivery.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/5a3e36c555d94df095c952ff9abfee64/voices/BqrxDT5WoicVMMk115Ui/1c1d20b5-fbba-494a-b041-ff91bcb73293.mp3",
+      "rate": 1.0,
+      "fiat_rate": null,
+      "free_users_allowed": true,
+      "notice_period": 730,
+      "cloned_by_count": 821,
+      "usage_character_count_1y": 826370,
+      "live_moderation_enabled": false,
+      "is_added_by_user": false,
+      "verified_languages": [
+        {
+          "language": "en",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "american",
+          "locale": "en-US"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v2_5_flash",
+          "accent": "american",
+          "locale": "en-US"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "american",
+          "locale": "en-US"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_turbo_v2",
+          "accent": "american",
+          "locale": "en-US"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v2_flash",
+          "accent": "american",
+          "locale": "en-US"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_flash_v2",
+          "accent": "american",
+          "locale": "en-US"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "american",
+          "locale": "en-US"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4",
+          "accent": "american",
+          "locale": "en-US"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_eval",
+          "accent": "american",
+          "locale": "en-US"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_exp",
+          "accent": "american",
+          "locale": "en-US"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_hq",
+          "accent": "american",
+          "locale": "en-US"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_post_trained",
+          "accent": "american",
+          "locale": "en-US"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_turbo",
+          "accent": "american",
+          "locale": "en-US"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_turbo_exp",
+          "accent": "american",
+          "locale": "en-US"
+        }
+      ],
+      "score": 7.37,
+      "used_by_other_role": false
+    },
+    {
+      "voice_id": "fnYMz3F5gMEDGMWcH1ex",
+      "public_owner_id": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+      "name": "Finley -  Articulate Anchor",
+      "gender": "male",
+      "age": "old",
+      "accent": "british",
+      "descriptive": "deep",
+      "use_case": "narrative_story",
+      "language": "en",
+      "locale": "en-GB",
+      "category": "high_quality",
+      "description": "Crisp, clear, and unflappable. This rhythmic British voice provides a sense of authority and flow for complex explainers.",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/uxut3IsZzAX3ycGl84pJ/58652fb7-82bb-4523-8620-5f7325b27d01.mp3",
+      "rate": 1.0,
+      "fiat_rate": null,
+      "free_users_allowed": true,
+      "notice_period": 4015,
+      "cloned_by_count": 42340,
+      "usage_character_count_1y": 0,
+      "live_moderation_enabled": false,
+      "is_added_by_user": false,
+      "verified_languages": [
+        {
+          "language": "en",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v2_5_flash",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_turbo_v2",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v2_flash",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_flash_v2",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_multilingual_sts_v2",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_eval",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_exp",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_hq",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_post_trained",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_turbo",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "en",
+          "model_id": "eleven_v4_turbo_exp",
+          "accent": "british",
+          "locale": "en-GB"
+        },
+        {
+          "language": "uk",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "uk-standard",
+          "locale": null
+        },
+        {
+          "language": "it",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "it-standard",
+          "locale": "it-IT"
+        },
+        {
+          "language": "it",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "it-standard",
+          "locale": "it-IT"
+        },
+        {
+          "language": "it",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "it-standard",
+          "locale": "it-IT"
+        },
+        {
+          "language": "tr",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "tr-standard",
+          "locale": "tr-TR"
+        },
+        {
+          "language": "tr",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "tr-standard",
+          "locale": "tr-TR"
+        },
+        {
+          "language": "tr",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "tr-standard",
+          "locale": "tr-TR"
+        },
+        {
+          "language": "nl",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "nl-standard",
+          "locale": "nl-NL"
+        },
+        {
+          "language": "ro",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "ro-standard",
+          "locale": "ro-RO"
+        },
+        {
+          "language": "ro",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "ro-standard",
+          "locale": "ro-RO"
+        },
+        {
+          "language": "pt",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "pt-brazilian",
+          "locale": "pt-BR"
+        },
+        {
+          "language": "pt",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "pt-brazilian",
+          "locale": "pt-BR"
+        },
+        {
+          "language": "pt",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "pt-brazilian",
+          "locale": "pt-BR"
+        },
+        {
+          "language": "es",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "es-peninsular",
+          "locale": "es-ES"
+        },
+        {
+          "language": "es",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "es-peninsular",
+          "locale": "es-ES"
+        },
+        {
+          "language": "es",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "es-peninsular",
+          "locale": "es-ES"
+        },
+        {
+          "language": "hr",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "hr-standard",
+          "locale": "hr-HR"
+        },
+        {
+          "language": "hr",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "hr-standard",
+          "locale": "hr-HR"
+        },
+        {
+          "language": "hr",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "hr-standard",
+          "locale": "hr-HR"
+        },
+        {
+          "language": "ar",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "ar-modern-standard",
+          "locale": null
+        },
+        {
+          "language": "ar",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "ar-modern-standard",
+          "locale": null
+        },
+        {
+          "language": "ar",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "ar-modern-standard",
+          "locale": null
+        },
+        {
+          "language": "de",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "de-standard",
+          "locale": "de-DE"
+        },
+        {
+          "language": "de",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "de-standard",
+          "locale": "de-DE"
+        },
+        {
+          "language": "de",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "de-standard",
+          "locale": "de-DE"
+        },
+        {
+          "language": "ko",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "ko-standard",
+          "locale": "ko-KR"
+        },
+        {
+          "language": "ko",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "ko-standard",
+          "locale": "ko-KR"
+        },
+        {
+          "language": "ko",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "ko-standard",
+          "locale": "ko-KR"
+        },
+        {
+          "language": "sv",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "sv-standard",
+          "locale": "sv-SE"
+        },
+        {
+          "language": "sv",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "sv-standard",
+          "locale": "sv-SE"
+        },
+        {
+          "language": "vi",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "vi-northern",
+          "locale": null
+        },
+        {
+          "language": "cs",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "cs-standard",
+          "locale": null
+        },
+        {
+          "language": "cs",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "cs-standard",
+          "locale": null
+        },
+        {
+          "language": "cs",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "cs-standard",
+          "locale": null
+        },
+        {
+          "language": "no",
+          "model_id": "eleven_multilingual_v2",
+          "accent": "no-sørlandsk",
+          "locale": null
+        },
+        {
+          "language": "no",
+          "model_id": "eleven_flash_v2_5",
+          "accent": "no-oslo",
+          "locale": null
+        },
+        {
+          "language": "no",
+          "model_id": "eleven_turbo_v2_5",
+          "accent": "no-oslo",
+          "locale": null
+        }
+      ],
+      "score": 2.31,
+      "used_by_other_role": false
+    }
+  ]
+}

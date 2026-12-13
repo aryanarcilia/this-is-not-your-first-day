@@ -77,7 +77,7 @@ export function VoiceReview({ project, part, line, open, onToggle, individualRea
         <span className="flex items-center gap-3">
           <button className={`${button} text-[11px]`} aria-label={`Chép câu tiếng Anh ${line.id}`} title="Chép câu tiếng Anh"
             onClick={(e) => { e.stopPropagation(); void copyText(); }}>{copied ?? 'Chép'}</button>
-          <span className="hidden w-16 text-right text-xs text-ink-500 sm:inline">{line.planned_voice ?? '—'}</span>
+          <span className="hidden w-16 truncate text-right text-xs text-ink-500 sm:inline" title={line.planned_provider === 'elevenlabs' ? `ElevenLabs ${line.planned_voice ?? ''}` : undefined}>{line.planned_voice_name ?? line.planned_voice ?? '—'}</span>
           <span className="w-24 text-right"><Badge tone={tone}>{VOICE_STATE_LABEL[line.state]}</Badge></span>
         </span>
         {individualReason && <span className="col-span-full text-xs text-amber-300">
@@ -89,9 +89,12 @@ export function VoiceReview({ project, part, line, open, onToggle, individualRea
         <div className="space-y-3 px-4 pb-4 md:pl-[11rem]">
           {line.text_vi && <p className="text-xs text-ink-500">{line.text_vi}</p>}
           <p className="text-xs text-ink-300">
-            Giọng dự kiến <strong>{line.planned_voice ?? 'chưa gán'}</strong> ({CASTING_LABEL[line.casting_status]}){' · '}
+            Giọng dự kiến <strong>{line.planned_voice_name ?? line.planned_voice ?? 'chưa gán'}</strong>
+            {line.planned_provider === 'elevenlabs' ? ' · ElevenLabs' : ' · Aryice'} ({CASTING_LABEL[line.casting_status]}){' · '}
             <Link className="text-sky-300 hover:underline" to={`/projects/${project}/assets?tab=auditions&role=${line.role}`}>Mở casting</Link>
           </p>
+
+          {line.delivery && <p className="text-xs text-ink-300">Biểu cảm gửi đi (ElevenLabs): <span className="font-mono">{line.delivery}</span></p>}
 
           {!line.takes.length ? <p className="text-xs text-ink-500">Chưa có audio cho đoạn này.</p> : (
             <>

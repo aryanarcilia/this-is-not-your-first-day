@@ -719,12 +719,10 @@
           "error": null,
           "notes": "",
           "qc": {
-            "flags": [
-              "number"
-            ],
+            "flags": [],
             "rms_db": -24.3,
             "voiced_s": 5.64,
-            "expected_s": 8.85
+            "expected_s": 8.08
           }
         },
         {
@@ -1849,7 +1847,7 @@
             ],
             "rms_db": -25.1,
             "voiced_s": 10.76,
-            "expected_s": 17.31
+            "expected_s": 4.62
           }
         },
         {
@@ -3019,24 +3017,64 @@
           "text_match": 1.0,
           "chunks": 1,
           "created_at": "2026-12-05T08:44:33+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.8,
+            "voiced_s": 12.94,
+            "expected_s": 20.0
+          }
+        },
+        {
+          "take": 2,
+          "voice": "orbit",
+          "text_hash": "3dfdcc7d37c27d00",
+          "spoken_text": "SCP zero zero one Kate is a single page in the Foundation's database. According to its own file, any statement of fact written on that page becomes objectively true, the moment it is saved. The woman who discovered it wrote a few lines about herself, pressed save, and was never found again.",
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P04-M30-002-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P04-M30-002-t02.wav",
+          "duration_s": 18.133,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-06T09:50:08+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.8,
+            "voiced_s": 12.84,
+            "expected_s": 20.0
+          }
+        },
+        {
+          "take": 3,
+          "voice": "orbit",
+          "text_hash": "3dfdcc7d37c27d00",
+          "spoken_text": "SCP zero zero one Kate, is a single page in the Foundation's database. According to its own file, any statement of fact written on that page becomes objectively true, the moment it is saved. The woman who discovered it wrote a few lines about herself, pressed save, and was never found again.",
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P04-M30-002-t03.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P04-M30-002-t03.wav",
+          "duration_s": 18.091,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-06T09:58:26+00:00",
           "status": "chosen",
           "error": null,
           "notes": "",
           "qc": {
-            "flags": [
-              "number"
-            ],
+            "flags": [],
             "rms_db": -24.8,
-            "voiced_s": 12.94,
-            "expected_s": 19.23
+            "voiced_s": 12.74,
+            "expected_s": 20.0
           }
         }
       ],
       "review": {
         "status": "approved",
-        "chosen_take": 1,
-        "notes": "",
-        "reviewed_at": "2026-12-05T15:02:28+00:00",
+        "chosen_take": 3,
+        "notes": "user 2026-12-06: 'M30-002 t03: ok'",
+        "reviewed_at": "2026-12-06T10:03:15+00:00",
         "actor": "user"
       },
       "review_history": [
@@ -3045,6 +3083,27 @@
           "chosen_take": 1,
           "notes": "",
           "reviewed_at": "2026-12-05T15:02:28+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "needs_retake",
+          "chosen_take": 1,
+          "notes": "user 2026-12-06 (r21 46:07): đọc 'SCP zero one KATE', thiếu một số 0; thêm pronunciation SCP zero zero one Kate",
+          "reviewed_at": "2026-12-06T09:49:58+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "needs_retake",
+          "chosen_take": null,
+          "notes": "user 2026-12-06: t02 cần khoảng nghỉ: dấu phẩy sau SCP-001-KATE (chỉ lời đọc)",
+          "reviewed_at": "2026-12-06T09:58:25+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "approved",
+          "chosen_take": 3,
+          "notes": "user 2026-12-06: 'M30-002 t03: ok'",
+          "reviewed_at": "2026-12-06T10:03:15+00:00",
           "actor": "user"
         }
       ]
@@ -3569,12 +3628,12 @@
           "notes": "",
           "qc": {
             "flags": [
-              "number",
-              "very_short"
+              "short",
+              "number"
             ],
             "rms_db": -26.9,
             "voiced_s": 0.52,
-            "expected_s": 0.77
+            "expected_s": 1.92
           }
         },
         {
@@ -3593,12 +3652,12 @@
           "notes": "",
           "qc": {
             "flags": [
-              "number",
-              "very_short"
+              "short",
+              "number"
             ],
             "rms_db": -36.8,
             "voiced_s": 0.3,
-            "expected_s": 0.77
+            "expected_s": 1.92
           }
         },
         {
@@ -3659,6 +3718,6 @@
   },
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-05T15:54:17+00:00",
-  "revision": 152
+  "updated_at": "2026-12-06T10:03:15+00:00",
+  "revision": 159
 }

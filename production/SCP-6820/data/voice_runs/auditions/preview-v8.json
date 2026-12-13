@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "kind": "audition",
+  "scope": "ROLE_O5_10 P05-M34-005",
+  "version": 8,
+  "created_at": "2026-12-08T14:33:13+00:00",
+  "output_format": "pcm_24000",
+  "items": [
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/2ajXGJNYBR0iNHpS4VZb/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[serious] Another hostile concept? Is this one responsible for the rage-state?",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "53dd6e87137f00efd51a86d3a48dbc79d43730416c4ad93033d8161df914536f",
+      "fingerprint": "17aad2a04d40a9d227ce17b8ff57571437f733e9f89e99fc69d9b668a4041909",
+      "characters": 78,
+      "target": "ROLE_O5_10:P05-M34-005:2ajXGJNYBR0iNHpS4VZb",
+      "line_id": "P05-M34-005",
+      "role": "ROLE_O5_10",
+      "voice_id": "2ajXGJNYBR0iNHpS4VZb",
+      "voice_name": "Rob - Tough & Calloused",
+      "spoken_text": "Another hostile concept? Is this one responsible for the rage-state?",
+      "credits_estimate": 78
+    }
+  ],
+  "characters": 78,
+  "credits_estimate": 78,
+  "notes": []
+}

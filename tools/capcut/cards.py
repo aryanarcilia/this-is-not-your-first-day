@@ -25,10 +25,28 @@ def hexrgb(h):
     return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
 
 
+def note_font(px):
+    """The red-note font (JetBrainsMonoNL, harvested in templates.json; user 2026-12-13)."""
+    import json
+    k = ("note", px)
+    if k not in _cache:
+        t = json.load(open(os.path.join(os.path.dirname(__file__), "templates.json")))
+        _cache[k] = ImageFont.truetype(os.path.expanduser(t["fonts"][NOTE_FONT]["font"]["path"]), px)
+    return _cache[k]
+
+
+NOTE_FONT = "JetBrainsMonoNL Bold II"
+
+
 def _pieces(runs, px):
-    """Split colour runs into (text, colour, font) pieces with glyph fallback."""
+    """Split colour runs into (text, colour, font) pieces with glyph fallback.
+    A run (text, colour, 'note') is drawn in the red-note font."""
     out = []
-    for txt, col in runs:
+    for run in runs:
+        txt, col = run[0], run[1]
+        if len(run) > 2 and run[2] == "note":
+            out.append((txt, col, note_font(px)))
+            continue
         buf, fb = "", None
         for ch in txt:
             f = ch in MISSING

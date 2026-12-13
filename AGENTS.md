@@ -39,7 +39,10 @@ and sample scripts do not override it.
   even in English-heavy technical work. English stays only where the content
   itself is English: spoken script lines, quoted source text, code, commands,
   file names and technical terms (explain a term in Vietnamese when needed).
-- **Make the next step explicit in progress reports and handoffs.** Do the
+- **Continue before handing off.** After an approval or a “what next?” request,
+  apply `.agents/skills/scp-workflow-handoff/SKILL.md`. Carry out the next
+  authorized step in the same turn whenever it belongs to the assistant.
+  **Make the next step explicit in progress reports and handoffs.** Do the
   remaining in-scope work that does not need the user's input, then say what
   the user needs to do (if anything), where to do it, and what will follow.
   Give a concrete reply format when a decision is needed. If the user can
@@ -112,7 +115,13 @@ and sample scripts do not override it.
 - Voice: cast with `.agents/skills/scp-voice-caster/SKILL.md`, produce with
   `.agents/skills/scp-voice-producer/SKILL.md` (JSON per part). NARRATOR defaults to `orbit`
   but is not locked (user, 2026-11-29): it can be auditioned and recast like any
-  role. All roles use stable Aryice voices, user-approved before rendering.
+  role. Aryice roles use stable Aryice voices, user-approved before rendering.
+  **Second provider ElevenLabs `eleven_v4` (user, 2026-12-06):** per role, for
+  new roles from SCP-6820 P05 on; roles already voiced keep their voice. Audio
+  tags only for ElevenLabs roles (Aryice cannot perform them). Spending needs a
+  preview the user approves in chat by quoting its code (`duyệt <CODE>`;
+  user, 2026-12-06), recorded verbatim with `el approve --code --user-said`;
+  ceiling 10,000 credits per part. Voice search/shortlist: caster skill "Second provider".
 - Timeline is a default step (user, 2026-11-29): once every line of a part has
   a take, or the timeline is `STALE`, run `tools/timeline/timeline_tool.py
   build` without being asked (producer skill, step 6). CapCut voice presets per

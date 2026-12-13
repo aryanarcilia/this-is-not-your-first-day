@@ -271,6 +271,39 @@ Các góc từ cùng anchor, chỉ đổi một biến mỗi lần:
 
 Dùng cho: M31–M36. Không vẽ tua, người biến mất, hay máu.
 
+**H6 v2 (2026-12-10)**, viết theo ảnh đã giữ `IMG-INTRO-01` (a02). Dùng v2 cho mọi prompt P05:
+
+> A large industrial freight elevator carriage: a cage of dark weathered steel
+> frames with riveted horizontal rails and square wire-mesh panels on three
+> sides, a double mesh gate at the front, a single caged glass bulkhead lamp at
+> the centre of the ceiling, a small red caged indicator lamp above a grey
+> control box on the right front post, a diamond-plate steel floor with oil
+> stains, dark concrete shaft walls beyond the mesh.
+
+Ảnh P05 không có thanh đen điện ảnh như INTRO-01 (thêm "No black bars").
+
+### H8 — Buồng trung tâm bunker chỉ huy — v1 (2026-12-10)
+
+> A windowless underground command bunker chamber: a low reinforced-concrete
+> ceiling crossed by heavy beams, one row of cold white caged ceiling lamps, a
+> long command table with a glossy black top at the centre, banks of dark steel
+> consoles with switched-off monitors along the side walls, a few small red
+> status lamps on the consoles, a heavy round-cornered steel blast door in the
+> far wall.
+
+Dùng cho: M34-017, M35–M36. Bàn mặt đen gọi lại bàn họp H5 (motif mục 6). Nguồn chỉ ghi "omni-secure command bunker", "central chamber" (L1350, L1394); kiến trúc là minh hoạ dựng.
+
+**Người trong P05 (2026-12-10):** O5-7, O5-10, O5-12 mặc áo khoác dài tối giống nhau, đầu và vai chìm trong bóng tối, không lộ tóc, dáng hay tay (nguồn không nói giới tính, cùng cách với O5-8). O5-3 nữ (L1414 "her worktablet"): tóc tối búi thấp, áo khoác dạ màu than (hình đầu tiên, không có nguồn ngoại hình).
+
+### H9 — Buồng giam trong log Addendum ███-B — v1 (2026-12-12)
+
+> A small windowless containment cell of stained steel panels and bare
+> concrete, a wet floor sloping to a round central drain grate, walls streaked
+> with old corrosion stains, one dim caged lamp high on the near wall, the far
+> end of the cell lost in total darkness.
+
+Dùng cho: IMG-M44-01, IMG-M44-02 (P06 M44). Nguồn chỉ ghi "her chamber" ngập axit HCl, micro, ba điểm sáng trong bóng tối (L1650–1656); kiến trúc là minh hoạ dựng. Không vẽ thực thể, mắt hay điểm sáng: ba chấm sáng do CapCut vẽ.
+
 ### Nhân vật (theo D3 = không lộ mặt) — v2, 2026-11-30
 
 Dữ kiện từ nguồn (đại từ trong transcript):

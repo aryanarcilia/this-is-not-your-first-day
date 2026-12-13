@@ -17,6 +17,9 @@ number words of P04-M26-002, measured on take 7 (WORD_PINS).
 import json, os, subprocess
 from pathlib import Path
 
+import rednote
+NOTE_WORDS = {'invariable', 'vain', 'unwelcome', 'reunion', 'unbroken', 'abhorrent'}   # H06-H11
+
 from PIL import Image, ImageDraw, ImageOps
 import capcut_draft as cc
 import cards
@@ -60,7 +63,9 @@ RED_TRACK = f"P04 Chữ đỏ ({RED_FX['capcut']['name']})"
 # and they are harvested (skill §5); then map the plan name to the harvested one here.
 FX_TEMPLATE = {'Color Glitch 2': 'Color Glitch 2', 'Misaligned Glitch': 'Misaligned Glitch',
                'System Error': 'System Error', 'Fade Out': 'Fade Out',
-               'Shake': 'Shake', 'Chromatic': 'Chromatic', 'Black Fade': 'Black Fade'}
+               # harvested from the user's draft EffectP04 (2026-12-06); Chromatic at intensity 0.70
+               'Ramdom Shake': 'Ramdom Shake', 'Camera Shake': 'Camera Shake', 'Subtle Shake': 'Subtle Shake',
+               'Nervous Shaking': 'Nervous Shaking', 'Chromatic': 'Chromatic', 'Dark Fade': 'Dark Fade'}
 FX_AT = {   # beat: (anchor or None = beat start, seconds)
     'M25-004': (None, 0.4),
     'M25-006': ('P04-M25-006@Moments later', 0.6),
@@ -77,10 +82,18 @@ FADE_OUT_TAIL = 0.5      # Fade Out at the end of a scene, over its last 0.5 s
 
 # Levels: dB on the original file, as chosen on P04_sfx_review v2 (SCENE_ASSET_MAP).
 LEVEL_DB = {'SFX-P04-RATTLE': -18, 'SFX-P04-WELD': -29, 'SFX-P04-DRAG': -18, 'SFX-P04-POWERDOWN': -8,
-            'SFX-P04-CLOCKWORK': -19, 'AMB-P04-KATE-DREAD': -23.6, 'SFX-P04-EARTH': -19, 'SFX-P04-TICK': -20}
+            'SFX-P04-CLOCKWORK': -19, 'AMB-P04-KATE-DREAD': -23.6,
+            'SFX-P04-EARTH': -19, 'SFX-P04-TICK': -20}
+KATE_CLIP_DB = -4.0       # the user's own -4.0 dB on the KATE bed in V01-r21, now added into its clip Volume
 CLOCK_SMALL_DB = -6      # CLOCKWORK under M29-001 and M29-004, 6 dB under its full level
 REVIEW_VOICE_LUFS = -24.2
 MACHINE_LUFS, BED_LUFS, BED_END_LUFS, STING_LUFS = -42.0, -36.0, -38.0, -23.0
+# Trims on the chosen levels (user r22, 2026-12-06): POWERDOWN keeps the loudness heard in r22
+# (the old peak limiter took 3.4 LU off it); RATTLE, DRAG, EARTH 3 dB lower for peaks.
+TRIM_DB = {'SFX-P04-RATTLE': -3.0, 'SFX-P04-DRAG': -3.0, 'SFX-P04-EARTH': -3.0}
+# POWERDOWN as heard in r22: its file is peak-limited at -9.2 dBFS (unity gain), clip Volume +2.2 dB
+# (= r22's +2.2 dB then -7 dBFS limiter); unlimited it hits 0 dBFS under the voice.
+PEAK_IN_FILE = {'SFX-P04-POWERDOWN': -9.2}
 ROAR_LU = -14.0          # SFX-INTRO-TITLE-ROAR, integrated, against the narrator (user 2026-12-04)
 
 IMG = {   # file named in the edit plan: (asset, prep kwargs[, post])
@@ -514,13 +527,13 @@ def overlay(name, out_dir):
         im.save(out)
         return out
     t = {
-        'P04-cap-2140.png': lambda: L().text('SCP-2140', 960, 780, 46),
+        'P04-cap-2140.png': lambda: L().text('SCP-2140', 960, 735, 76),   # SCP names larger (user r21: 079 too small)
         'P04-cap-dclass.png': lambda: L().text([('D-CLASS', RED)], 960, 780, 52),
         'P04-cap-daevite.png': lambda: L().text([('Archaic Daevite', WHITE), ('  ·  “one who sees”', RED)],
                                                 960, 780, 46),
         'P04-cap-60h.png': lambda: L().text([('60+ HOURS', RED)], 960, 230, 96),
-        'P04-cap-079.png': lambda: L().text('SCP-079', 960, 780, 46),
-        'P04-cap-217.png': lambda: L().text('SCP-217', 960, 780, 46),
+        'P04-cap-079.png': lambda: L().text('SCP-079', 960, 735, 76),
+        'P04-cap-217.png': lambda: L().text('SCP-217', 960, 735, 76),
         'P04-cap-minerals.png': lambda: L().text('minerals · organic compounds', 960, 780, 46),
         'P04-cap-omni.png': lambda: L().text([('“omnikinetic”', RED)], 960, 720, 52),
         'P04-2719-modes.png': lambda: L().text([('becomes inside', WHITE), ('     /     ', RED),
@@ -656,6 +669,9 @@ def build(name, stage, into=None, offset=0, timing=None, handoff=None, save=True
             place_main('P04-black-cloud.jpg', a, b, 'Zoom Out')
             place_main('P04-core.jpg', mid, b, None, fade_in=1.0, lane=1)
         for kind, f in items:
+            if kind == 'text' and f in NOTE_WORDS:     # red note as CapCut text (user 2026-12-13)
+                rednote.place(D, f, a, b)
+                continue
             if kind == 'text':
                 at, size, y = TEXTS[f]
                 x = a if at is None else local(at)
@@ -735,24 +751,34 @@ def build(name, stage, into=None, offset=0, timing=None, handoff=None, save=True
             ['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'json', f],
             capture_output=True, text=True, check=True).stdout)['format']['duration'])
 
+    # Levels live in the CapCut clip Volume, not in the file (user r22, 2026-12-06): files keep
+    # their own level (only trim, loop and fades are baked), so the editor sees and can change them.
+    def vol(db):
+        return round(db, 1)
+
     def sfx(asset, at, track, length=None, extra_db=0.0, extra='', tag='', loop=False):
         src = path(asset)
         n = length or dur_of(src)
-        f = baked(snd, src, f'{asset}{tag}.wav', n, LEVEL_DB[asset] + off + extra_db, extra, loop=loop)
-        D.audio(D.add_media(f, name=f'p04/{asset}{tag}/{asset}.wav'), at, n, track_name=track, lane=lane())
+        if asset in PEAK_IN_FILE:
+            lim = f'alimiter=limit={10 ** (PEAK_IN_FILE[asset] / 20):.4f}:level=0:attack=1:release=50'
+            extra = (extra + ',' if extra else '') + lim
+        f = baked(snd, src, f'{asset}{tag}.wav', n, 0.0, extra, loop=loop)
+        D.audio(D.add_media(f, name=f'p04/{asset}{tag}/{asset}.wav'), at, n, track_name=track, lane=lane(),
+                gain_db=vol(LEVEL_DB[asset] + off + extra_db + TRIM_DB.get(asset, 0.0)))
 
     sting_src = path('SFX-P03-REDNOTE')
-    sting = baked(snd, sting_src, 'SFX-P03-REDNOTE.wav', STING_LEN, gain_to(sting_src, STING_LUFS),
-                  f'afade=t=out:st=0.22:d={STING_LEN - 0.22:.2f}')
+    sting = baked(snd, sting_src, 'SFX-P03-REDNOTE.wav', STING_LEN, 0.0, f'afade=t=out:st=0.22:d={STING_LEN - 0.22:.2f}')
     sm, ln = D.add_media(sting, name='p04/SFX-P03-REDNOTE.wav'), lane()
     for n in N.values():
-        D.audio(sm, S(n['start']) - NOTE_GAP, STING_LEN, track_name='P04 Sting chữ đỏ', lane=ln)
+        D.audio(sm, S(n['start']) - NOTE_GAP, STING_LEN, track_name='P04 Sting chữ đỏ', lane=ln,
+                gain_db=vol(gain_to(sting_src, STING_LUFS)))
 
     def bed(asset, a, b, lufs, tag, fin=1.0, fout=1.0):
         src = path(asset)
-        f = baked(snd, src, f'{asset}{tag}.wav', b - a, gain_to(src, lufs),
+        f = baked(snd, src, f'{asset}{tag}.wav', b - a, 0.0,
                   f'afade=t=in:d={fin},afade=t=out:st={b - a - fout:.3f}:d={fout}', loop=True)
-        D.audio(D.add_media(f, name=f'p04/{asset}{tag}/{asset}.wav'), a, b - a, track_name=f'P04 {tag[1:]}', lane=lane())
+        D.audio(D.add_media(f, name=f'p04/{asset}{tag}/{asset}.wav'), a, b - a, track_name=f'P04 {tag[1:]}', lane=lane(),
+                gain_db=vol(gain_to(src, lufs)))
 
     out_at = local('P04-M28-006@Then it sets off')
     bed('AMB-P03-MACHINE', 0.0, out_at, MACHINE_LUFS, '-may1', fin=2.0, fout=0.05)     # cut by the outage
@@ -764,9 +790,9 @@ def build(name, stage, into=None, offset=0, timing=None, handoff=None, save=True
     w0, w1 = local('P04-M25-008@Together they weld'), local('P04-M25-008@When they finish')
     sfx('SFX-P04-WELD', w0, 'P04 SFX hàn (nền)', length=w1 - w0 + 0.8, extra=f'afade=t=out:st={w1 - w0:.3f}:d=0.8')
     roar_src = path('SFX-INTRO-TITLE-ROAR')
-    roar = baked(snd, roar_src, 'SFX-INTRO-TITLE-ROAR.wav', dur_of(roar_src), gain_to(roar_src, p01.NARR_LUFS + ROAR_LU))
+    roar = baked(snd, roar_src, 'SFX-INTRO-TITLE-ROAR.wav', dur_of(roar_src), 0.0)
     D.audio(D.add_media(roar, name='p04/SFX-INTRO-TITLE-ROAR.wav'), local('P04-M26-007@several vaguely-reptilian'), dur_of(roar_src),
-            track_name='P04 Gầm (INTRO)', lane=lane())
+            track_name='P04 Gầm (INTRO)', lane=lane(), gain_db=vol(gain_to(roar_src, p01.NARR_LUFS + ROAR_LU)))
     sfx('SFX-P04-DRAG', local('P04-M26-010@four of the PH-GOS'), 'P04 SFX tua kéo')
     sfx('SFX-P04-POWERDOWN', out_at, 'P04 SFX mất điện')
     c0, c1 = local('P04-M29-001'), local('P04-M29-003')
@@ -780,14 +806,15 @@ def build(name, stage, into=None, offset=0, timing=None, handoff=None, save=True
         extra=f'afade=t=in:d=1.0,afade=t=out:st={c1 - c0 - 1.0:.3f}:d=1.0', tag='-day', loop=True)
     k0, k1 = local('P04-M30-003'), local('P04-M30-005')
     sfx('AMB-P04-KATE-DREAD', k0, 'P04 Nền KATE', length=k1 - k0,
-        extra=f'afade=t=in:d=2,afade=t=out:st={k1 - k0 - 0.03:.3f}:d=0.03', loop=True)
+        extra=f'afade=t=in:d=2,afade=t=out:st={k1 - k0 - 0.03:.3f}:d=0.03', loop=True, extra_db=KATE_CLIP_DB)
     sfx('SFX-P04-EARTH', local('P04-M30-006'), 'P04 SFX đất sụp')
     ticks = [S(x) for x in T.dots] + [local(k) for k in TICKS]
     tick_src = path('SFX-P04-TICK')
-    tf = baked(snd, tick_src, 'SFX-P04-TICK.wav', dur_of(tick_src), LEVEL_DB['SFX-P04-TICK'] + off)
+    tf = baked(snd, tick_src, 'SFX-P04-TICK.wav', dur_of(tick_src), 0.0)
     tm, ln = D.add_media(tf, name='p04/SFX-P04-TICK.wav'), lane()
     for x in sorted(ticks):
-        D.audio(tm, x, dur_of(tick_src), track_name='P04 Tick', lane=ln)
+        D.audio(tm, x, dur_of(tick_src), track_name='P04 Tick', lane=ln,
+                gain_db=vol(LEVEL_DB['SFX-P04-TICK'] + off))
 
     if lack:   # test only: the guard would report the missing effects
         handoff = [dict(r, VFX='None: (test) ' + r['VFX']) if any(f'fx:{m}' in r['VFX'] for m in lack) else r

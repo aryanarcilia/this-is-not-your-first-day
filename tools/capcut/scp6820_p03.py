@@ -22,6 +22,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 import capcut_draft as cc
 import cards
+import rednote
 from cards import Layer, draw_line, line_width
 import scp6820_p01 as p01
 import project_title
@@ -146,6 +147,7 @@ FX_AT = {
 # so the user can restyle/animate it in CapCut; their settings are harvested back here.
 RS_TEXT = {'RAGE STATE': 16, 'RAGE STATE EVENT': 14}   # text: CapCut font size
 RS_ANIM = 'Typewriter'
+NOTE_WORDS = {'suffer', 'anguish', 'despair', 'mutual'}   # H01, H02, H04, H05 (H03 sits in the caption)
 RED_BEATS = {'M22-H01': 'H01', 'M22-H02': 'H02', 'M22-H03': 'H03', 'M24-H04': 'H04', 'M24-H05': 'H05'}
 
 
@@ -342,8 +344,8 @@ def overlay(name, out_dir):
         'P03-cap-18weeks.png': lambda: L().text([('≤ 18 WEEKS', RED)], 960, 260, 104),
         'P03-cap-caption.png': lambda: L().text([('SCP-6820, Section A in ', WHITE), ('RAGE-STATE', RED), ('.', WHITE)],
                                                  960, 770, 48),   # RAGE-STATE red (user r16)
-        'P03-note-witness.png': lambda: L().text([('SCP-6820, Section A in ', WHITE), ('witness', RED)], 960, 770, 48),
-        'P03-cap-footage.png': lambda: L().text([('SCP-6820, Section A in ', WHITE), ('witness', RED),
+        'P03-note-witness.png': lambda: L().text([('SCP-6820, Section A in ', WHITE), ('witness', RED, 'note')], 960, 770, 48),
+        'P03-cap-footage.png': lambda: L().text([('SCP-6820, Section A in ', WHITE), ('witness', RED, 'note'),
                                                  (', recent footage.', WHITE)], 960, 770, 48),
         'P03-cap-class9.png': lambda: L().text([('CLASS 9 ', RED), ('REALITY-BENDER', WHITE)], 960, 220, 72),
         'P03-cap-inconclusive.png': lambda: L().text([('INCONCLUSIVE', RED)], 960, 220, 96).rect(
@@ -355,8 +357,8 @@ def overlay(name, out_dir):
         'P03-quote-prejudicial.png': lambda: L().text('“directly prejudicial to life”', 960, 220, 66),
         'P03-rs-word.png': lambda: L().text([('RAGE-STATE', RED)], 960, 470, 140),
         'P03-rs-event.png': lambda: L().text([('RAGE-STATE EVENT', RED)], 960, 470, 120),
-        'P03-recap-notes.png': lambda: L().text([('suffer', RED)], 1010, 330, 66, anchor='l').text(
-            [('anguish', RED)], 1010, 460, 66, anchor='l').text([('witness', RED)], 1010, 590, 66, anchor='l'),
+        'P03-recap-notes.png': lambda: L().text([('suffer', RED, 'note')], 1010, 330, 66, anchor='l').text(
+            [('anguish', RED, 'note')], 1010, 460, 66, anchor='l').text([('witness', RED, 'note')], 1010, 590, 66, anchor='l'),
     }
     if name.startswith('P03-note-') and name not in t:
         word = name[len('P03-note-'):-4]
@@ -592,6 +594,10 @@ def build(name, stage, into=None, offset=0, timing=None, handoff=None):
         fade = 0.35 if 'Fade 0,35' in row['VFX'] else 0.0
         for item in map(str.strip, row['Visual'].split(';')):
             kind, _, fname = item.partition(':')
+            if kind == 'text' and fname in NOTE_WORDS:   # red note as CapCut text (user 2026-12-13)
+                n = N[h]
+                rednote.place(D, fname, a if h == 'H05' else max(a, S(n['cut'])), b)
+                continue
             if kind == 'text':   # CapCut text layer (user r15: editable, animated, no hyphen)
                 x, y = red_span(h, fname) if h else (a, b)
                 D.text([(fname, RED)], x, y, x=960, y=470, size=RS_TEXT[fname], anim=RS_ANIM)

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "decisions": [
+    {
+      "preview": "preview-v3.json",
+      "preview_sha256": "0be60178a3022f1155e42e7e5e9dff4c4bfe88338d3539d669c6a9f338891898",
+      "decision": "approved",
+      "credit_ceiling": 1119,
+      "at": "2026-12-12T06:30:42+00:00",
+      "by": "user-chat",
+      "user_said": "duyệt 0BE601, render P06"
+    }
+  ]
+}

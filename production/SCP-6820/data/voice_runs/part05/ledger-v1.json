@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "preview": "preview-v1.json",
+  "preview_sha256": "c3e7b59c0d26f13d86e3313176a0aea7d1ff6b3cdc9001679ff276ad32887680",
+  "entries": {
+    "P05-M32-002": {
+      "status": "done",
+      "fingerprint": "039cad57b866c27554eb308288b172f71fa40190b6b7018bc068c3b0946ba6db",
+      "characters": 83,
+      "credits_estimate": 83,
+      "quota_before": 1189,
+      "started_at": "2026-12-08T13:28:30+00:00",
+      "request_id": "4srJ9vHyzPX3hFqaIvQi",
+      "finished_at": "2026-12-08T13:28:33+00:00",
+      "note": "take 1, 4.4 s",
+      "quota_after": 1189
+    },
+    "P05-M32-007": {
+      "status": "done",
+      "fingerprint": "e05dc14a237caf4ddb26765d1f25be1574d4041bb7529206d730e3e447406446",
+      "characters": 19,
+      "credits_estimate": 19,
+      "quota_before": 1189,
+      "started_at": "2026-12-08T13:28:39+00:00",
+      "request_id": "qUy1MLQ9eny8CUIZzVpj",
+      "finished_at": "2026-12-08T13:28:41+00:00",
+      "note": "take 1, 2.0 s",
+      "quota_after": 1189
+    },
+    "P05-M32-010": {
+      "status": "done",
+      "fingerprint": "e2c221812c63f5f03db6990d8493ea9297083250fb3e2d3a1e1d36931176d42b",
+      "characters": 42,
+      "credits_estimate": 42,
+      "quota_before": 1189,
+      "started_at": "2026-12-08T13:28:47+00:00",
+      "request_id": "ROYib3Lx8gKK5dE0Bl8I",
+      "finished_at": "2026-12-08T13:28:49+00:00",
+      "note": "take 1, 2.4 s",
+      "quota_after": 1189
+    },
+    "P05-M32-012": {
+      "status": "done",
+      "fingerprint": "fe45f18798f9fdae86c7bcc903269e1ad11016e06649c2bc1f6e28983aa626fd",
+      "characters": 46,
+      "credits_estimate": 46,
+      "quota_before": 1333,
+      "started_at": "2026-12-08T13:28:55+00:00",
+      "request_id": "63WyR89xH5riotaC2yCn",
+      "finished_at": "2026-12-08T13:28:57+00:00",
+      "note": "take 1, 2.24 s",
+      "quota_after": 1333
+    },
+    "P05-M33-001": {
+      "status": "done",
+      "fingerprint": "4025538b440677597c80d18414de1ff389a28626b0e3531c150b3ca014c35dbb",
+      "characters": 58,
+      "credits_estimate": 58,
+      "quota_before": 1333,
+      "started_at": "2026-12-08T13:29:03+00:00",
+      "request_id": "wO671fR1F58eETLzhGNf",
+      "finished_at": "2026-12-08T13:29:05+00:00",
+      "note": "take 1, 3.44 s",
+      "quota_after": 1333
+    },
+    "P05-M33-007": {
+      "status": "done",
+      "fingerprint": "bcf82bed5b85b95ed59711d1922af874cd61332a426458f5652d41069d5c5a5e",
+      "characters": 35,
+      "credits_estimate": 35,
+      "quota_before": 1333,
+      "started_at": "2026-12-08T13:29:11+00:00",
+      "request_id": "KqCWFcJDnbELW5ZLAj5L",
+      "finished_at": "2026-12-08T13:29:13+00:00",
+      "note": "take 1, 2.08 s",
+      "quota_after": 1333
+    },
+    "P05-M34-005": {
+      "status": "done",
+      "fingerprint": "b4bde52cb5ee2a187d51aae7ec671079b13e741d828a1746816e4faf62afd9e8",
+      "characters": 78,
+      "credits_estimate": 78,
+      "quota_before": 1333,
+      "started_at": "2026-12-08T13:29:19+00:00",
+      "request_id": "kIeLOvErV17dIb3h1Y2A",
+      "finished_at": "2026-12-08T13:29:21+00:00",
+      "note": "take 1, 5.04 s",
+      "quota_after": 1333
+    },
+    "P05-M35-002": {
+      "status": "done",
+      "fingerprint": "5f744d853c344df3d79cb09829e621f50e696f3161e7870a4419f00f87b44cd6",
+      "characters": 52,
+      "credits_estimate": 52,
+      "quota_before": 1333,
+      "started_at": "2026-12-08T13:29:28+00:00",
+      "request_id": "bJOlmoyN7LGxfToqA4rx",
+      "finished_at": "2026-12-08T13:29:29+00:00",
+      "note": "take 1, 3.44 s",
+      "quota_after": 1333
+    },
+    "P05-M36-003": {
+      "status": "done",
+      "fingerprint": "e51ec8c7f2c4bd473da954790af3481a9422f60bfe777fc8995ca32273af569c",
+      "characters": 82,
+      "credits_estimate": 82,
+      "quota_before": 1333,
+      "started_at": "2026-12-08T13:29:36+00:00",
+      "request_id": "9jWbJTQERSoMlIwLLziy",
+      "finished_at": "2026-12-08T13:29:38+00:00",
+      "note": "take 1, 5.2 s",
+      "quota_after": 1333
+    },
+    "P05-M36-005": {
+      "status": "done",
+      "fingerprint": "58e36c93c9b17c518a087117ec97e6c183bffe34b7c9b4454ec6b8bf255d37ef",
+      "characters": 86,
+      "credits_estimate": 86,
+      "quota_before": 1333,
+      "started_at": "2026-12-08T13:29:45+00:00",
+      "request_id": "beuSl1SDhIc5ElQXh6ue",
+      "finished_at": "2026-12-08T13:29:47+00:00",
+      "note": "take 1, 5.36 s",
+      "quota_after": 1770
+    },
+    "P05-M36-017": {
+      "status": "done",
+      "fingerprint": "eb4eeffd23979209b4f9fb4751d9d86b355d3c037c2c5dbb138bfc11d8224bbd",
+      "characters": 45,
+      "credits_estimate": 45,
+      "quota_before": 1770,
+      "started_at": "2026-12-08T13:29:54+00:00",
+      "request_id": "V7vbGhsJPKYbjXiNgJA4",
+      "finished_at": "2026-12-08T13:29:55+00:00",
+      "note": "take 1, 2.16 s",
+      "quota_after": 1770
+    }
+  }
+}

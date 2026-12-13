@@ -334,7 +334,175 @@ Hình lõi (Bible H2): AI **không vẽ toàn thân lõi**. Các trạng thái S
 | `SFX-P04-DRAG` | M26g | −18 dB (ok) |
 | `SFX-P04-POWERDOWN` | M28d | −8 dB (giữ mức v1, user không đổi) |
 | `SFX-P04-CLOCKWORK` (C69, cối xay gỗ Commons CC0) | M29d (+ nhỏ ở M29a) | −19 dB (mức nghe thử −14,3 rồi "nhỏ lại" ≈ −5 dB) |
-| `AMB-P04-KATE-DREAD` (C41, Commons CC BY 4.0) | M30a–b, fade in 2 s, cắt im ở đầu M30-005 | −23,6 dB (như nghe thử) |
+| `AMB-P04-KATE-DREAD` (C41, Commons CC BY 4.0) | M30a–b, fade in 2 s, cắt im ở đầu M30-005 | −23,6 dB trong file + clip CapCut −4,0 dB (user chỉnh tay trong V01-r21, 2026-12-06) |
 | `SFX-P04-EARTH` | M30c | −19 dB (−16 rồi nhỏ thêm 20% ≈ −3 dB) |
 | `SFX-P04-TICK` | M26b, M27b, M27d | −20 dB (ok) |
 
+## P05 — Bản ghi camera M32–M33 (chuẩn bị hình, 2026-12-10)
+
+Gears chiếu hình lên vách thang máy ở P05-M32-003. Khung camera hành lang chỉ bắt đầu ở câu tiếp theo. Trở về góc thang máy để thấy O5-7 rời khung ở M32-014, rồi quay lại hình chiếu khi O5-3 hỏi đội kỹ thuật đang làm gì. Hành động của O5-7 xảy ra trong thang máy.
+
+| Câu trên timeline P05 | Hình và điểm chuyển | Tư liệu |
+|---|---|---|
+| M32-004 | Mở bằng hành lang trống nhuốm đỏ. Người dẫn kể về tiếng hét ngoài khung. Bỏ hiệu ứng tiếng hét. | Ảnh Pexels 14251843 đã loại (ghi chú bên dưới). Đề xuất lấy nửa phải hành lang trống trong IMG-M32-01 a03, đặt trong ô hình chiếu ở kích thước vừa với vùng ảnh gốc. |
+| M32-005–006 | Dùng `SFX-P05-CAMERA-LAUGH` (C34), vào ở giây 78,100 tính từ đầu P05. Trích từ giây 0,045 của file gốc trong 2,25 giây, dùng cùng bộ lọc loa camera như vòng 2. Mức C đã chốt (user 2026-12-10, vòng v5): giảm riêng tiếng cười 8 dB so với mẫu vòng 2. Sau tiếng cười, kỹ thuật viên bước vào vùng sáng. Cho thấy tay vẫy từ xa khi lời dẫn nhắc tới bàn tay. | Đã giữ `IMG-M32-01` a03. Có thể dùng mặt nạ trong CapCut để lộ cánh tay đúng câu. |
+| M33-002 | Qua ô cửa bên phải thấy các kỹ thuật viên đang di chuyển dây hở ở chân một trụ PH-GOS. Giữ góc máy cao, cửa bên trái và hướng sáng như M32. | Đã giữ `IMG-M33-01` a01, dùng mô tả trụ H3 của tập. |
+| M33-003–004 | Vai áo và cánh tay che dần trụ. Khép khe sáng cuối cùng rồi cắt sang đen ngay ở “The feed cuts out.” Gears lên tiếng sau đó. | Đã giữ `IMG-M33-02` a02. Nhiễu và điểm cắt dựng trong CapCut. |
+
+**Kiểm tra các ảnh a01 sau khi tạo, 2026-12-10.** Ba prompt trong bảng đã được duyệt, ba hình đang chờ người dùng chọn. M32-01 có bóng kỹ thuật viên dưới đèn đỏ nhưng tay giơ lên còn các chỗ nhô giống ngón tay. M33-01 thấy rõ ba người ở chân trụ, cuộn đồng và chân chống khớp hình đã dùng ở INTRO. M33-02 dùng được cho nhịp đám đông che thiết bị, nhưng còn thấy cả mảng tường phía trên và thiếu cánh tay với vào ống kính ở M33-004. Đèn đỏ bên trái nối được qua ba ảnh; khoảng cách đến cửa và bố trí thiết bị thay đổi. Ảnh hành lang của Luis Moya có lối đi vòm lưới, lan can và một người ở mép phải. Bỏ ứng viên này cho nhịp hành lang trống của cùng camera.
+
+
+**Vòng 2, 2026-12-10.** Người dùng giữ IMG-M33-01 a01 cho M33-002. IMG-M32-01 a02 làm rõ viền bàn tay, còn khá tròn. IMG-M33-02 a02 có tay áo chạm kính, còn khe chéo giữa khung cho nhịp cắt đen. Hai bản a02 đang chờ duyệt tại [trang so ảnh](capcut/P05_camera_review.html).
+
+**Vòng 3, 2026-12-10.** Giữ IMG-M33-02 a02 cho M33-003–004. IMG-M32-01 a02 bị loại vì bàn tay quá tròn. Bản a03 giữ góc toàn, mép cụt sẫm ngang gốc ngón; phía ngón cái còn một mẩu nhô. Chờ người dùng duyệt a03 cho M32-005–006.
+
+**Chốt vòng 3, 2026-12-10.** Người dùng giữ IMG-M32-01 a03. Ba hình nhân vật trên camera đã chốt. Theo timeline P05, M32-004 giữ lời kể về tiếng hét ngoài khung, đã chốt bỏ hiệu ứng tiếng hét. M32-005 bắt đầu bằng tiếng cười méo trước khi lộ người; M32-006 lộ tay. M33-002 chuyển về chân trụ; M33-003–004 đám đông che thiết bị rồi che ống kính.
+
+## P05 — Đề xuất hình và âm cho các cảnh còn lại M31–M36 (2026-12-10, user duyệt "Kế hoạch P05: duyệt (đủ 7)")
+
+Dựa trên `scripts-en/SCP-6820/part05-review.md` (đã duyệt), timeline `data/timeline/part05.json` (mốc tính từ đầu P05), Visual Bible (H6 thang máy; bunker M35 cần anchor riêng; cấm hình: tua đỏ ngũ giác mở từ M34) và kho asset của tập. Không nhạc (như P04). Thẻ chữ, danh sách người dự, chữ đỏ dựng trong CapCut, không dùng AI.
+
+**Đã tìm trước khi đề xuất tạo ảnh:**
+- Wiki: trang SCP-6820 Addendum V, SCP-055, SCP-3125, Antimemetics Division Hub đều không có ảnh nội dung (chỉ ảnh giao diện). Không có hình chính thức của 3125 hay 055. Brief cấm tả hình dạng 055 và 3125.
+- Pexels (2026-12-10): "freight elevator", "elevator inside", "elevator shaft" chỉ ra thang chở khách hoặc giếng thang trống, không có buồng thang công nghiệp chở sáu người; "bunker control room", "underground room" ra hầm trú bom cổ hoặc phòng giám sát có người lộ mặt. Đèn đỏ: Pexels 5523892 (LED đỏ nhấp nháy, vòng lặp) dùng được nhưng ảnh `IMG-M22-01` của chính cơ sở hợp hơn.
+- Kho tập: dùng lại 11 ảnh đã giữ (bảng dưới) thay vì tạo mới.
+
+### Hình theo câu
+
+| Câu (mốc P05) | Hình | Nguồn |
+|---|---|---|
+| M31-001 (0,0) | Thẻ "ADDENDUM 6820.V: Emergency Conference" + "VIDEO TRANSCRIPT OVERKILL/13 — 2022/01/07", rồi chữ "RAGE STATE EVENT" kiểu Typewriter như H07 P04, nền `IMG-M04-03` tối | Dùng lại |
+| M31-002 (2,3) | Chữ đỏ H12 *epiphany*, làm y như H05–H11 (REDNOTE, Glitchy 100, Color Glitch 2) | Dùng lại cách dựng |
+| M31-003 (3,2) | `IMG-M21-01` dãy 13 Sink: chín trụ tắt dần bằng lớp mặt nạ tối trong CapCut | Dùng lại |
+| M31-004–005 (6,3–19,6) | `IMG-M20-01` hồ sơ File 2 → `IMG-M22-02` tay xoay van → `IMG-M22-03` axit, giảm màu như hồi tưởng. Tại "this record does not say" cắt về đen 0,5 s | Dùng lại |
+| M31-006 (19,6) | `IMG-M22-01` catwalk bỏ lại, đèn xoay đỏ | Dùng lại |
+| M31-007 (26,8) | Hình hiện tại: thẻ "ACCESS SHAFT — SEALED". Ở "Back in August": `IMG-M17-01` catwalk cụt vào bê tông (gọi lại P02) | Dùng lại |
+| M31-008 (35,8) | `IMG-M22-01` tối dần, nhiễu rồi đen ở "the line goes dead" | Dùng lại |
+| M31-009 (40,2) | `IMG-INTRO-01` cửa thang hàng (1,5 s) → **IMG-M31-01** buồng thang đang xuống | Mới (AI, H6) |
+| M31-010 (47,8) | IMG-M31-01 + thẻ danh sách người dự, ba dòng O5-7/10/12 để trống | Mới + CapCut |
+| M32-001–002 (59,6) | IMG-M31-01 cắt gần, thẻ tên O5-7 mờ | Dùng lại ảnh mới |
+| M32-003 (66,2) | **IMG-M32-02** tay Gears trên máy tính bảng, chùm chiếu lên vách lưới thang; ô chiếu để trống để ghép hình camera | Mới (AI) |
+| M32-004–M33-004 | Hình camera đã chốt ghép vào ô chiếu (IMG-M32-01, M33-01, M33-02). Các câu thoại trong thang cắt về IMG-M32-02 hoặc IMG-M31-01 | Đã chốt |
+| M32-014 (110,5) | **IMG-M32-03** góc buồng thang trống ở mép khung, đèn lồng sắt; thẻ tên O5-7 tắt, không âm | Mới (AI) |
+| M33-005–007 (145,8) | Ô chiếu còn nhiễu tĩnh trên IMG-M32-02; O5-12 nói trên IMG-M31-01 (thẻ tên mờ) | Dùng lại |
+| M34-001–004 (160,5) | **IMG-M34-01** nhìn từ trên xuống mấy chiếc máy tính bảng sáng trong tay, màn trống (chữ thông báo dựng CapCut) | Mới (AI) |
+| M34-005 (178,1) | Chữ "rage-state" font máy bật riêng một dòng (như WAN ở P04), không đỏ | CapCut |
+| M34-006–007 (183,1) | IMG-M31-01 cắt khác; ở "outside the Noösphere" dùng lại `IMG-M23-02` (đám hạt memeplex) mờ, tối | Dùng lại |
+| M34-008–009 (214,1) | Thẻ hồ sơ "SCP-3125" trên nền đen-đỏ; hai dòng chữ "MEME — spreads" / "ANTIMEME — hides" hiện theo câu | CapCut |
+| M34-010 (232,4) | `IMG-M33-02` (đám kỹ thuật viên) tối, chậm, gọi lại M33 | Dùng lại |
+| M34-011–012 (241,1) | Thẻ chữ, ở "wiped from the world" chữ bị xoá dần khỏi thẻ | CapCut |
+| M34-013 (255,7) | `IMG-M18-01` cửa hầm tròn đóng kín (phòng kín ở Site-41) | Dùng lại |
+| M34-014–015 (260,8) | **IMG-M34-02** hai bóng người quay lưng trong buồng thang, khối đỏ hình ngũ giác lướt vào từ mép khung; không cảnh xuyên người, không máu. Ở "disappear" cắt sang IMG-M32-03 (chỗ trống), hai thẻ tên tắt cùng lúc | Mới (AI) |
+| M34-016 (274,4) | Thẻ danh sách người dự: quét chọn làm lộ ba tên trong suốt | CapCut |
+| M34-017 (284,8) | **IMG-M34-03** cửa thang mở vào buồng trung tâm bunker tối | Mới (AI, anchor bunker H8 mới) |
+| M35-001–005 (290,8) | **IMG-M35-01** buồng trung tâm bunker, ba người đứng quay lưng (O5-3 nữ, Gears nam, Genevieve nữ), bàn điều khiển tắt. Giữ ~2 s im sau M35-005 | Mới (AI, H8) |
+| M36-001–005 | IMG-M35-01 các góc cắt khác | Dùng lại ảnh mới |
+| M36-006 (343,2) | IMG-M34-01 cắt gần một máy tính bảng, ngón tay bấm (dùng lại) | Dùng lại ảnh mới |
+| M36-007–011 (349,1) | Thẻ "SCP-055" hiện rồi mờ đi ngay; M36-011 chữ "what it is not" giữ lại | CapCut |
+| M36-012 (371,9) | Thẻ "Antimemetics Division" mờ | CapCut |
+| M36-013–014 | IMG-M35-01 | Dùng lại |
+| M36-015–016 (385,4) | Ở "not its own thought" / "a copy inside its memory": `IMG-M16-04` mặt vỏ lõi | Dùng lại |
+| M36-017–018 | IMG-M35-01 cắt gần; ~1,5 s lặng sau "anti-idea" | Dùng lại |
+| M36-019 (405,8) | Thẻ «END TRANSCRIPT» + "AFTERWORD: See ADDENDUM 6820.VI.", rồi đen, im | CapCut |
+
+Mặt người: không lộ (D3). O5-7, O5-10, O5-12 không mang dấu hiệu giới tính trong ảnh (nguồn không nói; giọng là lựa chọn sáng tác), chỉ vai áo tối, một phần ngoài khung, giống O5-8. O5-3 nữ ("her worktablet"). Gears: tóc muối tiêu, vest tối; Genevieve: tóc nâu sáng gợn sóng ngang vai, blazer be (CHARACTER_VISUALS).
+
+**Ảnh AI mới: 7.** IMG-M31-01, IMG-M32-02, IMG-M32-03, IMG-M34-01, IMG-M34-02, IMG-M34-03, IMG-M35-01. Bunker cần anchor mới H8 viết vào Visual Bible khi viết prompt. Phương án gọn 5: bỏ IMG-M32-03 (dùng IMG-M31-01 với mặt nạ che một người) và IMG-M34-03 (cắt thẳng từ thang sang IMG-M35-01).
+
+### Âm
+
+| Cue | Câu | Việc | Nguồn |
+|---|---|---|---|
+| `SFX-P03-REDNOTE` | M31-002 | Sting chữ đỏ chung | Dùng lại |
+| `SFX-P03-ALARM` | M31-006 | Còi sơ tán xa, nhỏ dưới giọng | Dùng lại |
+| `SFX-REC-BEEP` | Thẻ BEGIN/END TRANSCRIPT (M31-009, M36-019) | Beep đầu/cuối bản ghi như bản ghi 2006 | Dùng lại |
+| `SFX-P05-CAMERA-LAUGH` | M32-005 | Mức C đã chốt (v5) | Đã tải |
+| **AMB-P05-ELEVATOR** | M31-009 → M34-015 | Tiếng cáp và động cơ thang chạy đều, lặp được ~4 phút, rất nhỏ | Tìm mới |
+| **SFX-P05-SIGNAL-LOSS** | M31-008, M33-004 | Nhiễu radio/video ngắn rồi tắt hẳn; một file cho mọi lần mất tín hiệu | Tìm mới |
+| **SFX-P05-BLEEP** | M32-007 "fuck", M36-004 "shit" | Tiếng bleep kiểm duyệt, đặt vào khoảng trống đã chừa trong voice | Tìm mới |
+| **SFX-P05-NOTIFY** | M34-003 | Thông báo máy tính bảng, vài tiếng chồng nhau | Tìm mới |
+| **SFX-P05-ELEVATOR-STOP** | M34-017 | Kẽo kẹt, chậm lại, dừng, cửa mở | Tìm mới |
+| **AMB-P05-BUNKER** | M34-017 → M36-019 | Nền phòng kín, quạt thông gió trầm | Tìm mới |
+
+Chỗ im: M34-015 "without a sound": tắt hẳn nền thang đúng câu này (nguồn "silently"), không SFX cho chi đỏ; nền quay lại bằng tiếng kẽo kẹt ở M34-017. Cuối M35 và cuối M36 giữ lặng như ghi chú kịch bản.
+
+**Tiến độ sau duyệt, 2026-12-10.** User: "C34 mức C ok; Kế hoạch P05: duyệt (đủ 7)". Bảy prompt `IMG-M31-01, IMG-M32-02, IMG-M32-03, IMG-M34-01, IMG-M34-02, IMG-M34-03, IMG-M35-01` ở trạng thái draft trong `data/images.json` (H6 v2 và H8 v1 trong Visual Bible), chờ duyệt lô, chưa gọi gateway. Sáu cue âm `P05-ELEVATOR, P05-SIGNAL-LOSS, P05-BLEEP, P05-NOTIFY, P05-ELEVATOR-STOP, P05-BUNKER` đã đăng ký và tìm; 19 mẫu nghe thử ghép voice ở vòng v6 trang `capcut/P05_sfx_review.html`, chưa tải bản chính. Khoảng bleep đo trên `part05.wav`: "fuck" 92,55–92,95 s; "shit" 332,32–332,84 s.
+
+**Chọn âm v6, 2026-12-10.** User: "ELEVATOR C10; SIGNAL C08; BLEEP C07; NOTIFY C11 (nhỏ hơn); STOP C14 (nhỏ hơn); BUNKER C09". Đã tải: `AMB-P05-ELEVATOR` (Commons, PD, 75,4 s, cần lặp tới ~4 phút), `SFX-P05-SIGNAL-LOSS` (Mixkit #2563), `SFX-P05-BLEEP` (Mixkit #1082; tiếng bíp chỉ 0,26 s đầu file, lặp để lấp khoảng 0,40 s và 0,52 s), `SFX-P05-NOTIFY` (Mixkit #2574), `SFX-P05-ELEVATOR-STOP` (TiếngĐộng, chưa rõ license), `AMB-P05-BUNKER` (Mixkit #3080, 60 s, cần lặp). CREDITS cập nhật. Vòng v7: NOTIFY và STOP hạ 4 dB so với v6, chờ user nghe.
+
+**Vòng ảnh 2 + âm v8, 2026-12-10.** User: "NOTIFY; STOP: nhỏ thêm; sửa M34-02 (theo đề xuất); IMG-M35-01: 3 người nên nhìn vào nhau". Giữ a01 của IMG-M31-01, M32-02, M32-03, M34-01, M34-03 (CREDITS cập nhật). IMG-M34-02: a02 bị bộ lọc an toàn của gateway chặn (violence), viết lại mềm hơn → a03 hai khối đỏ tiết diện ngũ giác vươn từ tiền cảnh về phía lưng hai O5, chưa chạm. IMG-M35-01: a02 (ba người quay vào nhau) lộ một phần mặt Genevieve, Gears cúi gập, bàn phản chiếu → sửa lỗi thành a03 nhìn từ trên xuống, bàn đen mờ. Hai ảnh a03 chờ user. Âm v8: NOTIFY, STOP hạ tổng 8 dB so với v6, chờ nghe.
+
+---
+
+## P06 — Đề xuất hình, âm và nhạc M37–M45 (2026-12-12, chờ user duyệt)
+
+Dựa trên `scripts-en/SCP-6820/part06-review.md` (đã duyệt, bố cục PA-B: thơ làm kết), timeline `data/timeline/part06.json` (07:25.39; mốc tính từ đầu P06), Visual Bible (cấm hình: ảnh/hình dạng 682 mở từ M41–M44, nhện mở từ VI, `Erasure.jpg` mở từ M41; mọi nơi: không mặt, không máu) và kho asset của tập. Phần lớn P06 là **chữ trên nền tối**: thẻ tài liệu, chữ đỏ, bài thơ đều dựng trong CapCut, không AI.
+
+**Đã kiểm trước khi đề xuất:**
+- **`Erasure.jpg` (wiki, `https://scp-wiki.wdfiles.com/local--files/scp-6820/Erasure.jpg`): chuỗi giấy phép đã truy đủ** (2026-12-12). Box SCP-6820: Liryn, HarryBlank, Placeholder McD, CC BY-SA 3.0, "derivative of SCP-682's image". Box SCP-682 (đọc 2026-12-12): `monster8editub9-new.jpg`, OccultistMave, CC BY-SA 3.0, derivative of "Beached humpback whale at Kincaid Park. Anchorage, Alaska", Paxson Woelber, CC BY 2.0 (Flickr, qua web.archive). Cả ba lớp cho phép dùng lại có ghi công; CREDITS ghi đủ ba lớp. Đây là blocker cũ ở `research/SCP-6820/notes.md` mục cuối.
+- Không có ảnh chính thức nào của 6820-A, của buồng log Addendum B, hay của SCP-055 (P05 đã kiểm).
+- Kho tập: dùng lại 8 ảnh đã giữ (bảng dưới).
+
+### Hình theo câu
+
+| Câu (mốc P06) | Hình | Nguồn |
+|---|---|---|
+| M37-001 (0,0) | Thẻ "ADDENDUM 6820.VI: Final Termination Attempt" trên nền gần đen `rgb(10,0,0)`; nhãn "INTENTION" hiện góc thẻ | CapCut |
+| M37-002 (2,8) | Thẻ "SCP-055" hiện rồi mờ ngay (như P05 M36); sau đó `IMG-M16-04` mặt vỏ lõi, tối | CapCut + dùng lại |
+| M37-003–004 (15,7) | `IMG-M16-04` Zoom In chậm; dòng chữ "utility function" font máy + "+1 condition" gõ thêm vào cuối dòng | Dùng lại + CapCut |
+| M37-005 (30,3) | Nhãn "INTERACTION:" một mình trên nền tối | CapCut |
+| M38-001 (35,0) | Thẻ "INTERACTION: [DATA LOST]" (`<tt>`), nhiễu nhẹ 0,3 s | CapCut |
+| M38-002 (39,7) | Chữ đỏ H13 *apotheosis*: làm y như H05–H12 (REDNOTE, Glitchy 100, Color Glitch 2) | Dùng lại cách dựng |
+| M38 câu mới (40,7) | Nhãn "RESULT:" rồi bên dưới một khối dòng đỏ **mờ, không đọc được** (đã nhoè) trượt lên ra khỏi khung: người xem thấy có thứ ở đó nhưng chưa đọc | CapCut |
+| M41-004–003 (51,2) | Trang trống cuộn xuống → dòng "ERR: Another file is available. Click to view." (đủ chữ trên hình) → con trỏ bấm → đổi thành "Repulsive."; glitch nhẹ | CapCut |
+| M42-001 (62,3) | Khung tài liệu kiểu Foundation cũ (nền xám nhạt, chữ đen, khác hẳn giao diện ADMONITION): đổi giao diện là tín hiệu | CapCut |
+| M42-002 (70,1) | **`Erasure.jpg`** trong khung tài liệu, caption nguyên văn của trang; Zoom In rất chậm vào bãi trống | WIKI (CC BY-SA 3.0) |
+| M42-003 (83,1) | Dòng "Object Class: ~~Safe / Euclid / Keter~~" → "Perfect" (`<tt>`) | CapCut |
+| M43-001–002 (88,5) | Dòng "███-███ must be destroyed as soon as possible." hiện cùng lời đọc | CapCut |
+| M43 QĐ4 (~94) | 10 bản sao thêm, nhanh dần 0,6 → 0,15 s, xếp chồng lệch xuống; dòng 11 đứng yên 1 s; Misaligned Glitch theo SFX | CapCut |
+| M43-003–011 (94,4–184) | Thẻ tài liệu cuộn theo câu, cụm trích nguyên văn nổi đậm (`conversation`, `know the truth`, `threat of disgust`, `tortured with acid`, `SCP-079` đỏ). Ở "tortured with acid": `IMG-M22-03` axit 2 s, giảm màu | CapCut + dùng lại |
+| M43-012–013 (184,6) | Thẻ "SCP-682" chỉ chữ; ba cặp so sánh hiện song song: Keter ↔ Perfect, ×1 ↔ ×11, rage-state ↔ conversation | CapCut |
+| M43-014 (212,4) | Trở lại `Erasure.jpg` tối dần | Dùng lại |
+| M44-001–002 (219,4) | Thẻ "Addendum ███-B: Portion of recorded transcript of ________" (khoảng trống bôi đen thoáng hiện "nightmare" 0,4 s, không nói); thẻ "<Begin Log, skip to 00h-21m-52s>" | CapCut |
+| M44-003–012 (233,6) | **IMG-M44-01** (mới): buồng giam tối, nhìn từ sau lưng một phụ nữ tóc nâu sáng gợn sóng ngang vai, blazer be, cầm micro cầm tay trong bóng tối; phía trước chỉ là đen. Thẻ log đè mờ phía dưới: tên người nói theo lượt | Mới (AI) |
+| M44-019 (264,8) | IMG-M44-01 cắt gần tay cầm micro đưa ra; nhãn "Dr. ███" bôi đen đúng lúc tiếng REDACTION; ở "three points of light": ba chấm sáng nhỏ bật trong bóng tối (CapCut vẽ, không mắt bò sát) | Ảnh mới + CapCut |
+| M44-015 (280,6) | Chữ "disgusting…" đỏ đậm trên thẻ log | CapCut |
+| M44-016 (283,6) | **IMG-M44-02** (mới): sàn buồng ngập chất lỏng sủi bọt dâng lên, chiếc micro rơi nằm trong đó đang tan; không người, không máu. Cắt đen ở "screams" | Mới (AI) |
+| M44-017–018 (291,5) | Thẻ hai cột: "682-B: the creature in the acid" ↔ "███-B: Genevieve"; ở câu cuối chỉ còn cột phải | CapCut |
+| M44 cuối | Thẻ "<End Log>", đen ~2 s | CapCut |
+| M45-001–002 (309,3) | Thẻ NOTICE của P01 chớp lại (cùng file thẻ P01) trên nền tối | Dùng lại |
+| M45-003 (329,2) | `IMG-M31-01` buồng thang (gọi lại P05) → chớp `IMG-M34-04` 3125 0,6 s ở chữ "3125" → thẻ "SCP-055" hiện rồi mờ | Dùng lại |
+| M39-015 (348,5) | Đen; khối "RESULT:" đỏ đã nhoè ở M38 trở lại, lần này rõ dần | CapCut |
+| M39-002–013 (359,8–439) | Thơ: chữ thường đỏ, monospace đậm như `.lizard`, căn giữa, hiện theo từng dòng của khổ khi giọng đọc; "perfection" và "I am perfect" giữ lâu thêm ~0,5 s | CapCut |
+| M39-014 (439,3) | Khổ cuối: các dòng trước tắt; "true" một mình to kín màn hình, rồi "hatred" thay chỗ, to hơn, giữ ~2 s, rung glitch nhẹ, cắt đen | CapCut |
+| Kết | Đen 2,5 s → thẻ "TERMINATION ATTEMPT" ~3 s → đen. Không hiện "CHAOS THEORY" | CapCut |
+
+Mặt người: không lộ (D3). Không vẽ 682, không mắt bò sát, không nhện; ba chấm sáng M44 là chấm sáng trừu tượng do CapCut vẽ.
+
+**Ảnh AI mới: 2.** IMG-M44-01 (Genevieve cầm micro trong buồng tối; dùng anchor Genevieve trong CHARACTER_VISUALS), IMG-M44-02 (axit dâng, micro tan). **Phương án gọn 1:** bỏ IMG-M44-02, dùng lại `IMG-M22-03` axit của P03.
+
+### Âm
+
+| Cue | Câu | Việc | Nguồn |
+|---|---|---|---|
+| `SFX-P05-SIGNAL-LOSS` | M38-001 "data lost" | Nhiễu ngắn rồi tắt | Dùng lại |
+| `SFX-P03-REDNOTE` | M38-002 H13 | Sting chữ đỏ chung | Dùng lại |
+| **SFX-P06-CLICK** | M41 | Tiếng bấm chuột khô, rất nhỏ | Tìm mới |
+| **SFX-P06-LOOP-ERROR** | M43 QĐ4 | Tiếng lỗi lặp (glitch/stutter số), ~3–4 s, có thể cắt theo nhịp 10 dòng; dừng hẳn ở dòng 11 | Tìm mới |
+| `AMB-P03-M22-BED` | M42–M43 | Nền máy trầm rất nhỏ dưới phần đọc tệp 682 | Dùng lại |
+| `SFX-REC-BEEP` | M44 Begin/End Log | Beep bản ghi | Dùng lại |
+| **AMB-P06-CHAMBER** | M44-003 → tiếng thét | Phòng kín vang hẹp, ù thấp, đôi khi giọt nước | Tìm mới |
+| **SFX-P06-MIC** | M44-019 | Tiếng micro bị cầm/đưa lại gần (sột soạt, thump nhẹ) | Tìm mới |
+| **SFX-P06-ACID-FLOOD** | M44-016 | Nước tràn vào + sủi xèo | Tìm mới |
+| **SFX-P06-SCREAM** | M44-016 "screams" | Tiếng thét nữ có giấy phép, bị nghẹt qua micro, cắt cụt ở đen | Tìm mới |
+| `SFX-INTRO-HEARTBEAT` | M39 khoảng nghỉ → khổ 13 | Nhịp đập chậm dưới nhạc dâng (nối lại INTRO); tắt cùng nhạc trước "true" | Dùng lại |
+| `SFX-P03-OVERKILL-HIT` (tuỳ chọn) | M39-014 "hatred" | Một cú trầm duy nhất khi "hatred" hiện; nếu bỏ thì im hoàn toàn | Dùng lại |
+
+**Giọng log thêm khàn (user "Branok, log thêm khàn khi dựng"):** 6 dòng ROLE_ENTITY ở M44 qua hiệu ứng giọng CapCut (ứng viên: hạ cao độ nhẹ + lớp méo/khàn), chọn bằng nghe thử ở bước handoff dựng; thơ M39 giữ giọng sạch, chỉ vang nhẹ.
+
+### Nhạc (thủ công, brief)
+
+- **MUS-P06-FINALE**, dùng duy nhất ở cao trào cuối part. Vào dưới M39-015 ("So here, at last…") ở mức rất thấp; khoảng nghỉ 2–3 s gần im (chỉ một tiếng trầm); rồi dâng chậm dưới 13 khổ, nhịp đập chậm, dồn lên ở khổ 12–13; **cắt hẳn** ngay trước "true". Sau đó là im lặng, "true", "hatred", đen.
+- Tính chất: drone tối, dây hoặc synth trầm, không giai điệu dễ nhớ, không trống dồn kiểu trailer, không lời. Dài ≥ 1:40 (M39-015 348,5 → "true" ~443). Cần có điểm cắt sạch hoặc chịu được cắt cứng.
+- Nguồn do user chọn và tải (thư viện có giấy phép, ví dụ YouTube Audio Library hoặc Pixabay Music); tôi không tải nhạc. Ghi tên file vào `production/SCP-6820/assets/` và CREDITS khi có.
+- Phần còn lại của P06 không nhạc (như P03–P05).

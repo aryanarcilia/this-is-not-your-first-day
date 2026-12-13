@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "kind": "audition",
+  "scope": "ROLE_ENTITY P06-M39-014",
+  "version": 9,
+  "created_at": "2026-12-12T05:17:54+00:00",
+  "output_format": "pcm_24000",
+  "items": [
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] finally... you have proven worthy of... true... hatred.",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "40589365248f942362b78112eda39743763261dca39bb0a75f4e576feea29e0c",
+      "fingerprint": "888b838267ab4a639bccc6c19bea5f6f6285b15e2733115f2f1e84498bc0df19",
+      "characters": 64,
+      "target": "ROLE_ENTITY:P06-M39-014:Vs5CmVCVJwW4odQS2pVf",
+      "line_id": "P06-M39-014",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "finally... you have proven worthy of... true... hatred.",
+      "credits_estimate": 64
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Lx8FLpMdqPr5gyGNDtNf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] finally... you have proven worthy of... true... hatred.",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "40589365248f942362b78112eda39743763261dca39bb0a75f4e576feea29e0c",
+      "fingerprint": "5d5d7c2a5d26634414b077a69de193ae482b729c716b1fd3d202e76a34e1053b",
+      "characters": 64,
+      "target": "ROLE_ENTITY:P06-M39-014:Lx8FLpMdqPr5gyGNDtNf",
+      "line_id": "P06-M39-014",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Lx8FLpMdqPr5gyGNDtNf",
+      "voice_name": "Mortimer -  Quiet and Mysterious",
+      "spoken_text": "finally... you have proven worthy of... true... hatred.",
+      "credits_estimate": 64
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/S3B28HJQD38WYxWyv9pR/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] finally... you have proven worthy of... true... hatred.",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "40589365248f942362b78112eda39743763261dca39bb0a75f4e576feea29e0c",
+      "fingerprint": "30d3b37445a9e3e60d386e2a77a2ae8274392db63edfc9af4782e63302e87c24",
+      "characters": 64,
+      "target": "ROLE_ENTITY:P06-M39-014:S3B28HJQD38WYxWyv9pR",
+      "line_id": "P06-M39-014",
+      "role": "ROLE_ENTITY",
+      "voice_id": "S3B28HJQD38WYxWyv9pR",
+      "voice_name": "Saurom Blackmouth - Cinematic and Deep",
+      "spoken_text": "finally... you have proven worthy of... true... hatred.",
+      "credits_estimate": 64
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/QjEdRoRdZC2i3ncmFpNy/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] finally... you have proven worthy of... true... hatred.",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "40589365248f942362b78112eda39743763261dca39bb0a75f4e576feea29e0c",
+      "fingerprint": "1120491b821e6cb5f169d322e5924ab8cdc09ddb058d7741c4c960bc74eeb4cd",
+      "characters": 64,
+      "target": "ROLE_ENTITY:P06-M39-014:QjEdRoRdZC2i3ncmFpNy",
+      "line_id": "P06-M39-014",
+      "role": "ROLE_ENTITY",
+      "voice_id": "QjEdRoRdZC2i3ncmFpNy",
+      "voice_name": "Obsidian - Character",
+      "spoken_text": "finally... you have proven worthy of... true... hatred.",
+      "credits_estimate": 64
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/XBj5fpH7q2hxSxTHFxMp/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] finally... you have proven worthy of... true... hatred.",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "40589365248f942362b78112eda39743763261dca39bb0a75f4e576feea29e0c",
+      "fingerprint": "58ba8a40c15b9a6f46d3df92abe2af0d01153b8ff3c326b0a2afadf9c823c8dc",
+      "characters": 64,
+      "target": "ROLE_ENTITY:P06-M39-014:XBj5fpH7q2hxSxTHFxMp",
+      "line_id": "P06-M39-014",
+      "role": "ROLE_ENTITY",
+      "voice_id": "XBj5fpH7q2hxSxTHFxMp",
+      "voice_name": "Whispered Truths – A Mysterious Voice",
+      "spoken_text": "finally... you have proven worthy of... true... hatred.",
+      "credits_estimate": 64
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/KjuWmOt9t4c5YfNrJTvn/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] finally... you have proven worthy of... true... hatred.",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "40589365248f942362b78112eda39743763261dca39bb0a75f4e576feea29e0c",
+      "fingerprint": "748da0226484153b8bb51b4339c5a90079069892b4cbf2ce371d7b7a69e03305",
+      "characters": 64,
+      "target": "ROLE_ENTITY:P06-M39-014:KjuWmOt9t4c5YfNrJTvn",
+      "line_id": "P06-M39-014",
+      "role": "ROLE_ENTITY",
+      "voice_id": "KjuWmOt9t4c5YfNrJTvn",
+      "voice_name": "Lord Nyx - Deep, Demonic Villain",
+      "spoken_text": "finally... you have proven worthy of... true... hatred.",
+      "credits_estimate": 64
+    }
+  ],
+  "characters": 384,
+  "credits_estimate": 384,
+  "notes": []
+}

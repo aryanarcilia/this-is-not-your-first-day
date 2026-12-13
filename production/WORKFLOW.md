@@ -61,7 +61,9 @@ and every role in the requested scope approved, then an explicit render request.
 The research → outline/INTRO → script-writing process is unchanged.
 
 Follow `production/VOICE_WORKFLOW.md` and `.agents/skills/scp-voice-caster/SKILL.md`:
-narrator defaults to `orbit` (recastable); all roles cast from stable voices, user-approved, then
+narrator defaults to `orbit` (recastable); roles cast from stable Aryice voices or, for new roles
+from SCP-6820 P05 on, ElevenLabs voices found with `el search` at this stage (caster skill "Second
+provider"; spending approved in chat by preview code), user-approved, then
 `.agents/skills/scp-voice-producer/SKILL.md` (spine → synth → review, takes in
 `data/voice/partNN.json`); the user listens to every take.
 Keep dry takes, role assignments, pronunciation and retake records.

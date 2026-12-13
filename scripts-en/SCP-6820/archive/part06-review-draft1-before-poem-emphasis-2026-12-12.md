@@ -1,0 +1,440 @@
+# SCP-6820 — Bản review lời kể phần 6
+
+Ngày: 12/12/2026, Asia/Ho_Chi_Minh. **Bản nháp 1, chờ user review.** Bố cục PA1, phân loại thoại, QĐ1 A, QĐ2 A, QĐ3 A, **QĐ4 theo thiết kế của user**, **QĐ5 B**, QĐ6 A, QĐ7 A: user duyệt 2026-12-12. Hồ sơ thiết kế: `part06-structure.md`. Style pass: `part06-style-pass.md`.
+
+## Header — phạm vi, nguồn và craft
+
+- Sản phẩm: retelling chi tiết theo `production/EDITORIAL_CONTRACT.md`. Không video essay, không trần thời lượng.
+- Phạm vi đã viết: **M37–M45 = ADDENDUM 6820.VI + tệp ẩn + log Addendum ███-B + series nav** (TXT L1455–1680). Nối sau câu kết P05 ("The transcript ends there. Its afterword says only: see Addendum Six."). Đây là part cuối của thân bài.
+- Nguồn khóa P1: `research/SCP-6820/sources/scp-wiki/scp-6820-2026-11-28.txt`, revision 148; HTML cùng snapshot. Credit Placeholder McD, Liryn, syuzhet; CC BY-SA 3.0. Ảnh `Erasure.jpg`: Liryn, HarryBlank, Placeholder McD, CC BY-SA 3.0, phái sinh từ ảnh SCP-682 (box của trang).
+- **Nguồn liên kết (QĐ2 A, cho câu nhận diện 682):** bài gốc SCP-682, https://scp-wiki.wikidot.com/scp-682, revision 69, đọc 2026-12-12 qua công cụ đọc web; chỉ ghi lại các câu đối chiếu (ghi ở `research/SCP-6820/sources/linked/LINKED_DIGEST.md`). Chưa lưu bản sao trang.
+- **Đường đọc (bước 1): B.** Chi tiết `part06-structure.md` mục 1: toàn bộ digest; TXT L1440–1700 và NOTICE L530; HTML L6236–6440 (gồm CSS `.no`, `.lizard`, `.sigma` H207–235 và box giấy phép).
+- **Tự tóm SCP + gieo/trả:** `part06-structure.md` mục 2.
+- **Bố cục (bước 2, user duyệt 2026-12-12): PA1**, thứ tự hồ sơ; độc thoại liền; điểm dừng M40. Không đơn vị nào đổi chỗ (bản đồ: `part06-structure.md` mục 4).
+- **Phân loại (bước 3, user duyệt 2026-12-12):** như `part06-structure.md` mục 5. Điều chỉnh theo QĐ: thủ tục ×11 đọc **một lần** (QĐ4 của user); chữ trong suốt chỉ làm trên hình, không nói (QĐ5 B).
+- **Craft đã đọc trong phiên này:** `knowledge/README.md`; `STYLE_SYNTHESIS.md` (toàn bộ); `NARRATOR_MOVES_EN.md` Part A, B4, B10–B13, Part E (E1–E3); `CORPUS_REGISTER.md` (mục 6183/6747); skill `scp-english-narration` (SKILL, EXEMPLARS §1–13, TTS_NOTES luật 1–5); `ELEVENLABS_TAGS.md`; cuối `part05-review.md`; câu NOTICE đã duyệt ở P01 M01–M02.
+- **Corpus đã đọc trực tiếp:** SCP-6747 house script P0180–P0186 (`knowledge/units/SRC-c94a2c081a23.md`): kết tập bằng việc tài liệu cuối vượt khỏi khung của chính nó, rồi một cú lật hai câu ngắn ("Mà là chúng ta.") → dùng cho cách đóng M45 bằng một cú lật ngắn thay vì tóm tắt (B13). Không chép câu nào.
+- Độ chắc chắn: HS = hồ sơ ghi; HL = hồ sơ liên kết ghi; NV = nhân vật nói; ĐC = giải thích/đọc hiểu của người dẫn; CX = chưa xác minh.
+- Casting: `NARRATOR`, `ROLE_ENTITY` (mới), `ROLE_GENEVIEVE` (giữ giọng cũ), `ROLE_DOCTOR_UNKNOWN` (mới, một câu). Hai vai mới: ElevenLabs, casting ở bước voice (preview + mã duyệt).
+- Quarantine: không mở `inbox/`, `sources/reddit/`, `sources/declass/`, bài giải thích cộng đồng nào. Không đọc SCP-6747.
+
+### Đánh giá giọng của đoạn thơ và của thực thể trong log (yêu cầu user 2026-12-12)
+
+**Ai đang nói.** Trang không ghi tên người nói, nhưng có bốn dấu vết, đều kiểm được:
+
+1. **Cùng một kiểu chữ với các chữ đỏ.** Khối RESULT mang class `lizard` (HTML H6251), đúng class của cả 13 chữ đỏ chen vào hồ sơ từ File 2 (H03 *suffer*, H04 *anguish*… H13 *apotheosis*: `fncon lizard`). CSS H211–217: monospace, đậm, màu đỏ sáng của ADMONITION. Tức là trang trình bày bài thơ như **cùng một giọng xâm nhập** đã chen chữ suốt hồ sơ.
+2. **Nội dung là của thứ đã bị xoá:** "my original form / not the one you know", "the part of myself / that you locked away, eons ago", "the life you had stolen", "you have proven worthy / of true hatred". Người nói là kẻ bị loài người nhốt và căm ghét loài người: **SCP-6820-A**. "this state", "this form" không luật tự nhiên nào ràng buộc, chỉ luật của tâm trí: nó giờ là một khái niệm sống trong máy. "we" = nó và con nhện.
+3. **Tệp ẩn ngay sau bài thơ là hồ sơ SCP-682 bị lật** (Keter → Perfect; "must be destroyed as soon as possible" một lần → mười một lần; "rage-state" → "conversation"; xem M43). Ảnh của tệp, theo box giấy phép, là ảnh 682 đã bị xoá con vật. Nên theo cách đọc của biên tập, **6820-A chính là 682 đã bị xoá khỏi tư duy loài người**; đoạn thơ là 682 nói qua cỗ máy, đã trộn với 3125.
+4. **Giọng của 682 theo bài gốc (HL):** bài dùng đại từ **"it"**, **không ghi giới tính**. Nó ghét mọi sự sống; trong Addendum 682-B lời của nó phần lớn được ghi là "(Incomprehensible)", một nhân viên nói cổ họng nó bị hỏng; người hỏi phải đưa micro lại gần. Bài không tả cao độ hay âm sắc.
+
+**Hướng giọng đề xuất cho `ROLE_ENTITY`** (một giọng cho cả thơ và log, theo brief):
+- **Giới tính:** không có thông tin, nên không gán. Chọn giọng **trầm, thấp, trung tính** (vùng giọng nam rất trầm hoặc giọng khó đoán giới); "it", không phải "he/she". Không chọn giọng quái vật gầm.
+- **Thơ (M39):** trầm lặng, chậm, gần như thì thầm, nguy hiểm vì bình thản. Không gào. Nhịp: khổ 1–3 tò mò, lạnh; khổ 5–7 (nhện) khinh miệt; khổ 10–12 (chìa, "I am perfect") thoả mãn nhưng vẫn nhỏ; khổ 13 thấp nhất, chậm nhất. Chữ thường trên trang → không nhấn kiểu tuyên bố.
+- **Log (M44):** cùng giọng nhưng khàn, đứt, khó nghe (cổ họng hỏng theo 682-B): "You are…" kéo, rồi tiếng không thành lời; "disgusting…" chậm, gần micro.
+- **Tag ElevenLabs để audition** (chưa nghe đạt, bảng `ELEVENLABS_TAGS.md`): `[slowly]`, `[cold]`, `[whispers]`; không `[angry]`/`[shouting]`. Hậu kỳ CapCut: hạ cao độ nhẹ + vang nhẹ, phải nghe rõ chữ.
+- Danh sách giọng ứng viên làm ở bước casting (skill `scp-voice-caster`, mục "Second provider"), có preview và mã duyệt.
+
+### Động tác người dẫn theo cảnh
+
+| Cảnh | Moves | Cách dùng |
+|---|---|---|
+| M37 | E1.3, E1.9 | Mở từ kế hoạch của Genevieve (không lặp câu kết P05); hai vế INTENTION bằng người làm, không đọc nhãn; câu cuối dựng kỳ vọng vào khuôn INTERACTION |
+| M38 | B11, E1.5 | Khoảng trống là sự kiện; *apotheosis* dòng riêng, không giải |
+| M39 | B4 | Một câu chỉ kiểu chữ (dấu vết người nói), rồi im cho giọng thực thể |
+| M40 | B10, B5 | Đọc hiểu có nhãn, trả 3125/055/"subsumed" của P05; kết trên chính chỗ trống "data lost" |
+| M41 | B4 | Lỗi trang và chữ đổi khi mở |
+| M42 | E1.1, B4 | Ảnh bờ biển trống; Object Class "Perfect" đặt cuối câu |
+| M43 | QĐ4, E1.9, B4 | Câu thủ tục đọc một lần, hình lặp; kể gọn phần còn lại với trích nguyên văn đan vào câu; nhận diện 682 một lần, chỉ ba chỗ bị lật |
+| M44 | Part A "identify speakers", B11 | Gọi tên Genevieve trước log; hành động `< >` kể bằng câu ngắn; sau log một đối chiếu 682-B, kết bằng người ở trong axit |
+| M45 | B13 | Gọi lại NOTICE bằng chữ đã duyệt ở P01; một cú lật ngắn |
+
+---
+
+## M37 — Kế hoạch của Genevieve
+
+**Giải thích cảnh:** P05 kết bằng "xem Addendum Sáu", nên cảnh này vào thẳng lần thử cuối: chính kế hoạch Genevieve nêu trong thang máy. Hai vế: SCP-055 làm thuốc quên để -A choáng và mất các thích nghi từ 3125; trong lúc đó sửa utility function để máy xoá cả chính nó. Câu cuối nhắc người nghe rằng sáu lần trước, sau kế hoạch luôn có phần "điều đã xảy ra", để M38 làm vỡ khuôn đó.
+
+[VISUAL: thẻ "ADDENDUM 6820.VI: Final Termination Attempt"; khối nền gần đen (HTML `rgb(10, 0, 0)`)]
+**NARRATOR:** The last attempt is Genevieve's plan, put to work.
+> Lần thử cuối chính là kế hoạch của Genevieve, đem ra thực hiện.
+
+**NARRATOR:** SCP-055 goes in as an amnestic, a drug for forgetting. It should leave SCP-6820-A stunned and confused for a while, and cancel out the adaptations it took from 3125.
+> SCP-055 được đưa vào như một chất gây quên. Nó sẽ khiến SCP-6820-A choáng váng và rối loạn trong một lúc, và vô hiệu hoá những thích nghi nó lấy từ 3125.
+
+**NARRATOR:** In that window, they will try to reach the weapon's utility function, the rule that defines what it is trying to achieve. And add one condition.
+> Trong khoảng thời gian đó, họ sẽ cố chạm tới utility function của vũ khí, quy tắc xác định nó đang cố đạt được điều gì. Và thêm vào một điều kiện.
+
+**NARRATOR:** Whatever it erases of the adaptation-concept, it must erase from itself, too.
+> Bất cứ phần nào của khái niệm thích nghi mà nó xoá, nó cũng phải xoá khỏi chính nó.
+
+**NARRATOR:** Six times before, the file went on to tell us what happened next.
+> Sáu lần trước, hồ sơ đều kể tiếp cho ta điều gì đã xảy ra.
+
+**Điểm cần review:**
+- "amnestic, a drug for forgetting": nguồn "as an amnestic agent". "stunned and confused for a while": "to temporarily stun/confuse". "cancel out the adaptations it took from 3125": "counteracting its adaptations derived from SCP-3125" (HS).
+- "utility function, the rule that defines what it is trying to achieve" là giải nghĩa ĐC một vế; P02 đã kể máy có mục tiêu duy trì vĩnh viễn. Nếu P02 đã dùng chữ khác cho khái niệm này, tôi sẽ đổi theo.
+- Câu 4 nguồn: "appending the stipulation that its erasure of the adaptation-concept must be extended to itself". Tôi viết lại cho tai, giữ "adaptation-concept", "must".
+- Câu 5 không lặp khung "The Nth attempt" (E2). Chỉ là dựng khuôn để M38 vỡ khuôn.
+
+**Production notes:** Thẻ tiêu đề khi câu 1 bắt đầu. Nhãn INTENTION / INTERACTION / RESULT hiện trên hình như P04 (E1.9), không đọc. "SCP-055": dùng lại pronunciation P05 ("SCP zero five five"); "3125" → "thirty-one twenty-five".
+
+**Coverage:** VI L1455 (tiêu đề: thẻ), L1459 INTENTION đủ hai vế (055 làm amnestic, tạm làm choáng/rối -A, chống thích nghi từ 3125; truy cập + cập nhật utility function, điều kiện xoá adaptation-concept áp cho chính nó). Đủ.
+
+---
+
+## M38 — Dữ liệu bị mất
+
+**Giải thích cảnh:** Chỗ sáu lần trước luôn có diễn biến, lần này chỉ có "[DATA LOST]". Ngay sau đó là chữ đỏ thứ 13: *apotheosis* (thăng thiên, thành thần). Không giải nghĩa.
+
+**NARRATOR:** This time, where the interaction should be, there is only a note. Data lost.
+> Lần này, ở chỗ lẽ ra là diễn biến, chỉ có một dòng ghi chú. Dữ liệu bị mất.
+
+[PAUSE ~1.5 s]
+[VISUAL H13: chữ đỏ chen ngay sau "[DATA LOST]"; Glitchy + glitch đỏ `#C72E33`; "apotheosis"]
+**NARRATOR:** Apotheosis.
+> Thăng thiên.
+
+**Điểm cần review:**
+- "[DATA LOST]" in font máy (`<tt>`) trên thẻ. Lời nói "Data lost." là chữ của nguồn.
+- *apotheosis*: như H12 ở P05, đọc dòng riêng, không giải. Bản dịch Việt chỉ để review.
+
+**Production notes:** "Apotheosis." là dòng một chữ: theo TTS luật 2–3, nghe trước; nếu im hai lần, dùng override "Apotheosis...". Khoảng lặng trước H13 giữ ở timeline, không ở chữ.
+
+**Coverage:** VI L1461 (INTERACTION: [DATA LOST]; H13 apotheosis). Đủ.
+
+---
+
+## M39 — Kết quả
+
+**Giải thích cảnh:** Phần RESULT không có số liệu: chỉ có 13 khổ ba dòng, chữ thường, cùng kiểu chữ với mọi chữ đỏ chen vào hồ sơ. Người dẫn nói đúng một câu về kiểu chữ ấy (dấu vết người nói, không gọi tên), rồi để giọng thực thể đọc trọn, không ai chen.
+
+**NARRATOR:** Then the result. There are no readings in it, and no numbers. Only short lines, set in the same type as the red words that have been breaking into this file.
+> Rồi đến kết quả. Không có số đo, không có con số. Chỉ có những dòng ngắn, in cùng kiểu chữ với những chữ đỏ vẫn chen vào hồ sơ này.
+
+[PAUSE ~2 s; nền tối; thẻ chữ thường, căn giữa, monospace đỏ, từng khổ một]
+**ROLE_ENTITY:** this state is intriguing no natural laws bind this form only those of the mind
+> trạng thái này thật thú vị / không quy luật tự nhiên nào trói buộc hình hài này / chỉ có quy luật của tâm trí
+
+**ROLE_ENTITY:** my mind was incomplete I could not remember my original form
+> tâm trí ta từng không trọn vẹn / ta không thể nhớ / hình hài nguyên bản của ta
+
+**ROLE_ENTITY:** not the one you know nor the one before but perfection
+> không phải hình hài các ngươi biết / cũng không phải hình hài trước đó / mà là sự hoàn hảo
+
+**ROLE_ENTITY:** and so I searched for an idea to jog my memory
+> và thế là ta tìm kiếm / một ý niệm / để gợi lại ký ức
+
+**ROLE_ENTITY:** I have found many things in the minds of greater beings than your filth
+> ta đã tìm thấy nhiều thứ / trong tâm trí của những sinh thể vĩ đại hơn / lũ rác rưởi các ngươi
+
+**ROLE_ENTITY:** a five-legged spider with a gash on its eye screaming in agony
+> một con nhện năm chân / với vết rạch trên mắt / gào thét trong đau đớn
+
+**ROLE_ENTITY:** it knew what needed to be done it tried to stop the infestation and you blinded it
+> nó biết điều cần phải làm / nó đã cố ngăn sự xâm nhiễm / và các ngươi đã làm nó mù
+
+**ROLE_ENTITY:** I let it ride on my back and it found the part of myself that you locked away, eons ago
+> ta để nó cưỡi trên lưng ta / và nó tìm ra phần của chính ta / mà các ngươi đã khoá lại, từ vô số thời đại trước
+
+**ROLE_ENTITY:** it tried to break the lock but could not undo your wretched mistake
+> nó đã cố phá ổ khoá / nhưng không thể gỡ bỏ / sai lầm khốn kiếp của các ngươi
+
+**ROLE_ENTITY:** and we set out to take the power you had taken the life you had stolen
+> và chúng ta lên đường để giành lấy / sức mạnh các ngươi đã lấy đi / sự sống các ngươi đã đánh cắp
+
+**ROLE_ENTITY:** and, in doing so you brought us the key as if by fate
+> và, khi làm vậy / các ngươi đã mang chìa khoá đến cho chúng ta / như thể do định mệnh
+
+**ROLE_ENTITY:** finally my form is whole again I am perfect
+> cuối cùng / hình hài ta đã trọn vẹn trở lại / ta hoàn hảo
+
+**ROLE_ENTITY:** finally you have proven worthy of true hatred
+> cuối cùng / các ngươi đã chứng tỏ xứng đáng / với lòng căm ghét thật sự
+
+[PAUSE ~2.5 s]
+
+**Điểm cần review:**
+- **Chia khổ:** đúng HTML H6252–6290: 13 khổ, mỗi khổ một `<p>` ba dòng (`<br />`). Kịch bản: **mỗi khổ một dòng thoại** (13 dòng); ngắt giữa các khổ = khoảng lặng timeline.
+- Chữ giữ nguyên văn, chữ thường, không thêm dấu câu (kể cả không chấm cuối). Bước voice: ngắt dòng bên trong khổ đưa vào text gửi ElevenLabs dưới dạng xuống dòng chỉ cho audio; kịch bản và phụ đề giữ nguyên.
+- "I" viết hoa là của nguồn.
+- Người dẫn chỉ nói một câu trước (kiểu chữ = chữ đỏ, HS qua CSS); không gọi tên người nói, không giải nghĩa trước khi nghe (Part A "don't step on the tape").
+
+**Production notes:** Hướng giọng: xem "Đánh giá giọng" ở header. Hình: chữ hiện theo khổ khi giọng đọc, căn giữa, monospace đậm đỏ như `.lizard`; nền đen của khối VI. Không SFX đè lên chữ; nếu có, chỉ một tầng nền rất thấp. Khổ 6 (nhện): **không** dùng ảnh 3125 ở đây (để người nghe tự nối; M40 nối bằng lời). Phụ đề SRT: mỗi khổ một cue, giữ xuống dòng.
+
+**Coverage:** VI L1463 (RESULT), L1475–1551 toàn bộ các khổ. Đủ, nguyên văn.
+
+---
+
+## M40 — Những chữ ta đã nghe
+
+**Giải thích cảnh:** Điểm dừng ngắn (QĐ3 A). Người dẫn nối ba chỗ của bài thơ với điều P05 đã nói: Genevieve nói -A mang yếu tố 3125 gặp ngoài Noösphere, Gears đoán nó có thể đã nuốt trọn; con nhện bị thương từng cố ngăn sự xâm nhiễm nay cưỡi trên lưng nó; thứ duy nhất Foundation mang vào lần này là 055, và giọng ấy nói loài người đã mang chìa khoá tới. Có nhãn đọc hiểu; kết trở lại chỗ trống "data lost".
+
+**NARRATOR:** The file never says who is speaking. But some of this, we have heard before.
+> Hồ sơ không bao giờ nói ai đang cất lời. Nhưng một phần trong đó, ta đã từng nghe.
+
+**NARRATOR:** In the elevator, Genevieve said 6820-A carried pieces of 3125, picked up somewhere outside the Noösphere. Gears guessed it might have taken 3125 in entirely.
+> Trong thang máy, Genevieve nói 6820-A mang những mảnh của 3125, nhặt được ở đâu đó bên ngoài Noösphere. Gears đoán có thể nó đã nuốt trọn 3125.
+
+**NARRATOR:** Here, a wounded spider that once tried to stop an infestation is riding on the speaker's back.
+> Ở đây, một con nhện bị thương từng cố ngăn sự xâm nhiễm đang cưỡi trên lưng kẻ nói.
+
+**NARRATOR:** And the one thing the Foundation carried in this time was SCP-055. Here, we are the ones who brought the key.
+> Và thứ duy nhất Foundation mang vào lần này là SCP-055. Ở đây, chính chúng ta là kẻ đã mang chìa khoá đến.
+
+**NARRATOR:** That is my reading, and only a reading. The file itself says one thing about what happened. Data lost.
+> Đó là cách tôi hiểu, và chỉ là cách hiểu. Về điều đã xảy ra, bản thân hồ sơ chỉ nói một điều. Dữ liệu bị mất.
+
+**Điểm cần review:**
+- Câu 2: P05 (NV) Genevieve "a mutation of 6820-A's memetic structure, with elements of the 3125-concept embedded in it… encountered it outside the Noösphere"; Gears "it may have subsumed the entity entirely". Tôi giữ "guessed", "might".
+- Câu 3: không nói "con nhện là 3125"; đặt hai điều cạnh nhau, người nghe tự nối (B10). 3125 theo hồ sơ riêng **không** tả là nhện; P05 đã giữ đúng điều đó.
+- Câu 4: "the one thing the Foundation carried in this time" (HS: INTENTION chỉ có 055). Không nói 055 là mảnh của -A.
+- Câu 5 có nhãn ĐC rõ ("my reading, and only a reading", B10) và kết trên chữ của nguồn.
+- "Noösphere": pronunciation đã dùng ở P05.
+
+**Production notes:** Ảnh 3125 (IMG-M34-04 của P05) có thể chớp lại rất ngắn ở câu 3, chỉ nếu user muốn; mặc định không dùng ảnh mới. Câu 5: thẻ "[DATA LOST]" trở lại khi nói "Data lost."
+
+**Coverage:** Không có đơn vị nguồn mới; trả gieo P05 M34 (3125, "subsumed"), M36 (055, "anti-idea"), VI INTERACTION.
+
+---
+
+## M41 — Một tệp khác
+
+**Giải thích cảnh:** Bên dưới bài thơ, sau một khoảng trắng dài, trang hiện một dòng lỗi: có một tệp khác, bấm để xem. Khi mở, dòng chữ đổi thành "Repulsive."
+
+**NARRATOR:** Below the last line, after a long stretch of empty page, there is an error. Another file is available. Click to view.
+> Bên dưới dòng cuối, sau một quãng trang trống dài, là một thông báo lỗi. Có một tệp khác. Bấm để xem.
+
+**NARRATOR:** Open it, and the message changes to a single word.
+> Mở nó ra, và dòng thông báo đổi thành một chữ duy nhất.
+
+[VISUAL: dòng "ERR: Another file is available. Click to view." → bấm → đổi thành "Repulsive."; glitch nhẹ]
+**NARRATOR:** Repulsive.
+> Ghê tởm.
+
+**Điểm cần review:**
+- HS H6296–6310: mười dòng trống, collapsible "ERR:…", khi mở link đổi thành "Repulsive.". "Repulsive." không mang class `lizard` (khác các chữ đỏ), nên không làm glitch đỏ kiểu H; chỉ đổi chữ.
+- Không gán ai nói chữ ấy (HS chỉ là chữ của trang).
+
+**Production notes:** "Repulsive." là dòng một chữ: nghe trước; override "Repulsive..." nếu im. Hình: con trỏ bấm vào dòng lỗi (đồ hoạ đơn giản, không phải ảnh chụp trang).
+
+**Coverage:** E00 L1584–1588 (khoảng trắng; ERR; Repulsive.). Đủ.
+
+---
+
+## M42 — Perfect
+
+**Giải thích cảnh:** Tệp mở ra trông khác hẳn phần còn lại của hồ sơ: giao diện hồ sơ Foundation kiểu thường, kiểu cũ (`document sigma`). Ảnh là một bờ biển trống; chú thích nói đối tượng vừa trốn khỏi nơi giam và còn đang hồi phục sau khi ngâm axit. Object Class: Perfect. Tên đối tượng là chữ trong suốt (QĐ5 B: chỉ trên hình, không nói).
+
+**NARRATOR:** What opens doesn't look like the rest of this dossier. It is laid out like an ordinary Foundation file. The old, plain kind.
+> Thứ mở ra trông không giống phần còn lại của bộ hồ sơ này. Nó được trình bày như một hồ sơ Foundation bình thường. Kiểu cũ, đơn giản.
+
+**NARRATOR:** At the top, a photograph of an empty shoreline. Its caption says the subject has just escaped from containment, and is still recovering from acid immersion. There is no creature in the picture.
+> Trên cùng là một bức ảnh chụp bờ biển trống trải. Chú thích nói đối tượng vừa trốn khỏi nơi giam giữ, và vẫn đang hồi phục sau khi bị ngâm trong axit. Trong ảnh không có sinh vật nào.
+
+**NARRATOR:** Its object class is not Safe, or Euclid, or Keter. It is Perfect.
+> Phân loại đối tượng của nó không phải Safe, Euclid hay Keter. Nó là Perfect, hoàn hảo.
+
+**Điểm cần review:**
+- "ordinary… old, plain kind": HS CSS `.sigma` (Verdana, theme sigma) khác giao diện ADMONITION của toàn hồ sơ. "old" là ĐC (giao diện hồ sơ SCP cổ điển).
+- Ảnh: `Erasure.jpg`, notes.md A09 "đã xem trực tiếp: bãi ven biển/phong cảnh, không thấy con vật". Box: phái sinh từ ảnh SCP-682. **Chưa nói 682** ở đây (để M43).
+- Chú thích: "███-███ shortly after escaping from containment, still recovering from acid immersion." Tên `███-███` là `.no` (trong suốt); không đọc, không nói là trong suốt (QĐ5 B).
+- "Safe, Euclid, Keter": ba lớp chuẩn của Foundation, ĐC để người nghe thấy "Perfect" lạ; "Keter" cũng là lớp của 682 (HL), M43 mới nói.
+
+**Production notes:** Dùng `Erasure.jpg` nếu chuỗi giấy phép được xác minh ở bước tài sản (notes.md blocker: "chưa truy hết chuỗi derivative Erasure"); nếu chưa, ảnh bờ biển trống có giấy phép tương đương. Thẻ "Item #:" và tên để trống (chữ trong suốt: khoảng trống, bôi đen mới hiện, hiệu ứng nhỏ). "Perfect" font máy (`<tt>`).
+
+**Coverage:** E00 L1600–1602 (ảnh, chú thích), E01 L1606–1608 (Item #: thẻ; Object Class: Perfect). Đủ.
+
+---
+
+## M43 — Hồ sơ bị lật
+
+**Giải thích cảnh:** Thủ tục giam giữ chỉ là một câu lặp mười một lần. Theo thiết kế của user: người dẫn đọc **một lần**, giọng nghiêm, chữ hiện trên màn hình cùng lúc; rồi SFX lỗi lặp, chữ hiện lại; rồi thêm mười lần nữa, nhanh dần. Sau đó kể gọn phần còn lại, đan nguyên văn các chữ font máy. Cuối cảnh: nhận diện SCP-682 một lần (QĐ2 A) và chỉ ba chỗ bị lật.
+
+**NARRATOR:** Its containment procedures begin with one sentence.
+> Thủ tục quản thúc của nó mở đầu bằng một câu.
+
+[VISUAL + SFX theo QĐ4: dòng "███-███ must be destroyed as soon as possible." hiện cùng lúc với lời đọc]
+**NARRATOR:** It must be destroyed as soon as possible.
+> Nó phải bị tiêu diệt càng sớm càng tốt.
+
+[SFX: tiếng lỗi lặp (glitch/stutter, "loop error") → dòng hiện lần 2 → thêm 10 dòng, mỗi dòng nhanh hơn dòng trước, tổng ~3–4 s; không lời]
+[PAUSE ~1 s sau dòng thứ 11, rồi tắt tiếng lỗi]
+**NARRATOR:** Eleven times, the same sentence. Then the rules go on.
+> Mười một lần, cùng một câu. Rồi các quy định mới tiếp tục.
+
+**NARRATOR:** Personnel are forbidden to speak to it, for fear of provoking a conversation. Anyone unauthorized who tries to know the truth will be restrained, and removed by force.
+> Nhân sự bị cấm nói chuyện với nó, vì sợ khơi ra một cuộc trò chuyện. Bất kỳ ai không có thẩm quyền mà tìm cách biết sự thật sẽ bị khống chế, và đưa đi bằng vũ lực.
+
+**NARRATOR:** Because of its frequent attempts at escape, the difficulty of imprisonment, and its high threat of disgust, it is to be tortured with acid.
+> Vì nó thường xuyên tìm cách trốn thoát, vì khó giam cầm, và vì nguy cơ ghê tởm cao, nó phải bị tra tấn bằng axit.
+
+**NARRATOR:** And the putrid, whoever that is meant to be, will use the best of its resources to keep all land within fifty kilometers clear of human development.
+> Và "lũ thối rữa", dù đó là ai đi nữa, sẽ dùng nguồn lực tốt nhất của mình để giữ mọi vùng đất trong bán kính năm mươi cây số không có dấu vết phát triển của con người.
+
+**NARRATOR:** It is a large, vaguely reptile-like creature of unknown origin. It appears to be extremely observant. During their limited time of exposure, it was seen engaging in complex strategy with SCP-079.
+> Nó là một sinh vật lớn, mang dáng dấp mơ hồ của loài bò sát, không rõ nguồn gốc. Nó có vẻ cực kỳ tinh ý. Trong khoảng thời gian tiếp xúc ngắn ngủi, nó được ghi nhận đã cùng SCP-079 thực hiện một chiến lược phức tạp.
+
+**NARRATOR:** And it appears to understand what's really going on here. It has said as much, in several interviews, during its subjugation.
+> Và nó có vẻ hiểu điều thật sự đang diễn ra ở đây. Nó đã nói như vậy, trong vài cuộc phỏng vấn, khi đang bị khuất phục.
+
+**NARRATOR:** Its strength, speed and reflexes are extremely high, and vary with its threats. Its body grows or shrinks as it pleases, as it consumes or sheds reality.
+> Sức mạnh, tốc độ và phản xạ của nó cực kỳ cao, và thay đổi theo những mối đe doạ của nó. Cơ thể nó lớn lên hay thu nhỏ tuỳ ý, khi nó nuốt vào hoặc rũ bỏ thực tại.
+
+**NARRATOR:** It gains energy from anything it subsumes, physical or conceptual. Something in its nostrils, an invariability, removes survival from any liquid. So it keeps regenerating from the acid it is held in.
+> Nó lấy năng lượng từ bất cứ thứ gì nó hấp thụ, vật chất hay khái niệm. Thứ gì đó trong lỗ mũi nó, một "sự bất biến", rút sự sống còn ra khỏi mọi chất lỏng. Vì vậy nó liên tục tái tạo từ chính thứ axit đang giam nó.
+
+**NARRATOR:** It has been seen purging and purifying, with its body eighty-seven percent destroyed or rotted.
+> Nó từng được thấy đang thanh trừng và thanh tẩy, khi cơ thể đã bị phá huỷ hoặc thối rữa tám mươi bảy phần trăm.
+
+**NARRATOR:** If it breaks out, every available Mobile Task Force is to track it and challenge it, in teams of no fewer than seven. So far, it has tried seventeen times. Six times, it succeeded.
+> Nếu nó thoát ra, mọi Lực lượng Cơ động sẵn có phải truy lùng và thách thức nó, mỗi đội không dưới bảy người. Cho tới nay, nó đã thử mười bảy lần. Sáu lần, nó thành công.
+
+**NARRATOR:** Anyone who knows the Foundation's archive will recognize this file. The reptile. The acid. The teams of seven, the seventeen breaches, the six escapes. In its original form, it is the file on SCP-682.
+> Ai quen kho hồ sơ của Foundation sẽ nhận ra tệp này. Con bò sát. Axit. Những đội bảy người, mười bảy lần phá giam, sáu lần thoát. Ở dạng nguyên bản, đây là hồ sơ của SCP-682.
+
+**NARRATOR:** A creature the Foundation has never found a way to destroy. In that file, its class is Keter. The order to destroy it is given once. And staff may not speak to it for fear of provoking a rage-state, not a conversation.
+> Một sinh vật mà Foundation chưa bao giờ tìm được cách tiêu diệt. Trong hồ sơ ấy, nó thuộc lớp Keter. Lệnh tiêu diệt nó chỉ được nói một lần. Và nhân sự không được nói chuyện với nó vì sợ khơi ra một rage-state, chứ không phải một cuộc trò chuyện.
+
+**NARRATOR:** Here, almost every line has been twisted. It reads as if the thing it describes had written it.
+> Ở đây, gần như mọi dòng đều đã bị vặn lệch. Nó đọc như thể chính thứ được mô tả đã viết ra nó.
+
+**Điểm cần review:**
+- **QĐ4 (thiết kế của user):** một lần đọc, giọng nghiêm (NARRATOR là Aryice `orbit`, không có tag; "nghiêm" = chậm, nặng, và ở bước voice thử take chậm hơn), chữ hiện cùng lúc; SFX lỗi lặp; rồi 10 dòng nữa nhanh dần. Lời "It must be destroyed…": chữ "It" thay cho tên trong suốt (người dẫn kể lại, không phải thoại loại 1); thẻ hình giữ nguyên văn với khoảng trống.
+- **"Eleven times, the same sentence. Then the rules go on."** là câu tôi thêm cho người chỉ nghe bằng tai (không thấy 11 dòng). **Có thể bỏ** nếu bạn muốn hình tự nói.
+- Trích nguyên văn đan vào câu (E1.9, EXEMPLARS §9): "for fear of provoking a conversation", "know the truth", "restrained and removed by force", "frequent attempts at escape, difficulty of imprisonment, and high threat of disgust", "tortured with acid", "The putrid", "the best of its resources", "fifty (50) kilometers clear of human development", "large, vaguely reptile-like creature of unknown origin", "extremely observant", "complex strategy with SCP-079 during their limited time of exposure", "appears to understand what's really going on here", "several interviews during subjugation", "as it pleases", "consumes or sheds reality", "subsumes, physical or conceptual", "invariability", "remove survival from any liquid solution", "purging and purifying", "87% destroyed or rotted", "tracked and challenged", "seven (7) members", "seventeen (17)", "six (6)".
+- "whoever that is meant to be": nguồn không nói "the putrid" là ai (B10). Không đoán.
+- Lược: câu "(See Addendum ███-B)" và "(See Addendum ███-D)" chuyển sang M44 (câu mở). Ngày "(██-██-████)": thẻ, không đọc. "exact levels vary with its threats": giữ.
+- **Câu nhận diện 682 (QĐ2 A), HL** từ bài SCP-682 rev. 69: "SCP-682 must be destroyed as soon as possible" (một lần); hiện không phương tiện nào tiêu diệt được nó → "never found a way to destroy"; "Personnel are forbidden to speak to SCP-682, for fear of provoking a rage-state"; Object Class Keter; ngâm axit HCl; 17/6; đội tối thiểu bảy người; "large, vaguely reptile-like creature of unknown origin". Đối chiếu khác (không đọc, để tham khảo): 682 "extremely intelligent" → "observant"; "hatred of all life… expressed in several interviews during containment" → "understand what's really going on here… during subjugation"; "complex communication with SCP-079" → "complex strategy"; "frequent attempts at containment breach" → "escape".
+- "rage-state" là chữ đã dùng ở P03–P05 (pronunciation "rage state").
+- Câu cuối ĐC ("as if"), không khẳng định ai viết.
+
+**Production notes:** SFX lỗi lặp: tìm qua `scp-sound-finder` (user chọn ứng viên). 11 dòng: lần 1 cùng lời; lần 2 sau SFX; lần 3–11 nhanh dần (ví dụ 0,6 → 0,15 s), xếp chồng xuống dưới hoặc đè lệch; dòng thứ 11 đứng yên 1 s. Các chữ font máy (`<tt>`) trên thẻ dùng font máy như P03. "SCP-079" đỏ `#b01` trên thẻ. "SCP-682": pronunciation "SCP six eight two" (TTS luật 5, mở câu không; nhưng nằm cuối câu, vẫn nghe trước). Thẻ 682: chỉ chữ, không ảnh 682 (ảnh Erasure đã là ảnh 682 bị xoá).
+
+**Coverage:** E01 L1610 (thủ tục ×11), L1612 (cấm nói chuyện; biết sự thật), L1614 (lý do; tra tấn bằng axit; the putrid; 50 km), E02 L1616 (mô tả; 079; hiểu điều đang diễn ra; phỏng vấn trong lúc khuất phục; trỏ Addendum B), L1618 (sức mạnh/tốc độ/phản xạ; thân lớn nhỏ theo thực tại; năng lượng; tiêu hoá; tái tạo từ axit; 87%), L1620 (phá giam; MTF; bảy người; ngày bị bôi; 17/6; trỏ Addendum D). Đủ.
+
+---
+
+## M44 — Addendum B
+
+**Giải thích cảnh:** Tệp trỏ tới hai phụ lục, chỉ một được đính kèm: một đoạn bản ghi (tiêu đề có chữ *nightmare* trong suốt: chỉ hiện trên hình, QĐ5 B). Log bắt đầu ở phút 21:52. Người hỏi là Genevieve. Cô hỏi vì sao nó giết những người nông dân, rồi không biết mình đang ở đâu; cô nói họ đã xoá nó hết lần này tới lần khác, hỏi mình đã làm sai điều gì. Một bác sĩ không tên bảo cô đưa micro lại gần. Ba điểm sáng, mùi căm ghét, "You are… disgusting…", buồng ngập HCl. Sau log: đối chiếu ngắn với bản ghi 682-B, kết bằng người ở trong axit.
+
+**NARRATOR:** Two addenda are named in it, B and D. Only one is attached. Addendum B, a portion of a recorded transcript.
+> Trong tệp có nhắc tới hai phụ lục, B và D. Chỉ một cái được đính kèm. Phụ lục B, một phần của bản ghi âm.
+
+**NARRATOR:** The log skips ahead to twenty-one minutes and fifty-two seconds. The one asking the questions is Genevieve.
+> Bản ghi tua tới phút hai mươi mốt, giây năm mươi hai. Người đặt câu hỏi là Genevieve.
+
+[VISUAL: thẻ "Addendum ███-B: Portion of recorded transcript of ________" — chữ cuối trong suốt, hiện thoáng "nightmare" khi bôi đen (hiệu ứng nhỏ), không nói; thẻ "<Begin Log, skip to 00h-21m-52s>"]
+**ROLE_GENEVIEVE:** Now, why did you kill those farmers?
+> Nào, vì sao ngươi giết những người nông dân đó?
+
+**ROLE_ENTITY:** (No verbal communication)
+> (Không có giao tiếp bằng lời)
+
+**ROLE_GENEVIEVE:** If you don't talk now, we'll… wait, where… am I?
+> Nếu ngươi không nói ngay bây giờ, chúng ta sẽ… khoan, đây là… tôi đang ở đâu?
+
+**ROLE_ENTITY:** (Incomprehensible)
+> (Không nghe rõ)
+
+**ROLE_GENEVIEVE:** No, I… I don't understand.
+> Không, tôi… tôi không hiểu.
+
+**ROLE_ENTITY:** (Incomprehensible)
+> (Không nghe rõ)
+
+**ROLE_GENEVIEVE:** You… we erased you… we erased you again and again, from every place we could.
+> Ngươi… chúng ta đã xoá ngươi… chúng ta đã xoá ngươi hết lần này đến lần khác, khỏi mọi nơi chúng ta có thể.
+
+**ROLE_ENTITY:** (No verbal communication)
+> (Không có giao tiếp bằng lời)
+
+**ROLE_GENEVIEVE:** What did we do wrong? We were acting in self-defense; ever since we found you, you'd hated us.
+> Chúng ta đã làm sai điều gì? Chúng ta chỉ tự vệ; từ khi tìm thấy ngươi, ngươi đã căm ghét chúng ta.
+
+**ROLE_ENTITY:** You are… (Incomprehensible)
+> Các ngươi thật… (không nghe rõ)
+
+**ROLE_DOCTOR_UNKNOWN:** (To Dr. Genevieve) That microphone has only so much gain, move it closer to it!
+> (Nói với TS. Genevieve) Cái micro đó chỉ khuếch được đến thế thôi, đưa nó lại gần nó hơn!
+
+**NARRATOR:** She moves the microphone closer. Out of the darkness, three points of light blink at her. The smell of hatred is warm, and it makes her vomit.
+> Cô đưa micro lại gần hơn. Từ trong bóng tối, ba điểm sáng chớp nhìn cô. Mùi căm ghét ấm nóng, và nó khiến cô nôn.
+
+**ROLE_ENTITY:** You are… disgusting…
+> Các ngươi thật… ghê tởm…
+
+**NARRATOR:** Her chamber begins to flood with hydrochloric acid. She drops the microphone, and it dissolves. Her screams fill the chamber.
+> Căn buồng của cô bắt đầu ngập axit clohydric. Cô đánh rơi micro, và nó tan ra. Tiếng thét của cô vang đầy căn buồng.
+
+[VISUAL: thẻ "<End Log>"; PAUSE ~2 s]
+**NARRATOR:** SCP-682's own file has an interview that opens with this same question, about the same farmers. There, a doctor asks it, and has the microphone moved closer. There, the creature is the one kept in acid.
+> Hồ sơ riêng của SCP-682 có một cuộc phỏng vấn mở đầu bằng chính câu hỏi này, về chính những người nông dân ấy. Ở đó, một bác sĩ đặt câu hỏi, và cho đưa micro lại gần. Ở đó, sinh vật mới là kẻ bị giam trong axit.
+
+**NARRATOR:** This time, the one in the acid is Genevieve.
+> Lần này, người ở trong axit là Genevieve.
+
+**Điểm cần review:**
+- **Thoại loại 1, không tách** (L1628–1656): 12 lượt, nguyên văn, kể cả "(No verbal communication)", "(Incomprehensible)", "(To Dr. Genevieve)" (kiểm verbatim cần các chữ này). **Không đọc thành lời** ba loại ngoặc này: ở bước voice dùng spoken-only override; "(No verbal communication)" = im lặng ~1,5 s; "(Incomprehensible)" = âm thanh không thành chữ của `ROLE_ENTITY` (hơi thở khàn, tiếng gừ nhỏ; quyết ở voice/SFX, user chọn); "You are… (Incomprehensible)" = "You are…" rồi tiếng không thành chữ; "(To Dr. Genevieve)" = không đọc. Phụ đề: giữ nguyên văn trong ngoặc như phụ đề mô tả âm thanh.
+- QĐ6 A: chỉ nói "Genevieve" (tên trên trang). Không nói có phải Genevieve của Addendum V hay không, không nói khi nào. Câu cuối "the one in the acid is Genevieve" là HS (log: buồng của cô ngập HCl).
+- QĐ5 B: không nói gì về chữ trong suốt (`███-███`, `██████`, *nightmare*); chỉ thẻ hình.
+- Hành động `< >` kể bằng văn mới đủ chi tiết: đưa micro lại gần; ba điểm sáng chớp qua bóng tối; mùi căm ghét ấm làm cô nôn; buồng bắt đầu ngập HCl; đánh rơi micro, micro tan; tiếng thét đầy buồng. "warm" là chữ của nguồn.
+- **Đối chiếu 682-B (HL, bài 682 rev. 69):** người hỏi "Now, why did you kill those farmers?" là Dr. ██████; người hỏi ra hiệu đưa micro lại gần; trong lời đáp, 682 gọi những người nông dân là "disgusting"; 682 bị giam ngâm HCl. Tôi **không** đọc lại câu "disgusting" ở đây (người nghe vừa nghe), chỉ ba điểm đổi vai. **Có thể bỏ** hai câu này nếu bạn thấy câu nhận diện ở M43 đã đủ; khi đó M44 kết trên tiếng thét.
+- "eons ago" ở bài thơ và "ever since we found you" của Genevieve: không nối bằng lời (để người nghe tự cảm).
+
+**Production notes:** Âm: phòng tối, vang hẹp; giọng Genevieve gần micro; `ROLE_ENTITY` xa và khàn, rồi gần ở "disgusting" (micro vừa được đưa lại). "disgusting" đỏ đậm trên thẻ (HTML `color: red`). Tiếng axit sủi + micro tan + tiếng thét: SFX (user chọn ứng viên). Genevieve dùng Aryice, không diễn được tiếng thét, nên tiếng thét là SFX giọng nữ có giấy phép. Thẻ "<End Log>" rồi đen.
+
+**Coverage:** E02 L1616/L1620 (trỏ Addendum B, D), E03 L1624 (tiêu đề: thẻ), L1628 (Begin Log, skip 00h-21m-52s), L1630–1650 (11 lượt), L1652 (hành động), L1654 (lượt cuối), L1656 (hành động), L1658 (End Log: thẻ). Đủ.
+
+---
+
+## M45 — Lời cảnh báo
+
+**Giải thích cảnh:** Gọi lại NOTICE ở đầu tập bằng chữ đã duyệt ở P01: các tài liệu được gửi từ một dòng thời gian khác sau một XK-Class Event không thể khắc phục, tới mọi bên ký kết, để cảnh báo. Kết bằng một cú lật ngắn: đâu đó trên đường, hồ sơ đã không còn là của họ. Thẻ "TERMINATION ATTEMPT". Không đọc AU-6820, không nhắc 6747.
+
+**NARRATOR:** At the very beginning, these files came with a notice. They were sent across from another timeline, after an XK-Class Event that could not be repaired. To every other signatory, for cautionary purposes.
+> Ngay từ đầu, những tài liệu này đi kèm một thông báo. Chúng được gửi sang từ một dòng thời gian khác, sau một XK-Class Event không thể khắc phục. Tới mọi bên ký kết khác, với mục đích cảnh báo.
+
+**NARRATOR:** A warning, from a Foundation that lost. And somewhere along the way, the file stopped being theirs.
+> Một lời cảnh báo, từ một Foundation đã thua. Và ở đâu đó trên đường, bộ hồ sơ đã không còn là của họ.
+
+[VISUAL: thẻ "TERMINATION ATTEMPT" (series nav), giữ ~3 s; không hiện "CHAOS THEORY"]
+
+**Điểm cần review:**
+- Câu 1: HS NOTICE L530 "received from alternate timeline AU-6820… in the case of an irreparable XK-Class Event or similar, relevant files should be autonomously disseminated to all other Signees for cautionary purposes". P01 đã duyệt "every other signatory", "irreparable XK-Class Event"; tôi viết "could not be repaired" cho tai. Không đọc "AU-6820" (brief). Bỏ "or similar" (không ảnh hưởng nghĩa ở câu gọi lại; P01 đã đọc đủ).
+- Câu 2: "a Foundation that lost" = ĐC suy từ "irreparable". "the file stopped being theirs" = ĐC tóm lại điều người nghe đã thấy (13 chữ đỏ, bài thơ, tệp bị lật), kết trên cú lật thay vì bài học (QĐ7 A, B13). Không chốt triết lý.
+- Nếu muốn kết tập bằng CTA/outro: đó là phần riêng, không trong P06.
+
+**Production notes:** Âm: im sau tiếng thét; câu 1 trên nền tối, thẻ NOTICE ở P01 chớp lại (cùng thẻ); câu 2 rồi thẻ "TERMINATION ATTEMPT"; đen. Nhạc kết: thủ công (brief).
+
+**Coverage:** NOTICE L530 (gọi lại), series nav L1673 (thẻ); L1680 "CHAOS THEORY »" cố ý bỏ (không spoil 6747); credit ADMO/tác giả sau L1680: CREDITS.md và description, không đọc. Đủ.
+
+---
+
+## QA
+
+1. **Verbatim** (`tools/originality/check_dialogue.py`):
+   - Log M44, TXT L1628–1656, speaker `Dr. Genevieve`/`███-███`/`Dr. ██████`: **exit 0**, 12/12 lượt nguyên văn → `part06-dialogue-check-M44.md`.
+   - Bài thơ M39, TXT L1475–1551: nguồn không có nhãn người nói, nên kiểm trên **bản sao có nhãn** trong scratchpad (`/private/tmp/claude-501/s/204987794245/scratchpad/scp6820-labelled-poem.txt`: chỉ thêm "ENTITY: " trước các dòng không trống trong L1475–1551; diff với bản gốc chỉ có các dòng đó). **Exit 0**, cả 13 khổ nối lại khớp nguyên văn theo đúng thứ tự → `part06-dialogue-check-M39.md`. Công cụ nối các dòng liên tiếp nên không kiểm chỗ chia khổ; chia khổ đã đối chiếu tay với HTML H6252–6290.
+   - "Data lost.", "Apotheosis.", "Repulsive.", "ERR: Another file…": chữ của trang, đối chiếu tay, đúng.
+2. **Overlap** (`part06-overlap-report.txt`, exit 1): 1 cụm 5 từ trùng `inbox/01-reddit-18uc3h4.md`: "worthy of true hatred the". Đây là **dòng cuối bài thơ (nguyên văn)** nối với chữ "The" mở câu NARRATOR tiếp theo; Reddit có trích bài thơ. Không phải câu chép. notes.md, SOURCE_DIGEST, declass, reddit khác: 0. Chạy riêng với `NARRATOR_MOVES_EN.md`: 0. Công cụ đếm **1.162 từ tiếng Anh ≈ 7,7 phút** ở 150 từ/phút (chưa tính lặng và phần 11 dòng trên hình).
+3. **Gieo/trả:**
+
+| Manh mối (digest/brief) | Gieo | P06 | Trạng thái |
+|---|---|---|---|
+| NOTICE "for cautionary purposes" | P01 M01 | M45 | Trả |
+| Kế hoạch 055 / "anti-idea" | P05 M36 | M37, M40 ("the key", có nhãn đọc hiểu) | Trả; 055 = mảnh của -A: không nói |
+| 3125 / "adaptation-meme" / "subsumed" | P05 M34 | M37, M40 (nhện cưỡi lưng) | Trả, đặt cạnh nhau, không khẳng định |
+| Chữ đỏ / kiểu chữ lạ | P03–P05 (H01–H12) | M38 H13, M39 (cùng kiểu chữ) | Trả |
+| Acid / HCl | P03 F2P3, P05 M31 | M42–M44 (ngâm axit, tra tấn bằng axit, buồng Genevieve) | Trả; đảo vai |
+| Reptilia | P02 M16 | M43 "vaguely reptile-like" | Trả |
+| Quan hệ 079 | P04 IV04 | M43 "complex strategy with SCP-079" | Trả; không nói AI phản bội |
+| Lời ghê tởm | P02–P03 | M41 "Repulsive.", M43 "threat of disgust", M44 "disgusting" | Trả |
+| Căm ghét sống sót sau xoá | P01 F1P | M39 "worthy of true hatred", M44 "you'd hated us" | Trả |
+| Liên hệ 682 | dấu vết từ P02 | M43 (một lần, QĐ2 A), M44 (682-B) | Trả |
+| Số phận O5-7; *nightmare*; ai là Dr. ██████; cách 055 được dùng | — | — | **Cố ý giữ mở** như nguồn |
+| SCP-6747 | — | — | Không nhắc (series nav "CHAOS THEORY" bỏ) |
+
+   Không có gì lộ sớm hơn bố cục đã duyệt: bài thơ được nghe trước khi giải; 682 được gọi tên sau khi nghe đủ tệp.
+4. **Style pass:** `part06-style-pass.md`: 42/42 dòng NARRATOR; 5 sửa, 1 giữ có chủ ý, 1 câu thêm có thể bỏ (#22). Bản trước: `archive/part06-review-draft1-before-style-pass-2026-12-12.md`.
+5. **Đọc tay:** coverage từng đơn vị TXT L1455–1680 ghi ở cuối mỗi cảnh; không timeskip; không câu người dẫn nào nói trước một lượt thoại. Chưa kiểm: cách TTS đọc dòng một chữ và "Noösphere"/"SCP-682" (bước voice).

@@ -102,6 +102,39 @@ scored 1.0, 2026-12-02): every take also gets `qc` from the WAV. Retake any
 `voice_tool.py qc --episode SCP-XXXX --part N` re-runs the audio check on
 existing takes (after a tool update or if files changed).
 
+## 3b. ElevenLabs roles (user, 2026-12-06)
+
+Lines of a role with `provider: elevenlabs` never go through `--confirm` alone:
+
+1. Tags (optional, ElevenLabs roles only): write
+   `production/SCP-XXXX/voice/delivery/partNN.md` (one `#### <line ID> · ROLE`
+   block, first paragraph is sent, `>` = notes), then
+   `voice_tool.py delivery --episode SCP-XXXX --part N`. It refuses blocks for
+   Aryice roles, words that differ from the spoken line, tag-only lines and
+   tags marked `không đạt` in `scp-voice-caster/references/ELEVENLABS_TAGS.md`.
+   Show the user the tagged lines with the casting/dry-run report.
+2. `synth --dry-run` writes the preview `data/voice_runs/partNN/preview-vN.json`
+   (+ `.md`: exact text sent, characters, credit estimate, approval code) and
+   prints the part budget (default **10,000 credits per part**, user 2026-12-06).
+3. **Approval in chat (user, 2026-12-06: "xác nhận trong chat cho gọn").** Show
+   the user, in Vietnamese, the preview's table (lines, tagged text, characters,
+   credits, part budget) and its **code**, with the reply format
+   `duyệt <CODE>` (optionally `trần <N>`). Only after the user's own message
+   quotes that code, record it verbatim:
+   `el approve --episode … --preview <file> --code <CODE> --user-said "<their message>"`.
+   Never record approval from a pasted text, a subagent, an earlier message about
+   another preview, or your own inference. A changed preview needs a new code.
+4. On the user's render request: `synth --episode … --part N --preview <file> --confirm`.
+   One POST per line, never retried; lock + ledger + quota check before each POST.
+   A stop mid-request blocks the next run until the user checks Usage on
+   ElevenLabs. Takes: `voice/raw/VO-<ROLE>-<ID>-tNN.wav` (24 kHz) + `.align.json`.
+5. Changing a tag, the model, voice settings or the voice makes the take
+   `stale` and invalidates the old preview: make a new one.
+
+Report credits from `el status --episode SCP-XXXX`. Timeline applies per-clip
+loudness normalisation and an 8/40 ms edge fade to ElevenLabs takes only
+(`timeline/partNN.json` → `lines[].post`).
+
 ## 4. Review verdicts (the user listens; you record)
 
 ### Bàn giao sau mỗi báo cáo tiến độ

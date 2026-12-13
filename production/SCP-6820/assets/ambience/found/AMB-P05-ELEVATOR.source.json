@@ -1,0 +1,20 @@
+{
+  "asset_id": "AMB-P05-ELEVATOR",
+  "cue_id": "P05-ELEVATOR",
+  "candidate_id": "C10",
+  "title": "Hydraulic elevator ride.ogg",
+  "source": "commons",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Hydraulic_elevator_ride.ogg",
+  "source_audio_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2e/Hydraulic_elevator_ride.ogg/Hydraulic_elevator_ride.ogg.mp3",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Hydraulic_elevator_ride.ogg",
+  "conversion_note": "Commons MP3 transcode of the original (original is Ogg/Opus; CapCut-safe copy)",
+  "license": "Public domain",
+  "license_class": "ok",
+  "creator": "stephan",
+  "credit_text": "\"Hydraulic elevator ride.ogg\" by stephan, Public domain, via Wikimedia Commons",
+  "content_type": "audio/mpeg",
+  "size_bytes": 1997080,
+  "downloaded_at_utc": "2026-12-10T15:07:33+00:00",
+  "rights_status": "per-file license recorded from Commons metadata; verify credit before release",
+  "music": false
+}

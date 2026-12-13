@@ -8,8 +8,8 @@ description: Cast and produce voices for an SCP episode through the local Aryice
 Decisions (user, 2026-11-28, narrator rule revised 2026-11-29):
 - **NARRATOR defaults to `orbit`** but is not locked. Audition and recast it like
   any role when the user wants; never change it without the user asking.
-- All roles use only **stable** Aryice voices (`supported: true`). The tool
-  rejects everything else. Two roles (narrator included) never share a voice
+- Aryice roles use only **stable** Aryice voices (`supported: true`); the tool
+  rejects everything else. ElevenLabs roles (2026-12-06): see "Second provider". Two roles (narrator included) never share a voice
   unless the user approves `allow_shared_voices`.
 - The AI proposes each character's voice from the character itself. The user
   approves each audition batch before sample rendering, and the casting before production rendering.
@@ -109,6 +109,68 @@ python3 tools/voice/voice_tool.py cast --episode SCP-XXXX --role ROLE_X --voice 
 
 Record the user's listening impressions in `production/VOICE_LIBRARY.md`, and
 add recurring characters to its registry.
+
+## Second provider: ElevenLabs (user, 2026-12-06)
+
+Each role is `provider: aryice` (default; every legacy entry) or
+`provider: elevenlabs` (voice = ElevenLabs voice ID, model pinned per role,
+default `eleven_v4`). Plan and reasons: `production/ELEVENLABS_INTEGRATION_PLAN.md`.
+
+- **Roles already voiced keep their provider and voice** (SCP-6820: NARRATOR
+  orbit, O5-8, Gears, Genevieve, PHMD). The tool refuses a provider change for
+  a role with rendered takes unless the user asks (`--force-recast`, then every
+  part with that role is re-rendered).
+- New roles from P05 on: propose from **both pools**. Prefer ElevenLabs when
+  Aryice cannot give enough contrast or emotion; say why. Audition the
+  ElevenLabs voice **next to the narrator's orbit** (provider colour can clash).
+- **Audio tags only for ElevenLabs roles.** Aryice cannot perform them. Tags
+  live in `production/SCP-XXXX/voice/delivery/partNN.md`, never in the script;
+  table and rules: `references/ELEVENLABS_TAGS.md`.
+- Rights: the user's ElevenLabs plan is Creator (commercial use, user
+  2026-12-06). This does not settle the Aryice question.
+
+### Finding voices for a role (the user cannot browse the library per character)
+
+1. Write the character profile (§2), then turn it into **2-4 Voice Library
+   searches** with different filters, e.g. `--gender male --age old --accent
+   american --descriptive deep --use-case narrative_story`, a looser one, and a
+   `--search` keyword one. Free:
+   ```sh
+   python3 tools/voice/voice_tool.py el search --episode SCP-XXXX --role ROLE_X \
+     --gender male --age middle_aged --descriptive authoritative --previews 12
+   ```
+   Each run saves `voice/el_search/ROLE_X-<stamp>.json` (ranked: proven usage,
+   penalties for custom `rate`, short `notice_period`, live moderation, voices
+   already cast) and downloads free sample MP3s to `voice/el_search/previews/`.
+2. **You** pick 4-6 from the merged results, against the profile and scene
+   contrast (the ranking only orders; it does not choose). Reject voices with a
+   custom rate unless justified, a `notice_period` < 30 days (may disappear
+   mid-series), or a style that hints at a later reveal.
+3. Save them with reasons (no audio, no credits):
+   ```sh
+   python3 tools/voice/voice_tool.py el shortlist --episode SCP-XXXX --role ROLE_X \
+     --search voice/el_search/...json [more files] --pick ID1,ID2,ID3 \
+     --why "ID1=lý do" --why "ID2=lý do" --propose ID1
+   ```
+4. Comparison page with the **free library samples** (`scp-media-review`, one
+   player per candidate, note gender/age/accent/descriptive). The user
+   narrows to 2-3. A library sample is the voice's generic demo, not our line.
+5. Finalists into the account (`el add --confirm`, uses a voice slot, no
+   credits; only on the user's word), then a **paid audition on the role's real
+   line**, with tags when the role needs them:
+   ```sh
+   python3 tools/voice/voice_tool.py audition --episode SCP-XXXX --part N --role ROLE_X \
+     --line P05-M33-004 --provider elevenlabs --voices ID1,ID2 --delivery "[nervous] ..."
+   ```
+   This only writes a preview (`data/voice_runs/auditions/`). Show its code;
+   the **user approves in chat** (`duyệt <CODE>`), you record it with
+   `el approve --preview ... --code <CODE> --user-said "<their message>"`
+   (producer skill §3b); then, on their request, `audition --preview ... --confirm`.
+6. Verdicts and casting approval as for Aryice (`cast --approve` only on the
+   user's word). Record impressions in `VOICE_LIBRARY.md` with provider + name + ID.
+
+`el preflight --episode SCP-XXXX` (free) checks the model, its character limit
+and credit multiplier, the quota and every cast ElevenLabs voice.
 
 ## CapCut voice presets (user, 2026-11-29)
 

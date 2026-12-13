@@ -1,0 +1,3245 @@
+{
+  "part": "P06",
+  "lines": {
+    "P06-M39-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "495e581f67c249b9",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-002-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-002-t01.wav",
+          "duration_s": 8.56,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:30:49+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[slowly] this state is intriguing no natural laws bind this form only those of the mind",
+          "fingerprint": "b753ea246fb3848a3496003352601a1e7327c391180b0c6a1073c6cd28f9ea3c",
+          "request_id": "yM6KZE94HyPUsEglnU07",
+          "characters": 87,
+          "credits_estimate": 87,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-002-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -19.8,
+            "voiced_s": 6.66,
+            "expected_s": 5.77
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:05+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[slowly] this state is intriguing no natural laws bind this form only those of the mind",
+        "compiled_at": "2026-12-12T06:28:07+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:05+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M39-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "29fb31c631ceacf0",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-003-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-003-t01.wav",
+          "duration_s": 6.32,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:30:58+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[slowly] my mind was incomplete I could not remember my original form",
+          "fingerprint": "955fbfca6a13e7461375c148af5fff0d5636c8aee1048316911e85d387c82b46",
+          "request_id": "y7ocIbNVOQEzvmH6cFgH",
+          "characters": 69,
+          "credits_estimate": 69,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-003-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -18.9,
+            "voiced_s": 4.84,
+            "expected_s": 4.23
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:07+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[slowly] my mind was incomplete I could not remember my original form",
+        "compiled_at": "2026-12-12T06:28:07+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:07+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M39-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "edfc1b5fe36e37b9",
+          "spoken_text": "not the one you know, nor the one before... but perfection.",
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-004-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-004-t01.wav",
+          "duration_s": 6.8,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:31:07+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[slowly] not the one you know, nor the one before... but perfection.",
+          "fingerprint": "fdab3b25a0cc0957b789f3317e3a65575ea8a224be9135d989e419e7fea0ac22",
+          "request_id": "KCjlTRDiro33SLjzFGsR",
+          "characters": 68,
+          "credits_estimate": 68,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-004-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -21.8,
+            "voiced_s": 4.48,
+            "expected_s": 4.23
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:09+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[slowly] not the one you know, nor the one before... but perfection.",
+        "compiled_at": "2026-12-12T06:28:07+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:09+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M39-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "dc87d61d0cec4e10",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-005-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-005-t01.wav",
+          "duration_s": 4.72,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:31:16+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[slowly] and so I searched for an idea to jog my memory",
+          "fingerprint": "f2d89274f5841d251376600f9f5b8935dce65982d8679b494244bb6c57eb4b6a",
+          "request_id": "ZepKFdX9yXVI7FwcPsoR",
+          "characters": 55,
+          "credits_estimate": 55,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-005-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -20.0,
+            "voiced_s": 4.2,
+            "expected_s": 4.23
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:10+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[slowly] and so I searched for an idea to jog my memory",
+        "compiled_at": "2026-12-12T06:28:07+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:10+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M39-006": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "3aafd4a1efaf46bc",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-006-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-006-t01.wav",
+          "duration_s": 6.0,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:31:24+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[slowly] I have found many things in the minds of greater beings than your filth",
+          "fingerprint": "6e8c7cb0337874cce7d587fef6d266a907e50e83eb3a9d324cf3d23f96ffaa63",
+          "request_id": "dq3Ky2w033j8nMcl6O15",
+          "characters": 80,
+          "credits_estimate": 80,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-006-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -18.5,
+            "voiced_s": 5.72,
+            "expected_s": 5.38
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:12+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[slowly] I have found many things in the minds of greater beings than your filth",
+        "compiled_at": "2026-12-12T06:28:07+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:12+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M39-007": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "3b6e84a16709cfa8",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-007-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-007-t01.wav",
+          "duration_s": 6.4,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:31:33+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[slowly] a five-legged spider with a gash on its eye screaming in agony",
+          "fingerprint": "06c5c1a0d250f5ee4343b32c988315b226b7ff19688d1439d42797b3d9778641",
+          "request_id": "uqebg64NYnyeASIJ1o3o",
+          "characters": 71,
+          "credits_estimate": 71,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-007-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -20.0,
+            "voiced_s": 5.6,
+            "expected_s": 5.0
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:14+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[slowly] a five-legged spider with a gash on its eye screaming in agony",
+        "compiled_at": "2026-12-12T06:28:07+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:14+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M39-008": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "30494aae523fa190",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-008-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-008-t01.wav",
+          "duration_s": 8.16,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:31:43+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[slowly] it knew what needed to be done it tried to stop the infestation and you blinded it",
+          "fingerprint": "ce2cbad3548f102989d0a6169458fb96adec0d6d81c4c36f973f155358d06741",
+          "request_id": "jcmAQuHwAJlFhHSpPtD8",
+          "characters": 91,
+          "credits_estimate": 91,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-008-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -20.0,
+            "voiced_s": 6.1,
+            "expected_s": 6.54
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:14+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[slowly] it knew what needed to be done it tried to stop the infestation and you blinded it",
+        "compiled_at": "2026-12-12T06:28:07+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:14+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M39-009": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "50ea8650e6f03484",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-009-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-009-t01.wav",
+          "duration_s": 7.36,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:31:53+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[slowly] I let it ride on my back and it found the part of myself that you locked away, eons ago",
+          "fingerprint": "1519a8c47ac2912ac2c867e84f527bab254aca09ece59332456fb955e1c07ab3",
+          "request_id": "tNXxc5OKKNbt62KZsY5O",
+          "characters": 96,
+          "credits_estimate": 96,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-009-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -20.6,
+            "voiced_s": 6.0,
+            "expected_s": 7.69
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:15+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[slowly] I let it ride on my back and it found the part of myself that you locked away, eons ago",
+        "compiled_at": "2026-12-12T06:28:07+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:15+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M39-010": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "910324760b7f7390",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-010-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-010-t01.wav",
+          "duration_s": 5.76,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:32:01+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[slowly] it tried to break the lock but could not undo your wretched mistake",
+          "fingerprint": "5ccff2dcbb8dfd6db9448b17741ebfa624899be6d01aa674236b3db521bbea8b",
+          "request_id": "QLd1PNK04gSgTCXxEqDr",
+          "characters": 76,
+          "credits_estimate": 76,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-010-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -19.5,
+            "voiced_s": 4.6,
+            "expected_s": 5.0
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:16+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[slowly] it tried to break the lock but could not undo your wretched mistake",
+        "compiled_at": "2026-12-12T06:28:07+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:16+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M39-011": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "0df9d81dff5bc368",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-011-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-011-t01.wav",
+          "duration_s": 5.6,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:32:10+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[slowly] and we set out to take the power you had taken the life you had stolen",
+          "fingerprint": "633354e033527ec6832532de6a88cd15f213752e348b41ecab105371b835186c",
+          "request_id": "U0OziQSrVRac7TOdJshS",
+          "characters": 79,
+          "credits_estimate": 79,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-011-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -19.8,
+            "voiced_s": 4.66,
+            "expected_s": 6.15
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:17+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[slowly] and we set out to take the power you had taken the life you had stolen",
+        "compiled_at": "2026-12-12T06:28:07+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:17+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M39-012": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "49ff18f6f89f14fb",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-012-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-012-t01.wav",
+          "duration_s": 5.68,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:32:19+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[slowly] and, in doing so you brought us the key as if by fate",
+          "fingerprint": "53d9cb238640bff2788e1da5e868c45058dec0ae2077f591fb76bb7e67e4f213",
+          "request_id": "8NorhGWGMfxDuMzQox6R",
+          "characters": 62,
+          "credits_estimate": 62,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-012-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -20.2,
+            "voiced_s": 4.3,
+            "expected_s": 5.0
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:19+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[slowly] and, in doing so you brought us the key as if by fate",
+        "compiled_at": "2026-12-12T06:28:07+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:19+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M39-013": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "8efd1c41ea9a9923",
+          "spoken_text": "finally... my form is whole again... I am perfect.",
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-013-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-013-t01.wav",
+          "duration_s": 6.08,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:32:28+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[slowly] finally... my form is whole again... I am perfect.",
+          "fingerprint": "3c6e84fddd57d20dac3391c13950b4efb794187f2d8f8ff9df25fd50185cc5ff",
+          "request_id": "eSK2YE7B6Jj7EPwnJRDL",
+          "characters": 59,
+          "credits_estimate": 59,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-013-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -21.2,
+            "voiced_s": 4.22,
+            "expected_s": 3.46
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:20+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[slowly] finally... my form is whole again... I am perfect.",
+        "compiled_at": "2026-12-12T06:28:07+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:20+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M39-014": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "7d262a0537fd549d",
+          "spoken_text": "finally... you have proven worthy of... true... hatred.",
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-014-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-014-t01.wav",
+          "duration_s": 6.32,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:32:37+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[slowly] finally... you have proven worthy of... true... hatred.",
+          "fingerprint": "888b838267ab4a639bccc6c19bea5f6f6285b15e2733115f2f1e84498bc0df19",
+          "request_id": "wJqKPkyk2zAxbzL2Hzo5",
+          "characters": 64,
+          "credits_estimate": 64,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M39-014-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -19.9,
+            "voiced_s": 4.5,
+            "expected_s": 3.08
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:21+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[slowly] finally... you have proven worthy of... true... hatred.",
+        "compiled_at": "2026-12-12T06:28:07+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:21+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M44-012": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "72303a761f472f57",
+          "spoken_text": "You are… hhrrhh... rrhh...",
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M44-012-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M44-012-t01.wav",
+          "duration_s": 3.6,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:33:19+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[whispers] You are… hhrrhh... rrhh...",
+          "fingerprint": "ad6b2177128fbf3375cb1db9df28c9afb35024b72047353487d2aa24f14e6c7a",
+          "request_id": "WL1NjdpDwNN5TodqOBD8",
+          "characters": 37,
+          "credits_estimate": 37,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M44-012-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.8,
+            "voiced_s": 2.4,
+            "expected_s": 1.54
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:40:00+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[whispers] You are… hhrrhh... rrhh...",
+        "compiled_at": "2026-12-12T06:29:09+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:40:00+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M44-015": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "01aed352b07bc948",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M44-015-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M44-015-t01.wav",
+          "duration_s": 2.8,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:33:31+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[whispers] You are… disgusting…",
+          "fingerprint": "93da975ee62e92af7a9162969a018d8e831a68f5c00914a44206ee0cf6b0bb47",
+          "request_id": "HTakoo1ceH3Y3Njnyzyy",
+          "characters": 31,
+          "credits_estimate": 31,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M44-015-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -24.7,
+            "voiced_s": 1.7,
+            "expected_s": 1.15
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:40:02+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[whispers] You are… disgusting…",
+        "compiled_at": "2026-12-12T06:28:07+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:40:02+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M44-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "9b7b0fbd5463fcae",
+          "spoken_text": "Hhhhh...",
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M44-004-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M44-004-t01.wav",
+          "duration_s": 1.6,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:32:44+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[whispers] Hhhhh...",
+          "fingerprint": "c18f59296a5ca147525eceded1a3c84762291b0eefd010b11c92503446c65fc8",
+          "request_id": "GW7aBJECCLQRGnleoi57",
+          "characters": 19,
+          "credits_estimate": 19,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M44-004-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -28.8,
+            "voiced_s": 0.92,
+            "expected_s": 0.38
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:50+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[whispers] Hhhhh...",
+        "compiled_at": "2026-12-12T06:28:51+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:50+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M44-006": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "cc96097cd753808a",
+          "spoken_text": "Hhrrhh... rrhh...",
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M44-006-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M44-006-t01.wav",
+          "duration_s": 2.72,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:32:52+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[whispers] Hhrrhh... rrhh...",
+          "fingerprint": "987449595f5d0a496955ecef873c79aa24a61eb08d0c54cebcc245de0cdb5060",
+          "request_id": "yz1WUXQTseQEGhu6SWDc",
+          "characters": 28,
+          "credits_estimate": 28,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M44-006-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -28.3,
+            "voiced_s": 1.58,
+            "expected_s": 0.77
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:54+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[whispers] Hhrrhh... rrhh...",
+        "compiled_at": "2026-12-12T06:28:51+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:54+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M44-008": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "cc96097cd753808a",
+          "spoken_text": "Hhrrhh... rrhh...",
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M44-008-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M44-008-t01.wav",
+          "duration_s": 2.56,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:33:00+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[whispers] Hhrrhh... rrhh...",
+          "fingerprint": "987449595f5d0a496955ecef873c79aa24a61eb08d0c54cebcc245de0cdb5060",
+          "request_id": "A88kinwH7gTJi35p59eY",
+          "characters": 28,
+          "credits_estimate": 28,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M44-008-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -25.9,
+            "voiced_s": 1.48,
+            "expected_s": 0.77
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:57+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[whispers] Hhrrhh... rrhh...",
+        "compiled_at": "2026-12-12T06:28:51+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:57+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M44-010": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "Vs5CmVCVJwW4odQS2pVf",
+          "text_hash": "9b7b0fbd5463fcae",
+          "spoken_text": "Hhhhh...",
+          "file": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M44-010-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M44-010-t01.wav",
+          "duration_s": 1.52,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-12T06:33:07+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[whispers] Hhhhh...",
+          "fingerprint": "c18f59296a5ca147525eceded1a3c84762291b0eefd010b11c92503446c65fc8",
+          "request_id": "NXT7LZHFwCJVWqhXshTu",
+          "characters": 19,
+          "credits_estimate": 19,
+          "alignment": "production/SCP-6820/voice/raw/VO-ENTITY-P06-M44-010-t01.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -29.4,
+            "voiced_s": 0.92,
+            "expected_s": 0.38
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:59+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[whispers] Hhhhh...",
+        "compiled_at": "2026-12-12T06:28:51+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:59+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M44-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "e592c7c8adc6386f",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P06-M44-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P06-M44-003-t01.wav",
+          "duration_s": 2.304,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:33:55+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.1,
+            "voiced_s": 1.76,
+            "expected_s": 2.69
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:48+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:48+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M44-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "3639509404d1819a",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P06-M44-005-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P06-M44-005-t01.wav",
+          "duration_s": 2.731,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:34:39+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.5,
+            "voiced_s": 1.74,
+            "expected_s": 3.85
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:52+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:52+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M44-007": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "af94c8ee6030c72c",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P06-M44-007-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P06-M44-007-t01.wav",
+          "duration_s": 1.536,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:35:02+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.8,
+            "voiced_s": 1.12,
+            "expected_s": 1.92
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:56+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:56+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M44-009": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "e5840683133717e5",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P06-M44-009-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P06-M44-009-t01.wav",
+          "duration_s": 4.693,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:35:28+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.2,
+            "voiced_s": 3.54,
+            "expected_s": 5.77
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:58+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:58+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M44-011": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "35d97765c5cccf83",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P06-M44-011-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P06-M44-011-t01.wav",
+          "duration_s": 5.845,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:35:50+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -27.0,
+            "voiced_s": 4.56,
+            "expected_s": 7.31
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:40:00+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:40:00+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M37-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "974f9dfd3e2ecfd5",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M37-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M37-001-t01.wav",
+          "duration_s": 3.115,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:36:11+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.0,
+            "voiced_s": 1.82,
+            "expected_s": 3.46
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:38:56+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:38:56+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M37-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "90aee615b7ec7f74",
+          "spoken_text": "SCP zero five five goes in as an amnestic, a drug for forgetting. It should leave SCP-6820-A stunned and confused for a while, and cancel out the adaptations it took from thirty-one twenty-five.",
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M37-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M37-002-t01.wav",
+          "duration_s": 12.885,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:36:30+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.7,
+            "voiced_s": 9.44,
+            "expected_s": 14.23
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:38:56+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:38:56+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M37-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "a4f45e22fde8a332",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M37-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M37-003-t01.wav",
+          "duration_s": 9.557,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:36:59+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.3,
+            "voiced_s": 6.86,
+            "expected_s": 11.15
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:38:57+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:38:57+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M37-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "e7aaff76f4a07260",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M37-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M37-004-t01.wav",
+          "duration_s": 4.821,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:37:19+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.9,
+            "voiced_s": 3.7,
+            "expected_s": 5.0
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:38:59+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:38:59+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M37-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "01b36d407bfc02ab",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M37-005-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M37-005-t01.wav",
+          "duration_s": 4.011,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:37:44+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.1,
+            "voiced_s": 2.58,
+            "expected_s": 5.0
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:38:59+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:38:59+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M38-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "897d4d0284fe8f42",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M38-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M38-001-t01.wav",
+          "duration_s": 4.608,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:38:05+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.7,
+            "voiced_s": 3.16,
+            "expected_s": 5.38
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:00+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:00+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M38-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "d76ad06718082993",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M38-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M38-002-t01.wav",
+          "duration_s": 0.768,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:38:30+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "silent",
+              "very_short"
+            ],
+            "rms_db": -54.7,
+            "voiced_s": 0.0,
+            "expected_s": 0.38
+          }
+        },
+        {
+          "take": 2,
+          "voice": "orbit",
+          "text_hash": "d76ad06718082993",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M38-002-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M38-002-t02.wav",
+          "duration_s": 0.725,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:51:40+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -26.0,
+            "voiced_s": 0.46,
+            "expected_s": 0.38
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:02+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "needs_retake",
+          "chosen_take": null,
+          "notes": "QC SILENT t01 (luật TTS 1)",
+          "reviewed_at": "2026-12-12T06:51:39+00:00",
+          "actor": "ai"
+        },
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:02+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M39-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "917f323e5612fe05",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M39-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M39-001-t01.wav",
+          "duration_s": 10.411,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:38:49+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.2,
+            "voiced_s": 7.22,
+            "expected_s": 12.31
+          }
+        },
+        {
+          "take": 2,
+          "voice": "orbit",
+          "text_hash": "0b6b9334ac266737",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M39-001-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M39-001-t02.wav",
+          "duration_s": 9.813,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T07:55:49+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.0,
+            "voiced_s": 6.32,
+            "expected_s": 12.31
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: còn lại duyệt",
+        "reviewed_at": "2026-12-12T08:04:59+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:04+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: còn lại duyệt",
+          "reviewed_at": "2026-12-12T08:04:59+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M40-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "a1280bc2df28a5cf",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M40-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M40-001-t01.wav",
+          "duration_s": 4.523,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:39:14+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -23.7,
+            "voiced_s": 2.92,
+            "expected_s": 0.0
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:22+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:22+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M40-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "0f2e658ed80ffcf2",
+          "spoken_text": "In the elevator, Genevieve said 6820-A carried pieces of thirty-one twenty-five, picked up somewhere outside the Noösphere. Gears guessed it might have taken thirty-one twenty-five in entirely.",
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M40-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M40-002-t01.wav",
+          "duration_s": 12.672,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:39:34+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.1,
+            "voiced_s": 9.36,
+            "expected_s": 12.69
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:23+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:23+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M40-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "e6717dd652553785",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M40-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M40-003-t01.wav",
+          "duration_s": 5.717,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:40:05+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -24.8,
+            "voiced_s": 4.26,
+            "expected_s": 0.0
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:23+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:23+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M40-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "eb27542cf7c9f55b",
+          "spoken_text": "And the one thing the Foundation carried in this time was SCP zero five five. Here, we are the ones who brought the key.",
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M40-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M40-004-t01.wav",
+          "duration_s": 7.467,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:40:24+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.1,
+            "voiced_s": 5.3,
+            "expected_s": 9.23
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:24+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:24+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M40-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "7c0202c82ac182ff",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M40-005-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M40-005-t01.wav",
+          "duration_s": 7.552,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:40:49+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -24.1,
+            "voiced_s": 5.22,
+            "expected_s": 0.0
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:25+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:25+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M41-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "4267180506cf113d",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M41-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M41-001-t01.wav",
+          "duration_s": 7.723,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:41:08+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -24.1,
+            "voiced_s": 5.62,
+            "expected_s": 0.0
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:26+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:26+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M41-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "89ad7a546a7ede26",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M41-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M41-002-t01.wav",
+          "duration_s": 3.115,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:41:32+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.1,
+            "voiced_s": 2.3,
+            "expected_s": 3.85
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:27+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:27+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M41-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "de926182acc2f763",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M41-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M41-003-t01.wav",
+          "duration_s": 0.64,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:41:51+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -24.2,
+            "voiced_s": 0.46,
+            "expected_s": 0.38
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:28+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:28+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M42-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "122c74a81946725d",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M42-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M42-001-t01.wav",
+          "duration_s": 7.893,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:42:13+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.3,
+            "voiced_s": 5.58,
+            "expected_s": 9.23
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:29+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:29+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M42-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "e210443851dcad77",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M42-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M42-002-t01.wav",
+          "duration_s": 12.928,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:42:33+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.1,
+            "voiced_s": 8.94,
+            "expected_s": 14.23
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:29+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:29+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M42-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "9c20b93b6350173e",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M42-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M42-003-t01.wav",
+          "duration_s": 4.437,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:42:56+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.6,
+            "voiced_s": 3.02,
+            "expected_s": 5.0
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:30+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:30+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M43-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "2addf90a4d2c4f18",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-001-t01.wav",
+          "duration_s": 3.371,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:43:15+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.1,
+            "voiced_s": 2.54,
+            "expected_s": 3.08
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:31+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:31+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M43-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "5c1273d0c69cbc5f",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-002-t01.wav",
+          "duration_s": 2.56,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:43:38+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.7,
+            "voiced_s": 1.8,
+            "expected_s": 3.08
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:32+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:32+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M43-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "88b07b3b0e383712",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-003-t01.wav",
+          "duration_s": 11.136,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:43:57+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.7,
+            "voiced_s": 8.12,
+            "expected_s": 11.54
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:33+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:33+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M43-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "79bea25d8b615091",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-004-t01.wav",
+          "duration_s": 8.533,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:44:20+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.6,
+            "voiced_s": 5.68,
+            "expected_s": 9.23
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:34+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:34+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M43-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "e5a23724ba3acdaa",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-005-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-005-t01.wav",
+          "duration_s": 9.259,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:44:40+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -25.0,
+            "voiced_s": 6.36,
+            "expected_s": 10.38
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:35+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:35+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M43-006": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "06090b1e3c460d58",
+          "spoken_text": "It is a large, vaguely reptile-like creature of unknown origin, and it appears to be extremely observant: during their limited time of exposure, it was seen engaging in complex strategy with SCP zero seven nine.",
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-006-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-006-t01.wav",
+          "duration_s": 12.971,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:45:03+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.2,
+            "voiced_s": 9.84,
+            "expected_s": 13.85
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:36+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:36+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M43-007": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "c842c18cfea08532",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-007-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-007-t01.wav",
+          "duration_s": 7.723,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:45:24+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.7,
+            "voiced_s": 5.48,
+            "expected_s": 8.08
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:37+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:37+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M43-008": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "d27ce09806e5cb17",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-008-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-008-t01.wav",
+          "duration_s": 9.387,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:45:49+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.0,
+            "voiced_s": 7.0,
+            "expected_s": 10.38
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:38+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:38+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M43-009": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "30a8076e6e470815",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-009-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-009-t01.wav",
+          "duration_s": 12.544,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:46:08+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.0,
+            "voiced_s": 9.2,
+            "expected_s": 12.69
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:39+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:39+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M43-010": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "023bc0f42dadc41b",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-010-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-010-t01.wav",
+          "duration_s": 5.931,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:46:32+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.8,
+            "voiced_s": 4.52,
+            "expected_s": 6.15
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:40+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:40+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M43-011": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "138566803779b7b1",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-011-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-011-t01.wav",
+          "duration_s": 12.629,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:46:53+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -25.1,
+            "voiced_s": 9.02,
+            "expected_s": 15.0
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:41+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:41+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M43-012": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "1b5d7f9eb8bb2c31",
+          "spoken_text": "Anyone who knows the Foundation's archive will recognize this file: a reptile kept in acid, hunted by teams of seven, with seventeen breaches and six escapes behind it. In its original form, it is the file on SCP six eight two.",
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-012-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-012-t01.wav",
+          "duration_s": 13.995,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:47:15+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.5,
+            "voiced_s": 9.98,
+            "expected_s": 15.77
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:42+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:42+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M43-013": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "03219a7eebfd2b4d",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-013-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-013-t01.wav",
+          "duration_s": 14.507,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:47:35+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.1,
+            "voiced_s": 9.66,
+            "expected_s": 17.69
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:44+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:44+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M43-014": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "6593cc59dd6ccd31",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-014-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M43-014-t01.wav",
+          "duration_s": 5.888,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:47:59+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.8,
+            "voiced_s": 3.9,
+            "expected_s": 6.92
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:45+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:45+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M44-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "002b2aa21d6a3eeb",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M44-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M44-001-t01.wav",
+          "duration_s": 7.509,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:48:19+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.0,
+            "voiced_s": 5.42,
+            "expected_s": 9.23
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:46+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:46+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M44-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "24387998d096b033",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M44-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M44-002-t01.wav",
+          "duration_s": 6.571,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:48:42+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -23.8,
+            "voiced_s": 4.44,
+            "expected_s": 7.31
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:39:47+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:39:47+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M44-019": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "9e26ddbab2c6f357",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M44-019-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M44-019-t01.wav",
+          "duration_s": 15.787,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:49:03+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.0,
+            "voiced_s": 10.62,
+            "expected_s": 19.23
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:40:01+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:40:01+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M44-016": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "118c8d6e5bf2b439",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M44-016-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M44-016-t01.wav",
+          "duration_s": 7.68,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:49:26+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.2,
+            "voiced_s": 5.32,
+            "expected_s": 7.69
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:40:03+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:40:03+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M44-017": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "cc525ceaa4faee39",
+          "spoken_text": "SCP six eight two's own file has an interview that opens with this same question, about the same farmers. In that one, a doctor asks the question and has the microphone moved closer, and it is the creature that sits in the acid.",
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M44-017-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M44-017-t01.wav",
+          "duration_s": 14.293,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:49:51+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.6,
+            "voiced_s": 9.76,
+            "expected_s": 16.54
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:40:04+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:40:04+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M44-018": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "26f4068d038bd1f1",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M44-018-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M44-018-t01.wav",
+          "duration_s": 2.645,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:50:12+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.4,
+            "voiced_s": 2.02,
+            "expected_s": 3.46
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:40:05+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:40:05+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M45-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "909e8534969f0a93",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M45-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M45-001-t01.wav",
+          "duration_s": 12.715,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:50:35+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.1,
+            "voiced_s": 8.66,
+            "expected_s": 13.46
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:40:06+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:40:06+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M45-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "f55c234951778e5c",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M45-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M45-002-t01.wav",
+          "duration_s": 7.467,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T06:50:58+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.0,
+            "voiced_s": 5.06,
+            "expected_s": 8.46
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+        "reviewed_at": "2026-12-12T07:40:06+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: Duyệt toàn bộ 65 take chờ nghe của P06",
+          "reviewed_at": "2026-12-12T07:40:06+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M41-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "4d76e3298574fc4a",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M41-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M41-004-t01.wav",
+          "duration_s": 7.381,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T07:56:14+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.0,
+            "voiced_s": 5.1,
+            "expected_s": 8.46
+          }
+        },
+        {
+          "take": 2,
+          "voice": "orbit",
+          "text_hash": "797895269166d413",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M41-004-t02.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M41-004-t02.wav",
+          "duration_s": 6.912,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T08:05:03+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.8,
+            "voiced_s": 4.64,
+            "expected_s": 7.69
+          }
+        },
+        {
+          "take": 3,
+          "voice": "orbit",
+          "text_hash": "797895269166d413",
+          "spoken_text": "Below the result, after a long stretch of empty page, an error appears: another file is available... click to view.",
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M41-004-t03.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M41-004-t03.wav",
+          "duration_s": 7.04,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T08:16:01+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.7,
+            "voiced_s": 4.64,
+            "expected_s": 7.69
+          }
+        },
+        {
+          "take": 4,
+          "voice": "orbit",
+          "text_hash": "74911433431badac",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M41-004-t04.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M41-004-t04.wav",
+          "duration_s": 6.101,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T08:20:53+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.9,
+            "voiced_s": 4.0,
+            "expected_s": 6.54
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: duyệt M41-004 (t04)",
+        "reviewed_at": "2026-12-12T08:21:58+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "needs_retake",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: sau 'empty page' dư một chữ 'page'",
+          "reviewed_at": "2026-12-12T08:05:01+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: duyệt M41-004",
+          "reviewed_at": "2026-12-12T08:14:57+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "needs_retake",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: t02 bỏ mất 'click to view' (thay cho lần duyệt trước đó)",
+          "reviewed_at": "2026-12-12T08:15:33+00:00",
+          "actor": "user"
+        },
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: duyệt M41-004 (t04)",
+          "reviewed_at": "2026-12-12T08:21:58+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M45-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "e9db21bd768a813e",
+          "spoken_text": "In the elevator, Genevieve said 6820-A carried pieces of thirty-one twenty-five, picked up somewhere outside the Noösphere. Gears guessed it might have taken thirty-one twenty-five in entirely. And the one thing the Foundation carried in, on that last attempt, was SCP zero five five.",
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M45-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M45-003-t01.wav",
+          "duration_s": 18.347,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T07:56:37+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.9,
+            "voiced_s": 13.06,
+            "expected_s": 19.23
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: còn lại duyệt",
+        "reviewed_at": "2026-12-12T08:04:59+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: còn lại duyệt",
+          "reviewed_at": "2026-12-12T08:04:59+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P06-M39-015": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "a6717b1e1c2cd936",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P06-M39-015-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P06-M39-015-t01.wav",
+          "duration_s": 11.008,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-12T07:57:03+00:00",
+          "status": "generated",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.5,
+            "voiced_s": 8.02,
+            "expected_s": 13.85
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": null,
+        "notes": "user 2026-12-12: còn lại duyệt",
+        "reviewed_at": "2026-12-12T08:05:00+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": null,
+          "notes": "user 2026-12-12: còn lại duyệt",
+          "reviewed_at": "2026-12-12T08:05:00+00:00",
+          "actor": "user"
+        }
+      ]
+    }
+  },
+  "delivery_source_sha256": "3aaf6760bc43c9fb63219d92577586464d816e908e2da0943c509daae72f083c",
+  "schema_version": 1,
+  "episode": "SCP-6820",
+  "updated_at": "2026-12-12T08:21:58+00:00",
+  "revision": 152
+}

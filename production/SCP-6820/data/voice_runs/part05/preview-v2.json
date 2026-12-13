@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "kind": "synth",
+  "scope": "P05",
+  "version": 2,
+  "created_at": "2026-12-08T14:31:41+00:00",
+  "output_format": "pcm_24000",
+  "items": [
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/eaNNqnkhfRYVtX7U7VLj/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[serious] What the hell do we do?!",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "3562a51c418ca8c6b26d82d11f588edc733310901bed875e20a5ea6f034bd792",
+      "fingerprint": "950847b85e6589fe6e36022d9f1c749e498805f35e5c226b0f9fae5282c5e508",
+      "characters": 34,
+      "target": "P05-M33-007",
+      "line_id": "P05-M33-007",
+      "role": "ROLE_O5_12",
+      "voice_id": "eaNNqnkhfRYVtX7U7VLj",
+      "voice_name": "Clara - Emotional, Dramatic and Polished",
+      "spoken_text": "What the hell do we do?!",
+      "credits_estimate": 34
+    }
+  ],
+  "characters": 34,
+  "credits_estimate": 34,
+  "notes": [
+    "Trần part: đã dùng/giữ 626/10000 credit"
+  ]
+}

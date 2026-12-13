@@ -39,6 +39,18 @@
       "script_path": "scripts-en/SCP-6820/part04-review.md",
       "status": "approved",
       "note_vi": "User 2026-12-05: M26-002 phương án A (tách SCP-2521.)"
+    },
+    {
+      "part": "P05",
+      "script_path": "scripts-en/SCP-6820/part05-review.md",
+      "status": "approved",
+      "note_vi": "user \"P05 duyệt\" 2026-12-08"
+    },
+    {
+      "part": "P06",
+      "script_path": "scripts-en/SCP-6820/part06-review.md",
+      "status": "approved",
+      "note_vi": "Doctor [REDACTION SFX], user 2026-12-12"
     }
   ],
   "stages": {
@@ -90,6 +102,6 @@
   },
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-05T15:49:42+00:00",
-  "revision": 21
+  "updated_at": "2026-12-12T07:55:20+00:00",
+  "revision": 28
 }

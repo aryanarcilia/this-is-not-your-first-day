@@ -360,7 +360,7 @@ số lần diễn âm. Không giảm trước số lần chỉ vì sợ dài.
 
 1. Chưa xem/phát hai MP4 của bài, chưa đo khung hình/âm; iframe ghi muted không chứng minh file không có audio track.
 2. Chưa render sơ đồ SVG, chưa xem trực tiếp DNA, icon, logo, background; không nhận diện nội dung ảnh bằng tên file.
-3. Chưa khớp ballnew.jpg với ball.png; chưa xác minh quyền DNA, memeplex, backdrop; chưa truy hết chuỗi derivative Erasure. Đây là blocker dùng tài sản, không blocker kể sự kiện bằng lời.
+3. Chưa khớp ballnew.jpg với ball.png; chưa xác minh quyền DNA, memeplex, backdrop; chưa truy hết chuỗi derivative Erasure. **Cập nhật 2026-12-12:** đã truy đủ: Erasure.jpg (Liryn/HarryBlank/Placeholder McD, CC BY-SA 3.0) ← ảnh SCP-682 `monster8editub9-new.jpg` (OccultistMave, CC BY-SA 3.0, theo box trang SCP-682) ← ảnh cá voi mắc cạn của Paxson Woelber (CC BY 2.0, Flickr). Dùng được với ghi công đủ ba lớp. Đây là blocker dùng tài sản, không blocker kể sự kiện bằng lời.
 4. Chưa đọc bài SCP-2521 dạng hình, bài SCP-3125, SCP-5618, SCP-6996, SCP-6217, SCP-4485 hoặc các trang liên kết sâu. Với 2521/3125 chỉ dùng cơ chế và sự kiện P1 đã trực tiếp ghi; không bổ sung lore từ trí nhớ/Reddit.
 5. Không có comment Reddit; không có phát biểu tác giả được xác minh độc lập dù R1 cảm ơn tác giả đã giúp. Không nâng lời R1 thành author-confirmed.
 6. Chưa kiểm sâu toàn D1–D7 và không mở termination log 682 liên kết; chỉ các đoạn nêu trong sổ nguồn có quyền làm chứng cứ.

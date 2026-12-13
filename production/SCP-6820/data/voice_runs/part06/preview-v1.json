@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "kind": "synth",
+  "scope": "P06",
+  "version": 1,
+  "created_at": "2026-12-12T06:28:23+00:00",
+  "output_format": "pcm_24000",
+  "items": [
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] this state is intriguing no natural laws bind this form only those of the mind",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "81ee0347f760c9176f02923ca23301509dbdb58af330e3beae63edccd4fdbde1",
+      "fingerprint": "b753ea246fb3848a3496003352601a1e7327c391180b0c6a1073c6cd28f9ea3c",
+      "characters": 87,
+      "target": "P06-M39-002",
+      "line_id": "P06-M39-002",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "this state is intriguing no natural laws bind this form only those of the mind",
+      "credits_estimate": 87
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] my mind was incomplete I could not remember my original form",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "60a1b7ac013059217711283563ef9e0694dec1abc601ee1baf3710aa6ef78f28",
+      "fingerprint": "955fbfca6a13e7461375c148af5fff0d5636c8aee1048316911e85d387c82b46",
+      "characters": 69,
+      "target": "P06-M39-003",
+      "line_id": "P06-M39-003",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "my mind was incomplete I could not remember my original form",
+      "credits_estimate": 69
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] not the one you know, nor the one before... but perfection.",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "58fe992e5a475c63bd88979ef6b049899938de88f6e908ae04e407286cf7a492",
+      "fingerprint": "fdab3b25a0cc0957b789f3317e3a65575ea8a224be9135d989e419e7fea0ac22",
+      "characters": 68,
+      "target": "P06-M39-004",
+      "line_id": "P06-M39-004",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "not the one you know, nor the one before... but perfection.",
+      "credits_estimate": 68
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] and so I searched for an idea to jog my memory",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "849c37b879449e8af121a9456526bc1d1d7b41da0a4e25ef1daa315a516aab24",
+      "fingerprint": "f2d89274f5841d251376600f9f5b8935dce65982d8679b494244bb6c57eb4b6a",
+      "characters": 55,
+      "target": "P06-M39-005",
+      "line_id": "P06-M39-005",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "and so I searched for an idea to jog my memory",
+      "credits_estimate": 55
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] I have found many things in the minds of greater beings than your filth",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "40fd992a32aa4e2e8ea915f03be0d1e1c7308f09b78dc49b7154a5cfe5498f71",
+      "fingerprint": "6e8c7cb0337874cce7d587fef6d266a907e50e83eb3a9d324cf3d23f96ffaa63",
+      "characters": 80,
+      "target": "P06-M39-006",
+      "line_id": "P06-M39-006",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "I have found many things in the minds of greater beings than your filth",
+      "credits_estimate": 80
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] a five-legged spider with a gash on its eye screaming in agony",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "2da60a1cba7b4caf6354cd5733886868b6d70905eafad10dc6e9100b0344dbe7",
+      "fingerprint": "06c5c1a0d250f5ee4343b32c988315b226b7ff19688d1439d42797b3d9778641",
+      "characters": 71,
+      "target": "P06-M39-007",
+      "line_id": "P06-M39-007",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "a five-legged spider with a gash on its eye screaming in agony",
+      "credits_estimate": 71
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] it knew what needed to be done it tried to stop the infestation and you blinded it",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "8c7701b3b8d96f195821df5e0ab4d23a8788e5f96013e33719dbfc3b2e26af98",
+      "fingerprint": "ce2cbad3548f102989d0a6169458fb96adec0d6d81c4c36f973f155358d06741",
+      "characters": 91,
+      "target": "P06-M39-008",
+      "line_id": "P06-M39-008",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "it knew what needed to be done it tried to stop the infestation and you blinded it",
+      "credits_estimate": 91
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] I let it ride on my back and it found the part of myself that you locked away, eons ago",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "4030e25c565cde4d3f47ecb3c06cbb16dddc5f40989e17d311507c532d4860a0",
+      "fingerprint": "1519a8c47ac2912ac2c867e84f527bab254aca09ece59332456fb955e1c07ab3",
+      "characters": 96,
+      "target": "P06-M39-009",
+      "line_id": "P06-M39-009",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "I let it ride on my back and it found the part of myself that you locked away, eons ago",
+      "credits_estimate": 96
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] it tried to break the lock but could not undo your wretched mistake",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "afcbc0e85c9504b571bdd82257fe60c85836ab2b039b867d84fbb8e793946159",
+      "fingerprint": "5ccff2dcbb8dfd6db9448b17741ebfa624899be6d01aa674236b3db521bbea8b",
+      "characters": 76,
+      "target": "P06-M39-010",
+      "line_id": "P06-M39-010",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "it tried to break the lock but could not undo your wretched mistake",
+      "credits_estimate": 76
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] and we set out to take the power you had taken the life you had stolen",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "12f1493645e244b16bb6cdb3bacbe6cd81509ec9545bf168c12084829cf1070c",
+      "fingerprint": "633354e033527ec6832532de6a88cd15f213752e348b41ecab105371b835186c",
+      "characters": 79,
+      "target": "P06-M39-011",
+      "line_id": "P06-M39-011",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "and we set out to take the power you had taken the life you had stolen",
+      "credits_estimate": 79
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] and, in doing so you brought us the key as if by fate",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "9790ba166c584f9b29f7e87a00b5a7fcc09c0a538ae2c065483de8e9981c3276",
+      "fingerprint": "53d9cb238640bff2788e1da5e868c45058dec0ae2077f591fb76bb7e67e4f213",
+      "characters": 62,
+      "target": "P06-M39-012",
+      "line_id": "P06-M39-012",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "and, in doing so you brought us the key as if by fate",
+      "credits_estimate": 62
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] finally... my form is whole again... I am perfect.",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "4ad4fb555ae6a7a7680d20e74173eddedb49736e9e7feafc1ce5c8f12ecafe61",
+      "fingerprint": "3c6e84fddd57d20dac3391c13950b4efb794187f2d8f8ff9df25fd50185cc5ff",
+      "characters": 59,
+      "target": "P06-M39-013",
+      "line_id": "P06-M39-013",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "finally... my form is whole again... I am perfect.",
+      "credits_estimate": 59
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] finally... you have proven worthy of... true... hatred.",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "40589365248f942362b78112eda39743763261dca39bb0a75f4e576feea29e0c",
+      "fingerprint": "888b838267ab4a639bccc6c19bea5f6f6285b15e2733115f2f1e84498bc0df19",
+      "characters": 64,
+      "target": "P06-M39-014",
+      "line_id": "P06-M39-014",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "finally... you have proven worthy of... true... hatred.",
+      "credits_estimate": 64
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "(No verbal communication)",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "5d6dc39ac78a0aa9b241ec3c49331f393ee928245bb943a036f9e917bee099be",
+      "fingerprint": "3bd5f9fba8c4db84e994ed45e1a8bb829b2ce48a6f6b6eb1dde788f219b0786a",
+      "characters": 25,
+      "target": "P06-M44-004",
+      "line_id": "P06-M44-004",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "(No verbal communication)",
+      "credits_estimate": 25
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "(Incomprehensible)",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "6dfec906c15145dcfb2ee7a9354a5cebb557fe76e5733b0d94544e851e2ba109",
+      "fingerprint": "ac04db5e489e14d108ce3a5c07d00d26ece2316ecc831e9f85838d2b09b3695d",
+      "characters": 18,
+      "target": "P06-M44-006",
+      "line_id": "P06-M44-006",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "(Incomprehensible)",
+      "credits_estimate": 18
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "(Incomprehensible)",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "6dfec906c15145dcfb2ee7a9354a5cebb557fe76e5733b0d94544e851e2ba109",
+      "fingerprint": "ac04db5e489e14d108ce3a5c07d00d26ece2316ecc831e9f85838d2b09b3695d",
+      "characters": 18,
+      "target": "P06-M44-008",
+      "line_id": "P06-M44-008",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "(Incomprehensible)",
+      "credits_estimate": 18
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "(No verbal communication)",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "5d6dc39ac78a0aa9b241ec3c49331f393ee928245bb943a036f9e917bee099be",
+      "fingerprint": "3bd5f9fba8c4db84e994ed45e1a8bb829b2ce48a6f6b6eb1dde788f219b0786a",
+      "characters": 25,
+      "target": "P06-M44-010",
+      "line_id": "P06-M44-010",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "(No verbal communication)",
+      "credits_estimate": 25
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[whispers] You are…",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "92e02df2f7db574a7ae31b6fb97b0d478c279da85ac954e3f4560f46baec8f66",
+      "fingerprint": "512972aa925e8e1ecd9d87f4cc5193a9ce6773e647945a32669b6c7701b3e2b6",
+      "characters": 19,
+      "target": "P06-M44-012",
+      "line_id": "P06-M44-012",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "You are…",
+      "credits_estimate": 19
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[whispers] You are… disgusting…",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "22fce9618183e8e39c5a42b4fa836cd1c342e25aac045e87a53023042ea8767b",
+      "fingerprint": "93da975ee62e92af7a9162969a018d8e831a68f5c00914a44206ee0cf6b0bb47",
+      "characters": 31,
+      "target": "P06-M44-015",
+      "line_id": "P06-M44-015",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "You are… disgusting…",
+      "credits_estimate": 31
+    }
+  ],
+  "characters": 1093,
+  "credits_estimate": 1093,
+  "notes": [
+    "Trần part: đã dùng/giữ 0/10000 credit"
+  ]
+}

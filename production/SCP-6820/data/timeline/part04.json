@@ -1,8 +1,8 @@
 {
   "part": "P04",
-  "built_at": "2026-12-05T15:54:21+00:00",
+  "built_at": "2026-12-06T10:03:18+00:00",
   "provisional": false,
-  "inputs_hash": "89fdf65448876e4d",
+  "inputs_hash": "6ef0230d3a1cc97d",
   "settings": {
     "gap_same_speaker_s": 0.3,
     "gap_speaker_change_s": 0.45,
@@ -21,13 +21,13 @@
   "audio": {
     "file": "production/SCP-6820/voice/assembled/part04.wav",
     "sample_rate": 24000,
-    "duration_s": 741.894,
-    "sha256": "78fa2f68a138b0f5b9cb076daa65466faec60d055b2051963182452aac887028",
+    "duration_s": 742.294,
+    "sha256": "793726f134af834c1a1f3f5b5fa758e99b70996ca3eccc085524554a9d9387f0",
     "stems": [
       {
         "role": "NARRATOR",
         "file": "production/SCP-6820/voice/assembled/stems/part04/part04.NARRATOR.wav",
-        "sha256": "78fa2f68a138b0f5b9cb076daa65466faec60d055b2051963182452aac887028"
+        "sha256": "793726f134af834c1a1f3f5b5fa758e99b70996ca3eccc085524554a9d9387f0"
       }
     ]
   },
@@ -784,12 +784,12 @@
       "line_id": "P04-M30-002",
       "scene": "M30",
       "role": "NARRATOR",
-      "take": 1,
+      "take": 3,
       "estimated": false,
       "start_s": 642.474,
-      "end_s": 659.894,
+      "end_s": 660.294,
       "speech_start_s": 642.474,
-      "speech_end_s": 659.774
+      "speech_end_s": 660.174
     },
     {
       "line_id": "P04-M30-003",
@@ -797,10 +797,10 @@
       "role": "NARRATOR",
       "take": 1,
       "estimated": false,
-      "start_s": 660.194,
-      "end_s": 663.114,
-      "speech_start_s": 660.194,
-      "speech_end_s": 662.994
+      "start_s": 660.594,
+      "end_s": 663.514,
+      "speech_start_s": 660.594,
+      "speech_end_s": 663.394
     },
     {
       "line_id": "P04-M30-004",
@@ -808,10 +808,10 @@
       "role": "NARRATOR",
       "take": 1,
       "estimated": false,
-      "start_s": 663.414,
-      "end_s": 680.014,
-      "speech_start_s": 663.414,
-      "speech_end_s": 679.894
+      "start_s": 663.814,
+      "end_s": 680.414,
+      "speech_start_s": 663.814,
+      "speech_end_s": 680.294
     },
     {
       "line_id": "P04-M30-005",
@@ -819,10 +819,10 @@
       "role": "NARRATOR",
       "take": 1,
       "estimated": false,
-      "start_s": 680.314,
-      "end_s": 681.674,
-      "speech_start_s": 680.314,
-      "speech_end_s": 681.554
+      "start_s": 680.714,
+      "end_s": 682.074,
+      "speech_start_s": 680.714,
+      "speech_end_s": 681.954
     },
     {
       "line_id": "P04-M30-006",
@@ -830,10 +830,10 @@
       "role": "NARRATOR",
       "take": 1,
       "estimated": false,
-      "start_s": 681.974,
-      "end_s": 702.854,
-      "speech_start_s": 681.974,
-      "speech_end_s": 702.734
+      "start_s": 682.374,
+      "end_s": 703.254,
+      "speech_start_s": 682.374,
+      "speech_end_s": 703.134
     },
     {
       "line_id": "P04-M30-007",
@@ -841,10 +841,10 @@
       "role": "NARRATOR",
       "take": 1,
       "estimated": false,
-      "start_s": 703.154,
-      "end_s": 712.814,
-      "speech_start_s": 703.154,
-      "speech_end_s": 712.694
+      "start_s": 703.554,
+      "end_s": 713.214,
+      "speech_start_s": 703.554,
+      "speech_end_s": 713.094
     },
     {
       "line_id": "P04-M30-008",
@@ -852,10 +852,10 @@
       "role": "NARRATOR",
       "take": 1,
       "estimated": false,
-      "start_s": 713.114,
-      "end_s": 719.794,
-      "speech_start_s": 713.114,
-      "speech_end_s": 719.674
+      "start_s": 713.514,
+      "end_s": 720.194,
+      "speech_start_s": 713.514,
+      "speech_end_s": 720.074
     },
     {
       "line_id": "P04-M30-009",
@@ -863,10 +863,10 @@
       "role": "NARRATOR",
       "take": 1,
       "estimated": false,
-      "start_s": 720.094,
-      "end_s": 730.374,
-      "speech_start_s": 720.094,
-      "speech_end_s": 730.254
+      "start_s": 720.494,
+      "end_s": 730.774,
+      "speech_start_s": 720.494,
+      "speech_end_s": 730.654
     },
     {
       "line_id": "P04-M30-010",
@@ -874,10 +874,10 @@
       "role": "NARRATOR",
       "take": 1,
       "estimated": false,
-      "start_s": 730.674,
-      "end_s": 731.314,
-      "speech_start_s": 730.674,
-      "speech_end_s": 731.314
+      "start_s": 731.074,
+      "end_s": 731.714,
+      "speech_start_s": 731.074,
+      "speech_end_s": 731.714
     },
     {
       "line_id": "P04-M30-011",
@@ -885,10 +885,10 @@
       "role": "NARRATOR",
       "take": 1,
       "estimated": false,
-      "start_s": 731.614,
-      "end_s": 741.894,
-      "speech_start_s": 731.614,
-      "speech_end_s": 741.774
+      "start_s": 732.014,
+      "end_s": 742.294,
+      "speech_start_s": 732.014,
+      "speech_end_s": 742.174
     }
   ],
   "gaps": [
@@ -2567,247 +2567,247 @@
     {
       "line_id": "P04-M30-002",
       "start_s": 642.474,
-      "end_s": 646.11,
+      "end_s": 646.196,
       "text": "SCP-001-KATE is a single page\nin the Foundation's database.",
-      "cps": 16.2,
+      "cps": 15.9,
       "n": 206
     },
     {
       "line_id": "P04-M30-002",
-      "start_s": 646.19,
-      "end_s": 649.654,
+      "start_s": 646.276,
+      "end_s": 649.964,
       "text": "According to its own file,\nany statement of fact written",
-      "cps": 16.2,
+      "cps": 15.2,
       "n": 207
     },
     {
       "line_id": "P04-M30-002",
-      "start_s": 649.734,
-      "end_s": 652.804,
+      "start_s": 650.044,
+      "end_s": 653.054,
       "text": "on that page becomes objectively true,\nthe moment it is saved.",
-      "cps": 20.2,
+      "cps": 20.6,
       "n": 208
     },
     {
       "line_id": "P04-M30-002",
-      "start_s": 652.884,
-      "end_s": 658.214,
+      "start_s": 653.134,
+      "end_s": 657.784,
       "text": "The woman who discovered it wrote a few\nlines about herself, pressed save,",
-      "cps": 13.9,
+      "cps": 15.9,
       "n": 209
     },
     {
       "line_id": "P04-M30-002",
-      "start_s": 658.294,
-      "end_s": 659.774,
+      "start_s": 657.864,
+      "end_s": 660.174,
       "text": "and was never found again.",
-      "cps": 17.6,
+      "cps": 11.3,
       "n": 210
     },
     {
       "line_id": "P04-M30-003",
-      "start_s": 660.194,
-      "end_s": 662.994,
+      "start_s": 660.594,
+      "end_s": 663.394,
       "text": "Into that safeguarded file,\nthey type two sentences.",
       "cps": 18.6,
       "n": 211
     },
     {
       "line_id": "P04-M30-004",
-      "start_s": 663.414,
-      "end_s": 666.084,
+      "start_s": 663.814,
+      "end_s": 666.484,
       "text": "AKF-A, SCP-6820,\nand SCP-6820-A will immediately",
       "cps": 18.0,
       "n": 212
     },
     {
       "line_id": "P04-M30-004",
-      "start_s": 666.164,
-      "end_s": 671.838,
+      "start_s": 666.564,
+      "end_s": 672.238,
       "text": "and entirely be removed from existence\nupon the saving of this document.",
       "cps": 12.7,
       "n": 213
     },
     {
       "line_id": "P04-M30-004",
-      "start_s": 671.918,
-      "end_s": 676.256,
+      "start_s": 672.318,
+      "end_s": 676.656,
       "text": "The area physically occupied by AKF-A\nand SCP-6820 will be filled",
       "cps": 15.0,
       "n": 214
     },
     {
       "line_id": "P04-M30-004",
-      "start_s": 676.336,
-      "end_s": 679.894,
+      "start_s": 676.736,
+      "end_s": 680.294,
       "text": "with the material\nthat was excavated from it.",
       "cps": 12.6,
       "n": 215
     },
     {
       "line_id": "P04-M30-005",
-      "start_s": 680.314,
-      "end_s": 681.554,
+      "start_s": 680.714,
+      "end_s": 681.954,
       "text": "The file was then saved.",
       "cps": 19.4,
       "n": 216
     },
     {
       "line_id": "P04-M30-006",
-      "start_s": 681.974,
-      "end_s": 685.454,
+      "start_s": 682.374,
+      "end_s": 685.854,
       "text": "Sections C through H\nof the chamber are violently,",
       "cps": 14.4,
       "n": 217
     },
     {
       "line_id": "P04-M30-006",
-      "start_s": 685.534,
-      "end_s": 687.071,
+      "start_s": 685.934,
+      "end_s": 687.471,
       "text": "haphazardly replaced with soil.",
       "cps": 20.2,
       "n": 218
     },
     {
       "line_id": "P04-M30-006",
-      "start_s": 687.151,
-      "end_s": 690.514,
+      "start_s": 687.551,
+      "end_s": 690.914,
       "text": "The hyperdense beams and metal\nframes left from earlier efforts bend",
       "cps": 20.2,
       "n": 219
     },
     {
       "line_id": "P04-M30-006",
-      "start_s": 690.594,
-      "end_s": 693.534,
+      "start_s": 690.994,
+      "end_s": 693.934,
       "text": "and collapse under the pressure,",
       "cps": 10.9,
       "n": 220
     },
     {
       "line_id": "P04-M30-006",
-      "start_s": 693.614,
-      "end_s": 697.114,
+      "start_s": 694.014,
+      "end_s": 697.514,
       "text": "and the underground levels\nof Site One are badly damaged.",
       "cps": 16.3,
       "n": 221
     },
     {
       "line_id": "P04-M30-006",
-      "start_s": 697.194,
-      "end_s": 701.084,
+      "start_s": 697.594,
+      "end_s": 701.484,
       "text": "More than fifty million cubic meters\nwere dug out to build this place.",
       "cps": 18.0,
       "n": 222
     },
     {
       "line_id": "P04-M30-006",
-      "start_s": 701.164,
-      "end_s": 702.734,
+      "start_s": 701.564,
+      "end_s": 703.134,
       "text": "The ground has come back.",
       "cps": 15.9,
       "n": 223
     },
     {
       "line_id": "P04-M30-007",
-      "start_s": 703.154,
-      "end_s": 706.944,
+      "start_s": 703.554,
+      "end_s": 707.344,
       "text": "Then excavators force their way\ninto Sections A and B.",
       "cps": 14.2,
       "n": 224
     },
     {
       "line_id": "P04-M30-007",
-      "start_s": 707.024,
-      "end_s": 710.634,
+      "start_s": 707.424,
+      "end_s": 711.034,
       "text": "Inside, there is absolutely\nno discernible change.",
       "cps": 13.9,
       "n": 225
     },
     {
       "line_id": "P04-M30-007",
-      "start_s": 710.714,
-      "end_s": 712.694,
+      "start_s": 711.114,
+      "end_s": 713.094,
       "text": "Not to the two Sections. Not to SCP-6820.",
       "cps": 20.7,
       "n": 226
     },
     {
       "line_id": "P04-M30-008",
-      "start_s": 713.114,
-      "end_s": 717.444,
+      "start_s": 713.514,
+      "end_s": 717.844,
       "text": "A molecular analysis finds traces\nof minerals and organic compounds,",
       "cps": 15.7,
       "n": 227
     },
     {
       "line_id": "P04-M30-008",
-      "start_s": 717.524,
-      "end_s": 719.674,
+      "start_s": 717.924,
+      "end_s": 720.074,
       "text": "scattered among the atoms of the chamber.",
       "cps": 19.1,
       "n": 228
     },
     {
       "line_id": "P04-M30-009",
-      "start_s": 720.094,
-      "end_s": 721.954,
+      "start_s": 720.494,
+      "end_s": 722.354,
       "text": "And the KATE file is gone.",
       "cps": 14.0,
       "n": 229
     },
     {
       "line_id": "P04-M30-009",
-      "start_s": 722.034,
-      "end_s": 726.124,
+      "start_s": 722.434,
+      "end_s": 726.524,
       "text": "It is missing from Site One's DEEPWELL\narchive, and from every backup.",
       "cps": 17.1,
       "n": 230
     },
     {
       "line_id": "P04-M30-009",
-      "start_s": 726.204,
-      "end_s": 730.254,
+      "start_s": 726.604,
+      "end_s": 730.654,
       "text": "As far as the records go,\nsuch a file has never been in circulation.",
       "cps": 16.8,
       "n": 231
     },
     {
       "line_id": "P04-M30-010",
-      "start_s": 730.674,
-      "end_s": 731.474,
+      "start_s": 731.074,
+      "end_s": 731.874,
       "text": "Abhorrent.",
       "cps": 12.5,
       "n": 232
     },
     {
       "line_id": "P04-M30-011",
-      "start_s": 731.614,
-      "end_s": 734.114,
+      "start_s": 732.014,
+      "end_s": 734.514,
       "text": "Six attempts,\nand the weapon is still there.",
       "cps": 17.6,
       "n": 233
     },
     {
       "line_id": "P04-M30-011",
-      "start_s": 734.194,
-      "end_s": 736.214,
+      "start_s": 734.594,
+      "end_s": 736.614,
       "text": "The next record carries a date.",
       "cps": 15.3,
       "n": 234
     },
     {
       "line_id": "P04-M30-011",
-      "start_s": 736.294,
-      "end_s": 739.194,
+      "start_s": 736.694,
+      "end_s": 739.594,
       "text": "January the seventh,\ntwo thousand twenty-two.",
       "cps": 15.5,
       "n": 235
     },
     {
       "line_id": "P04-M30-011",
-      "start_s": 739.274,
-      "end_s": 741.774,
+      "start_s": 739.674,
+      "end_s": 742.174,
       "text": "It is the transcript\nof an emergency conference.",
       "cps": 19.2,
       "n": 236
@@ -2833,6 +2833,6 @@
   ],
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-05T15:54:21+00:00",
-  "revision": 6
+  "updated_at": "2026-12-06T10:03:18+00:00",
+  "revision": 9
 }

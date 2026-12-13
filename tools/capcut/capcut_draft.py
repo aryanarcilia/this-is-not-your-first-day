@@ -249,8 +249,12 @@ class Draft:
 
     # ---------- text ----------
     def text(self, runs, start, end, x=W / 2, y=H / 2, size=8, kind="text", anim="Fade In",
-             anim_out=None, align=1, alpha=1.0, stroke=False, lane=None):
-        """runs: str or list of (text, '#RRGGBB'). Default colour #C9CED1."""
+             anim_out=None, align=1, alpha=1.0, stroke=False, lane=None, font=None):
+        """runs: str or list of (text, '#RRGGBB'). Default colour #C9CED1.
+        font: a name in templates.json "fonts" (harvested from a user draft), else the system font."""
+        fnt = T["fonts"][font] if font else None
+        fpath = os.path.expanduser(fnt["font"]["path"]) if fnt else SYSFONT
+        fid = fnt["font"]["resource_id"] if fnt else ""
         if isinstance(runs, str):
             runs = [(runs, "#C9CED1")]
         txt = "".join(r[0] for r in runs)
@@ -262,7 +266,9 @@ class Draft:
             n = len(s.encode("utf-16-le")) // 2
             st = {"fill": {"alpha": 1.0, "content": {"render_type": "solid",
                                                       "solid": {"alpha": 1.0, "color": rgb(col)}}},
-                  "font": {"id": "", "path": SYSFONT}, "range": [i, i + n], "size": size}
+                  "font": {"id": fid, "path": fpath}, "range": [i, i + n], "size": size}
+            if fnt and fnt.get("bold"):
+                st["bold"] = True
             if stroke:
                 st["strokes"] = [{"content": {"render_type": "solid",
                                               "solid": {"alpha": 1.0, "color": [0, 0, 0]}},
@@ -270,10 +276,15 @@ class Draft:
             styles.append(st)
             i += n
         tm["content"] = json.dumps({"styles": styles, "text": txt}, ensure_ascii=False)
-        tm.update(base_content="", recognize_text="", fonts=[], font_path=SYSFONT,
-                  font_resource_id="", font_title="none", font_size=float(size),
+        fonts = []
+        if fnt:
+            fonts = [dict(fnt["font"], id=U(), path=fpath)]
+        tm.update(base_content="", recognize_text="", fonts=fonts, font_path=fpath,
+                  font_resource_id=fid, font_title="none", font_size=float(size),
                   text_color=runs[0][1], alignment=align, line_max_width=0.9,
                   border_color="#000000" if stroke else "", border_width=0.06 if stroke else 0.08)
+        if fnt and fnt.get("bold"):
+            tm["bold_width"] = fnt.get("bold_width", 0.008)
         self.mats["texts"].append(tm)
         dur = us(end) - us(start)
         anims = []

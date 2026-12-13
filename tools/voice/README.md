@@ -128,3 +128,39 @@ unique filenames, and will not replay a consumed batch. For failed/interrupted
 batches inspect kept results, then create/approve a new batch for missing voices.
 The Studio deliberately has no long-running render endpoint: execution remains
 sequential CLI/assistant work outside the HTTP writer's 120-second timeout.
+
+## ElevenLabs provider (2026-12-06)
+
+Plan: `production/ELEVENLABS_INTEGRATION_PLAN.md`. Code: `elevenlabs.py`
+(API, preview/approve/execute, ledger, post-processing), `delivery.py` (tag
+lint). Tests: `tools/tests/test_elevenlabs.py` (network mocked).
+
+- A role is `provider: aryice` (default) or `elevenlabs` (`voice` = ElevenLabs
+  voice ID, `model_id` pinned, default `eleven_v4`; `voice_settings` null = not sent).
+  Roles with rendered takes cannot switch provider without `--force-recast`.
+- **Tags only for ElevenLabs roles**: `voice/delivery/partNN.md` →
+  `voice_tool.py delivery`. The Aryice path refuses any `[tag]`.
+- Key: `ELEVENLABS_API_KEY` in this folder's `.env`.
+- Output `pcm_24000` → WAV 24 kHz mono (same rate as Aryice), plus character
+  alignment JSON.
+
+```sh
+python3 tools/voice/voice_tool.py el preflight --episode SCP-XXXX                 # GET only
+python3 tools/voice/voice_tool.py el search --episode SCP-XXXX --role ROLE_X --gender female --age young --previews 10
+python3 tools/voice/voice_tool.py el shortlist --episode SCP-XXXX --role ROLE_X --search <file> --pick ID1,ID2 --why "ID1=..." --propose ID1
+python3 tools/voice/voice_tool.py el add --episode SCP-XXXX --role ROLE_X --voice ID1 --confirm   # voice slot, no credits
+python3 tools/voice/voice_tool.py cast --episode SCP-XXXX --role ROLE_X --provider elevenlabs --voice ID1 --approve   # user's word
+python3 tools/voice/voice_tool.py delivery --episode SCP-XXXX --part N [--check]
+python3 tools/voice/voice_tool.py audition --episode SCP-XXXX --part N --role ROLE_X --line ID --provider elevenlabs --voices ID1,ID2 [--delivery "[tag] ..."]
+python3 tools/voice/voice_tool.py synth --episode SCP-XXXX --part N --dry-run      # writes data/voice_runs/partNN/preview-vN.json
+python3 tools/voice/voice_tool.py el approve --preview <file> --code <CODE> --user-said "<user's chat reply>"   # only from the user's own message
+# (or, without --code, the user approves in their interactive terminal)
+python3 tools/voice/voice_tool.py synth --episode SCP-XXXX --part N --preview <file> --confirm
+python3 tools/voice/voice_tool.py el status --episode SCP-XXXX
+```
+
+Safety: preview = exact bytes + fingerprint; any change to script, delivery,
+cast, model or pronunciation invalidates it. Execute: lock, ledger before/after
+each POST, quota read before each POST, approved ceiling and part ceiling
+(`voice_cast.json → elevenlabs.part_credit_ceiling`, default 10,000), no POST
+retry, a `request-starting` entry blocks until the user settles Usage by hand.

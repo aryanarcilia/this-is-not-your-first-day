@@ -1,0 +1,335 @@
+{
+  "title": "SCP-6820 P06 · chọn giọng vai mới",
+  "rounds": [
+    {
+      "id": "v1",
+      "date": "2026-12-12",
+      "heading": "P06 · mẫu thư viện miễn phí cho ROLE_ENTITY và Dr. ██████",
+      "context": "Đây là mẫu demo chung của từng giọng trong thư viện ElevenLabs, không phải thoại của mình. Chưa tốn credit.\n- Nghe để loại giọng sai chất; mỗi vai giữ 1–2 giọng vào vòng sau.\n- Vòng sau thu thử câu thật (khổ thơ + một câu log), đặt cạnh orbit, có tốn credit và cần mã duyệt.\n- Giới tính: bài SCP-682 dùng \"it\", không ghi giới tính; chọn giọng trầm thấp là lựa chọn sáng tác. Dr. ██████ bài gốc không nói; chọn nam để khác rõ Genevieve.",
+      "feedback": null,
+      "question": "Mỗi vai giữ giọng nào (1–2 giọng) để thu thử câu thật?",
+      "replies": [
+        "ENTITY: Branok, Mortimer; DOCTOR: Christian",
+        "ENTITY: tìm lại — [chất giọng muốn]"
+      ],
+      "groups": [
+        {
+          "title": "ROLE_ENTITY · giọng của 6820-A / 682",
+          "text": "Khi nào: M39, cả 13 khổ thơ (\"this state is intriguing…\", \"…of true hatred\"); M44, log: \"You are… (Incomprehensible)\", \"You are… disgusting…\".\nCần: trầm, thấp, chậm, bình thản mà nguy hiểm; không gầm, phải nghe rõ chữ. Log: khàn, đứt (682-B: cổ họng hỏng). Phải khác hẳn người dẫn orbit.\nĐề xuất: Branok (cổ xưa, sạn, chậm). Nếu thấy quá \"phản diện hoạt hình\": Mortimer (trầm lặng nhất)."
+        },
+        {
+          "title": "ROLE_DOCTOR_UNKNOWN · Dr. ██████",
+          "text": "Khi nào: M44, một câu trong log: \"That microphone has only so much gain, move it closer to it!\" (nói với Genevieve).\nCần: nam trung niên, gấp, dứt khoát, như người đứng ngoài buồng; khác Genevieve (nữ, Aryice) và người dẫn.\nĐề xuất: Christian."
+        }
+      ],
+      "media": [
+        {
+          "label": "Branok (đề xuất)",
+          "file": "P06_voice_review/ENTITY_Branok.mp3",
+          "note": "Nam, trầm, sạn, chậm, có chủ ý; mô tả: cổ xưa, đe doạ",
+          "group": 0
+        },
+        {
+          "label": "Mortimer",
+          "file": "P06_voice_review/ENTITY_Mortimer.mp3",
+          "note": "Nam lớn tuổi, trầm, bình thản, hơi khàn, giọng trung tính; mẫu nhỏ (−11 dB), nghe to lên chút",
+          "group": 0
+        },
+        {
+          "label": "Saurom Blackmouth",
+          "file": "P06_voice_review/ENTITY_Saurom.mp3",
+          "note": "Nam, điện ảnh, trầm vang; có thể thì thầm",
+          "group": 0
+        },
+        {
+          "label": "Obsidian",
+          "file": "P06_voice_review/ENTITY_Obsidian.mp3",
+          "note": "Nam, trầm sạn, lạnh khi nói nhỏ",
+          "group": 0
+        },
+        {
+          "label": "Whispered Truths",
+          "file": "P06_voice_review/ENTITY_WhisperedTruths.mp3",
+          "note": "Nam, thì thầm bí ẩn, hợp đọc thơ; có thể quá ấm",
+          "group": 0
+        },
+        {
+          "label": "Lord Nyx",
+          "file": "P06_voice_review/ENTITY_LordNyx.mp3",
+          "note": "Nam, cực trầm, kiểu quái vật; mốc so sánh, dễ quá đà",
+          "group": 0
+        },
+        {
+          "label": "Christian (đề xuất)",
+          "file": "P06_voice_review/DOCTOR_Christian.mp3",
+          "note": "Nam Mỹ trung niên, nghiêm",
+          "group": 1
+        },
+        {
+          "label": "Peter",
+          "file": "P06_voice_review/DOCTOR_Peter.mp3",
+          "note": "Nam Mỹ trung niên, dứt khoát",
+          "group": 1
+        },
+        {
+          "label": "Hank",
+          "file": "P06_voice_review/DOCTOR_Hank.mp3",
+          "note": "Nam Mỹ trung niên, tự nhiên như hội thoại",
+          "group": 1
+        },
+        {
+          "label": "Michael C. Vincent",
+          "file": "P06_voice_review/DOCTOR_MichaelCV.mp3",
+          "note": "Nam Mỹ trung niên, rõ, biểu cảm; trầm ấm, có thể gần người dẫn",
+          "group": 1
+        }
+      ],
+      "at": null,
+      "verdict": "Bỏ vai ROLE_DOCTOR_UNKNOWN (lượt kể lại bằng NARRATOR); ENTITY: thu thử cả 6 giọng trên câu thật (user 2026-12-12)"
+    },
+    {
+      "id": "v2",
+      "date": "2026-12-12",
+      "heading": "P06 · ROLE_ENTITY thu thử câu thật: khổ cuối, nhịp true… hatred",
+      "context": "Câu thật P06-M39-014, đọc theo nhịp đã duyệt: \"finally... you have proven worthy of... true... hatred.\" Tag [slowly] (chưa từng nghe trên kênh). eleven_v4, mã A197F1 (~384 credit).\n- Mọi file đã chuẩn hoá cùng độ lớn (−16 LUFS) để so công bằng; bản gốc giữ trong voice/auditions/ROLE_ENTITY/.\n- Player đầu là người dẫn orbit (P05-M36-019) để nghe độ tương phản.\n- Đây là âm thanh thô: chưa có hạ cao độ / vang / Glitchy trong CapCut.",
+      "feedback": "User: \"Dùng 1 câu thử r generate các giọng đọc câu đó để tôi nghe thử\"; bỏ vai bác sĩ.\n- Đã thu 6 giọng trên cùng một câu.",
+      "question": "Giọng nào cho ROLE_ENTITY (cả thơ và log)? Nhịp \"true… hatred\" đã đủ nặng chưa?",
+      "replies": [
+        "ENTITY: Branok; nhịp ok",
+        "ENTITY: [tên]; nhịp: cần ngừng dài hơn / tách take riêng",
+        "ENTITY: thử lại [tên] với tag [cold] / [whispers]"
+      ],
+      "groups": [],
+      "media": [
+        {
+          "label": "Người dẫn orbit (tham chiếu)",
+          "file": "P06_voice_review/v2_NARRATOR_orbit_ref.wav",
+          "note": "Câu kết P05: \"The transcript ends there…\" — chỉ để so độ tương phản"
+        },
+        {
+          "label": "Branok (đề xuất)",
+          "file": "P06_voice_review/v2_ENTITY_Branok.wav",
+          "note": "00:00 finally…\n00:04 true… hatred (có 3 khoảng ngừng rõ nhất trong 6 giọng)"
+        },
+        {
+          "label": "Mortimer",
+          "file": "P06_voice_review/v2_ENTITY_Mortimer.wav",
+          "note": "00:00 finally…\n00:03,6 true… hatred"
+        },
+        {
+          "label": "Saurom Blackmouth",
+          "file": "P06_voice_review/v2_ENTITY_Saurom.wav",
+          "note": "00:00 finally…\n00:03,7 true… hatred"
+        },
+        {
+          "label": "Obsidian",
+          "file": "P06_voice_review/v2_ENTITY_Obsidian.wav",
+          "note": "00:00 finally…\nĐo máy: không thấy khoảng ngừng nào ≥ 0,3 s — có thể đọc liền, nghe kỹ chỗ true/hatred"
+        },
+        {
+          "label": "Whispered Truths",
+          "file": "P06_voice_review/v2_ENTITY_WhisperedTruths.wav",
+          "note": "00:00 finally…\n00:03,7 true… hatred"
+        },
+        {
+          "label": "Lord Nyx",
+          "file": "P06_voice_review/v2_ENTITY_LordNyx.wav",
+          "note": "00:00 finally…\nĐo máy: không có khoảng ngừng ≥ 0,3 s; bản gốc nhỏ (đỉnh −10 dB)"
+        }
+      ],
+      "at": null,
+      "verdict": "Nghiêng Lord Nyx (khàn); cần thử thêm khổ thơ và câu log so với Branok (user 2026-12-12)"
+    },
+    {
+      "id": "v3",
+      "date": "2026-12-12",
+      "heading": "P06 · Lord Nyx so với Branok: một khổ thơ trọn và câu log",
+      "context": "Hai câu thật, mỗi câu hai giọng, đã chuẩn hoá −16 LUFS. eleven_v4, mã FD2AF3 + 88D33E.\n- Khổ 1 (P06-M39-002), tag [slowly]: nghe giọng có rõ chữ suốt một khổ và vẫn trầm lặng không.\n- Log (P06-M44-015) \"You are… disgusting…\", tag [whispers]: câu khàn, đứt.\n- Âm thanh thô, chưa xử lý CapCut.",
+      "feedback": "User: \"Giọng Lord Nyx thì nghe có cảm giác khàn, theo bạn có phù hợp không?\"\n- Thu cùng hai câu cho Lord Nyx và Branok để so.",
+      "question": "Chọn giọng ROLE_ENTITY cho cả thơ và log: Lord Nyx hay Branok?",
+      "replies": [
+        "ENTITY: Lord Nyx",
+        "ENTITY: Branok",
+        "ENTITY: Branok, log thêm khàn khi dựng"
+      ],
+      "groups": [
+        {
+          "title": "Khổ 1 · thơ",
+          "text": "Khi nào: M39, khổ đầu, ngay sau câu người dẫn về kiểu chữ đỏ.\nCâu: \"this state is intriguing / no natural laws bind this form / only those of the mind\".\nCần: rõ chữ, chậm, bình thản mà nguy hiểm."
+        },
+        {
+          "title": "Log · You are… disgusting…",
+          "text": "Khi nào: M44, ngay sau khi Genevieve đưa micro lại gần, trước khi buồng ngập axit.\nCần: khàn, đứt, gần micro."
+        }
+      ],
+      "media": [
+        {
+          "label": "Lord Nyx",
+          "file": "P06_voice_review/v3_ENTITY_LordNyx_p11.wav",
+          "note": "00:00 this state is intriguing\nĐo máy: không có chỗ lặng ≥ 0,25 s (tiếng khàn liền cả câu)",
+          "group": 0
+        },
+        {
+          "label": "Branok",
+          "file": "P06_voice_review/v3_ENTITY_Branok_p11.wav",
+          "note": "00:00 this state is intriguing\n00:02,6 ngừng 0,6 s → no natural laws…\n00:05,8 ngừng 0,5 s → only those of the mind",
+          "group": 0
+        },
+        {
+          "label": "Lord Nyx",
+          "file": "P06_voice_review/v3_ENTITY_LordNyx_p12.wav",
+          "note": "00:00 You are… disgusting…",
+          "group": 1
+        },
+        {
+          "label": "Branok",
+          "file": "P06_voice_review/v3_ENTITY_Branok_p12.wav",
+          "note": "00:00 You are…\n00:01,0 ngừng 0,3 s → disgusting…",
+          "group": 1
+        }
+      ],
+      "at": null,
+      "verdict": "Branok cho cả thơ và log; log thêm khàn khi dựng (user 2026-12-12)"
+    },
+    {
+      "id": "v4",
+      "date": "2026-12-12",
+      "heading": "PA-B: 4 câu người dẫn mới/sửa + cả part theo thứ tự mới",
+      "context": "PA-B (user duyệt): bài thơ chuyển xuống cuối làm kết; M40 bỏ. Chỉ 4 câu NARRATOR (orbit, Aryice) được thu mới; mọi take khác giữ nguyên bản đã duyệt. Nghe: chữ có đúng không, nhịp có khớp vai trò dẫn vào thơ không. Bản ghép part06.wav là giọng khô theo thứ tự mới (chưa nhạc, chưa nới khoảng nghỉ cao trào: phần đó làm ở CapCut).",
+      "feedback": null,
+      "question": "4 take mới đạt chưa? Thứ tự mới nghe liền mạch không?",
+      "replies": [
+        "duyệt 4 take PA-B",
+        "retake <ID>: <lý do>"
+      ],
+      "groups": [
+        {
+          "title": "4 câu mới/sửa",
+          "text": "Mỗi câu một player; mã ID để trả lời retake."
+        },
+        {
+          "title": "Cả part theo thứ tự mới",
+          "text": "07:27, giọng khô. Thơ từ 6:01 tới hết."
+        }
+      ],
+      "media": [
+        {
+          "label": "P06-M38 (ID P06-M39-001) — Under that word comes the result… (sau Apotheosis)",
+          "file": "P06_voice_review/v4_VO-NARR-P06-M39-001-t02.wav",
+          "note": "Mới: hứa quay lại phần kết quả ở cuối. Timeline 0:40.7",
+          "group": 0
+        },
+        {
+          "label": "P06-M41-004 — Below the result, after a long stretch…",
+          "file": "P06_voice_review/v4_VO-NARR-P06-M41-004-t01.wav",
+          "note": "Sửa chữ: the last line → the result. Timeline 0:51.2",
+          "group": 0
+        },
+        {
+          "label": "P06-M45-003 — In the elevator, Genevieve said… SCP-055.",
+          "file": "P06_voice_review/v4_VO-NARR-P06-M45-003-t01.wav",
+          "note": "Mới: câu dựng cho thơ. Nghe cách đọc 6820-A, 3125, Noösphere, SCP-055. Timeline 5:30.9",
+          "group": 0
+        },
+        {
+          "label": "P06-M39-015 — So here, at last, is the result…",
+          "file": "P06_voice_review/v4_VO-NARR-P06-M39-015-t01.wav",
+          "note": "Sửa: câu mở bài thơ (cuối part). Timeline 5:50.1",
+          "group": 0
+        },
+        {
+          "label": "part06.wav (PA-B)",
+          "file": "P06_voice_review/v4_part06.wav",
+          "note": "M37 → M38 → M41 → M42 → M43 → M44 → M45 → M39",
+          "group": 1
+        }
+      ],
+      "at": null,
+      "verdict": "Duyệt P06-M39-001, P06-M45-003, P06-M39-015 và thứ tự mới; P06-M41-004 retake: sau 'empty page' dư chữ 'page' (user 2026-12-12)"
+    },
+    {
+      "id": "v5",
+      "date": "2026-12-12",
+      "heading": "Retake P06-M41-004",
+      "context": "Chữ mới: \"Below the result, after a long stretch of empty page, an error appears: another file is available, click to view.\" (bỏ \"the page reports\").",
+      "feedback": "User: \"P06-M41-004: sau Empty page bị dư 1 chữ page > generate lại\"",
+      "question": "Take mới đạt chưa?",
+      "replies": [
+        "duyệt M41-004",
+        "retake M41-004: <lý do>"
+      ],
+      "groups": [
+        {
+          "title": "Retake",
+          "text": "Timeline ~0:51"
+        }
+      ],
+      "media": [
+        {
+          "label": "P06-M41-004 t02",
+          "file": "P06_voice_review/v5_VO-NARR-P06-M41-004-t02.wav",
+          "note": "6,9 s",
+          "group": 0
+        }
+      ],
+      "at": null,
+      "verdict": "Retake: t02 bỏ mất 'click to view' (user 2026-12-12; lần 'duyệt M41-004' trước đó user đã rút lại)"
+    },
+    {
+      "id": "v6",
+      "date": "2026-12-12",
+      "heading": "Retake P06-M41-004 lần 2",
+      "context": "Chữ kịch bản không đổi. Chỉ phần đọc thêm '...' trước 'click to view' (spoken-only) để giọng dừng một nhịp rồi đọc nốt. Đo máy: 4 cụm tiếng, cụm cuối 6,29–7,04 s.",
+      "feedback": "User: \"Nó bỏ click to view\"",
+      "question": "Lần này có đủ 'click to view' không?",
+      "replies": [
+        "duyệt M41-004",
+        "retake M41-004: <lý do>"
+      ],
+      "groups": [
+        {
+          "title": "Retake",
+          "text": "Timeline ~0:51"
+        }
+      ],
+      "media": [
+        {
+          "label": "P06-M41-004 t03",
+          "file": "P06_voice_review/v6_VO-NARR-P06-M41-004-t03.wav",
+          "note": "7,0 s; nghe đoạn cuối",
+          "group": 0
+        }
+      ],
+      "at": null,
+      "verdict": "Hiểu nhầm: user muốn bỏ hẳn 'click to view' khỏi câu, không phải giọng nuốt chữ (user 2026-12-12)"
+    },
+    {
+      "id": "v7",
+      "date": "2026-12-12",
+      "heading": "P06-M41-004: bỏ 'click to view'",
+      "context": "Chữ mới: \"Below the result, after a long stretch of empty page, an error appears: another file is available.\" Trên hình, dòng lỗi vẫn hiện đủ \"ERR: Another file is available. Click to view.\" rồi đổi thành \"Repulsive.\"",
+      "feedback": "User: \"ý tôi là bỏ chữ 'click to view' ở cuối câu\"",
+      "question": "Take t04 đạt chưa?",
+      "replies": [
+        "duyệt M41-004",
+        "retake M41-004: <lý do>"
+      ],
+      "groups": [
+        {
+          "title": "Câu sửa",
+          "text": "Timeline ~0:51"
+        }
+      ],
+      "media": [
+        {
+          "label": "P06-M41-004 t04",
+          "file": "P06_voice_review/v7_VO-NARR-P06-M41-004-t04.wav",
+          "note": "6,1 s",
+          "group": 0
+        }
+      ],
+      "at": null,
+      "verdict": "duyệt M41-004 (user 2026-12-12)"
+    }
+  ]
+}

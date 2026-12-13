@@ -78,6 +78,12 @@ Tên nhân vật (user 2026-12-02, áp toàn dự án): nguồn ghi "Master Para
   là O5-8" (trả ở M25), nên **không cho thấy rõ người**: chỉ cẳng tay, ghế,
   khung cắt. Ánh sáng giống những người khác.
 
+## O5-3 "Sophia" và O5-7, O5-10, O5-12 (SCP-6820 P05, tra 2026-12-10)
+
+- **Nguồn hình:** bài 6820 Addendum V không có ảnh; không có trang canon mô tả ngoại hình các O5 này. Kênh chưa dựng.
+- **O5-3:** nữ ("her worktablet", 6820 L1414); Gears gọi "Sophia" (L1366). Không có đặc điểm ngoại hình. Hình đầu tiên (đề xuất): tóc tối búi thấp, áo khoác dạ màu than, quay lưng. Ảnh giữ đầu tiên thành anchor.
+- **O5-7, O5-10, O5-12:** nguồn không nói giới tính (giọng nam/nữ trong P05 là lựa chọn sáng tác). Hình: áo khoác dài tối giống nhau, đầu và vai chìm trong bóng tối; tên viết bằng chữ trong suốt trên trang (`.no`).
+
 ## Hình nhân vật kênh đã dựng ở tập cũ (để giữ nhất quán nếu họ xuất hiện lại)
 
 Nguồn: draft CapCut SCP-6747, cảnh họp 27:55–33:20.

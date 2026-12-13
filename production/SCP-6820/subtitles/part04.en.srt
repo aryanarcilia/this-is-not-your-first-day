@@ -957,147 +957,147 @@ anomalies that can combine several kinds
 of reality manipulation, all at once.
 
 206
-00:10:42,474 --> 00:10:46,110
+00:10:42,474 --> 00:10:46,196
 SCP-001-KATE is a single page
 in the Foundation's database.
 
 207
-00:10:46,190 --> 00:10:49,654
+00:10:46,276 --> 00:10:49,964
 According to its own file,
 any statement of fact written
 
 208
-00:10:49,734 --> 00:10:52,804
+00:10:50,044 --> 00:10:53,054
 on that page becomes objectively true,
 the moment it is saved.
 
 209
-00:10:52,884 --> 00:10:58,214
+00:10:53,134 --> 00:10:57,784
 The woman who discovered it wrote a few
 lines about herself, pressed save,
 
 210
-00:10:58,294 --> 00:10:59,774
+00:10:57,864 --> 00:11:00,174
 and was never found again.
 
 211
-00:11:00,194 --> 00:11:02,994
+00:11:00,594 --> 00:11:03,394
 Into that safeguarded file,
 they type two sentences.
 
 212
-00:11:03,414 --> 00:11:06,084
+00:11:03,814 --> 00:11:06,484
 AKF-A, SCP-6820,
 and SCP-6820-A will immediately
 
 213
-00:11:06,164 --> 00:11:11,838
+00:11:06,564 --> 00:11:12,238
 and entirely be removed from existence
 upon the saving of this document.
 
 214
-00:11:11,918 --> 00:11:16,256
+00:11:12,318 --> 00:11:16,656
 The area physically occupied by AKF-A
 and SCP-6820 will be filled
 
 215
-00:11:16,336 --> 00:11:19,894
+00:11:16,736 --> 00:11:20,294
 with the material
 that was excavated from it.
 
 216
-00:11:20,314 --> 00:11:21,554
+00:11:20,714 --> 00:11:21,954
 The file was then saved.
 
 217
-00:11:21,974 --> 00:11:25,454
+00:11:22,374 --> 00:11:25,854
 Sections C through H
 of the chamber are violently,
 
 218
-00:11:25,534 --> 00:11:27,071
+00:11:25,934 --> 00:11:27,471
 haphazardly replaced with soil.
 
 219
-00:11:27,151 --> 00:11:30,514
+00:11:27,551 --> 00:11:30,914
 The hyperdense beams and metal
 frames left from earlier efforts bend
 
 220
-00:11:30,594 --> 00:11:33,534
+00:11:30,994 --> 00:11:33,934
 and collapse under the pressure,
 
 221
-00:11:33,614 --> 00:11:37,114
+00:11:34,014 --> 00:11:37,514
 and the underground levels
 of Site One are badly damaged.
 
 222
-00:11:37,194 --> 00:11:41,084
+00:11:37,594 --> 00:11:41,484
 More than fifty million cubic meters
 were dug out to build this place.
 
 223
-00:11:41,164 --> 00:11:42,734
+00:11:41,564 --> 00:11:43,134
 The ground has come back.
 
 224
-00:11:43,154 --> 00:11:46,944
+00:11:43,554 --> 00:11:47,344
 Then excavators force their way
 into Sections A and B.
 
 225
-00:11:47,024 --> 00:11:50,634
+00:11:47,424 --> 00:11:51,034
 Inside, there is absolutely
 no discernible change.
 
 226
-00:11:50,714 --> 00:11:52,694
+00:11:51,114 --> 00:11:53,094
 Not to the two Sections. Not to SCP-6820.
 
 227
-00:11:53,114 --> 00:11:57,444
+00:11:53,514 --> 00:11:57,844
 A molecular analysis finds traces
 of minerals and organic compounds,
 
 228
-00:11:57,524 --> 00:11:59,674
+00:11:57,924 --> 00:12:00,074
 scattered among the atoms of the chamber.
 
 229
-00:12:00,094 --> 00:12:01,954
+00:12:00,494 --> 00:12:02,354
 And the KATE file is gone.
 
 230
-00:12:02,034 --> 00:12:06,124
+00:12:02,434 --> 00:12:06,524
 It is missing from Site One's DEEPWELL
 archive, and from every backup.
 
 231
-00:12:06,204 --> 00:12:10,254
+00:12:06,604 --> 00:12:10,654
 As far as the records go,
 such a file has never been in circulation.
 
 232
-00:12:10,674 --> 00:12:11,474
+00:12:11,074 --> 00:12:11,874
 Abhorrent.
 
 233
-00:12:11,614 --> 00:12:14,114
+00:12:12,014 --> 00:12:14,514
 Six attempts,
 and the weapon is still there.
 
 234
-00:12:14,194 --> 00:12:16,214
+00:12:14,594 --> 00:12:16,614
 The next record carries a date.
 
 235
-00:12:16,294 --> 00:12:19,194
+00:12:16,694 --> 00:12:19,594
 January the seventh,
 two thousand twenty-two.
 
 236
-00:12:19,274 --> 00:12:21,774
+00:12:19,674 --> 00:12:22,174
 It is the transcript
 of an emergency conference.
 

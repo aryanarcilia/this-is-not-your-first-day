@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "kind": "audition",
+  "scope": "ROLE_O5_3 P05-M35-002",
+  "version": 3,
+  "created_at": "2026-12-08T13:10:47+00:00",
+  "output_format": "pcm_24000",
+  "items": [
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/J64VNrjLE6uKFBKlxfSJ/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[firm] No. We need to activate the on-site warheads.",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "c251da26818cc144f5be1692dd9822e4200ee1e044465b3c944b127885a699f4",
+      "fingerprint": "5f744d853c344df3d79cb09829e621f50e696f3161e7870a4419f00f87b44cd6",
+      "characters": 52,
+      "target": "ROLE_O5_3:P05-M35-002:J64VNrjLE6uKFBKlxfSJ",
+      "line_id": "P05-M35-002",
+      "role": "ROLE_O5_3",
+      "voice_id": "J64VNrjLE6uKFBKlxfSJ",
+      "voice_name": "Cate - Resonant, Deep and Elegant",
+      "spoken_text": "No. We need to activate the on-site warheads.",
+      "credits_estimate": 52
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/RILOU7YmBhvwJGDGjNmP/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[firm] No. We need to activate the on-site warheads.",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "c251da26818cc144f5be1692dd9822e4200ee1e044465b3c944b127885a699f4",
+      "fingerprint": "e6d175e062235bb6848ef85e5383c0b1b548cad67dbeb7d80b4f184290684ff2",
+      "characters": 52,
+      "target": "ROLE_O5_3:P05-M35-002:RILOU7YmBhvwJGDGjNmP",
+      "line_id": "P05-M35-002",
+      "role": "ROLE_O5_3",
+      "voice_id": "RILOU7YmBhvwJGDGjNmP",
+      "voice_name": "Jane - Professional Audiobook Reader",
+      "spoken_text": "No. We need to activate the on-site warheads.",
+      "credits_estimate": 52
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/XW70ikSsadUbinwLMZ5w/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[firm] No. We need to activate the on-site warheads.",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "c251da26818cc144f5be1692dd9822e4200ee1e044465b3c944b127885a699f4",
+      "fingerprint": "6973b9f7b549a40b5077db0afc9fd54e19dc8f00520fa181bc39b4389600b8f8",
+      "characters": 52,
+      "target": "ROLE_O5_3:P05-M35-002:XW70ikSsadUbinwLMZ5w",
+      "line_id": "P05-M35-002",
+      "role": "ROLE_O5_3",
+      "voice_id": "XW70ikSsadUbinwLMZ5w",
+      "voice_name": "Annie K - Grounded Narrator",
+      "spoken_text": "No. We need to activate the on-site warheads.",
+      "credits_estimate": 52
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/qSeXEcewz7tA0Q0qk9fH/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[firm] No. We need to activate the on-site warheads.",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "c251da26818cc144f5be1692dd9822e4200ee1e044465b3c944b127885a699f4",
+      "fingerprint": "6613a325666d1c7dfede5cbc682081fc4ea9f8795a303e21c3fc650300157094",
+      "characters": 52,
+      "target": "ROLE_O5_3:P05-M35-002:qSeXEcewz7tA0Q0qk9fH",
+      "line_id": "P05-M35-002",
+      "role": "ROLE_O5_3",
+      "voice_id": "qSeXEcewz7tA0Q0qk9fH",
+      "voice_name": "Victoria - Warm, Trustworthy, and Relatable",
+      "spoken_text": "No. We need to activate the on-site warheads.",
+      "credits_estimate": 52
+    }
+  ],
+  "characters": 208,
+  "credits_estimate": 208,
+  "notes": []
+}

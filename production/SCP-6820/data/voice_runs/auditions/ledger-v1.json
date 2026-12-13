@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "preview": "preview-v1.json",
+  "preview_sha256": "2c6d6280f6fd58f99449cb8e315753961402af88601a9dc91b043f005f302623",
+  "entries": {
+    "ROLE_O5_7:P05-M32-002:L1aJrPa7pLJEyYlh3Ilq": {
+      "status": "done",
+      "fingerprint": "039cad57b866c27554eb308288b172f71fa40190b6b7018bc068c3b0946ba6db",
+      "characters": 83,
+      "credits_estimate": 83,
+      "quota_before": 0,
+      "started_at": "2026-12-08T13:11:57+00:00",
+      "request_id": "685gUy23tnQqFS7msYV7",
+      "finished_at": "2026-12-08T13:12:01+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_O5_7/ROLE_O5_7-EL-Oliver-Clean-British-and-Stead-L1aJrPa7-preview-v1.wav",
+      "quota_after": 0
+    },
+    "ROLE_O5_7:P05-M32-002:wAGzRVkxKEs8La0lmdrE": {
+      "status": "done",
+      "fingerprint": "b07c220d95171078bb1b69e78981e0046fb642c00218c1e4e7799c0ee3d7544f",
+      "characters": 83,
+      "credits_estimate": 83,
+      "quota_before": 0,
+      "started_at": "2026-12-08T13:12:08+00:00",
+      "request_id": "oor2U05MXIQ8mkl0tJvM",
+      "finished_at": "2026-12-08T13:12:10+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_O5_7/ROLE_O5_7-EL-Sully-Mature-Deep-and-Intrigui-wAGzRVkx-preview-v1.wav",
+      "quota_after": 0
+    },
+    "ROLE_O5_7:P05-M32-002:ppLqTilh7rH7fbUVlXsf": {
+      "status": "done",
+      "fingerprint": "45b2bfc7e308212deec11c1482074b85059b82b978e4399cca5e02732a442f13",
+      "characters": 83,
+      "credits_estimate": 83,
+      "quota_before": 0,
+      "started_at": "2026-12-08T13:12:18+00:00",
+      "request_id": "Hm7MOpCrK6oZnr4kVsjZ",
+      "finished_at": "2026-12-08T13:12:20+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_O5_7/ROLE_O5_7-EL-David-Documentary-ppLqTilh-preview-v1.wav",
+      "quota_after": 166
+    },
+    "ROLE_O5_7:P05-M32-002:gVh6lddROTbOaOz9AAnY": {
+      "status": "done",
+      "fingerprint": "7208e1fe808371edb0d9271071108c6b025238deabd9a14909dc028f0d05d8f7",
+      "characters": 83,
+      "credits_estimate": 83,
+      "quota_before": 166,
+      "started_at": "2026-12-08T13:12:27+00:00",
+      "request_id": "rOPJwIAPB3WuxPDPXHiB",
+      "finished_at": "2026-12-08T13:12:30+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_O5_7/ROLE_O5_7-EL-Thaddeus-Strong-and-Authoritat-gVh6lddR-preview-v1.wav",
+      "quota_after": 166
+    }
+  }
+}

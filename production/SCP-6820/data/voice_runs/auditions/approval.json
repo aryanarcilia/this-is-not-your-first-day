@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "decisions": [
+    {
+      "preview": "preview-v1.json",
+      "preview_sha256": "2c6d6280f6fd58f99449cb8e315753961402af88601a9dc91b043f005f302623",
+      "decision": "approved",
+      "credit_ceiling": 332,
+      "at": "2026-12-08T13:11:55+00:00",
+      "by": "user-chat",
+      "user_said": "duyệt 2C6D62 F3ABD9 BFBAAD 28B293 351C1D"
+    },
+    {
+      "preview": "preview-v2.json",
+      "preview_sha256": "f3abd9af062a066cd25c8229d3fd7128207e358feaa6705bd69aba9391795a3a",
+      "decision": "approved",
+      "credit_ceiling": 232,
+      "at": "2026-12-08T13:12:33+00:00",
+      "by": "user-chat",
+      "user_said": "duyệt 2C6D62 F3ABD9 BFBAAD 28B293 351C1D"
+    },
+    {
+      "preview": "preview-v3.json",
+      "preview_sha256": "bfbaad64effb689c013ba29d2ce54d8fefbda29ddb7c0f930caa0ed08395eb43",
+      "decision": "approved",
+      "credit_ceiling": 208,
+      "at": "2026-12-08T13:13:12+00:00",
+      "by": "user-chat",
+      "user_said": "duyệt 2C6D62 F3ABD9 BFBAAD 28B293 351C1D"
+    },
+    {
+      "preview": "preview-v4.json",
+      "preview_sha256": "28b29315bb027824d2912b2c5016e98c0b7f107d1e490b1f9f2e8995c492735b",
+      "decision": "approved",
+      "credit_ceiling": 312,
+      "at": "2026-12-08T13:13:47+00:00",
+      "by": "user-chat",
+      "user_said": "duyệt 2C6D62 F3ABD9 BFBAAD 28B293 351C1D"
+    },
+    {
+      "preview": "preview-v5.json",
+      "preview_sha256": "351c1ded2785ead65071b3939fced22f86ceb41c86543f1f6275269e2f6d1b9d",
+      "decision": "approved",
+      "credit_ceiling": 105,
+      "at": "2026-12-08T13:14:25+00:00",
+      "by": "user-chat",
+      "user_said": "duyệt 2C6D62 F3ABD9 BFBAAD 28B293 351C1D"
+    },
+    {
+      "preview": "preview-v6.json",
+      "preview_sha256": "4b187070be9d4e74310ad9867cdfca21ed0d9a83b7b55809c3f373916f2f2893",
+      "decision": "approved",
+      "credit_ceiling": 33,
+      "at": "2026-12-08T14:28:41+00:00",
+      "by": "user-chat",
+      "user_said": "duyệt 4B1870 1BF494"
+    },
+    {
+      "preview": "preview-v7.json",
+      "preview_sha256": "1bf494f2c50eea704bf7c2baa9f8f9b817f0adea5a77ee9cc412a2c63ed9453e",
+      "decision": "approved",
+      "credit_ceiling": 34,
+      "at": "2026-12-08T14:28:47+00:00",
+      "by": "user-chat",
+      "user_said": "duyệt 4B1870 1BF494"
+    },
+    {
+      "preview": "preview-v8.json",
+      "preview_sha256": "b5d256dcb5fd349722f0e03203ed0ffba8ef11d8e5011114e5da0559035a2bde",
+      "decision": "approved",
+      "credit_ceiling": 78,
+      "at": "2026-12-08T14:38:17+00:00",
+      "by": "user-chat",
+      "user_said": "duyệt B5D256"
+    },
+    {
+      "preview": "preview-v9.json",
+      "preview_sha256": "a197f1612a4fb7684bb0db9deac614d37d17c1301b0d983cffc3022efd44c545",
+      "decision": "approved",
+      "credit_ceiling": 384,
+      "at": "2026-12-12T06:10:38+00:00",
+      "by": "user-chat",
+      "user_said": "duyệt A197F1"
+    },
+    {
+      "preview": "preview-v11.json",
+      "preview_sha256": "fd2af39eae9050b0f6caf1fa6f23e7271bd804d9e4ff7394d3f0fdbff9daf9f6",
+      "decision": "approved",
+      "credit_ceiling": 174,
+      "at": "2026-12-12T06:24:19+00:00",
+      "by": "user-chat",
+      "user_said": "duyệt FD2AF3 và 88D33E"
+    },
+    {
+      "preview": "preview-v12.json",
+      "preview_sha256": "88d33e0a3a5d3f0c6266004df8ad674f2c341f413c6b61540060d90d8988e666",
+      "decision": "approved",
+      "credit_ceiling": 62,
+      "at": "2026-12-12T06:24:19+00:00",
+      "by": "user-chat",
+      "user_said": "duyệt FD2AF3 và 88D33E"
+    }
+  ]
+}

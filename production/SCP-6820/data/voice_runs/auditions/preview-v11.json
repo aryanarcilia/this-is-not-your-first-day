@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "audition",
+  "scope": "ROLE_ENTITY P06-M39-002",
+  "version": 11,
+  "created_at": "2026-12-12T06:22:33+00:00",
+  "output_format": "pcm_24000",
+  "items": [
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/KjuWmOt9t4c5YfNrJTvn/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] this state is intriguing no natural laws bind this form only those of the mind",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "81ee0347f760c9176f02923ca23301509dbdb58af330e3beae63edccd4fdbde1",
+      "fingerprint": "1c03200120bbbc90f3fcc03daa99c45ea7df0dd325477fe1f746820c569cdc73",
+      "characters": 87,
+      "target": "ROLE_ENTITY:P06-M39-002:KjuWmOt9t4c5YfNrJTvn",
+      "line_id": "P06-M39-002",
+      "role": "ROLE_ENTITY",
+      "voice_id": "KjuWmOt9t4c5YfNrJTvn",
+      "voice_name": "Lord Nyx - Deep, Demonic Villain",
+      "spoken_text": "this state is intriguing no natural laws bind this form only those of the mind",
+      "credits_estimate": 87
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/Vs5CmVCVJwW4odQS2pVf/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[slowly] this state is intriguing no natural laws bind this form only those of the mind",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "81ee0347f760c9176f02923ca23301509dbdb58af330e3beae63edccd4fdbde1",
+      "fingerprint": "b753ea246fb3848a3496003352601a1e7327c391180b0c6a1073c6cd28f9ea3c",
+      "characters": 87,
+      "target": "ROLE_ENTITY:P06-M39-002:Vs5CmVCVJwW4odQS2pVf",
+      "line_id": "P06-M39-002",
+      "role": "ROLE_ENTITY",
+      "voice_id": "Vs5CmVCVJwW4odQS2pVf",
+      "voice_name": "Branok - Evil & Villainous",
+      "spoken_text": "this state is intriguing no natural laws bind this form only those of the mind",
+      "credits_estimate": 87
+    }
+  ],
+  "characters": 174,
+  "credits_estimate": 174,
+  "notes": []
+}

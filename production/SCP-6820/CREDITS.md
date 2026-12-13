@@ -24,20 +24,28 @@ Diagram from SCP-5382 (SCP Wiki, CC BY-SA 3.0) — https://scp-wiki.wikidot.com/
 Anomaly Classification bar icons (Ekhi, Caution, Amida, Critical) by Woedenaz et al. (SCP Wiki, CC BY-SA 3.0), recoloured — https://scp-wiki.wikidot.com/component:anomaly-class-bar
 Thaumiel icon (SCP-5382) and Apollyon icon (SCP-5618) from the SCP Wiki (CC BY-SA 3.0) — https://scp-wiki.wikidot.com/scp-5618
 SCP Foundation logo (SCP Wiki, CC BY-SA 3.0; Wikimedia Commons) — https://commons.wikimedia.org/wiki/File:SCP_Foundation_(emblem).svg
+"Erasure.jpg" by Liryn, HarryBlank and Placeholder McD (SCP Wiki, CC BY-SA 3.0), derivative of the SCP-682 image by OccultistMave (CC BY-SA 3.0), itself derived from "Beached humpback whale at Kincaid Park. Anchorage, Alaska" by Paxson Woelber (CC BY 2.0) — https://scp-wiki.wikidot.com/scp-6820
 Photos from Pexels: Mathias Reding, Tima Miroshnichenko, cottonbro studio. Video from Pexels: Dominik Zítka (gears, colour-graded).
-Some illustrations are AI-generated and are not part of the original article.
+Some illustrations are AI-generated and are not part of the original article, including the Addendum V scenes of the technician waving at the camera, the crew at the base of the PH-GOS unit, personnel reaching toward the lens, the elevator and command bunker of the emergency conference, and the containment cell and dissolving microphone of Addendum B.
 
 MUSIC
 "Final Boss" by Myuu — YouTube Audio Library.
+"Impending Doom Film Trailer" by Doug Maxwell/Media Right Productions — YouTube Audio Library.
 
 SOUND EFFECTS
 Mixkit (mixkit.co) — Mixkit Sound Effects Free License.
 "Digital glitch break" by Mixkit (#2951), excerpted for the Section C scene.
 Mixkit sound effects used in P03: "Glitch roar" (#1033), "Industrial machine hum" (#2504), "Drone terror ambience" (#2749), "Big cinematic impact" (#788). In P01: "Cinematic impact echo" (#780).
 Mixkit sound effects used in P04: "Submarine metal impact" (#783), "Bass rumble hum" (#2297), "Heavy electric shockwave impact" (#2599), "Sci fi click" (#900).
+Mixkit sound effects used in P05: "Broken radio frequency signal" (#2563), "Censorship beep" (#1082), "Software interface start" (#2574), "Cinematic room tone" (#3080).
+Mixkit sound effects used in P06: "Digital glitch break" (#2951), "Microphone distortion" (#2129), "Cinematic room tone" (#3080).
+"Hydraulic elevator ride.ogg" by stephan, public domain, via Wikimedia Commons.
 "Houtzaag van Molen de Ster.ogg" by Mayhooom, CC0, via Wikimedia Commons.
 "Guitar amp feedback - low rumble.ogg" by Skimel, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), via Wikimedia Commons (trimmed, level edited).
-TiengDong.com.
+TiengDong.com. Addendum V camera laughter: “Tiếng Cười Điên Dại của người phụ nữ” — https://tiengdong.com/tieng-cuoi-dien-dai-cua-nguoi-phu-nu
+TiengDong.com. Addendum V elevator stop: “Tiếng Thang Máy mở cửa” — https://tiengdong.com/tieng-thang-may-mo-cua
+TiengDong.com. Addendum VI mouse click: “Âm thanh tiếng Click chuột” — https://tiengdong.com/wp-content/uploads/Tieng-click-chuot-www_tiengdong_com.mp3
+TiengDong.com. Addendum B scream: “Tổng hợp các tiếng La Hét (giọng phụ nữ)” — https://tiengdong.com/wp-content/uploads/Tong-hop-cac-tieng-la-het-giong-phu-nu-www_tiengdong_com.mp3
 
 Narration: synthetic (AI) voice.
 ```
@@ -48,7 +56,7 @@ cùng license. Giữ dòng này.
 
 ## 2. Kiểm license từng nguồn (cho user)
 
-Ứng viên M19 chưa chọn, chưa đưa vào khối description: *Elegy* (Wayne Jones) và *Impending Doom Film Trailer* (Doug Maxwell/Media Right Productions). Người dùng cung cấp tệp và xác nhận nhạc YouTube không cần ghi công cho cả hai; ghi nhận tại `assets/license-evidence/MUS-P02-M19-user.md`.
+*Impending Doom Film Trailer* (Doug Maxwell/Media Right Productions) được user chọn làm nhạc cao trào P06 (2026-12-12; asset `MUS-P02-IMPENDING`, cue P06-FINALE; văn bản giấy phép user dán: `license-evidence/MUS-P06-FINALE-user.md`), đã đưa vào khối description. Ứng viên M19 chưa chọn: *Elegy* (Wayne Jones). Người dùng cung cấp tệp và xác nhận nhạc YouTube không cần ghi công cho cả hai; ghi nhận tại `assets/license-evidence/MUS-P02-M19-user.md`.
 
 | Nguồn | Asset trong V01 | Kết quả kiểm | Việc còn lại |
 |---|---|---|---|
@@ -62,7 +70,14 @@ cùng license. Giữ dòng này.
 | **Wikimedia Commons (P04)** | `SFX-P04-CLOCKWORK` ("Houtzaag van Molen de Ster.ogg", Mayhooom, CC0; M29 bánh răng khổng lồ), `AMB-P04-KATE-DREAD` ("Guitar amp feedback - low rumble.ogg", Skimel, **CC BY 4.0**; nền trầm M30), user chọn 2026-12-06 | CC0: không cần ghi công. CC BY 4.0: dùng được thương mại, **bắt buộc ghi tác giả + license + nêu là đã chỉnh sửa** (đã có trong khối description) | Evidence: `license-evidence/*.commons.json` |
 | **Mixkit (P03)** | `SFX-P03-REDNOTE` (#1033), `AMB-P03-MACHINE` (#2504), `AMB-P03-M22-BED` (#2749, nền trầm dưới footage M22, user chọn 2026-12-04); `SFX-P03-ARC` (#2599) đã bỏ; `SFX-P03-OVERKILL-HIT` (#788 Big cinematic impact, cú lộ OVERKILL; WAV bị 403 nên tải bản preview MP3 user đã nghe) và `SFX-P01-ANTIKILL-HIT` (#780 Cinematic impact echo, thẻ ANTIKILL P01), user chọn 2026-12-04 | Cùng Sound Effects Free License đã xác nhận | Chờ user nghe bản đầy đủ trong bản dựng |
 | **Mixkit (P02)** | `SFX-P02-M17-RUPTURE` (#2951, *Digital glitch break*) | Cùng Sound Effects Free License đã được user xác nhận ở trên; WAV gốc đã nghe duyệt | Dùng đoạn 0,38 giây trong V01-r9 |
-| **TiếngĐộng.com** | `SFX-REC-BEEP` (beep bản ghi), `SFX-INTRO-HB-B-C02` (tiếng kim loại trong nhịp tim), `SFX-P03-ALARM` (còi báo động hạt nhân, P03 M22-002), `SFX-P04-WELD` (tiếng hàn, nền M25), `SFX-P04-EARTH` (sập nhà, M30; user chấp nhận rủi ro vì âm nhỏ, 2026-12-06) | **Không có license rõ ràng**. Trang chỉ đề nghị ghi nguồn | Rủi ro thấp nhưng có thật. Khi upload, xem kết quả kiểm tra bản quyền của YouTube. Nếu có khiếu nại: beep thay bằng Mixkit, nhịp tim làm lại với tiếng kim loại khác |
+| **Mixkit (P05)** | `SFX-P05-SIGNAL-LOSS` (#2563), `SFX-P05-BLEEP` (#1082), `SFX-P05-NOTIFY` (#2574), `AMB-P05-BUNKER` (#3080), user chọn 2026-12-10 (trang `capcut/P05_sfx_review.html` v6) | Cùng Sound Effects Free License đã xác nhận | Chờ user nghe bản đầy đủ trong bản dựng |
+| **SCP Wiki — Erasure.jpg (P06)** | `IMG-M42-W1` (M42 ảnh bờ biển trống, M43-014) | Ba lớp: CC BY-SA 3.0 (Liryn/HarryBlank/Placeholder McD) ← CC BY-SA 3.0 (OccultistMave, ảnh 682) ← CC BY 2.0 (Paxson Woelber, Flickr). Evidence `license-evidence/IMG-M42-W1.md` | Ghi đủ ba lớp (đã có trong khối description) |
+| **Mixkit (P06)** | `SFX-P06-LOOP-ERROR` (#2951, cùng bản với `SFX-P02-M17-RUPTURE`), `SFX-P06-MIC` (#2129), `AMB-P05-BUNKER` dùng lại làm nền buồng log; user chọn 2026-12-12 (trang `capcut/P06_sfx_review.html` v1) | Cùng Sound Effects Free License đã xác nhận | Chờ user nghe trong bản dựng |
+| **TiếngĐộng.com (P06)** | `SFX-P06-CLICK` (C05), `SFX-P06-SCREAM` (C05, tổng hợp la hét nữ; dùng một đoạn, qua hiệu ứng mic rè, giảm âm lượng), user chọn 2026-12-12 | Không có license rõ ràng (như các file TiếngĐộng khác); ghi công site | Kiểm Content ID khi upload |
+| **Wikimedia Commons (P05)** | `AMB-P05-ELEVATOR` ("Hydraulic elevator ride.ogg", stephan, public domain; nền thang M31–M34), user chọn 2026-12-10 | Public domain: không bắt buộc ghi công (ghi để lịch sự) | Evidence: `license-evidence/*.commons.json` |
+| **TiếngĐộng.com** | `SFX-P05-CAMERA-LAUGH` (C34, tiếng cười qua camera ở M32), `SFX-P05-ELEVATOR-STOP` (C14, thang dừng và mở cửa ở M34-017, user chọn 2026-12-10), `SFX-REC-BEEP` (beep bản ghi), `SFX-INTRO-HB-B-C02` (tiếng kim loại trong nhịp tim), `SFX-P03-ALARM` (còi báo động hạt nhân, P03 M22-002), `SFX-P04-WELD` (tiếng hàn, nền M25), `SFX-P04-EARTH` (sập nhà, M30; user chấp nhận rủi ro vì âm nhỏ, 2026-12-06) | **Không có license rõ ràng**. Trang chỉ đề nghị ghi nguồn | Rủi ro thấp nhưng có thật. Khi upload, xem kết quả kiểm tra bản quyền của YouTube. Nếu có khiếu nại: beep thay bằng Mixkit, nhịp tim làm lại với tiếng kim loại khác |
+| **Ảnh AI P06** | `IMG-M44-01` a02 (Genevieve chìa micro trong buồng giam, quay lưng), `IMG-M44-02` a01 (axit dâng, micro tan), user giữ 2026-12-12 | Ảnh tạo qua gateway nội bộ; minh hoạ, không phải bằng chứng | Câu "Some illustrations are AI-generated" đã cập nhật |
+| **Ảnh AI P05** | `IMG-M32-01` a03, kỹ thuật viên giơ bàn tay. `IMG-M33-01` a01, kỹ thuật viên ở chân trụ PH-GOS. `IMG-M33-02` a02, tay áo che camera. Người dùng giữ ba ảnh ngày 2026-12-10 cho M32–M33. Giữ thêm 2026-12-10: `IMG-M31-01` (buồng thang sáu người), `IMG-M32-02` (Gears chiếu feed), `IMG-M32-03` (thang trống), `IMG-M34-01` (máy tính bảng), `IMG-M34-03` (cửa mở ra bunker), đều a01. `IMG-M34-02` a03 (chi đỏ ngũ giác), `IMG-M35-01` a03 (ba người trong bunker), giữ 2026-12-10. `IMG-M34-04` a02 (SCP-3125, cấu trúc đỏ năm cánh) và `IMG-M34-05` a01 (bàn hồ sơ chữ tan), giữ 2026-12-12; minh hoạ, không phải hình chính thức của SCP-3125. | Có tệp nguồn và ghi chú tạo ảnh. Chưa xác minh điều khoản nhà cung cấp. | Đã ghi trong mục IMAGES cho P05. |
 | **Ảnh AI** (gateway nội bộ) | `IMG-M04-01`, `IMG-M05-01…03`, `IMG-M07-01`, `IMG-M10-01`, `IMG-INTRO-01…05` (5 khu INTRO, giữ 2026-12-02); `IMG-M16-01` (ảnh quét minh họa trong V01-r9); lô P02 giữ 2026-12-03, **dùng trong V01-r10**: `IMG-M11-01`, `IMG-M11-02`, `IMG-M15-01`, `IMG-M15-02`, `IMG-M16-02`, `IMG-M16-03`, `IMG-M16-04`, `IMG-M17-01`, `IMG-M18-01`, `IMG-M19-01`, `IMG-M19-02`; lô P03 giữ 2026-12-04 (dự kiến dùng ở P03): `IMG-M20-01`, `IMG-M21-01`, `IMG-M21-02`, `IMG-M22-01…03`, `IMG-M23-01`, `IMG-M23-02`, `IMG-M24-01`, `IMG-M24-02`; lô P04 giữ 2026-12-06: `IMG-M25-02…04`, `IMG-M26-01`, `IMG-M26-02`, `IMG-M27-01`, `IMG-M28-01`, `IMG-M28-02`, `IMG-M29-01`, `IMG-M30-01`, `IMG-M30-02` + `IMG-M25-01` (a02, giữ 2026-12-06) | Minh hoạ, không phải bằng chứng canon. Chưa xác minh điều khoản nhà cung cấp | Giữ dòng "Some illustrations are AI-generated" trong description |
 | **Giọng đọc AI** | Narrator và các vai (voice-gateway, giọng ổn định) | Giọng tổng hợp, không bắt chước người thật | Khi upload, YouTube có mục "Altered or synthetic content". Giọng AI đọc truyện hư cấu thường không bắt buộc đánh dấu; user tự quyết |
 | **Hiệu ứng CapCut** | Lo-Fi, David, Noise, Red Alarm Flash, các hiệu ứng glitch/fade | Thuộc ứng dụng CapCut, dùng trong video export | Nếu export bằng CapCut bản miễn phí, xem có dính watermark hay hiệu ứng Pro không |

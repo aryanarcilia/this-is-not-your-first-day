@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "role": "ROLE_ENTITY",
+  "created_at": "2026-12-12T04:59:10+00:00",
+  "query": {
+    "gender": null,
+    "age": null,
+    "accent": null,
+    "language": "en",
+    "search": "ancient calm dark",
+    "category": null,
+    "sort": "usage_character_count_1y",
+    "use_cases": [],
+    "descriptives": [],
+    "account": false
+  },
+  "voices": []
+}

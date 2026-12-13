@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "kind": "audition",
+  "scope": "ROLE_O5_10 P05-M34-005",
+  "version": 4,
+  "created_at": "2026-12-08T13:10:48+00:00",
+  "output_format": "pcm_24000",
+  "items": [
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/iPYqcpY8j8Ap4jUf28I3/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[nervous] Another hostile concept? Is this one responsible for the rage-state?",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "63351b48613a9dc74ae8e7a14dcc7f824d02330184e8b7eaf7330ee564bbd40c",
+      "fingerprint": "224a48ccfcdc74e377d34386414ebce7d2a94c9018c60d0dd833f2049a2d0818",
+      "characters": 78,
+      "target": "ROLE_O5_10:P05-M34-005:iPYqcpY8j8Ap4jUf28I3",
+      "line_id": "P05-M34-005",
+      "role": "ROLE_O5_10",
+      "voice_id": "iPYqcpY8j8Ap4jUf28I3",
+      "voice_name": "Michael - Gruff and Serious",
+      "spoken_text": "Another hostile concept? Is this one responsible for the rage-state?",
+      "credits_estimate": 78
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/IRHApOXLvnW57QJPQH2P/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[nervous] Another hostile concept? Is this one responsible for the rage-state?",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "63351b48613a9dc74ae8e7a14dcc7f824d02330184e8b7eaf7330ee564bbd40c",
+      "fingerprint": "30c06d523fa93344d2dc8c669f43e2d44158ce739d1ab7359bc194175a8a7894",
+      "characters": 78,
+      "target": "ROLE_O5_10:P05-M34-005:IRHApOXLvnW57QJPQH2P",
+      "line_id": "P05-M34-005",
+      "role": "ROLE_O5_10",
+      "voice_id": "IRHApOXLvnW57QJPQH2P",
+      "voice_name": "Adam - American, Dark and Tough",
+      "spoken_text": "Another hostile concept? Is this one responsible for the rage-state?",
+      "credits_estimate": 78
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/TxWZERZ5Hc6h9dGxVmXa/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[nervous] Another hostile concept? Is this one responsible for the rage-state?",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "63351b48613a9dc74ae8e7a14dcc7f824d02330184e8b7eaf7330ee564bbd40c",
+      "fingerprint": "6b771fd4ae6459b9721a3791506136594608580b18cf0d0e1efee787cabfc950",
+      "characters": 78,
+      "target": "ROLE_O5_10:P05-M34-005:TxWZERZ5Hc6h9dGxVmXa",
+      "line_id": "P05-M34-005",
+      "role": "ROLE_O5_10",
+      "voice_id": "TxWZERZ5Hc6h9dGxVmXa",
+      "voice_name": "Jerry B. - Gruff and Gritty Commander",
+      "spoken_text": "Another hostile concept? Is this one responsible for the rage-state?",
+      "credits_estimate": 78
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/2ajXGJNYBR0iNHpS4VZb/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[nervous] Another hostile concept? Is this one responsible for the rage-state?",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "63351b48613a9dc74ae8e7a14dcc7f824d02330184e8b7eaf7330ee564bbd40c",
+      "fingerprint": "b4bde52cb5ee2a187d51aae7ec671079b13e741d828a1746816e4faf62afd9e8",
+      "characters": 78,
+      "target": "ROLE_O5_10:P05-M34-005:2ajXGJNYBR0iNHpS4VZb",
+      "line_id": "P05-M34-005",
+      "role": "ROLE_O5_10",
+      "voice_id": "2ajXGJNYBR0iNHpS4VZb",
+      "voice_name": "Rob - Tough & Calloused",
+      "spoken_text": "Another hostile concept? Is this one responsible for the rage-state?",
+      "credits_estimate": 78
+    }
+  ],
+  "characters": 312,
+  "credits_estimate": 312,
+  "notes": []
+}

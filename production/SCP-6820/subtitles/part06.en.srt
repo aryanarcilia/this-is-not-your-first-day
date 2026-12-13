@@ -1,0 +1,621 @@
+1
+00:00:00,000 --> 00:00:02,360
+The last attempt is Genevieve's plan,
+put to work.
+
+2
+00:00:02,780 --> 00:00:07,360
+SCP-055 goes in as an amnestic,
+a drug for forgetting.
+
+3
+00:00:07,440 --> 00:00:11,870
+It should leave SCP-6820-A stunned
+and confused for a while,
+
+4
+00:00:11,950 --> 00:00:15,280
+and cancel out the adaptations
+it took from 3125.
+
+5
+00:00:15,700 --> 00:00:19,680
+In that window, they will try to reach
+the weapon's utility function,
+
+6
+00:00:19,760 --> 00:00:22,850
+the rule that defines what
+it is trying to achieve,
+
+7
+00:00:22,930 --> 00:00:24,940
+and add a single condition to it.
+
+8
+00:00:25,360 --> 00:00:27,864
+Whatever it erases
+of the adaptation-concept,
+
+9
+00:00:27,944 --> 00:00:29,860
+it must erase from itself, too.
+
+10
+00:00:30,280 --> 00:00:33,660
+Six times before, the file went
+on to tell us what happened next.
+
+11
+00:00:34,980 --> 00:00:37,140
+This time, where the interaction should
+
+12
+00:00:37,220 --> 00:00:39,300
+be, there is only a note: data lost.
+
+13
+00:00:39,720 --> 00:00:40,520
+Apotheosis.
+
+14
+00:00:40,795 --> 00:00:42,705
+Under that word comes the result,
+
+15
+00:00:42,785 --> 00:00:45,615
+and it is unlike anything
+else in this file.
+
+16
+00:00:45,695 --> 00:00:48,065
+We will come back to it at the very end,
+
+17
+00:00:48,145 --> 00:00:49,915
+because the page keeps going below it.
+
+18
+00:00:51,235 --> 00:00:54,135
+Below the result,
+after a long stretch of empty page,
+
+19
+00:00:54,215 --> 00:00:56,715
+an error appears:
+another file is available.
+
+20
+00:00:57,135 --> 00:01:00,035
+Open it,
+and the message changes to a single word.
+
+21
+00:01:00,455 --> 00:01:01,255
+Repulsive.
+
+22
+00:01:02,295 --> 00:01:05,105
+What opens doesn't look like
+the rest of this dossier.
+
+23
+00:01:05,185 --> 00:01:09,695
+It is laid out like an ordinary
+Foundation file, in the old, plain style.
+
+24
+00:01:10,165 --> 00:01:13,615
+At the top of the file sits
+a photograph of an empty shoreline.
+
+25
+00:01:13,695 --> 00:01:17,365
+Its caption says the subject has
+just escaped from containment,
+
+26
+00:01:17,445 --> 00:01:20,395
+and is still recovering
+from acid immersion.
+
+27
+00:01:20,475 --> 00:01:22,725
+There is no creature in the picture.
+
+28
+00:01:23,195 --> 00:01:25,055
+Where its object class should read Safe,
+
+29
+00:01:25,135 --> 00:01:27,135
+Euclid or Keter, it reads Perfect.
+
+30
+00:01:28,455 --> 00:01:31,555
+Its containment procedures open
+with a single sentence.
+
+31
+00:01:31,975 --> 00:01:33,995
+It must be destroyed as soon as possible.
+
+32
+00:01:34,415 --> 00:01:37,295
+Below that, personnel
+are forbidden to speak to it,
+
+33
+00:01:37,375 --> 00:01:39,655
+for fear of provoking a conversation.
+
+34
+00:01:39,735 --> 00:01:42,615
+Anyone unauthorized
+who tries to know the truth
+
+35
+00:01:42,695 --> 00:01:45,355
+will be restrained, and removed by force.
+
+36
+00:01:45,825 --> 00:01:48,165
+Because of its frequent
+attempts at escape,
+
+37
+00:01:48,245 --> 00:01:50,035
+the difficulty of imprisonment,
+
+38
+00:01:50,115 --> 00:01:53,885
+and its high threat of disgust,
+it is to be tortured with acid.
+
+39
+00:01:54,305 --> 00:01:55,105
+And the putrid, whoever
+
+40
+00:01:55,185 --> 00:01:58,865
+that is meant to be, will
+use the best of its resources
+
+41
+00:01:58,945 --> 00:02:02,945
+to keep all land within fifty
+kilometers clear of human development.
+
+42
+00:02:03,365 --> 00:02:07,355
+It is a large, vaguely reptile-like
+creature of unknown origin,
+
+43
+00:02:07,435 --> 00:02:09,875
+and it appears to be extremely observant:
+
+44
+00:02:09,955 --> 00:02:11,855
+during their limited time of exposure,
+
+45
+00:02:11,935 --> 00:02:16,085
+it was seen engaging in complex
+strategy with SCP-079.
+
+46
+00:02:16,505 --> 00:02:19,515
+And it appears to understand
+what's really going on here.
+
+47
+00:02:19,595 --> 00:02:23,545
+It has said as much, in several
+interviews, during its subjugation.
+
+48
+00:02:23,965 --> 00:02:26,945
+Its strength, speed
+and reflexes are extremely high,
+
+49
+00:02:27,025 --> 00:02:28,565
+and vary with its threats.
+
+50
+00:02:28,645 --> 00:02:33,352
+Its body grows or shrinks as it pleases,
+as it consumes or sheds reality.
+
+51
+00:02:33,652 --> 00:02:37,662
+It gains energy from anything it subsumes,
+physical or conceptual.
+
+52
+00:02:37,742 --> 00:02:42,032
+An invariability inside its nostrils
+removes survival from any liquid,
+
+53
+00:02:42,112 --> 00:02:45,272
+which is how it keeps regenerating
+from the acid it is held in.
+
+54
+00:02:45,692 --> 00:02:48,072
+It has been seen purging and purifying,
+
+55
+00:02:48,152 --> 00:02:51,292
+with its body eighty-seven
+percent destroyed or rotted.
+
+56
+00:02:51,712 --> 00:02:53,916
+If it breaks out, every available Mobile
+
+57
+00:02:53,996 --> 00:02:56,562
+Task Force is to track it
+and challenge it,
+
+58
+00:02:56,642 --> 00:02:58,822
+in teams of no fewer than seven.
+
+59
+00:02:58,902 --> 00:03:02,022
+It has tried to break out
+seventeen times so far,
+
+60
+00:03:02,102 --> 00:03:04,132
+and six of those attempts succeeded.
+
+61
+00:03:04,602 --> 00:03:08,639
+Anyone who knows the Foundation's
+archive will recognize this file:
+
+62
+00:03:08,719 --> 00:03:11,152
+a reptile kept in acid,
+hunted by teams of seven,
+
+63
+00:03:11,232 --> 00:03:14,899
+with seventeen breaches
+and six escapes behind it.
+
+64
+00:03:14,979 --> 00:03:17,962
+In its original form,
+it is the file on SCP-682.
+
+65
+00:03:18,382 --> 00:03:21,872
+It is a creature the Foundation
+has never found a way to destroy.
+
+66
+00:03:21,952 --> 00:03:24,612
+In that original, it is classed Keter,
+
+67
+00:03:24,692 --> 00:03:27,072
+the order to destroy
+it is given only once,
+
+68
+00:03:27,152 --> 00:03:28,962
+and staff may not speak to it for fear
+
+69
+00:03:29,042 --> 00:03:32,022
+of provoking a rage-state,
+not a conversation.
+
+70
+00:03:32,442 --> 00:03:35,142
+Here, almost every line has been twisted.
+
+71
+00:03:35,222 --> 00:03:38,082
+It reads as if the thing it
+describes had written it.
+
+72
+00:03:39,402 --> 00:03:42,022
+The file refers to two addenda, B and D,
+
+73
+00:03:42,102 --> 00:03:43,802
+but only one of them is attached:
+Addendum B,
+
+74
+00:03:43,882 --> 00:03:46,642
+a portion of a recorded transcript.
+
+75
+00:03:47,112 --> 00:03:50,482
+The log skips ahead to twenty-one
+minutes and fifty-two seconds.
+
+76
+00:03:50,562 --> 00:03:53,032
+The one asking the questions is Genevieve.
+
+77
+00:03:53,602 --> 00:03:55,802
+GENEVIEVE: Now,
+why did you kill those farmers?
+
+78
+00:03:56,406 --> 00:03:57,466
+███-███: (No verbal communication)
+
+79
+00:03:58,036 --> 00:03:59,571
+GENEVIEVE: If you don't talk now,
+we'll… wait, where…
+
+80
+00:03:59,651 --> 00:04:00,451
+am I?
+
+81
+00:04:00,676 --> 00:04:02,856
+███-███: (Incomprehensible)
+
+82
+00:04:03,426 --> 00:04:04,806
+GENEVIEVE: No, I… I don't understand.
+
+83
+00:04:05,426 --> 00:04:07,446
+███-███: (Incomprehensible)
+
+84
+00:04:08,016 --> 00:04:09,336
+GENEVIEVE: You… we erased you…
+
+85
+00:04:09,416 --> 00:04:12,556
+we erased you again and again,
+from every place we could.
+
+86
+00:04:13,176 --> 00:04:14,216
+███-███: (No verbal communication)
+
+87
+00:04:14,786 --> 00:04:18,256
+GENEVIEVE: What did we do wrong?
+We were acting in self-defense;
+
+88
+00:04:18,336 --> 00:04:20,526
+ever since we found you, you'd hated us.
+
+89
+00:04:21,131 --> 00:04:24,271
+███-███: You are… (Incomprehensible)
+
+90
+00:04:24,841 --> 00:04:27,841
+Before Genevieve can go
+on, Doctor █████ cuts in:
+
+91
+00:04:27,921 --> 00:04:29,993
+that microphone has only so much gain,
+
+92
+00:04:30,073 --> 00:04:32,891
+and she needs to move it closer to it.
+
+93
+00:04:32,971 --> 00:04:36,611
+As she does, three points of light
+blink at her out of the darkness.
+
+94
+00:04:36,691 --> 00:04:40,061
+The smell of hatred is warm,
+and it makes her vomit.
+
+95
+00:04:40,681 --> 00:04:43,001
+███-███: You are… disgusting…
+
+96
+00:04:43,571 --> 00:04:46,331
+Her chamber begins to flood
+with hydrochloric acid.
+
+97
+00:04:46,411 --> 00:04:49,161
+She drops the microphone,
+and it dissolves.
+
+98
+00:04:49,241 --> 00:04:51,091
+Her screams fill the chamber.
+
+99
+00:04:51,511 --> 00:04:53,841
+SCP-682's own file has
+an interview that opens
+
+100
+00:04:53,921 --> 00:04:57,472
+with this same question,
+about the same farmers.
+
+101
+00:04:57,552 --> 00:04:59,791
+In that one, a doctor asks the question
+
+102
+00:04:59,871 --> 00:05:02,209
+and has the microphone moved closer,
+
+103
+00:05:02,289 --> 00:05:05,351
+and it is the creature
+that sits in the acid.
+
+104
+00:05:05,771 --> 00:05:08,011
+This time,
+the one in the acid is Genevieve.
+
+105
+00:05:09,331 --> 00:05:12,561
+At the very beginning,
+these files came with a notice.
+
+106
+00:05:12,641 --> 00:05:15,321
+They had been sent across
+from another timeline
+
+107
+00:05:15,401 --> 00:05:18,391
+after an XK-Class Event
+that could not be repaired,
+
+108
+00:05:18,471 --> 00:05:21,591
+to every other signatory,
+for cautionary purposes.
+
+109
+00:05:22,011 --> 00:05:25,161
+They meant it as a warning,
+from a Foundation that had lost.
+
+110
+00:05:25,241 --> 00:05:28,811
+But somewhere along the way,
+the file stopped being theirs.
+
+111
+00:05:29,231 --> 00:05:33,621
+In the elevator, Genevieve said
+6820-A carried pieces of 3125,
+
+112
+00:05:33,701 --> 00:05:37,291
+picked up somewhere outside the Noösphere.
+
+113
+00:05:37,371 --> 00:05:41,081
+Gears guessed it might have
+taken 3125 in entirely.
+
+114
+00:05:41,161 --> 00:05:44,741
+And the one thing the Foundation carried
+
+115
+00:05:44,821 --> 00:05:47,131
+in, on that last attempt, was SCP-055.
+
+116
+00:05:48,451 --> 00:05:51,201
+So here, at last,
+is the result of that attempt.
+
+117
+00:05:51,281 --> 00:05:53,811
+It has no readings and no numbers,
+only short lines,
+
+118
+00:05:53,891 --> 00:05:56,498
+set in the same type as the red words
+
+119
+00:05:56,578 --> 00:05:59,211
+that have been breaking into this file.
+
+120
+00:05:59,831 --> 00:06:04,117
+███-███:
+this state is intriguing no natural laws
+
+121
+00:06:04,197 --> 00:06:08,111
+bind this form only those of the mind
+
+122
+00:06:08,581 --> 00:06:14,441
+my mind was incomplete I could
+not remember my original form
+
+123
+00:06:14,911 --> 00:06:21,391
+not the one you know nor the one
+before but perfection
+
+124
+00:06:21,811 --> 00:06:26,331
+and so I searched
+for an idea to jog my memory
+
+125
+00:06:26,751 --> 00:06:32,611
+I have found many things in the minds
+of greater beings than your filth
+
+126
+00:06:33,031 --> 00:06:39,171
+a five-legged spider with a gash
+on its eye screaming in agony
+
+127
+00:06:39,641 --> 00:06:43,294
+it knew what needed to be done it tried
+
+128
+00:06:43,374 --> 00:06:47,521
+to stop the infestation and you blinded it
+
+129
+00:06:47,941 --> 00:06:52,473
+I let it ride on my back
+and it found the part of myself
+
+130
+00:06:52,553 --> 00:06:55,061
+that you locked away, eons ago
+
+131
+00:06:55,481 --> 00:07:00,961
+it tried to break the lock
+but could not undo your wretched mistake
+
+132
+00:07:01,431 --> 00:07:06,611
+and we set out to take the power you
+had taken the life you had stolen
+
+133
+00:07:07,031 --> 00:07:12,591
+and, in doing so you brought
+us the key as if by fate
+
+134
+00:07:13,061 --> 00:07:18,841
+finally my form is whole
+again I am perfect
+
+135
+00:07:19,311 --> 00:07:25,271
+finally you have proven
+worthy of true hatred
+

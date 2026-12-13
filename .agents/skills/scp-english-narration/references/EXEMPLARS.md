@@ -100,3 +100,71 @@ Note (do not copy blindly): the new M16-003 ends on "has been reviewed", which i
 |---|---|---|---|---|
 | (wording not preserved: the old line had OVERKILL inside one sentence together with the staffing fact; `sync-script` did not keep old text then; it does now) | "Project ANTIKILL is over. The file calls it deprecated. In its place, a new project is founded, and given a new name. OVERKILL." + new line "Its staff come from ANTIKILL, and it now runs every attempt to neutralize the weapon. …" | P03 M21-003, M21-011 | user-fixed (user chose option K2, 2026-12-04) | Split in two so the name lands last, alone (E1.5); the staffing fact moves to the next line. The edit then gave "OVERKILL." a title card and 1.8 s of silence |
 | "Below the procedures, the file attaches a recording. Its caption reads: Section A, in RAGE-STATE." … "Witness." … "Recent footage, the caption ends." | "Below the procedures, the file attaches a piece of recent footage. Its caption reads: Section A, in RAGE-STATE." … "Witness." (line removed) | P03 M22-009, M22-011 removed | user-fixed (user chose option W1, 2026-12-04; reason not quoted in the record) | The tail of the caption was read on its own line after the footage. Folding "recent footage" into the set-up removed a line and a 2.5 s pause; the footage and the intrusive "Witness." end the beat |
+
+## 12. SCP-6820 P04 — learning pass 2026-12-06 (CapCut draft V01-r22 approved)
+
+Corrections (the most valuable entries). Before texts: `scripts-en/SCP-6820/part04-style-pass.md`, `data/script/part04.json` `text_history`.
+
+| Before | After | Where | Status | Reason |
+|---|---|---|---|---|
+| "…So the next addendum opens with a plain conclusion. The weapon has to die." | "The weapon now carries the very thing it was built to erase. Before SCP-6820-A can spread any further through it, the weapon must be destroyed." | P04 M25-001 | user-fixed 2026-12-05 | User: "die" must be destroy. Source says "must be terminated"; P03 already fixed "must be destroyed". A stronger word than the source/approved term is a flag (E2 row added 2026-12-05) |
+| "The file records six attempts, none of them dated. The first one uses a picture." | "They try six times, and the file dates none of them. The first time, they come armed with a picture." | P04 M25-002 | user-fixed 2026-12-05 | User: clumsy, list-like. People act (E1.4); the second sentence becomes an image |
+| Five scene openers "The second/third/fourth/fifth attempt…" | "So they turn to information." / "This time, they go after…" / "Then they ask another machine for help." / "Their fifth idea is…" | P04 M26–M29 | user-approved style pass 2026-12-05 | Repeated frame across scenes (E2) |
+| M27 draft 3: SCP-2719 explained through "inside is a place" + the Uleåborg example | "The file never says what inside is. But judging by its test log, inside works like a title. Only one thing can hold it at a time." then the table told by that one rule | P04 M27-003… | user-fixed 2026-12-05 | User: draft 3 still hard to understand. One concrete model that the log itself supports, said once and then applied step by step, beat a place metaphor plus an example. The narrator flags it as his reading ("judging by its test log", B10) |
+| One 16 s line: "They aim at SCP-6820-A again. It goes further inside. They aim again. Further still. The third time, the log says, it found "Inside." …" | Four lines: M27-011 / -016 / -017 / -018 | P04 M27-011 | user-fixed 2026-12-05 | User: rushed, the words run together. Many short sentences in one TTS line lose their stops; the timeline gap between lines gives the breath |
+| "…Count them. Two. Five. Two. One. SCP-2521." | "…Count them. Two. Five. Two. One." + its own line "SCP-2521." | P04 M26-002/014 | user-fixed 2026-12-05 | User wanted a pause before the name; punctuation could not make it (TTS_NOTES 2026-12-05) |
+
+Approved lines worth copying (3–5):
+
+| Line | Where | Rule shown |
+|---|---|---|
+| "More than fifty million cubic meters were dug out to build this place. The ground has come back." | P04 M30-006 | E1.5/E1.6: a fact, then a four-word turn that lands it |
+| "Footnotes. Every red word since the second file has been one." | P04 M26-013 | Payoff of a long plant in one word plus one plain sentence; no recap |
+| "…with no sign of caution, and no sign that they care whether they live." | P04 M25-008 | Source detail ("no intent of caution or self-preservation") turned into a human, visible attitude |
+| "There is no light in there but white. And yet everyone who looks inside sees the same color. HATEFUL." | P04 M28-008 | Set up the impossibility, then the source's own word as the last beat |
+| "Six attempts, and the weapon is still there. The next record carries a date." | P04 M30-011 | Close of a part (B13): count, state, step into the next document without restating |
+
+## 13. SCP-6820 P05 — learning pass 2026-12-12 (CapCut draft V01-r28 approved)
+
+Corrections. Before texts: `scripts-en/SCP-6820/part05-structure.md` §10, archive `part05-review-draft1-before-style-pass-2026-12-06.md`.
+
+| Before | After | Where | Status | Reason |
+|---|---|---|---|---|
+| 3125 explainer v1: "SCP-3125, by its own file, is a vast and highly aggressive complex of ideas from outside our reality. Those it takes over stop being recognisable as human. The only place it is safe even to write about it is a sealed room at Site Forty-One. In two thousand eight, more than four hundred institutions were doing research likely to uncover it. By the time its file was written, only one was left: the Foundation's Antimemetics Division." | v2, six lines: definition (M34-008); "A meme is an idea that spreads from mind to mind. 3125 spreads like one. But it also hides like an antimeme: an idea that keeps itself from being known." (M34-009); people it takes stop thinking for themselves, stop being recognisable as human (M34-010); anyone who learns too much is attacked, partly physically (M34-011); every trace wiped (M34-012); the sealed room (M34-013). The 400-institutions history is dropped | P05 M34-008…013 | user-fixed 2026-12-07 ("3125: ok" on v2) | The user's brief for v2: orient the viewer on (a) what 3125 is, (b) what an antimeme is, (c) what it does to people, so they connect it themselves to the technicians (M32–M33) and the vanished Overseers (M34). A linked file's history, however striking, did not serve the scene. Candidate rule (one part): explain a linked SCP only by what the current scene needs to be understood |
+
+Approved lines worth copying:
+
+| Line | Where | Rule shown |
+|---|---|---|
+| "Nine of thirteen is more than half. The second file has a rule for exactly this." | P05 M31-004 | Payoff of a P02 plant by arithmetic the viewer can do; no "remember when" |
+| "Whether anyone turns them, this record does not say." | P05 M31-005 | The narrator marks a gap in the record instead of filling it (B10, honest limits) |
+| "Then the line goes dead." | P05 M31-008 | Five-word close of a beat; the edit cuts to black on it |
+| "O5-Seven walks out of frame. No one sees or hears from O5-Seven again." | P05 M32-014 | Action told as the camera sees it; the fate left open as the source leaves it |
+| "And on the page itself, three names could never be seen. From the list of those present onward, O5-Seven, O5-Ten and O5-Twelve are written in invisible text." | P05 M34-016 | A document-form detail (CSS `.no`) revealed after the events it explains, not at the attendance list (reveal order ≠ document order) |
+| "The only thing anyone can hold on to is what it is not." | P05 M36-011 | An abstract property (antimeme) made concrete in one human sentence |
+| "The transcript ends there. Its afterword says only: see Addendum Six." | P05 M36-019 | Close of a part (B13): the document's own pointer as the last line |
+
+
+## 14. SCP-6820 P06 — learning pass 2026-12-13 (CapCut draft V01-r33 approved)
+
+Corrections. Before texts: `scripts-en/SCP-6820/part06-style-pass.md` (rounds 2 and 4), `part06-structure.md` §11–12, archives `part06-review-draft1-before-list-cadence-2026-12-12.md` and `part06-review-PA-A-before-poem-finale-2026-12-12.md`.
+
+| Before | After | Where | Status | Reason |
+|---|---|---|---|---|
+| "Eleven times, the same sentence. Then the rules go on." | Removed; the ten repeats are shown (text copies + loop-error sound in an inserted 4.5 s gap) | P06 M43 | user-fixed 2026-12-12 | User: "Tôi k thích format 'Eleven times, the same sentence. Then the rules go on.' … câu này cảm giác như đang liệt kê, nếu muốn nói v ít nhất văn phong phải hoàn thiện hơn"; the count is shown by picture and sound. Rule E1.10 |
+| "…not Safe, or Euclid, or Keter. It is Perfect." | "Where its object class should read Safe, Euclid or Keter, it reads Perfect." | P06 M42-003 | user-fixed 2026-12-12 (same pass, 18 lines) | Fragment list → one sentence that sets the expectation and turns on the last word |
+| "The reptile. The acid. The teams of seven, …" | "Anyone who knows the Foundation's archive will recognize this file: a reptile kept in acid, hunted by teams of seven, with seventeen breaches and six escapes behind it." | P06 M43-012 | user-fixed 2026-12-12 (same pass) | Noun fragments → one descriptive clause after a colon |
+| "Below the result, after a long stretch of empty page, the page reports an error: another file is available, click to view." | "Below the result, after a long stretch of empty page, an error appears: another file is available." | P06 M41-004 | user-fixed 2026-12-12 at voice review | User: "sau Empty page bị dư 1 chữ page", then "bỏ chữ 'click to view' ở cuối câu". A repeated noun is heard at once; an interface instruction stays on screen (E1.9) |
+| Role line "(To Dr. Genevieve) That microphone has only so much gain, move it closer to it!" + action line | "Before Genevieve can go on, Doctor — redacted — cuts in: that microphone has only so much gain, and she needs to move it closer to it. As she does, three points of light blink at her out of the darkness. …" | P06 M44-019 | user-fixed 2026-12-12 | User: a role with one line is not worth a voice → narrator retells it (type 2); the redaction stays audible (redaction noise) and no gender is assigned |
+| PA-A: the poem in document order, then five narrator lines of interpretation (M40, "That is my reading…") | PA-B: a promise after "Apotheosis." ("We will come back to it at the very end…"), the hidden file and the log, the 3125/055 set-up just before the poem, the poem as the last scene with no narrator line after it | P06 M38–M39 | user-chosen 2026-12-12 ("PA-B duyệt") | User: "có cách nào switch để đoạn thơ là cái kết của video … dùng đoạn thơ như 1 đoạn SCP-6820-A nói với tổ chức và cả người xem". Presentation order ≠ document order, announced so the ear is not lost; the listener connects the spider and the key without an explanation |
+
+Approved lines worth copying:
+
+| Line | Where | Rule shown |
+|---|---|---|
+| "This time, where the interaction should be, there is only a note: data lost." | P06 M38-001 | A gap in the record shown as a gap, the source's own words after a colon (E1.10, not "A note. Data lost.") |
+| "Under that word comes the result, and it is unlike anything else in this file. We will come back to it at the very end, because the page keeps going below it." | P06 M39-001 | Moving a reveal later is said aloud once, with the reason, so the ear keeps its place |
+| "Here, almost every line has been twisted. It reads as if the thing it describes had written it." | P06 M43-014 | End a document section on the turn it implies (E1.6) |
+| "This time, the one in the acid is Genevieve." | P06 M44-018 | Short payoff line after a long comparison; the name last |
+| "But somewhere along the way, the file stopped being theirs." | P06 M45-002 | Plant (NOTICE, P01) paid with a sentence that hands the file to the voice that follows |
+| "So here, at last, is the result of that attempt." | P06 M39-015 | The promise kept in the words it was made in |

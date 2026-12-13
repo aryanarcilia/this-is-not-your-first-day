@@ -1,0 +1,344 @@
+{
+  "title": "SCP-6820 P05 · chọn giọng ElevenLabs cho 4 vai O5",
+  "rounds": [
+    {
+      "id": "v1",
+      "date": "2026-12-08",
+      "heading": "P05 · mẫu thư viện miễn phí cho O5-3, O5-7, O5-10, O5-12",
+      "context": "Đây là mẫu demo chung của từng giọng trong thư viện ElevenLabs, không phải thoại của mình. Chưa tốn credit.\n- Nghe để loại giọng sai chất (tuổi, độ uy, độ cảm xúc), chưa cần đúng câu.\n- Mỗi vai giữ 1–2 giọng vào vòng sau. Vòng sau sẽ thu thử câu thật của vai, đặt cạnh orbit, có tốn credit và cần mã duyệt.\n- Giới tính O5-7, O5-10, O5-12 bài gốc không nói: đây là lựa chọn sáng tác để dễ phân biệt (O5-7 nam lớn tuổi, O5-10 nam trung niên, O5-12 nữ). O5-3 là nữ theo bài gốc (Sophia, \"her worktablet\").",
+      "feedback": null,
+      "question": "Mỗi vai giữ giọng nào (1–2 giọng) để thu thử câu thật?",
+      "replies": [
+        "O5-3: Cate, Jane; O5-7: Oliver; O5-10: Michael; O5-12: Clara",
+        "O5-x: tìm lại — [chất giọng muốn]"
+      ],
+      "groups": [
+        {
+          "title": "O5-3 · Sophia",
+          "text": "Khi nào: 7 lượt, M32–M36. \"Tell me there's a rescue operation…\", \"What… what does it want?\", \"No. We need to activate the on-site warheads.\", \"For obvious reasons.\"\nCần: nữ có uy, quyết đoán, giữ bí mật cấp O5, nhưng có lúc hoảng. Phải khác rõ Genevieve.\nĐề xuất: Cate."
+        },
+        {
+          "title": "O5-7",
+          "text": "Khi nào: 1 lượt, mở đầu M32. \"Any word from the maintenance teams? How quickly can we repair the Sinks?\"\nCần: giọng điều hành, bình tĩnh, hỏi việc. Rồi bước ra khỏi khung hình và không bao giờ xuất hiện lại.\nĐề xuất: Oliver."
+        },
+        {
+          "title": "O5-10",
+          "text": "Khi nào: 2 lượt. \"Oh, fuck me.\" (sẽ bleep) và \"Another hostile concept? Is this one responsible for the rage-state?\" Ngoài ra nôn khan (M32).\nCần: nam trung niên, buột miệng, run, không phải giọng anh hùng.\nĐề xuất: Michael."
+        },
+        {
+          "title": "O5-12",
+          "text": "Khi nào: 1 lượt, M33. \"What the hell do we do?!\", ngay sau khi camera cuối cùng tắt. Trước đó O5-12 chưa nói câu nào.\nCần: hoảng thật, vỡ giọng được. Khác O5-3.\nĐề xuất: Clara."
+        }
+      ],
+      "media": [
+        {
+          "label": "Cate (đề xuất)",
+          "file": "P05_voice_review/O5_3_Cate.mp3",
+          "note": "Nữ Anh, trầm, vang, có uy",
+          "group": 0
+        },
+        {
+          "label": "Jane",
+          "file": "P05_voice_review/O5_3_Jane.mp3",
+          "note": "Nữ Anh ngoài 50, điềm đạm",
+          "group": 0
+        },
+        {
+          "label": "Annie K",
+          "file": "P05_voice_review/O5_3_AnnieK.mp3",
+          "note": "Nữ Mỹ trung niên, chắc, rõ",
+          "group": 0
+        },
+        {
+          "label": "Victoria",
+          "file": "P05_voice_review/O5_3_Victoria.mp3",
+          "note": "Nữ Mỹ trung niên, ấm, đáng tin",
+          "group": 0
+        },
+        {
+          "label": "Oliver (đề xuất)",
+          "file": "P05_voice_review/O5_7_Oliver.mp3",
+          "note": "Nam Anh lớn tuổi, điềm tĩnh",
+          "group": 1
+        },
+        {
+          "label": "Sully",
+          "file": "P05_voice_review/O5_7_Sully.mp3",
+          "note": "Nam Mỹ lớn tuổi, trầm",
+          "group": 1
+        },
+        {
+          "label": "David",
+          "file": "P05_voice_review/O5_7_David.mp3",
+          "note": "Nam lớn tuổi, kiểu dẫn phim tài liệu; dễ lẫn với orbit",
+          "group": 1
+        },
+        {
+          "label": "Thaddeus",
+          "file": "P05_voice_review/O5_7_Thaddeus.mp3",
+          "note": "Nam trung niên, mạnh, kiểu điều hành",
+          "group": 1
+        },
+        {
+          "label": "Michael (đề xuất)",
+          "file": "P05_voice_review/O5_10_Michael.mp3",
+          "note": "Nam trung niên, khàn, giàu cảm xúc",
+          "group": 2
+        },
+        {
+          "label": "Adam",
+          "file": "P05_voice_review/O5_10_Adam.mp3",
+          "note": "Nam Mỹ, rắn, từng trải",
+          "group": 2
+        },
+        {
+          "label": "Jerry B.",
+          "file": "P05_voice_review/O5_10_JerryB.mp3",
+          "note": "Nam khàn kiểu chỉ huy; có thể quá mạnh",
+          "group": 2
+        },
+        {
+          "label": "Rob",
+          "file": "P05_voice_review/O5_10_Rob.mp3",
+          "note": "Nam Anh, rắn, gai góc",
+          "group": 2
+        },
+        {
+          "label": "Clara (đề xuất)",
+          "file": "P05_voice_review/O5_12_Clara.mp3",
+          "note": "Nữ Mỹ trung niên, cảm xúc, kịch tính",
+          "group": 3
+        },
+        {
+          "label": "Natasha",
+          "file": "P05_voice_review/O5_12_Natasha.mp3",
+          "note": "Nữ Mỹ trung niên, rõ, nghiêm",
+          "group": 3
+        },
+        {
+          "label": "Tamsin",
+          "file": "P05_voice_review/O5_12_Tamsin.mp3",
+          "note": "Nữ Anh, cảm xúc sâu",
+          "group": 3
+        }
+      ],
+      "at": null,
+      "verdict": "Không chọn ở vòng này; user muốn nghe câu thật kèm tag → v2 (2026-12-08)"
+    },
+    {
+      "id": "v2",
+      "date": "2026-12-08",
+      "heading": "P05 · thu thử câu thật của từng vai, có tag biểu cảm",
+      "context": "Mỗi ứng viên đọc đúng câu thoại của vai trong P05 (model eleven_v4), kèm tag biểu cảm. Tag chỉ để diễn, không vào phụ đề.\n- Nghe câu orbit (người dẫn) ở đầu mỗi nhóm trước, để so giọng vai đặt cạnh giọng dẫn.\n- Âm lượng các bản chưa cân bằng (Michael, Annie K nhỏ hơn); khi dựng sẽ chuẩn hoá. Chỉ chấm chất giọng và cách diễn.\n- Chi phí đã dùng: 1.189 credit (5 mã đã duyệt).",
+      "feedback": "Bạn muốn nghe câu thật kèm tag thay vì mẫu demo chung của thư viện.",
+      "question": "Mỗi vai chọn giọng nào? Tag có diễn đúng không?",
+      "replies": [
+        "O5-3: Cate; O5-7: Oliver; O5-10: Michael; O5-12: Clara; tag ok",
+        "O5-x: <giọng>; tag [x] không đạt — <lý do>",
+        "O5-x: tìm lại — <chất giọng muốn>"
+      ],
+      "groups": [
+        {
+          "title": "O5-3 · Sophia",
+          "text": "Câu A (M33): [frustrated] \"What… what does it want? What are they doing?\" Bài gốc ghi <exasperated>.\nCâu B (M35): [firm] \"No. We need to activate the on-site warheads.\"\nCần: có uy, quyết đoán, khác rõ Genevieve; câu A phải nghe được sự bực/hoảng."
+        },
+        {
+          "title": "O5-7",
+          "text": "M32: [serious] \"Any word from the maintenance teams? How quickly can we repair the Sinks?\"\nCần: điều hành, bình tĩnh, hỏi việc; không lẫn với orbit."
+        },
+        {
+          "title": "O5-10",
+          "text": "M34: [nervous] \"Another hostile concept? Is this one responsible for the rage-state?\"\nCần: run, hoảng vừa; \"rage-state\" đọc rõ."
+        },
+        {
+          "title": "O5-12",
+          "text": "M33: [panicked] \"What the hell do we do?!\"\nCần: hoảng thật; khác O5-3."
+        }
+      ],
+      "media": [
+        {
+          "label": "orbit (người dẫn, tham chiếu)",
+          "file": "P05_voice_review/ORBIT_ref_P04-M30-011.wav",
+          "note": "Câu cuối P04 của người dẫn, để so",
+          "group": 0
+        },
+        {
+          "label": "Cate · câu A",
+          "file": "P05_voice_review/v2_O5_3_A_Cate.wav",
+          "note": "Đề xuất",
+          "group": 0
+        },
+        {
+          "label": "Cate · câu B",
+          "file": "P05_voice_review/v2_O5_3_B_Cate.wav",
+          "note": "",
+          "group": 0
+        },
+        {
+          "label": "Jane · câu A",
+          "file": "P05_voice_review/v2_O5_3_A_Jane.wav",
+          "note": "",
+          "group": 0
+        },
+        {
+          "label": "Jane · câu B",
+          "file": "P05_voice_review/v2_O5_3_B_Jane.wav",
+          "note": "",
+          "group": 0
+        },
+        {
+          "label": "Annie K · câu A",
+          "file": "P05_voice_review/v2_O5_3_A_AnnieK.wav",
+          "note": "Bản nhỏ tiếng",
+          "group": 0
+        },
+        {
+          "label": "Annie K · câu B",
+          "file": "P05_voice_review/v2_O5_3_B_AnnieK.wav",
+          "note": "",
+          "group": 0
+        },
+        {
+          "label": "Victoria · câu A",
+          "file": "P05_voice_review/v2_O5_3_A_Victoria.wav",
+          "note": "",
+          "group": 0
+        },
+        {
+          "label": "Victoria · câu B",
+          "file": "P05_voice_review/v2_O5_3_B_Victoria.wav",
+          "note": "",
+          "group": 0
+        },
+        {
+          "label": "Oliver",
+          "file": "P05_voice_review/v2_O5_7_Oliver.wav",
+          "note": "Đề xuất",
+          "group": 1
+        },
+        {
+          "label": "Sully",
+          "file": "P05_voice_review/v2_O5_7_Sully.wav",
+          "note": "",
+          "group": 1
+        },
+        {
+          "label": "David",
+          "file": "P05_voice_review/v2_O5_7_David.wav",
+          "note": "Kiểm xem có lẫn với orbit không",
+          "group": 1
+        },
+        {
+          "label": "Thaddeus",
+          "file": "P05_voice_review/v2_O5_7_Thaddeus.wav",
+          "note": "",
+          "group": 1
+        },
+        {
+          "label": "Michael",
+          "file": "P05_voice_review/v2_O5_10_Michael.wav",
+          "note": "Đề xuất; bản nhỏ tiếng",
+          "group": 2
+        },
+        {
+          "label": "Adam",
+          "file": "P05_voice_review/v2_O5_10_Adam.wav",
+          "note": "",
+          "group": 2
+        },
+        {
+          "label": "Jerry B.",
+          "file": "P05_voice_review/v2_O5_10_JerryB.wav",
+          "note": "",
+          "group": 2
+        },
+        {
+          "label": "Rob",
+          "file": "P05_voice_review/v2_O5_10_Rob.wav",
+          "note": "",
+          "group": 2
+        },
+        {
+          "label": "Clara",
+          "file": "P05_voice_review/v2_O5_12_Clara.wav",
+          "note": "Đề xuất",
+          "group": 3
+        },
+        {
+          "label": "Natasha",
+          "file": "P05_voice_review/v2_O5_12_Natasha.wav",
+          "note": "",
+          "group": 3
+        },
+        {
+          "label": "Tamsin",
+          "file": "P05_voice_review/v2_O5_12_Tamsin.wav",
+          "note": "",
+          "group": 3
+        }
+      ],
+      "at": null,
+      "verdict": "Chốt: O5-3 Cate; O5-7 Oliver; O5-10 Rob; O5-12 Clara; tag ok (user 2026-12-08)"
+    },
+    {
+      "id": "v3",
+      "date": "2026-12-08",
+      "heading": "P05 · O5-12 bớt hoảng: [urgent] và [serious] so với [panicked]",
+      "context": "Câu duy nhất của O5-12 (M33, ngay sau khi camera cuối tắt): \"What the hell do we do?!\" Giọng Clara, chỉ đổi tag.\n- O5 là lãnh đạo cao nhất: nên căng, đòi câu trả lời, không vỡ giọng như người thường.\n- [panicked] là take đang có trong P05; hai bản kia là thu thử (67 credit).",
+      "feedback": "Bạn hỏi: O5 là cấp cao nhất, để họ hoảng loạn như vậy có hợp lý không. Đổi: thử tag [urgent] và [serious] cho O5-12.",
+      "question": "Câu O5-12 dùng tag nào?",
+      "replies": [
+        "O5-12: urgent",
+        "O5-12: serious",
+        "O5-12: giữ panicked"
+      ],
+      "groups": [],
+      "media": [
+        {
+          "label": "Hiện tại · [panicked]",
+          "file": "P05_voice_review/v3_O5_12_panicked_current.wav",
+          "note": "Take đang có trong part05.wav"
+        },
+        {
+          "label": "[urgent]",
+          "file": "P05_voice_review/v3_O5_12_urgent.wav",
+          "note": "Tag chưa thử trước đây"
+        },
+        {
+          "label": "[serious]",
+          "file": "P05_voice_review/v3_O5_12_serious.wav",
+          "note": "Tag đã nghe đạt (O5-7)"
+        }
+      ],
+      "at": null,
+      "verdict": "Chọn [serious] cho O5-12 (user 2026-12-08)"
+    },
+    {
+      "id": "v4",
+      "date": "2026-12-08",
+      "heading": "P05 · O5-10 câu rage-state: [serious] so với [nervous]",
+      "context": "M34, ngay sau khi Genevieve báo memeplex tái xuất: \"Another hostile concept? Is this one responsible for the rage-state?\" Giọng Rob, chỉ đổi tag.\n- Câu hỏi phân tích: O5-10 nên nghe như đang cố nắm tình hình, không lo âu quá mức.\n- [nervous] là take đang có trong P05; [serious] là thu thử (78 credit).",
+      "feedback": "Sau O5-12, bạn hỏi các O5 khác. Đề xuất đổi riêng câu này của O5-10 sang [serious]; các câu O5 còn lại giữ.",
+      "question": "Câu rage-state của O5-10 dùng tag nào?",
+      "replies": [
+        "O5-10: serious",
+        "O5-10: giữ nervous"
+      ],
+      "groups": [],
+      "media": [
+        {
+          "label": "Hiện tại · [nervous]",
+          "file": "P05_voice_review/v4_O5_10_nervous_current.wav",
+          "note": "Take đang có trong part05.wav (02:58)"
+        },
+        {
+          "label": "[serious]",
+          "file": "P05_voice_review/v4_O5_10_serious.wav",
+          "note": "Thu thử"
+        }
+      ],
+      "at": null,
+      "verdict": "Chọn [serious]; user: mọi câu O5 theo style serious (2026-12-08)"
+    }
+  ]
+}

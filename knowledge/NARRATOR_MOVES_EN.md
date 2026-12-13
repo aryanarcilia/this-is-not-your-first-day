@@ -333,6 +333,18 @@ channel's measured style.
    Evidence: SCP-6820 P02 M16 (user's choice, 2026-12-03) and the follow-up
    P02 pass the user approved; P03 user direction 2026-12-04 (EXEMPLARS §9,
    §10). Limit: a type 1 source exchange is never retold under this rule.
+10. **No spoken fragment lists** (promoted 2026-12-13 by the learning loop).
+   A run of verbless fragments read one after another ("The reptile. The
+   acid. The teams of seven." / "Eleven times, the same sentence. Then the
+   rules go on." / "Self-optimization. Heuristic analysis. Creativity.")
+   sounds like bullet points read aloud. Write a whole sentence with a
+   subject and a verb, or one clause after a colon ("…recognize this file: a
+   reptile kept in acid, hunted by teams of seven…"). A count or repetition
+   the picture can show (eleven repeated lines) is shown, not said. Kept on
+   purpose: one-word red notes (the source's form) and short action beats in a
+   log. Evidence: P02 M13-006 (EXEMPLARS §10, list-cadence pass 2026-12-03);
+   P04 M25-002 (user "list-like", §12); P06 style pass round 2, 18 lines
+   (user 2026-12-12, §14).
 
 ### E2. Lines to flag in the style pass
 
@@ -343,6 +355,7 @@ channel's measured style.
 | Dossier recited in order | "Section F is the Calibration Towers: the weapon's main observation and diagnostic facilities." | Lead with what it does or what it means for the machine, then the name |
 | Header or form fields read aloud (E1.9) | "Drygioni Protocol. Investigation 6820-A. Initial findings." | Put the labels on a card; "Gears records his initial findings." |
 | Summary ending | "So, to put it together, that's the design." | End on the image or the open question |
+| Fragment list (E1.10) | "The reptile. The acid. The teams of seven." | One sentence, or one clause after a colon; show a count on screen |
 | Empty intensifier | "staggering", "incredible", "terrifying" alone | Let the fact carry it ("read the entire universe") |
 | Repeated frame | "Notice…" three times in a scene | Vary or cut |
 | Repeated frame across scenes (user, 2026-12-05) | Five scenes in a row open "The second/third/fourth… attempt" (SCP-6820 P04 draft 1) | Open each scene from the previous result ("So they turn to information.") |

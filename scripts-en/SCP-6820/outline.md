@@ -38,7 +38,10 @@ Các phần dưới là đơn vị soạn/review/thu âm, không mặc định c
 | Addendum IV: bảng con trỏ IV03, 7 dòng (L1236–1272) | M27 (P04) | **2** + nguyên văn trên màn hình | Người dẫn giải từng bước bằng văn, trích chữ khoá; bảng đủ 7 dòng trên hình | **User duyệt 2026-12-05** (QĐ3 "kể lại") |
 | Addendum IV: tệp KATE + "The file was then saved." (L1301–1304) | M30 (P04) | **1** | NARRATOR đọc như trích dẫn; chữ font máy trên màn hình | **User duyệt 2026-12-05** |
 | Addendum IV: 6 ghi chú đỏ H06–H11 | M25–M30 (P04) | **1** (từng chữ, đúng vị trí) | Như P03: NARRATOR, dòng riêng, Glitchy + glitch đỏ | **User duyệt 2026-12-05** |
-| Mọi đoạn hội thoại khác (Addendum V trở đi, log cuối) | | chưa phân loại | Phải đọc lại nguồn, lập bảng và được user duyệt trước khi viết phần chứa đoạn đó | Chờ |
+| Addendum V: header + FOREWORD (L1322–1337) | M31 (P05) | Không phải hội thoại | NARRATOR kể lại đủ ý; ngày đã nói ở cuối P04, chỉ để thẻ | **User duyệt 2026-12-06** |
+| Addendum V: H12 *epiphany* | M31 (P05) | **1** (một chữ) | NARRATOR, dòng riêng sau RAGE-STATE EVENT, như H01–H11 | **User duyệt 2026-12-06** |
+| Addendum V: toàn bộ bản ghi L1350–1430, 30 lượt | M31–M36 (P05) | **1, không tách** | Mâu thuẫn + manh mối + bối cảnh ở mọi đoạn. Hành động `< >` cho NARRATOR; `<exasperated>` chỉ dẫn giọng; câu O5-10 quanh `rage-state` đọc đủ chữ. "fuck" (O5-10) và "shit" (Genevieve) giữ nguyên trong chữ, **bleep trong audio**, phụ đề che (user chọn 2026-12-06, ngoài danh sách đổi kỹ thuật). Chi tiết `scripts-en/SCP-6820/part05-structure.md` mục 5, 9, 10 | **User duyệt 2026-12-06** |
+| Addendum VI (RESULT 13 khổ) + tệp ẩn + log Addendum ███-B (TXT L1455–1680) | M37–M45 (P06) | Đề xuất: VI RESULT **1, không tách** (`ROLE_ENTITY`); log **1, không tách**; tệp ẩn không phải hội thoại | Chi tiết và 7 QĐ: `scripts-en/SCP-6820/part06-structure.md` mục 5–6, 9 | **User duyệt 2026-12-12** (QĐ4 thiết kế riêng, QĐ5 B) |
 
 | ID vai | Cảnh dùng | Chức năng và kiểm soát |
 |---|---|---|
@@ -52,7 +55,7 @@ Các phần dưới là đơn vị soạn/review/thu âm, không mặc định c
 | ROLE_O5_10 | M32; M34 | Phản ứng và hỏi memeplex; biến mất sau bị đâm, không thêm lời hấp hối |
 | ROLE_O5_12 | M33–M34 | Hoảng, phản ứng tablet; bị đâm/biến mất, không nhập với O5-10 |
 | ROLE_ENTITY | M38–M40; M43–M44; note xâm nhập theo vị trí | Giữ giọng riêng với narrator. Cách xử lý note cần audition; không dùng giọng để spoil ở INTRO |
-| ROLE_DOCTOR_UNKNOWN | M44 | Bác sĩ tên ẩn chỉ đạo mic. Không gán tên hoặc đồng nhất với vai đã biết |
+| ~~ROLE_DOCTOR_UNKNOWN~~ | M44 | **Bỏ (user 2026-12-12):** lượt duy nhất của bác sĩ tên ẩn do NARRATOR kể lại (loại 2), xem `part06-structure.md` mục 11 |
 
 Không có lời thoại riêng được ghi của 079, đội bảo trì hay AI lõi: không tạo
 vai thoại mới cho họ chỉ để làm phong phú cast.
@@ -309,6 +312,8 @@ Không chuyển thành catalogue chỉ đọc tên SCP rồi kết luận máy t
 - Dừng tự nhiên phần F: hết sáu phép và hậu quả, trước ngày khẩn cấp. Không dùng montage rút gọn thay bất kỳ test nào.
 
 ## 9. Phần G — thang máy xuống bunker, 07/01/2022
+
+**Bố cục P05 (M31–M36): PA1 (thứ tự hồ sơ, một cuộc họp liền chia sáu cảnh), user duyệt 2026-12-06** (`scripts-en/SCP-6820/part05-structure.md`). QĐ1 B (giải 3125 và 055 theo bài gốc, giữ vị trí then chốt trong mảng antimemetics), QĐ2 A (chỉ ra tên ba O5 trong suốt sau khi O5-10/12 biến mất), QĐ3 bleep "fuck" + "shit", QĐ4 A (kết bằng "see Addendum Six").
 
 Nguồn V01–V06. Chuyển ngày bắt buộc; narrator giới thiệu người trước khi
 thoại, không gán ngày cho IV để lấp khoảng. Tách sáu cảnh dưới cho review,

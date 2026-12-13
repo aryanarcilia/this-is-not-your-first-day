@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>P05 · Camera hành lang</title>
+<style>
+/* scp-media-review template v2 (2026-12-03). Edit this file, then run
+   review_page.py <page> --rebuild for every page that should follow it. */
+:root {
+  color-scheme: dark;
+  --bg:#101316; --panel:#171c21; --panel2:#1d242a; --line:#2e3840;
+  --ink:#eceff1; --soft:#b9c3cb; --dim:#8a96a0;
+  --accent:#f2b35b; --ok:#7fcf9a; --ask:#2a2416;
+  font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size:17px; line-height:1.65;
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); }
+main { width:min(1000px, 100% - 32px); margin:0 auto; padding:40px 0 80px; }
+h1,h2,h3,p,ul,ol { margin:0; }
+h1 { font-size:1.9rem; line-height:1.25; font-weight:700; }
+.sub { color:var(--soft); margin-top:6px; }
+.toc { margin:22px 0 8px; display:flex; flex-wrap:wrap; gap:8px; }
+.toc a { color:var(--soft); text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:3px 12px; font-size:.85rem; }
+.toc a.latest { color:var(--bg); background:var(--accent); border-color:var(--accent); font-weight:600; }
+.toc a.done::after { content:" ✓"; color:var(--ok); }
+details { margin-top:18px; border:1px solid var(--line); border-radius:10px; background:var(--panel); }
+summary { cursor:pointer; padding:14px 20px; display:flex; flex-wrap:wrap; align-items:baseline; gap:10px; list-style:none; }
+summary::-webkit-details-marker { display:none; }
+summary::before { content:"▸"; color:var(--dim); }
+details[open] > summary::before { content:"▾"; }
+.rid { font-weight:700; color:var(--accent); }
+.date { color:var(--dim); font-size:.85rem; }
+.htitle { font-size:1.15rem; font-weight:600; flex:1 1 300px; }
+.verdict { font-size:.82rem; padding:2px 10px; border-radius:999px; background:#1f3327; color:var(--ok); }
+.verdict.wait { background:var(--ask); color:var(--accent); }
+.body { padding:4px 20px 22px; }
+.block { margin-top:16px; }
+.label { font-size:.78rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--dim); margin-bottom:4px; }
+.text { color:var(--soft); max-width:72ch; }
+.text p + p { margin-top:8px; }
+.text ul { padding-left:1.2em; }
+.feedback { border-left:3px solid var(--accent); padding-left:14px; }
+.ask { margin-top:20px; padding:16px 18px; border-radius:8px; background:var(--ask); border:1px solid #5a4a26; }
+.ask .label { color:var(--accent); }
+.ask.done { background:var(--panel2); border-color:var(--line); }
+.ask.done .label { color:var(--dim); }
+.ask.done p { color:var(--soft); }
+@media (min-width:900px) { .cues { grid-template-columns:1fr 1fr; column-gap:24px; } }
+.ask p { color:var(--ink); max-width:72ch; }
+.replies { margin-top:10px; display:flex; flex-wrap:wrap; gap:8px; }
+.reply { font:inherit; font-size:.9rem; color:var(--ink); background:#3a321e; border:1px solid #6b5a2e; border-radius:6px; padding:4px 10px; cursor:pointer; }
+.reply.copied { border-color:var(--ok); color:var(--ok); }
+.gnav { position:sticky; top:0; z-index:2; display:flex; flex-wrap:wrap; gap:6px; margin-top:18px; padding:10px 0; background:var(--panel, #111); }
+.gnav a { font-size:.85rem; color:var(--ink); text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:2px 10px; }
+.group { margin-top:34px; padding:18px 18px 6px; border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; scroll-margin-top:64px; }
+.gtitle { font-size:1.25rem; display:flex; gap:12px; align-items:baseline; }
+.gnum { font-size:.8rem; color:var(--dim); font-weight:600; }
+.gtext { margin-top:8px; }
+.group article { margin-top:14px; }
+article { margin-top:18px; padding:16px; border-radius:8px; background:var(--panel2); }
+article h3 { font-size:1.05rem; margin-bottom:10px; }
+video, audio, img { display:block; width:100%; border-radius:6px; background:#000; }
+video, img { aspect-ratio:16/9; object-fit:contain; }
+.cues { list-style:none; padding:0; margin-top:12px; display:grid; gap:4px; }
+.cues li { display:grid; grid-template-columns:5.2em 1fr; gap:10px; color:var(--soft); }
+.cues li.plain { grid-template-columns:1fr; }
+.cue { font:inherit; font-variant-numeric:tabular-nums; font-size:.9rem; color:var(--accent); background:none; border:1px solid var(--line); border-radius:5px; padding:0 6px; cursor:pointer; text-align:center; height:fit-content; }
+.cue:hover { border-color:var(--accent); }
+.open { display:inline-block; margin-top:10px; color:var(--dim); font-size:.85rem; }
+button:focus-visible, a:focus-visible, summary:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+@media (max-width:640px) { :root { font-size:16px; } .body, summary { padding-left:14px; padding-right:14px; } }
+</style>
+</head>
+<body><main>
+<header>
+<h1>P05 · Camera hành lang</h1>
+<p class="sub">Mọi vòng đã có kết luận.</p>
+<nav class="toc"><a href="#round-v3" class="latest">v3</a><a href="#round-v2" class="done">v2</a><a href="#round-v1" class="done">v1</a></nav>
+</header>
+<!-- scp-media-review: rounds -->
+<details id="round-v3" open><summary><span class="rid">v3</span><span class="date">2026-12-10</span><span class="htitle">M32-01 · Dấu cụt ở gốc ngón</span><span class="verdict">Đã chốt: Giữ M32-01 bản 3 (người dùng, 10/12/2026). Đã chốt cả ba ảnh của đoạn camera.</span></summary><div class="body"><div class="ask done"><div class="label">Câu hỏi của vòng này</div><p>Ở góc toàn này, đường cụt đã đủ rõ để giữ bản 3 cho M32 chưa?</p><div class="replies"><button type="button" class="reply" data-text="Giữ M32-01 bản 3" title="Bấm để chép">Giữ M32-01 bản 3</button><button type="button" class="reply" data-text="Sửa M32-01: …" title="Bấm để chép">Sửa M32-01: …</button></div></div><div class="block"><div class="label">Bối cảnh</div><div class="text"><p>Kỹ thuật viên giơ bàn tay cạnh vai khi lời dẫn tới “The hand has no fingers.” M33-02 bản 2 đã được giữ.</p></div></div><div class="block"><div class="label">Phản hồi trước &amp; đã đổi</div><div class="text feedback"><p>Bạn muốn bàn tay bớt tròn và có dấu bị cắt mất ngón.</p></div></div><article><h3>Bản 2 · đã loại</h3><img src="P05_camera_review/IMG-M32-01-a02.png" alt="Bản 2 · đã loại" loading="lazy"><div class="block text"><p>Viền tay cong tròn, liền một khối.</p></div><a class="open" href="P05_camera_review/IMG-M32-01-a02.png">Mở file riêng</a></article><article><h3>Bản 3 · chờ duyệt</h3><img src="P05_camera_review/IMG-M32-01-a03.png" alt="Bản 3 · chờ duyệt" loading="lazy"><div class="block text"><p>Lòng bàn tay kết thúc ngang gốc ngón, mép sẫm và không đều. Phía ngón cái còn một mẩu nhô.</p></div><a class="open" href="P05_camera_review/IMG-M32-01-a03.png">Mở file riêng</a></article></div></details>
+<details id="round-v2"><summary><span class="rid">v2</span><span class="date">2026-12-10</span><span class="htitle">Hai ảnh sửa · bàn tay và ống kính</span><span class="verdict">Đã chốt: Giữ M33-02 bản 2. Sửa M32-01 để bàn tay bớt tròn và nhìn rõ dấu cụt ở gốc ngón (người dùng, 10/12/2026).</span></summary><div class="body"><div class="ask done"><div class="label">Câu hỏi của vòng này</div><p>Bạn muốn giữ bản 2 cho cảnh nào?</p><div class="replies"><button type="button" class="reply" data-text="Giữ cả hai bản 2" title="Bấm để chép">Giữ cả hai bản 2</button><button type="button" class="reply" data-text="Giữ M32-01 bản 2, sửa M33-02: …" title="Bấm để chép">Giữ M32-01 bản 2, sửa M33-02: …</button><button type="button" class="reply" data-text="Giữ M33-02 bản 2, sửa M32-01: …" title="Bấm để chép">Giữ M33-02 bản 2, sửa M32-01: …</button></div></div><div class="block"><div class="label">Bối cảnh</div><div class="text"><p>M33-01 đã được giữ làm mốc cho cửa bên trái và đèn đỏ. Mỗi cặp dưới đây gồm ảnh cũ và ảnh mới.</p></div></div><div class="block"><div class="label">Phản hồi trước &amp; đã đổi</div><div class="text feedback"><p>Bạn giữ cảnh ba người ở chân trụ và yêu cầu sửa hai ảnh còn lại.</p></div></div><nav class="gnav"><a href="#g-v2-0">M32-01 · Tay vẫy dưới đèn hành lang</a><a href="#g-v2-1">M33-02 · Cánh tay che camera</a></nav><section class="group" id="g-v2-0"><h2 class="gtitle"><span class="gnum">1/2</span>M32-01 · Tay vẫy dưới đèn hành lang</h2><div class="text gtext"><p>Khi Gears chiếu đoạn ghi hình, nữ kỹ thuật viên giơ tay về phía camera.</p></div><article><h3>Bản 1 · đã loại</h3><img src="P05_camera_review/IMG-M32-01-a01.png" alt="Bản 1 · đã loại" loading="lazy"><div class="block text"><p>Viền bàn tay còn các chỗ nhô trông như đầu ngón.</p></div><a class="open" href="P05_camera_review/IMG-M32-01-a01.png">Mở file riêng</a></article><article><h3>Bản 2 · chờ duyệt</h3><img src="P05_camera_review/IMG-M32-01-a02.png" alt="Bản 2 · chờ duyệt" loading="lazy"><div class="block text"><p>Đường viền liền và dễ thấy trên nền tường sáng. Lòng bàn tay khá tròn, giống một mái chèo nhỏ.</p></div><a class="open" href="P05_camera_review/IMG-M32-01-a02.png">Mở file riêng</a></article></section><section class="group" id="g-v2-1"><h2 class="gtitle"><span class="gnum">2/2</span>M33-02 · Cánh tay che camera</h2><div class="text gtext"><p>Ngay trước câu “The feed cuts out.”, các kỹ thuật viên với tới ống kính.</p></div><article><h3>Bản 1 · đã loại</h3><img src="P05_camera_review/IMG-M33-02-a01.png" alt="Bản 1 · đã loại" loading="lazy"><div class="block text"><p>Người quay lưng, còn thấy mảng tường phía trên.</p></div><a class="open" href="P05_camera_review/IMG-M33-02-a01.png">Mở file riêng</a></article><article><h3>Bản 2 · chờ duyệt</h3><img src="P05_camera_review/IMG-M33-02-a02.png" alt="Bản 2 · chờ duyệt" loading="lazy"><div class="block text"><p>Hai tay áo áp sát kính từ hai phía. Còn thấy cửa qua khe chéo ở giữa. Khi dựng có thể khép khe đến đen theo lời dẫn.</p></div><a class="open" href="P05_camera_review/IMG-M33-02-a02.png">Mở file riêng</a></article></section></div></details>
+<details id="round-v1"><summary><span class="rid">v1</span><span class="date">2026-12-10</span><span class="htitle">Ba khung hình đầu tiên</span><span class="verdict">Đã chốt: Giữ M33-01, sửa hai ảnh còn lại (người dùng, 10/12/2026).</span></summary><div class="body"><div class="ask done"><div class="label">Câu hỏi của vòng này</div><p>Chọn ảnh giữ và ảnh cần sửa.</p></div><div class="block"><div class="label">Bối cảnh</div><div class="text"><p>Bản ghi camera mà Gears chiếu cho mọi người trong thang máy.</p></div></div><article><h3>M32-01 · Kỹ thuật viên vẫy tay</h3><img src="P05_camera_review/IMG-M32-01-a01.png" alt="M32-01 · Kỹ thuật viên vẫy tay" loading="lazy"><div class="block text"><p>Hình dáng bàn tay giơ lên.</p></div><a class="open" href="P05_camera_review/IMG-M32-01-a01.png">Mở file riêng</a></article><article><h3>M33-01 · Ba người ở chân trụ</h3><img src="P05_camera_review/IMG-M33-01-a01.png" alt="M33-01 · Ba người ở chân trụ" loading="lazy"><div class="block text"><p>Cuộn đồng, chân chống và dây cáp.</p></div><a class="open" href="P05_camera_review/IMG-M33-01-a01.png">Mở file riêng</a></article><article><h3>M33-02 · Đám đông vào khung</h3><img src="P05_camera_review/IMG-M33-02-a01.png" alt="M33-02 · Đám đông vào khung" loading="lazy"><div class="block text"><p>Cánh tay và khoảng hở trước ống kính.</p></div><a class="open" href="P05_camera_review/IMG-M33-02-a01.png">Mở file riêng</a></article></div></details>
+</main>
+<script>
+const players = document.querySelectorAll('audio, video');
+for (const p of players) p.addEventListener('play', () => { for (const o of players) if (o !== p) o.pause(); });
+for (const b of document.querySelectorAll('[data-at]')) {
+  b.addEventListener('click', () => {
+    const p = b.closest('article').querySelector('audio, video');
+    if (!p) return;
+    const at = Number(b.dataset.at);
+    const go = () => { p.currentTime = Math.min(at, p.duration || at); p.play(); };
+    if (p.readyState) go(); else p.addEventListener('loadedmetadata', go, { once:true });
+  });
+}
+for (const r of document.querySelectorAll('.reply')) {
+  r.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(r.dataset.text); r.classList.add('copied'); setTimeout(() => r.classList.remove('copied'), 1200); } catch (e) {}
+  });
+}
+</script>
+</body></html>

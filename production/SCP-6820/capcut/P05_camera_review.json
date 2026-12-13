@@ -1,0 +1,112 @@
+{
+  "title": "P05 · Camera hành lang",
+  "rounds": [
+    {
+      "id": "v1",
+      "date": "2026-12-10",
+      "heading": "Ba khung hình đầu tiên",
+      "context": "Bản ghi camera mà Gears chiếu cho mọi người trong thang máy.",
+      "feedback": null,
+      "question": "Chọn ảnh giữ và ảnh cần sửa.",
+      "replies": [],
+      "groups": [],
+      "media": [
+        {
+          "label": "M32-01 · Kỹ thuật viên vẫy tay",
+          "file": "P05_camera_review/IMG-M32-01-a01.png",
+          "note": "Hình dáng bàn tay giơ lên."
+        },
+        {
+          "label": "M33-01 · Ba người ở chân trụ",
+          "file": "P05_camera_review/IMG-M33-01-a01.png",
+          "note": "Cuộn đồng, chân chống và dây cáp."
+        },
+        {
+          "label": "M33-02 · Đám đông vào khung",
+          "file": "P05_camera_review/IMG-M33-02-a01.png",
+          "note": "Cánh tay và khoảng hở trước ống kính."
+        }
+      ],
+      "at": null,
+      "verdict": "Giữ M33-01, sửa hai ảnh còn lại (người dùng, 10/12/2026)."
+    },
+    {
+      "id": "v2",
+      "date": "2026-12-10",
+      "heading": "Hai ảnh sửa · bàn tay và ống kính",
+      "context": "M33-01 đã được giữ làm mốc cho cửa bên trái và đèn đỏ. Mỗi cặp dưới đây gồm ảnh cũ và ảnh mới.",
+      "feedback": "Bạn giữ cảnh ba người ở chân trụ và yêu cầu sửa hai ảnh còn lại.",
+      "question": "Bạn muốn giữ bản 2 cho cảnh nào?",
+      "replies": [
+        "Giữ cả hai bản 2",
+        "Giữ M32-01 bản 2, sửa M33-02: …",
+        "Giữ M33-02 bản 2, sửa M32-01: …"
+      ],
+      "groups": [
+        {
+          "title": "M32-01 · Tay vẫy dưới đèn hành lang",
+          "text": "Khi Gears chiếu đoạn ghi hình, nữ kỹ thuật viên giơ tay về phía camera."
+        },
+        {
+          "title": "M33-02 · Cánh tay che camera",
+          "text": "Ngay trước câu “The feed cuts out.”, các kỹ thuật viên với tới ống kính."
+        }
+      ],
+      "media": [
+        {
+          "label": "Bản 1 · đã loại",
+          "file": "P05_camera_review/IMG-M32-01-a01.png",
+          "note": "Viền bàn tay còn các chỗ nhô trông như đầu ngón.",
+          "group": 0
+        },
+        {
+          "label": "Bản 2 · chờ duyệt",
+          "file": "P05_camera_review/IMG-M32-01-a02.png",
+          "note": "Đường viền liền và dễ thấy trên nền tường sáng. Lòng bàn tay khá tròn, giống một mái chèo nhỏ.",
+          "group": 0
+        },
+        {
+          "label": "Bản 1 · đã loại",
+          "file": "P05_camera_review/IMG-M33-02-a01.png",
+          "note": "Người quay lưng, còn thấy mảng tường phía trên.",
+          "group": 1
+        },
+        {
+          "label": "Bản 2 · chờ duyệt",
+          "file": "P05_camera_review/IMG-M33-02-a02.png",
+          "note": "Hai tay áo áp sát kính từ hai phía. Còn thấy cửa qua khe chéo ở giữa. Khi dựng có thể khép khe đến đen theo lời dẫn.",
+          "group": 1
+        }
+      ],
+      "at": null,
+      "verdict": "Giữ M33-02 bản 2. Sửa M32-01 để bàn tay bớt tròn và nhìn rõ dấu cụt ở gốc ngón (người dùng, 10/12/2026)."
+    },
+    {
+      "id": "v3",
+      "date": "2026-12-10",
+      "heading": "M32-01 · Dấu cụt ở gốc ngón",
+      "context": "Kỹ thuật viên giơ bàn tay cạnh vai khi lời dẫn tới “The hand has no fingers.” M33-02 bản 2 đã được giữ.",
+      "feedback": "Bạn muốn bàn tay bớt tròn và có dấu bị cắt mất ngón.",
+      "question": "Ở góc toàn này, đường cụt đã đủ rõ để giữ bản 3 cho M32 chưa?",
+      "replies": [
+        "Giữ M32-01 bản 3",
+        "Sửa M32-01: …"
+      ],
+      "groups": [],
+      "media": [
+        {
+          "label": "Bản 2 · đã loại",
+          "file": "P05_camera_review/IMG-M32-01-a02.png",
+          "note": "Viền tay cong tròn, liền một khối."
+        },
+        {
+          "label": "Bản 3 · chờ duyệt",
+          "file": "P05_camera_review/IMG-M32-01-a03.png",
+          "note": "Lòng bàn tay kết thúc ngang gốc ngón, mép sẫm và không đều. Phía ngón cái còn một mẩu nhô."
+        }
+      ],
+      "at": null,
+      "verdict": "Giữ M32-01 bản 3 (người dùng, 10/12/2026). Đã chốt cả ba ảnh của đoạn camera."
+    }
+  ]
+}

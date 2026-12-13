@@ -1,0 +1,3380 @@
+{
+  "part": "P05",
+  "lines": {
+    "P05-M32-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "L1aJrPa7pLJEyYlh3Ilq",
+          "text_hash": "075edf7c4b41e61a",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-7-P05-M32-002-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-7-P05-M32-002-t01.wav",
+          "duration_s": 4.4,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-08T13:28:33+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[serious] Any word from the maintenance teams? How quickly can we repair the Sinks?",
+          "fingerprint": "039cad57b866c27554eb308288b172f71fa40190b6b7018bc068c3b0946ba6db",
+          "request_id": "4srJ9vHyzPX3hFqaIvQi",
+          "characters": 83,
+          "credits_estimate": 83,
+          "alignment": "production/SCP-6820/voice/raw/VO-O5-7-P05-M32-002-t01.align.json",
+          "preview": "preview-v1.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -21.4,
+            "voiced_s": 3.64,
+            "expected_s": 5.0
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:56+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[serious] Any word from the maintenance teams? How quickly can we repair the Sinks?",
+        "compiled_at": "2026-12-08T13:23:54+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:56+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M32-007": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "2ajXGJNYBR0iNHpS4VZb",
+          "text_hash": "3d5ba7e1649a047c",
+          "spoken_text": "Oh... me.",
+          "file": "production/SCP-6820/voice/raw/VO-O5-10-P05-M32-007-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-10-P05-M32-007-t01.wav",
+          "duration_s": 2.0,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-08T13:28:41+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[nervous] Oh... me.",
+          "fingerprint": "e05dc14a237caf4ddb26765d1f25be1574d4041bb7529206d730e3e447406446",
+          "request_id": "qUy1MLQ9eny8CUIZzVpj",
+          "characters": 19,
+          "credits_estimate": 19,
+          "alignment": "production/SCP-6820/voice/raw/VO-O5-10-P05-M32-007-t01.align.json",
+          "preview": "preview-v1.json",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -24.3,
+            "voiced_s": 1.08,
+            "expected_s": 0.77
+          }
+        },
+        {
+          "take": 2,
+          "voice": "2ajXGJNYBR0iNHpS4VZb",
+          "text_hash": "3d5ba7e1649a047c",
+          "spoken_text": "Oh... me.",
+          "file": "production/SCP-6820/voice/raw/VO-O5-10-P05-M32-007-t02.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-10-P05-M32-007-t02.wav",
+          "duration_s": 1.84,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-08T14:40:15+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[serious] Oh... me.",
+          "fingerprint": "d6f0afd253a7a40a56dcd0921ab93651f335208eeb7878c1a90d8c1b8c0afacc",
+          "request_id": "tNoxWMyvULDAcXLaxr5Q",
+          "characters": 19,
+          "credits_estimate": 19,
+          "alignment": "production/SCP-6820/voice/raw/VO-O5-10-P05-M32-007-t02.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -26.8,
+            "voiced_s": 0.96,
+            "expected_s": 0.77
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:57+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[serious] Oh... me.",
+        "compiled_at": "2026-12-08T14:39:47+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:57+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M32-010": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "J64VNrjLE6uKFBKlxfSJ",
+          "text_hash": "d7f4e644e88a6365",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-3-P05-M32-010-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-3-P05-M32-010-t01.wav",
+          "duration_s": 2.4,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-08T13:28:49+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[firm] Tell me there's a rescue operation.",
+          "fingerprint": "e2c221812c63f5f03db6990d8493ea9297083250fb3e2d3a1e1d36931176d42b",
+          "request_id": "ROYib3Lx8gKK5dE0Bl8I",
+          "characters": 42,
+          "credits_estimate": 42,
+          "alignment": "production/SCP-6820/voice/raw/VO-O5-3-P05-M32-010-t01.align.json",
+          "preview": "preview-v1.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -17.2,
+            "voiced_s": 1.92,
+            "expected_s": 2.31
+          }
+        },
+        {
+          "take": 2,
+          "voice": "J64VNrjLE6uKFBKlxfSJ",
+          "text_hash": "d7f4e644e88a6365",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-3-P05-M32-010-t02.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-3-P05-M32-010-t02.wav",
+          "duration_s": 2.32,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-08T14:40:23+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[serious] Tell me there's a rescue operation.",
+          "fingerprint": "a7aed3da364fe7c90b3281cae728bc92f5bdf0fe0e11ecaa1fa8fcb802187f3d",
+          "request_id": "SGfQsXUI3bVU6GyilQzt",
+          "characters": 45,
+          "credits_estimate": 45,
+          "alignment": "production/SCP-6820/voice/raw/VO-O5-3-P05-M32-010-t02.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -22.9,
+            "voiced_s": 1.92,
+            "expected_s": 2.31
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:58+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[serious] Tell me there's a rescue operation.",
+        "compiled_at": "2026-12-08T14:39:47+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:58+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M32-012": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "J64VNrjLE6uKFBKlxfSJ",
+          "text_hash": "ec8d1efe19ebf411",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-3-P05-M32-012-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-3-P05-M32-012-t01.wav",
+          "duration_s": 2.24,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-08T13:28:57+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[frustrated] We have to get them out of there!",
+          "fingerprint": "fe45f18798f9fdae86c7bcc903269e1ad11016e06649c2bc1f6e28983aa626fd",
+          "request_id": "63WyR89xH5riotaC2yCn",
+          "characters": 46,
+          "credits_estimate": 46,
+          "alignment": "production/SCP-6820/voice/raw/VO-O5-3-P05-M32-012-t01.align.json",
+          "preview": "preview-v1.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -16.4,
+            "voiced_s": 1.86,
+            "expected_s": 3.08
+          }
+        },
+        {
+          "take": 2,
+          "voice": "J64VNrjLE6uKFBKlxfSJ",
+          "text_hash": "ec8d1efe19ebf411",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-3-P05-M32-012-t02.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-3-P05-M32-012-t02.wav",
+          "duration_s": 2.0,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-08T14:40:31+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[serious] We have to get them out of there!",
+          "fingerprint": "fd8d2e49c957376dfd78ca6953cc573369bc074d13e256371b55b886d364cd6a",
+          "request_id": "iWUUqXAlHmFpOTAqoeXn",
+          "characters": 43,
+          "credits_estimate": 43,
+          "alignment": "production/SCP-6820/voice/raw/VO-O5-3-P05-M32-012-t02.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -20.1,
+            "voiced_s": 1.64,
+            "expected_s": 3.08
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:59+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[serious] We have to get them out of there!",
+        "compiled_at": "2026-12-08T14:39:47+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:59+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M33-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "J64VNrjLE6uKFBKlxfSJ",
+          "text_hash": "1ebd08bf2f80ebbe",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-3-P05-M33-001-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-3-P05-M33-001-t01.wav",
+          "duration_s": 3.44,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-08T13:29:05+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[frustrated] What… what does it want? What are they doing?",
+          "fingerprint": "4025538b440677597c80d18414de1ff389a28626b0e3531c150b3ca014c35dbb",
+          "request_id": "wO671fR1F58eETLzhGNf",
+          "characters": 58,
+          "credits_estimate": 58,
+          "alignment": "production/SCP-6820/voice/raw/VO-O5-3-P05-M33-001-t01.align.json",
+          "preview": "preview-v1.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -15.9,
+            "voiced_s": 2.66,
+            "expected_s": 3.46
+          }
+        },
+        {
+          "take": 2,
+          "voice": "J64VNrjLE6uKFBKlxfSJ",
+          "text_hash": "1ebd08bf2f80ebbe",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-3-P05-M33-001-t02.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-3-P05-M33-001-t02.wav",
+          "duration_s": 3.52,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-08T14:40:39+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[serious] What… what does it want? What are they doing?",
+          "fingerprint": "27893c2db421f271469f3acf158be66992d34e376b610b6d0d2d6762b04ad4c0",
+          "request_id": "lEINtotuMbWBXHlByJ60",
+          "characters": 55,
+          "credits_estimate": 55,
+          "alignment": "production/SCP-6820/voice/raw/VO-O5-3-P05-M33-001-t02.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -20.1,
+            "voiced_s": 2.28,
+            "expected_s": 3.46
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:00+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[serious] What… what does it want? What are they doing?",
+        "compiled_at": "2026-12-08T14:39:47+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:00+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M33-007": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "eaNNqnkhfRYVtX7U7VLj",
+          "text_hash": "4c41f6d83b20842f",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-12-P05-M33-007-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-12-P05-M33-007-t01.wav",
+          "duration_s": 2.08,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-08T13:29:13+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[panicked] What the hell do we do?!",
+          "fingerprint": "bcf82bed5b85b95ed59711d1922af874cd61332a426458f5652d41069d5c5a5e",
+          "request_id": "KqCWFcJDnbELW5ZLAj5L",
+          "characters": 35,
+          "credits_estimate": 35,
+          "alignment": "production/SCP-6820/voice/raw/VO-O5-12-P05-M33-007-t01.align.json",
+          "preview": "preview-v1.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -17.2,
+            "voiced_s": 1.62,
+            "expected_s": 2.31
+          }
+        },
+        {
+          "take": 2,
+          "voice": "eaNNqnkhfRYVtX7U7VLj",
+          "text_hash": "4c41f6d83b20842f",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-12-P05-M33-007-t02.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-12-P05-M33-007-t02.wav",
+          "duration_s": 2.16,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-08T14:33:09+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[serious] What the hell do we do?!",
+          "fingerprint": "950847b85e6589fe6e36022d9f1c749e498805f35e5c226b0f9fae5282c5e508",
+          "request_id": "z791ZcoJc7jxh4pGHNvc",
+          "characters": 34,
+          "credits_estimate": 34,
+          "alignment": "production/SCP-6820/voice/raw/VO-O5-12-P05-M33-007-t02.align.json",
+          "preview": "preview-v2.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -17.0,
+            "voiced_s": 1.56,
+            "expected_s": 2.31
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:03+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[serious] What the hell do we do?!",
+        "compiled_at": "2026-12-08T14:31:40+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:03+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M34-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "2ajXGJNYBR0iNHpS4VZb",
+          "text_hash": "440aae45bd23395f",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-10-P05-M34-005-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-10-P05-M34-005-t01.wav",
+          "duration_s": 5.04,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-08T13:29:21+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[nervous] Another hostile concept? Is this one responsible for the rage-state?",
+          "fingerprint": "b4bde52cb5ee2a187d51aae7ec671079b13e741d828a1746816e4faf62afd9e8",
+          "request_id": "kIeLOvErV17dIb3h1Y2A",
+          "characters": 78,
+          "credits_estimate": 78,
+          "alignment": "production/SCP-6820/voice/raw/VO-O5-10-P05-M34-005-t01.align.json",
+          "preview": "preview-v1.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -20.5,
+            "voiced_s": 4.1,
+            "expected_s": 4.23
+          }
+        },
+        {
+          "take": 2,
+          "voice": "2ajXGJNYBR0iNHpS4VZb",
+          "text_hash": "440aae45bd23395f",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-10-P05-M34-005-t02.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-10-P05-M34-005-t02.wav",
+          "duration_s": 4.64,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-08T14:40:48+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[serious] Another hostile concept? Is this one responsible for the rage-state?",
+          "fingerprint": "17aad2a04d40a9d227ce17b8ff57571437f733e9f89e99fc69d9b668a4041909",
+          "request_id": "Jr8aTEE6aLQXig7MJfgy",
+          "characters": 78,
+          "credits_estimate": 78,
+          "alignment": "production/SCP-6820/voice/raw/VO-O5-10-P05-M34-005-t02.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -20.5,
+            "voiced_s": 3.52,
+            "expected_s": 4.23
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:05+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[serious] Another hostile concept? Is this one responsible for the rage-state?",
+        "compiled_at": "2026-12-08T14:39:47+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:05+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M35-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "J64VNrjLE6uKFBKlxfSJ",
+          "text_hash": "05aebb3fdec42e9e",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-3-P05-M35-002-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-3-P05-M35-002-t01.wav",
+          "duration_s": 3.44,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-08T13:29:29+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[firm] No. We need to activate the on-site warheads.",
+          "fingerprint": "5f744d853c344df3d79cb09829e621f50e696f3161e7870a4419f00f87b44cd6",
+          "request_id": "bJOlmoyN7LGxfToqA4rx",
+          "characters": 52,
+          "credits_estimate": 52,
+          "alignment": "production/SCP-6820/voice/raw/VO-O5-3-P05-M35-002-t01.align.json",
+          "preview": "preview-v1.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -16.3,
+            "voiced_s": 2.84,
+            "expected_s": 3.46
+          }
+        },
+        {
+          "take": 2,
+          "voice": "J64VNrjLE6uKFBKlxfSJ",
+          "text_hash": "05aebb3fdec42e9e",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-3-P05-M35-002-t02.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-3-P05-M35-002-t02.wav",
+          "duration_s": 3.44,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-08T14:40:56+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[serious] No. We need to activate the on-site warheads.",
+          "fingerprint": "e885ad8868fff0a201b6ac165b0420dcc20e714d29f598725c5ccca109abc7fa",
+          "request_id": "WTaD33BczJLQVkA84lwE",
+          "characters": 55,
+          "credits_estimate": 55,
+          "alignment": "production/SCP-6820/voice/raw/VO-O5-3-P05-M35-002-t02.align.json",
+          "preview": "preview-v3.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -18.9,
+            "voiced_s": 2.74,
+            "expected_s": 3.46
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 2,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:10+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[serious] No. We need to activate the on-site warheads.",
+        "compiled_at": "2026-12-08T14:39:47+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 2,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:10+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "J64VNrjLE6uKFBKlxfSJ",
+          "text_hash": "4f5cd82c8200fd3a",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-3-P05-M36-003-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-3-P05-M36-003-t01.wav",
+          "duration_s": 5.2,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-08T13:29:38+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[serious] There are a few things only some of us get to know about, so technically",
+          "fingerprint": "e51ec8c7f2c4bd473da954790af3481a9422f60bfe777fc8995ca32273af569c",
+          "request_id": "9jWbJTQERSoMlIwLLziy",
+          "characters": 82,
+          "credits_estimate": 82,
+          "alignment": "production/SCP-6820/voice/raw/VO-O5-3-P05-M36-003-t01.align.json",
+          "preview": "preview-v1.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -22.1,
+            "voiced_s": 4.0,
+            "expected_s": 5.77
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:11+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[serious] There are a few things only some of us get to know about, so technically",
+        "compiled_at": "2026-12-08T13:23:54+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:11+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "J64VNrjLE6uKFBKlxfSJ",
+          "text_hash": "fa06acf27fdf67f4",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-3-P05-M36-005-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-3-P05-M36-005-t01.wav",
+          "duration_s": 5.36,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-08T13:29:47+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[serious] Yes, there's one here, though it's not very well known. For obvious reasons.",
+          "fingerprint": "58e36c93c9b17c518a087117ec97e6c183bffe34b7c9b4454ec6b8bf255d37ef",
+          "request_id": "beuSl1SDhIc5ElQXh6ue",
+          "characters": 86,
+          "credits_estimate": 86,
+          "alignment": "production/SCP-6820/voice/raw/VO-O5-3-P05-M36-005-t01.align.json",
+          "preview": "preview-v1.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -21.2,
+            "voiced_s": 4.18,
+            "expected_s": 5.0
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:12+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[serious] Yes, there's one here, though it's not very well known. For obvious reasons.",
+        "compiled_at": "2026-12-08T13:23:54+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:12+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-017": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "J64VNrjLE6uKFBKlxfSJ",
+          "text_hash": "327b543f5f251ea1",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-O5-3-P05-M36-017-t01.wav",
+          "wav": "production/SCP-6820/voice/raw/VO-O5-3-P05-M36-017-t01.wav",
+          "duration_s": 2.16,
+          "text_match": null,
+          "chunks": null,
+          "created_at": "2026-12-08T13:29:55+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "provider": "elevenlabs",
+          "model_id": "eleven_v4",
+          "voice_settings": null,
+          "delivery_text": "[serious] And how are we supposed to do that?",
+          "fingerprint": "eb4eeffd23979209b4f9fb4751d9d86b355d3c037c2c5dbb138bfc11d8224bbd",
+          "request_id": "V7vbGhsJPKYbjXiNgJA4",
+          "characters": 45,
+          "credits_estimate": 45,
+          "alignment": "production/SCP-6820/voice/raw/VO-O5-3-P05-M36-017-t01.align.json",
+          "preview": "preview-v1.json",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.9,
+            "voiced_s": 1.9,
+            "expected_s": 3.08
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:16+00:00",
+        "actor": "user"
+      },
+      "delivery": {
+        "text": "[serious] And how are we supposed to do that?",
+        "compiled_at": "2026-12-08T13:23:54+00:00"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:16+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M31-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "25fb57b8bc1a6b4c",
+          "spoken_text": "A rage state event erupts on its own.",
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-001-t01.wav",
+          "duration_s": 2.133,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:30:03+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.7,
+            "voiced_s": 1.68,
+            "expected_s": 3.08
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:52+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:52+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M31-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "4f1df38307d568bf",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-002-t01.wav",
+          "duration_s": 0.597,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:30:58+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -24.0,
+            "voiced_s": 0.38,
+            "expected_s": 0.38
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:52+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:52+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M31-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "5074e37b93318511",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-003-t01.wav",
+          "duration_s": 3.157,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:31:22+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -25.1,
+            "voiced_s": 2.08,
+            "expected_s": 3.85
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:53+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:53+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M31-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "299885666b98043b",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-004-t01.wav",
+          "duration_s": 5.035,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:31:57+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.1,
+            "voiced_s": 3.46,
+            "expected_s": 6.15
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:53+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:53+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M31-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "8d9e1f1ffb12d026",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-005-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-005-t01.wav",
+          "duration_s": 8.405,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:32:21+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.6,
+            "voiced_s": 5.76,
+            "expected_s": 8.85
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:53+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:53+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M31-006": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "60259d69d0cfd159",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-006-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-006-t01.wav",
+          "duration_s": 7.765,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:32:49+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.4,
+            "voiced_s": 5.32,
+            "expected_s": 7.31
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:54+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:54+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M31-007": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "fa1bb7eafd444e6f",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-007-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-007-t01.wav",
+          "duration_s": 9.301,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:33:10+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.9,
+            "voiced_s": 6.22,
+            "expected_s": 10.38
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:54+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:54+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M31-008": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "e34ca3486def99b9",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-008-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-008-t01.wav",
+          "duration_s": 4.224,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:33:35+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.5,
+            "voiced_s": 2.94,
+            "expected_s": 4.62
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:54+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:54+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M31-009": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "02c9548b47ae247e",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-009-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-009-t01.wav",
+          "duration_s": 7.381,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:34:00+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.0,
+            "voiced_s": 5.3,
+            "expected_s": 7.31
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:55+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:55+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M31-010": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "8a72239d13b01e17",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-010-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M31-010-t01.wav",
+          "duration_s": 10.795,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:34:22+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.4,
+            "voiced_s": 7.2,
+            "expected_s": 10.38
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:55+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:55+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M32-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "bd21c5321027b642",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M32-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M32-001-t01.wav",
+          "duration_s": 1.579,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:34:46+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -22.1,
+            "voiced_s": 0.98,
+            "expected_s": 1.54
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:55+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:55+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M32-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "66bd9ee5742c223f",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M32-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M32-003-t01.wav",
+          "duration_s": 5.717,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:35:11+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.6,
+            "voiced_s": 4.06,
+            "expected_s": 6.54
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:56+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:56+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M32-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "fff36e9da516d0b2",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M32-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M32-004-t01.wav",
+          "duration_s": 6.187,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:35:32+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -25.0,
+            "voiced_s": 4.2,
+            "expected_s": 6.15
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:56+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:56+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M32-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "46f93e4998ab3836",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M32-005-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M32-005-t01.wav",
+          "duration_s": 7.936,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:35:53+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.4,
+            "voiced_s": 5.24,
+            "expected_s": 8.08
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:57+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:57+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M32-006": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "672645e9ee8fdcea",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M32-006-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M32-006-t01.wav",
+          "duration_s": 5.845,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:36:18+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.7,
+            "voiced_s": 4.02,
+            "expected_s": 7.31
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:57+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:57+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M32-008": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "6d02e44d1f1fcfa2",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M32-008-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M32-008-t01.wav",
+          "duration_s": 1.152,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:36:40+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number",
+              "very_short"
+            ],
+            "rms_db": -22.2,
+            "voiced_s": 0.78,
+            "expected_s": 1.15
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:57+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:57+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M32-009": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "cove",
+          "text_hash": "966fe166413ed9ad",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GEARS-P05-M32-009-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GEARS-P05-M32-009-t01.wav",
+          "duration_s": 3.541,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:37:02+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -30.3,
+            "voiced_s": 2.46,
+            "expected_s": 2.69
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:58+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:58+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M32-011": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "344439943b75ddc0",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M32-011-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M32-011-t01.wav",
+          "duration_s": 3.157,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:37:26+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -22.2,
+            "voiced_s": 2.32,
+            "expected_s": 3.46
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:59+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:59+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M32-013": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "cove",
+          "text_hash": "6fd3a1978b2804dc",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GEARS-P05-M32-013-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GEARS-P05-M32-013-t01.wav",
+          "duration_s": 3.456,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:37:49+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -28.0,
+            "voiced_s": 2.28,
+            "expected_s": 3.85
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:20:59+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:20:59+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M32-014": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "faf162f950d48ebb",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M32-014-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M32-014-t01.wav",
+          "duration_s": 4.779,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:38:12+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -23.8,
+            "voiced_s": 3.56,
+            "expected_s": 5.77
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:00+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:00+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M33-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "725cbaa3d3ab5ec1",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M33-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M33-002-t01.wav",
+          "duration_s": 11.819,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:38:37+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.8,
+            "voiced_s": 8.36,
+            "expected_s": 12.69
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:01+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:01+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M33-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "7817a02804c0f071",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M33-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M33-003-t01.wav",
+          "duration_s": 8.192,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:38:58+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.4,
+            "voiced_s": 5.86,
+            "expected_s": 8.85
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:01+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:01+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M33-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "5076f576a199f3cc",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M33-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M33-004-t01.wav",
+          "duration_s": 5.419,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:39:25+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.4,
+            "voiced_s": 3.76,
+            "expected_s": 6.15
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:02+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:02+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M33-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "cove",
+          "text_hash": "727e59643e3934de",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GEARS-P05-M33-005-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GEARS-P05-M33-005-t01.wav",
+          "duration_s": 8.533,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:39:48+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -28.6,
+            "voiced_s": 7.08,
+            "expected_s": 8.08
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:03+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:03+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M33-006": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "279c4d39ccd35a73",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M33-006-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M33-006-t01.wav",
+          "duration_s": 2.645,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:40:11+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.4,
+            "voiced_s": 2.04,
+            "expected_s": 3.08
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:03+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:03+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M34-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "614dcffba7f0dd0e",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-001-t01.wav",
+          "duration_s": 1.237,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:40:35+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "very_short"
+            ],
+            "rms_db": -23.2,
+            "voiced_s": 0.96,
+            "expected_s": 1.15
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:04+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:04+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M34-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "541b114f7aafb6ae",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M34-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M34-002-t01.wav",
+          "duration_s": 1.621,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:40:58+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -27.2,
+            "voiced_s": 1.12,
+            "expected_s": 2.31
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:04+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:04+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M34-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "e12f1051d3240a9b",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-003-t01.wav",
+          "duration_s": 6.229,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:41:19+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -25.1,
+            "voiced_s": 4.4,
+            "expected_s": 6.15
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:04+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:04+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M34-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "d48d8281f6887a72",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M34-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M34-004-t01.wav",
+          "duration_s": 6.912,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:41:44+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -26.0,
+            "voiced_s": 5.48,
+            "expected_s": 7.31
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:05+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:05+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M34-006": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "1c50889aa6ce9107",
+          "spoken_text": "Negative. It appears that the signal detected in the maintenance hallways is a mutation of 6820-A's memetic structure, with elements of the thirty-one twenty-five-concept embedded in it. If this were thirty-one twenty-five in full form, we'd all be dead already — I'd guess that the adaptation-meme encountered it outside the Noösphere and was forced to, well, adapt.",
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M34-006-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M34-006-t01.wav",
+          "duration_s": 23.68,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:42:06+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.7,
+            "voiced_s": 16.3,
+            "expected_s": 24.62
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:05+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:05+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M34-007": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "cove",
+          "text_hash": "4b46f36551f0b376",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GEARS-P05-M34-007-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GEARS-P05-M34-007-t01.wav",
+          "duration_s": 6.997,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:42:29+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -28.9,
+            "voiced_s": 5.56,
+            "expected_s": 7.69
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:06+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:06+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M34-008": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "7a4b3fff25f1ff39",
+          "spoken_text": "SCP-thirty-one twenty-five, by its own file, is a vast and highly aggressive complex of ideas from outside our reality.",
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-008-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-008-t01.wav",
+          "duration_s": 7.424,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:42:52+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.0,
+            "voiced_s": 6.0,
+            "expected_s": 8.46
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:06+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:06+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M34-009": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "4fc79ebc19c72bb0",
+          "spoken_text": "A meme is an idea that spreads from mind to mind. thirty-one twenty-five spreads like one. But it also hides like an antimeme: an idea that keeps itself from being known.",
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-009-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-009-t01.wav",
+          "duration_s": 10.496,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:43:15+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.3,
+            "voiced_s": 7.64,
+            "expected_s": 12.69
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:07+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:07+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M34-010": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "81c5aede68bdba49",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-010-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-010-t01.wav",
+          "duration_s": 8.576,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:43:37+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.6,
+            "voiced_s": 5.94,
+            "expected_s": 9.62
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:07+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:07+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M34-011": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "f0e32c2804954bf0",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-011-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-011-t01.wav",
+          "duration_s": 9.131,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:43:59+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.9,
+            "voiced_s": 5.88,
+            "expected_s": 10.77
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:07+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:07+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M34-012": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "ee0524a85c9a8e54",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-012-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-012-t01.wav",
+          "duration_s": 5.717,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:44:23+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.6,
+            "voiced_s": 3.72,
+            "expected_s": 6.54
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:07+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:07+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M34-013": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "951d23d43c51e178",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-013-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-013-t01.wav",
+          "duration_s": 5.248,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:44:43+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.3,
+            "voiced_s": 3.74,
+            "expected_s": 7.31
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:08+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:08+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M34-014": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "9f274c05b66c8f19",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-014-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-014-t01.wav",
+          "duration_s": 8.149,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:45:06+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.4,
+            "voiced_s": 5.78,
+            "expected_s": 7.31
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:08+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:08+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M34-015": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "580fd4e52909d0a8",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-015-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-015-t01.wav",
+          "duration_s": 5.333,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:45:29+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.4,
+            "voiced_s": 3.96,
+            "expected_s": 5.38
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:08+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:08+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M34-016": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "93c759ced328d75a",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-016-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-016-t01.wav",
+          "duration_s": 10.197,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:45:53+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.1,
+            "voiced_s": 7.42,
+            "expected_s": 11.54
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:09+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:09+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M34-017": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "73e41d3e9f1bb00b",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-017-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M34-017-t01.wav",
+          "duration_s": 4.992,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:46:19+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.0,
+            "voiced_s": 3.66,
+            "expected_s": 5.0
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:09+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:09+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M35-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "612eb76b64806145",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M35-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M35-001-t01.wav",
+          "duration_s": 2.432,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:46:44+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.3,
+            "voiced_s": 1.76,
+            "expected_s": 3.08
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:09+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:09+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M35-003": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "cove",
+          "text_hash": "e8f87bc2c11ceab1",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GEARS-P05-M35-003-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GEARS-P05-M35-003-t01.wav",
+          "duration_s": 9.515,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:47:03+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -27.7,
+            "voiced_s": 6.5,
+            "expected_s": 11.15
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:10+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:10+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M35-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "02fbac58350b60ec",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M35-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M35-004-t01.wav",
+          "duration_s": 7.125,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:47:28+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.9,
+            "voiced_s": 5.0,
+            "expected_s": 8.08
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:10+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:10+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M35-005": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "f11cf679f899abd3",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M35-005-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M35-005-t01.wav",
+          "duration_s": 1.664,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:47:50+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -22.3,
+            "voiced_s": 1.1,
+            "expected_s": 2.31
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:11+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:11+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-001": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "b06ae9a9524b08e0",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M36-001-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M36-001-t01.wav",
+          "duration_s": 5.163,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:48:13+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.3,
+            "voiced_s": 3.5,
+            "expected_s": 5.38
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:11+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:11+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-002": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "cove",
+          "text_hash": "07715226c11cb89f",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GEARS-P05-M36-002-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GEARS-P05-M36-002-t01.wav",
+          "duration_s": 3.371,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:48:33+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -27.2,
+            "voiced_s": 2.56,
+            "expected_s": 4.23
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:11+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:11+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-004": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "ead8155cdcf64721",
+          "spoken_text": "Wait... — remembering — we're dealing with an antimemetic threat. We have other antimemes, don't we?",
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M36-004-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M36-004-t01.wav",
+          "duration_s": 5.931,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:48:57+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.8,
+            "voiced_s": 4.0,
+            "expected_s": 5.38
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:12+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:12+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-006": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "19451b5a12cfb9fb",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M36-006-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M36-006-t01.wav",
+          "duration_s": 6.016,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:49:18+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.8,
+            "voiced_s": 3.9,
+            "expected_s": 6.15
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:12+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:12+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-007": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "cove",
+          "text_hash": "6a2676a64e5ed2ca",
+          "spoken_text": "Wait, what? There is no SCP zero five five.",
+          "file": "production/SCP-6820/voice/raw/VO-GEARS-P05-M36-007-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GEARS-P05-M36-007-t01.wav",
+          "duration_s": 2.176,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:49:42+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -27.7,
+            "voiced_s": 1.62,
+            "expected_s": 3.46
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:13+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:13+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-008": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "a58117b55764bd21",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M36-008-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M36-008-t01.wav",
+          "duration_s": 2.048,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:50:04+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -26.1,
+            "voiced_s": 1.7,
+            "expected_s": 2.31
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:13+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:13+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-009": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "466337dca936bda8",
+          "spoken_text": "SCP zero five five is what its file calls a self-keeping secret. An antimeme.",
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M36-009-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M36-009-t01.wav",
+          "duration_s": 4.864,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:50:29+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.5,
+            "voiced_s": 3.44,
+            "expected_s": 5.77
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:13+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:13+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-010": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "d1b8fde2df7c3550",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M36-010-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M36-010-t01.wav",
+          "duration_s": 4.821,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:50:51+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.0,
+            "voiced_s": 3.3,
+            "expected_s": 5.77
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:14+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:14+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-011": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "1bda5507fdfa3f8b",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M36-011-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M36-011-t01.wav",
+          "duration_s": 7.637,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:51:14+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -24.2,
+            "voiced_s": 5.28,
+            "expected_s": 10.38
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:14+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:14+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-012": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "1c8905d3ebc06a60",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M36-012-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M36-012-t01.wav",
+          "duration_s": 4.523,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:51:36+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -23.7,
+            "voiced_s": 3.54,
+            "expected_s": 4.62
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:14+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:14+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-013": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "cove",
+          "text_hash": "916530eb7afc00a2",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GEARS-P05-M36-013-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GEARS-P05-M36-013-t01.wav",
+          "duration_s": 2.475,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:52:00+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -27.8,
+            "voiced_s": 1.58,
+            "expected_s": 3.85
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:14+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:14+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-014": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "9748351a30bfb37c",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M36-014-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M36-014-t01.wav",
+          "duration_s": 5.76,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:52:21+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [
+              "number"
+            ],
+            "rms_db": -26.6,
+            "voiced_s": 4.34,
+            "expected_s": 5.0
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:15+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:15+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-015": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "cove",
+          "text_hash": "72fb460a0f4701e7",
+          "spoken_text": "Because it only eliminated A from human thought, not its own thought.",
+          "file": "production/SCP-6820/voice/raw/VO-GEARS-P05-M36-015-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GEARS-P05-M36-015-t01.wav",
+          "duration_s": 4.096,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:52:42+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -29.6,
+            "voiced_s": 2.9,
+            "expected_s": 4.62
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:15+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:15+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-016": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "e03d3b0defcaf7b6",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M36-016-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M36-016-t01.wav",
+          "duration_s": 11.392,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:53:01+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -27.5,
+            "voiced_s": 8.04,
+            "expected_s": 13.85
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:15+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:15+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-018": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "shimmer",
+          "text_hash": "7e6b19596973e2c5",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M36-018-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-GENEVIEVE-P05-M36-018-t01.wav",
+          "duration_s": 1.408,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:53:25+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.6,
+            "voiced_s": 1.16,
+            "expected_s": 1.92
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:16+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:16+00:00",
+          "actor": "user"
+        }
+      ]
+    },
+    "P05-M36-019": {
+      "takes": [
+        {
+          "take": 1,
+          "voice": "orbit",
+          "text_hash": "c375b6e823ed9dd6",
+          "spoken_text": null,
+          "file": "production/SCP-6820/voice/raw/VO-NARR-P05-M36-019-t01.aac",
+          "wav": "production/SCP-6820/voice/raw/VO-NARR-P05-M36-019-t01.wav",
+          "duration_s": 4.224,
+          "text_match": 1.0,
+          "chunks": 1,
+          "created_at": "2026-12-08T13:53:46+00:00",
+          "status": "chosen",
+          "error": null,
+          "notes": "",
+          "qc": {
+            "flags": [],
+            "rms_db": -24.1,
+            "voiced_s": 2.9,
+            "expected_s": 4.23
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "chosen_take": 1,
+        "notes": "P05 voice ok",
+        "reviewed_at": "2026-12-10T02:21:16+00:00",
+        "actor": "user"
+      },
+      "review_history": [
+        {
+          "status": "approved",
+          "chosen_take": 1,
+          "notes": "P05 voice ok",
+          "reviewed_at": "2026-12-10T02:21:16+00:00",
+          "actor": "user"
+        }
+      ]
+    }
+  },
+  "delivery_source_sha256": "42e047aecbf0941ce74ce1431e712cf855884176509f9d1d9050e514fcdd902b",
+  "schema_version": 1,
+  "episode": "SCP-6820",
+  "updated_at": "2026-12-10T02:21:16+00:00",
+  "revision": 157
+}

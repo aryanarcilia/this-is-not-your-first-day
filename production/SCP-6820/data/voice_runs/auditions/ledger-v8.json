@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "preview": "preview-v8.json",
+  "preview_sha256": "b5d256dcb5fd349722f0e03203ed0ffba8ef11d8e5011114e5da0559035a2bde",
+  "entries": {
+    "ROLE_O5_10:P05-M34-005:2ajXGJNYBR0iNHpS4VZb": {
+      "status": "done",
+      "fingerprint": "17aad2a04d40a9d227ce17b8ff57571437f733e9f89e99fc69d9b668a4041909",
+      "characters": 78,
+      "credits_estimate": 78,
+      "quota_before": 3060,
+      "started_at": "2026-12-08T14:38:18+00:00",
+      "request_id": "tXd4LeBJ2PXGVicQcXpP",
+      "finished_at": "2026-12-08T14:38:21+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_O5_10/ROLE_O5_10-EL-Rob-Tough-Calloused-2ajXGJNY-preview-v8.wav",
+      "quota_after": 3060
+    }
+  }
+}

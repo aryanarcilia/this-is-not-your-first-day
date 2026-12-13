@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "preview": "preview-v4.json",
+  "preview_sha256": "28b29315bb027824d2912b2c5016e98c0b7f107d1e490b1f9f2e8995c492735b",
+  "entries": {
+    "ROLE_O5_10:P05-M34-005:iPYqcpY8j8Ap4jUf28I3": {
+      "status": "done",
+      "fingerprint": "224a48ccfcdc74e377d34386414ebce7d2a94c9018c60d0dd833f2049a2d0818",
+      "characters": 78,
+      "credits_estimate": 78,
+      "quota_before": 616,
+      "started_at": "2026-12-08T13:13:49+00:00",
+      "request_id": "NKuwIaOFuOWcn5WTK8Lw",
+      "finished_at": "2026-12-08T13:13:52+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_O5_10/ROLE_O5_10-EL-Michael-Gruff-and-Serious-iPYqcpY8-preview-v4.wav",
+      "quota_after": 616
+    },
+    "ROLE_O5_10:P05-M34-005:IRHApOXLvnW57QJPQH2P": {
+      "status": "done",
+      "fingerprint": "30c06d523fa93344d2dc8c669f43e2d44158ce739d1ab7359bc194175a8a7894",
+      "characters": 78,
+      "credits_estimate": 78,
+      "quota_before": 616,
+      "started_at": "2026-12-08T13:13:59+00:00",
+      "request_id": "GFXDbCAmzPVMqg1XeveU",
+      "finished_at": "2026-12-08T13:14:02+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_O5_10/ROLE_O5_10-EL-Adam-American-Dark-and-Tough-IRHApOXL-preview-v4.wav",
+      "quota_after": 616
+    },
+    "ROLE_O5_10:P05-M34-005:TxWZERZ5Hc6h9dGxVmXa": {
+      "status": "done",
+      "fingerprint": "6b771fd4ae6459b9721a3791506136594608580b18cf0d0e1efee787cabfc950",
+      "characters": 78,
+      "credits_estimate": 78,
+      "quota_before": 616,
+      "started_at": "2026-12-08T13:14:08+00:00",
+      "request_id": "ipIbKrDijlsdTo26kuos",
+      "finished_at": "2026-12-08T13:14:11+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_O5_10/ROLE_O5_10-EL-Jerry-B-Gruff-and-Gritty-Comma-TxWZERZ5-preview-v4.wav",
+      "quota_after": 616
+    },
+    "ROLE_O5_10:P05-M34-005:2ajXGJNYBR0iNHpS4VZb": {
+      "status": "done",
+      "fingerprint": "b4bde52cb5ee2a187d51aae7ec671079b13e741d828a1746816e4faf62afd9e8",
+      "characters": 78,
+      "credits_estimate": 78,
+      "quota_before": 1006,
+      "started_at": "2026-12-08T13:14:19+00:00",
+      "request_id": "pAUyJitMKMjJwx0COGQW",
+      "finished_at": "2026-12-08T13:14:21+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_O5_10/ROLE_O5_10-EL-Rob-Tough-Calloused-2ajXGJNY-preview-v4.wav",
+      "quota_after": 1006
+    }
+  }
+}

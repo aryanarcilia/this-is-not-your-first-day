@@ -146,12 +146,80 @@
                 "qc": {
                   "type": "object",
                   "description": "Audio check of the WAV (voice_tool audio_qc): rms_db, voiced_s, expected_s, flags [silent|short|unreadable|unchecked_format|number|very_short]"
+                },
+                "provider": {
+                  "enum": [
+                    "aryice",
+                    "elevenlabs"
+                  ],
+                  "description": "Absent = aryice"
+                },
+                "model_id": {
+                  "type": "string"
+                },
+                "voice_settings": {
+                  "type": [
+                    "object",
+                    "null"
+                  ]
+                },
+                "delivery_text": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Tagged text actually sent (elevenlabs) when it differs from the spoken text"
+                },
+                "fingerprint": {
+                  "type": "string"
+                },
+                "request_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "characters": {
+                  "type": "integer"
+                },
+                "credits_estimate": {
+                  "type": "integer"
+                },
+                "alignment": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "character alignment JSON file"
+                },
+                "preview": {
+                  "type": "string",
+                  "description": "data/voice_runs preview that produced the take"
                 }
               }
             }
           },
           "review": {
             "$ref": "#/$defs/review"
+          },
+          "delivery": {
+            "type": "object",
+            "required": [
+              "text",
+              "compiled_at"
+            ],
+            "description": "Compiled audio-tag delivery for an elevenlabs role (voice_tool.py delivery); never on aryice roles",
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "compiled_at": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
           }
         }
       }
@@ -160,6 +228,13 @@
       "type": "integer",
       "minimum": 1,
       "description": "Incremented on every save; writers must hold the revision they loaded (optimistic lock)"
+    },
+    "delivery_source_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "sha256 of voice/delivery/partNN.md when last compiled"
     }
   },
   "$id": "voice-part.schema.json",

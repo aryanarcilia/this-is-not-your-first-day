@@ -69,6 +69,24 @@
       "input_lufs": -13.5,
       "loudness_note": "User đặt tay trong SCP-6820-V01-r16: H01 Suffer vol 1.419 (+3.0 dB, clip -16.5 LUFS) và H03 Witness vol 1.128 (+1.05 dB, clip -14.6 LUFS) -> cả hai ≈ -13.5 LUFS; builder áp cùng mức cho mọi chữ đỏ. Filter chạy khi phát trong CapCut, không đo được trước export.",
       "approved": "user 2026-12-04, SCP-6820 P03 r16 (làm trên P03-H01-suffer, 'làm tương tự cho chỗ khác')"
+    },
+    "capcut-distorted-60-40": {
+      "label_vi": "CapCut Distorted, pitch 60, timbre 40 (giọng khàn méo của SCP-6820-A khi nói thành lời)",
+      "kind": "capcut_voice_filter",
+      "use_when": "SCP-6820-A nói thành câu: câu 'You are… disgusting…' trong log Addendum B và bài thơ RESULT (P06). Thay Lo-Fi ở câu log đó.",
+      "capcut": {
+        "name": "Distorted",
+        "group": "Voice filters",
+        "resource_id": "7021052602091573761",
+        "template": "tools/capcut/templates.json -> voice_filters.Distorted",
+        "params": {
+          "change_voice_param_pitch": 0.6,
+          "change_voice_param_timbre": 0.4
+        }
+      },
+      "input": "role stem at role_lufs (poem: light baked echo first)",
+      "clip_gain_db": 0.0,
+      "approved": "user 2026-12-13, SCP-6820 V01-r30: tự áp trong CapCut cho M44-015 và khổ thơ 1, yêu cầu áp cho chỗ đó và cả bài thơ"
     }
   },
   "loudness": {

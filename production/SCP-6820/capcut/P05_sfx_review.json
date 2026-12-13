@@ -1,0 +1,462 @@
+{
+  "title": "P05 · Chọn tiếng động",
+  "rounds": [
+    {
+      "id": "v1",
+      "date": "2026-12-10",
+      "heading": "M32 · Tiếng thét và tiếng cười qua camera",
+      "context": "Mỗi cặp dùng cùng đoạn voice P05 đã duyệt. Các mẫu là trích đoạn nghe thử của Mixkit, đã lọc âm để mô phỏng tiếng qua camera.",
+      "feedback": null,
+      "question": "Bạn chọn một tiếng thét và một tiếng cười nào cho M32?",
+      "replies": [
+        "Thét C07, cười C25",
+        "Thét C07, cười C28",
+        "Thét C08, cười C25",
+        "Thét C08, cười C28"
+      ],
+      "groups": [
+        {
+          "title": "Tiếng thét ngoài hành lang",
+          "text": "M32-004 · “Somewhere, muffled, people are screaming.”\nMàn hình mới hiện hành lang trống. Chọn tiếng cho cảm giác có người ở xa phía ngoài khung."
+        },
+        {
+          "title": "Tiếng cười qua loa camera",
+          "text": "M32-005 · “Then comes distorted laughter.”\nTiếng cười xuất hiện trước khi kỹ thuật viên bước vào hình. Chọn chất giọng còn nhận ra là tiếng người."
+        }
+      ],
+      "media": [
+        {
+          "label": "C07 · Một người thét",
+          "file": "P05_sfx_review/P05-CAMERA-SCREAM-C07-v1.mp3",
+          "note": "00:02.2 tiếng động vào dưới lời dẫn. Mẫu gốc “Falling male scream” dài 3 giây, theo Mixkit Sound Effects Free License.",
+          "group": 0
+        },
+        {
+          "label": "C08 · Nhiều người thét",
+          "file": "P05_sfx_review/P05-CAMERA-SCREAM-C08-v1.mp3",
+          "note": "00:02.2 tiếng động vào dưới lời dẫn. Mẫu gốc “Trailer screaming people annihilation” dài 10 giây, theo Mixkit Sound Effects Free License.",
+          "group": 0
+        },
+        {
+          "label": "C25 · Tiếng cười giọng mũi",
+          "file": "P05_sfx_review/P05-CAMERA-LAUGH-C25-v1.mp3",
+          "note": "00:00.3 tiếng động vào dưới lời dẫn. Mẫu gốc “Person nasal laugh” dài 2 giây, theo Mixkit Sound Effects Free License.",
+          "group": 1
+        },
+        {
+          "label": "C28 · Tiếng cười nam ngắn",
+          "file": "P05_sfx_review/P05-CAMERA-LAUGH-C28-v1.mp3",
+          "note": "00:00.3 tiếng động vào dưới lời dẫn. Mẫu gốc “Human male casual laugh” dài 1 giây, theo Mixkit Sound Effects Free License.",
+          "group": 1
+        }
+      ],
+      "at": null,
+      "verdict": "Người dùng yêu cầu tìm thêm mẫu với tiếng cười điên loạn và tiếng hét hoảng sợ."
+    },
+    {
+      "id": "v2",
+      "date": "2026-12-10",
+      "heading": "M32 · Hét vì sợ hãi và cười mất kiểm soát",
+      "context": "Sáu trích đoạn ghép với hai câu dẫn đã duyệt. Trong mỗi nhóm, vị trí tiếng động và giọng dẫn giống nhau để dễ so. Tên mẫu mô tả theo nguồn.",
+      "feedback": "Bạn muốn nghe rõ nỗi sợ trong tiếng hét và sự điên loạn trong tiếng cười. Vòng này dùng sáu bản thu khác vòng 1.",
+      "question": "Tiếng hét nào nghe sợ thật? Tiếng cười nào nghe mất kiểm soát ngay trước khi kỹ thuật viên bước ra? Chọn riêng một mã cho mỗi tiếng.",
+      "replies": [
+        "Hét C13, cười C34",
+        "Hét C14, cười C33",
+        "Hét C06, cười C06"
+      ],
+      "groups": [
+        {
+          "title": "Tiếng hét hoảng sợ",
+          "text": "M32-004 · “Somewhere, muffled, people are screaming.”\nHành lang trống. Tiếng người vọng từ ngoài khung. Chú ý hơi và cao độ khi tiếng hét bật ra."
+        },
+        {
+          "title": "Tiếng cười mất kiểm soát",
+          "text": "M32-005 · “Then comes distorted laughter.”\nKỹ thuật viên sắp bước vào hình. Chú ý nhịp bật cười, ngắt hơi và cường độ giữa các tiếng."
+        }
+      ],
+      "media": [
+        {
+          "label": "C13 · Nữ hét vì sợ hãi",
+          "file": "P05_sfx_review/P05-CAMERA-SCREAM-C13-v2.mp3",
+          "note": "00:02,2 tiếng động vào. Đoạn trích 1.95 giây. TiếngĐộng · chưa xác minh giấy phép.",
+          "group": 0
+        },
+        {
+          "label": "C14 · Nam hét vì đau và sợ",
+          "file": "P05_sfx_review/P05-CAMERA-SCREAM-C14-v2.mp3",
+          "note": "00:02,2 tiếng động vào. Đoạn trích 0.89 giây. TiếngĐộng · chưa xác minh giấy phép.",
+          "group": 0
+        },
+        {
+          "label": "C06 · Đám đông hét hoảng sợ",
+          "file": "P05_sfx_review/P05-CAMERA-SCREAM-C06-v2.mp3",
+          "note": "00:02,2 tiếng động vào. Đoạn trích 1.95 giây. TiếngĐộng · chưa xác minh giấy phép.",
+          "group": 0
+        },
+        {
+          "label": "C34 · Người phụ nữ cười điên dại",
+          "file": "P05_sfx_review/P05-CAMERA-LAUGH-C34-v2.mp3",
+          "note": "00:00,3 tiếng động vào. Đoạn trích 2.25 giây. TiếngĐộng · chưa xác minh giấy phép.",
+          "group": 1
+        },
+        {
+          "label": "C33 · Tràng cười ác ý",
+          "file": "P05_sfx_review/P05-CAMERA-LAUGH-C33-v2.mp3",
+          "note": "00:00,3 tiếng động vào. Đoạn trích 2.25 giây. Wikimedia Commons · stilgar · phạm vi công cộng.",
+          "group": 1
+        },
+        {
+          "label": "C06 · Chú hề cười điên dại",
+          "file": "P05_sfx_review/P05-CAMERA-LAUGH-C06-v2.mp3",
+          "note": "00:00,3 tiếng động vào. Đoạn trích 2.25 giây. TiếngĐộng · chưa xác minh giấy phép.",
+          "group": 1
+        }
+      ],
+      "at": null,
+      "verdict": "Người dùng chốt bỏ hiệu ứng tiếng hét. Tiếng cười chuyển sang vòng 3 để chọn riêng."
+    },
+    {
+      "id": "v3",
+      "date": "2026-12-10",
+      "heading": "M32 · Chọn tiếng cười",
+      "context": "M32-004 để người dẫn kể về tiếng hét ngoài hành lang. Đến M32-005, tiếng cười vang lên ngay trước khi kỹ thuật viên xuất hiện.",
+      "feedback": "Bạn đã chốt bỏ hiệu ứng tiếng hét. Ba mẫu tiếng cười dưới đây là các mẫu đã ghép với giọng dẫn ở vòng 2.",
+      "question": "Bạn chọn tiếng cười nào cho M32-005?",
+      "replies": [
+        "Cười C34",
+        "Cười C33",
+        "Cười C06"
+      ],
+      "groups": [],
+      "media": [
+        {
+          "label": "C34 · Người phụ nữ cười điên dại",
+          "file": "P05_sfx_review/P05-CAMERA-LAUGH-C34-v2.mp3",
+          "note": "00:00,3 tiếng động vào. Đoạn trích 2.25 giây. TiếngĐộng · chưa xác minh giấy phép."
+        },
+        {
+          "label": "C33 · Tràng cười ác ý",
+          "file": "P05_sfx_review/P05-CAMERA-LAUGH-C33-v2.mp3",
+          "note": "00:00,3 tiếng động vào. Đoạn trích 2.25 giây. Wikimedia Commons · stilgar · phạm vi công cộng."
+        },
+        {
+          "label": "C06 · Chú hề cười điên dại",
+          "file": "P05_sfx_review/P05-CAMERA-LAUGH-C06-v2.mp3",
+          "note": "00:00,3 tiếng động vào. Đoạn trích 2.25 giây. TiếngĐộng · chưa xác minh giấy phép."
+        }
+      ],
+      "at": null,
+      "verdict": "Chọn C34 và yêu cầu giảm âm lượng tiếng cười."
+    },
+    {
+      "id": "v4",
+      "date": "2026-12-10",
+      "heading": "M32 · Mức tiếng cười C34",
+      "context": "C34 đã được chọn cho lúc kỹ thuật viên sắp xuất hiện. Hai mẫu phát cùng câu dẫn và cùng đoạn cười.",
+      "feedback": "Bạn yêu cầu tiếng cười nhỏ lại. Mẫu B giảm riêng tiếng cười 4 dB.",
+      "question": "Mức B đã đủ nhỏ dưới lời dẫn chưa?",
+      "replies": [
+        "C34 mức B ok",
+        "C34 nhỏ thêm"
+      ],
+      "groups": [],
+      "media": [
+        {
+          "label": "B · Giảm 4 dB",
+          "file": "P05_sfx_review/P05-CAMERA-LAUGH-C34-v4.mp3",
+          "note": "00:00,3 tiếng cười vào dưới câu “Then comes distorted laughter”."
+        },
+        {
+          "label": "A · Mức cũ",
+          "file": "P05_sfx_review/P05-CAMERA-LAUGH-C34-v2.mp3",
+          "note": "00:00,3 cùng đoạn cười ở mức của vòng chọn mẫu."
+        }
+      ],
+      "at": null,
+      "verdict": "Người dùng yêu cầu giảm tiếng cười thêm so với mức B."
+    },
+    {
+      "id": "v5",
+      "date": "2026-12-10",
+      "heading": "M32 · Tiếng cười C34 nhỏ thêm",
+      "context": "Nghe câu “Then comes distorted laughter” ở thời điểm kỹ thuật viên sắp xuất hiện.",
+      "feedback": "Bạn muốn tiếng cười nhỏ thêm. Bản C hạ riêng tiếng cười thêm 4 dB so với B.",
+      "question": "Tiếng cười ở mức C đã vừa dưới lời dẫn chưa?",
+      "replies": [
+        "C34 mức C ok",
+        "C34 nhỏ thêm"
+      ],
+      "groups": [],
+      "media": [
+        {
+          "label": "C · Mức mới",
+          "file": "P05_sfx_review/P05-CAMERA-LAUGH-C34-v5.mp3",
+          "note": "00:00,3 tiếng cười vào, thấp hơn mức đầu 8 dB."
+        },
+        {
+          "label": "B · Mức vòng trước",
+          "file": "P05_sfx_review/P05-CAMERA-LAUGH-C34-v4.mp3",
+          "note": "00:00,3 tiếng cười vào, thấp hơn mức đầu 4 dB."
+        }
+      ],
+      "at": null,
+      "verdict": "C34 mức C ok (user 2026-12-10)"
+    },
+    {
+      "id": "v6",
+      "date": "2026-12-10",
+      "heading": "P05 · Sáu cue âm mới cho M31–M36",
+      "context": "Kế hoạch P05 đã duyệt (đủ 7). Mỗi mẫu là bản nghe thử ghép voice P05 đã duyệt, mức tạm (nền thang/bunker rất nhỏ, SFX dưới giọng); mức chốt khi dựng.\n- Chọn một mẫu cho mỗi cue, hoặc trả \"bỏ\" nếu không mẫu nào được.\n- Mẫu là bản preview của trang nguồn; chỉ tải bản chính sau khi bạn chọn.",
+      "feedback": "C34 mức C ok (v5). Kế hoạch P05: duyệt (đủ 7).",
+      "question": "Mỗi cue chọn mẫu nào?",
+      "replies": [
+        "ELEVATOR C__; SIGNAL C__; BLEEP C__; NOTIFY C__; STOP C__; BUNKER C__"
+      ],
+      "groups": [
+        {
+          "title": "P05-ELEVATOR · Nền thang máy",
+          "text": "Khi nào: M31-009 \"They meet inside a large elevator carriage\" → hết M34-015 (tắt hẳn ở \"without a sound\").\nHình: buồng thang lưới thép đang xuống (IMG-M31-01).\nMục đích: người nghe luôn biết họ đang trong thang đang chìm xuống; đều, không chuông, không nhạc."
+        },
+        {
+          "title": "P05-SIGNAL-LOSS · Mất tín hiệu",
+          "text": "Khi nào: M31-008 \"Then the line goes dead\" và M33-004 \"The feed cuts out\" (một file cho cả hai).\nHình: nhiễu rồi đen.\nMục đích: nhiễu nổi dưới mấy chữ cuối rồi tắt cụt đúng lúc câu dứt; khác tiếng nhiễu redaction."
+        },
+        {
+          "title": "P05-BLEEP · Bleep kiểm duyệt",
+          "text": "Khi nào: M32-007 O5-10 \"Oh, f*** me.\" và M36-004 Genevieve \"Wait, s*** —\".\nHình: phụ đề che chữ.\nMục đích: lấp đúng khoảng trống đã chừa trong voice, nghe rõ là bị kiểm duyệt."
+        },
+        {
+          "title": "P05-NOTIFY · Thông báo máy tính bảng",
+          "text": "Khi nào: M34-003 \"Notifications arrive on every worktablet in the carriage\".\nHình: các tay cầm tablet sáng (IMG-M34-01).\nMục đích: nhiều máy báo cùng lúc, lệch nhau một chút; trung tính, không nhạc chuông quen tai."
+        },
+        {
+          "title": "P05-ELEVATOR-STOP · Thang dừng, cửa mở",
+          "text": "Khi nào: M34-017 \"The elevator creaks, slows, and stops. It opens onto the bunker's central chamber.\"\nHình: cửa lưới mở ra bunker (IMG-M34-03).\nMục đích: kim loại nặng kẽo kẹt, dừng, cửa mở; không chuông báo tầng."
+        },
+        {
+          "title": "P05-BUNKER · Nền bunker",
+          "text": "Khi nào: M34-017 → hết M36, tắt ở thẻ END TRANSCRIPT.\nHình: buồng trung tâm bunker (IMG-M35-01).\nMục đích: phòng kín dưới đất, quạt thông gió trầm, rất nhỏ; giữ các chỗ lặng."
+        }
+      ],
+      "media": [
+        {
+          "label": "C09 · Elevator ride (Commons, PD)",
+          "file": "P05_sfx_review/P05-ELEVATOR-C09-v6.mp3",
+          "note": "00:00,2 nền vào (fade 1,5 s)\nNghe cả đoạn dưới lời dẫn",
+          "group": 0
+        },
+        {
+          "label": "C10 · Hydraulic elevator ride (Commons, PD)",
+          "file": "P05_sfx_review/P05-ELEVATOR-C10-v6.mp3",
+          "note": "00:00,2 nền vào",
+          "group": 0
+        },
+        {
+          "label": "C19 · Industrial machine engine hum loop (Mixkit)",
+          "file": "P05_sfx_review/P05-ELEVATOR-C19-v6.mp3",
+          "note": "00:00,2 nền vào (vòng 7 s)",
+          "group": 0
+        },
+        {
+          "label": "C07 · Glitch static (Mixkit)",
+          "file": "P05_sfx_review/P05-SIGNAL-LOSS-C07-v6.mp3",
+          "note": "00:03,1 nhiễu vào\n00:04,3 tắt cụt",
+          "group": 1
+        },
+        {
+          "label": "C08 · Broken radio frequency signal (Mixkit)",
+          "file": "P05_sfx_review/P05-SIGNAL-LOSS-C08-v6.mp3",
+          "note": "00:03,1 nhiễu vào\n00:04,3 tắt cụt",
+          "group": 1
+        },
+        {
+          "label": "C10 · Radio static fx (Mixkit)",
+          "file": "P05_sfx_review/P05-SIGNAL-LOSS-C10-v6.mp3",
+          "note": "00:03,1 nhiễu vào\n00:04,3 tắt cụt",
+          "group": 1
+        },
+        {
+          "label": "C13 · Static B (Commons, CC0)",
+          "file": "P05_sfx_review/P05-SIGNAL-LOSS-C13-v6.mp3",
+          "note": "00:03,1 nhiễu vào\n00:04,3 tắt cụt",
+          "group": 1
+        },
+        {
+          "label": "C07 · Censorship beep (Mixkit)",
+          "file": "P05_sfx_review/P05-BLEEP-C07-v6.mp3",
+          "note": "00:01,0 bleep O5-10\n00:05,8 bleep Genevieve",
+          "group": 2
+        },
+        {
+          "label": "C14 · Beep example (Commons, PD)",
+          "file": "P05_sfx_review/P05-BLEEP-C14-v6.mp3",
+          "note": "00:01,0 bleep O5-10\n00:05,8 bleep Genevieve",
+          "group": 2
+        },
+        {
+          "label": "C11 · Software interface start (Mixkit)",
+          "file": "P05_sfx_review/P05-NOTIFY-C11-v6.mp3",
+          "note": "00:01,8 bốn tiếng lệch nhau",
+          "group": 3
+        },
+        {
+          "label": "C15 · Notification (Gravity Sound, Commons, CC BY 4.0)",
+          "file": "P05_sfx_review/P05-NOTIFY-C15-v6.mp3",
+          "note": "00:01,8 bốn tiếng lệch nhau",
+          "group": 3
+        },
+        {
+          "label": "C16 · Notification 3 (Gravity Sound, Commons, CC BY 4.0)",
+          "file": "P05_sfx_review/P05-NOTIFY-C16-v6.mp3",
+          "note": "00:01,8 bốn tiếng lệch nhau",
+          "group": 3
+        },
+        {
+          "label": "C14 · Tiếng thang máy mở cửa (TiếngĐộng, chưa rõ license)",
+          "file": "P05_sfx_review/P05-ELEVATOR-STOP-C14-v6.mp3",
+          "note": "00:01,4 vào",
+          "group": 4
+        },
+        {
+          "label": "C20 · Elevator door closing (Commons, PD)",
+          "file": "P05_sfx_review/P05-ELEVATOR-STOP-C20-v6.mp3",
+          "note": "00:01,4 vào",
+          "group": 4
+        },
+        {
+          "label": "C25 · Metal cabinet door jarring (Commons, PD)",
+          "file": "P05_sfx_review/P05-ELEVATOR-STOP-C25-v6.mp3",
+          "note": "00:01,4 vào",
+          "group": 4
+        },
+        {
+          "label": "C07 · Dark cinematic room tone (Mixkit)",
+          "file": "P05_sfx_review/P05-BUNKER-C07-v6.mp3",
+          "note": "00:00,6 nền vào",
+          "group": 5
+        },
+        {
+          "label": "C09 · Cinematic room tone (Mixkit)",
+          "file": "P05_sfx_review/P05-BUNKER-C09-v6.mp3",
+          "note": "00:00,6 nền vào",
+          "group": 5
+        },
+        {
+          "label": "C21 · Air-conditioner outdoor unit (Commons, CC0)",
+          "file": "P05_sfx_review/P05-BUNKER-C21-v6.mp3",
+          "note": "00:00,6 nền vào",
+          "group": 5
+        },
+        {
+          "label": "C24 · Air conditioner hum (Gravity Sound, Commons, CC BY 4.0)",
+          "file": "P05_sfx_review/P05-BUNKER-C24-v6.mp3",
+          "note": "00:00,6 nền vào",
+          "group": 5
+        }
+      ],
+      "at": null,
+      "verdict": "ELEVATOR C10; SIGNAL C08; BLEEP C07; NOTIFY C11 (nhỏ hơn); STOP C14 (nhỏ hơn); BUNKER C09 (user 2026-12-10)"
+    },
+    {
+      "id": "v7",
+      "date": "2026-12-10",
+      "heading": "P05 · NOTIFY C11 và STOP C14 nhỏ hơn",
+      "context": "Dùng file chính đã tải. Mỗi cue: bản mới hạ 4 dB so với vòng v6, đặt cạnh mức v6 để so.\n- Bốn cue còn lại đã chốt mẫu; mức của chúng chỉnh khi dựng.",
+      "feedback": "User chọn NOTIFY C11 và STOP C14, yêu cầu nhỏ hơn. Đã hạ 4 dB cho cả hai.",
+      "question": "Mức mới của hai cue đã vừa chưa?",
+      "replies": [
+        "NOTIFY ok; STOP ok",
+        "NOTIFY nhỏ thêm; STOP nhỏ thêm"
+      ],
+      "groups": [
+        {
+          "title": "P05-NOTIFY · Thông báo máy tính bảng",
+          "text": "Khi nào: M34-003 \"Notifications arrive on every worktablet in the carriage\".\nHình: IMG-M34-01.\nMục đích: nghe rõ nhưng nằm dưới lời dẫn."
+        },
+        {
+          "title": "P05-ELEVATOR-STOP · Thang dừng, cửa mở",
+          "text": "Khi nào: M34-017 \"The elevator creaks, slows, and stops.\"\nHình: IMG-M34-03.\nMục đích: kim loại dừng và cửa mở, không lấn giọng."
+        }
+      ],
+      "media": [
+        {
+          "label": "Mới · −4 dB",
+          "file": "P05_sfx_review/P05-NOTIFY-C11-v7.mp3",
+          "note": "00:01,8 bốn tiếng lệch nhau",
+          "group": 0
+        },
+        {
+          "label": "Mức v6",
+          "file": "P05_sfx_review/P05-NOTIFY-C11-v6.mp3",
+          "note": "00:01,8 bốn tiếng lệch nhau",
+          "group": 0
+        },
+        {
+          "label": "Mới · −4 dB",
+          "file": "P05_sfx_review/P05-ELEVATOR-STOP-C14-v7.mp3",
+          "note": "00:01,4 vào",
+          "group": 1
+        },
+        {
+          "label": "Mức v6",
+          "file": "P05_sfx_review/P05-ELEVATOR-STOP-C14-v6.mp3",
+          "note": "00:01,4 vào",
+          "group": 1
+        }
+      ],
+      "at": null,
+      "verdict": "NOTIFY, STOP: nhỏ thêm (user 2026-12-10)"
+    },
+    {
+      "id": "v8",
+      "date": "2026-12-10",
+      "heading": "P05 · NOTIFY C11 và STOP C14 nhỏ thêm",
+      "context": "Bản mới hạ thêm 4 dB so với v7 (tổng −8 dB so với v6), đặt cạnh mức v7 để so.",
+      "feedback": "User: NOTIFY; STOP nhỏ thêm. Đã hạ thêm 4 dB cho cả hai.",
+      "question": "Mức mới của hai cue đã vừa chưa?",
+      "replies": [
+        "NOTIFY ok; STOP ok",
+        "NOTIFY nhỏ thêm; STOP nhỏ thêm"
+      ],
+      "groups": [
+        {
+          "title": "P05-NOTIFY · Thông báo máy tính bảng",
+          "text": "Khi nào: M34-003 \"Notifications arrive on every worktablet in the carriage\".\nHình: IMG-M34-01.\nMục đích: nghe rõ nhưng nằm dưới lời dẫn."
+        },
+        {
+          "title": "P05-ELEVATOR-STOP · Thang dừng, cửa mở",
+          "text": "Khi nào: M34-017 \"The elevator creaks, slows, and stops.\"\nHình: IMG-M34-03.\nMục đích: kim loại dừng và cửa mở, không lấn giọng."
+        }
+      ],
+      "media": [
+        {
+          "label": "Mới · −8 dB",
+          "file": "P05_sfx_review/P05-NOTIFY-C11-v8.mp3",
+          "note": "00:01,8 bốn tiếng lệch nhau",
+          "group": 0
+        },
+        {
+          "label": "Mức v7 · −4 dB",
+          "file": "P05_sfx_review/P05-NOTIFY-C11-v7.mp3",
+          "note": "00:01,8 bốn tiếng lệch nhau",
+          "group": 0
+        },
+        {
+          "label": "Mới · −8 dB",
+          "file": "P05_sfx_review/P05-ELEVATOR-STOP-C14-v8.mp3",
+          "note": "00:01,4 vào",
+          "group": 1
+        },
+        {
+          "label": "Mức v7 · −4 dB",
+          "file": "P05_sfx_review/P05-ELEVATOR-STOP-C14-v7.mp3",
+          "note": "00:01,4 vào",
+          "group": 1
+        }
+      ],
+      "at": null,
+      "verdict": "NOTIFY ok; STOP ok ở −8 dB so với v6 (user 2026-12-10)"
+    }
+  ]
+}

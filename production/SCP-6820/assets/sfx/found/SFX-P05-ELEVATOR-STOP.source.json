@@ -1,0 +1,20 @@
+{
+  "asset_id": "SFX-P05-ELEVATOR-STOP",
+  "cue_id": "P05-ELEVATOR-STOP",
+  "candidate_id": "C14",
+  "title": "Tiếng Thang Máy mở cửa",
+  "source": "tiengdong",
+  "source_page": "https://tiengdong.com/tieng-thang-may-mo-cua",
+  "source_audio_url": "https://tiengdong.com/wp-content/uploads/tieng-thang-may-mo-cua-www_tiengdong_com.mp3",
+  "original_url": "https://tiengdong.com/wp-content/uploads/tieng-thang-may-mo-cua-www_tiengdong_com.mp3",
+  "conversion_note": "",
+  "license": "TiengDong.com terms (no explicit license; credit requested)",
+  "license_class": "unverified",
+  "creator": "TiengDong.com",
+  "credit_text": "Download hiệu ứng âm thanh miễn phí: https://TiengDong.com",
+  "content_type": "audio/mpeg",
+  "size_bytes": 114624,
+  "downloaded_at_utc": "2026-12-10T15:08:00+00:00",
+  "rights_status": "unverified: site has no explicit license; check YouTube copyright checks at upload",
+  "music": false
+}

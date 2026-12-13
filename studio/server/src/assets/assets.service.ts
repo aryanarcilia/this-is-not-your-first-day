@@ -189,6 +189,9 @@ export class AssetsService {
           redacted_preview: preview ? { file: preview, take: mix.take, stale: outdated } : null,
           text_vi: l.text_vi ?? '',
           planned_voice: entry?.voice ?? null,
+          planned_provider: entry?.provider ?? 'aryice',
+          planned_voice_name: entry?.voice_name ?? null,
+          delivery: v?.delivery?.text ?? null,
           casting_status: entry?.status ?? 'unassigned',
           state,
           review: { status: v?.review?.status ?? 'pending', chosen_take: v?.review?.chosen_take ?? null, notes: v?.review?.notes ?? '', actor: v?.review?.actor ?? null },
@@ -202,9 +205,12 @@ export class AssetsService {
               duration_s: t.duration_s,
               text_match: t.text_match,
               qc_flags: t.qc?.flags ?? [],
+              provider: t.provider ?? 'aryice',
+              model_id: t.model_id ?? null,
+              delivery_text: t.delivery_text ?? null,
               current: cur?.take === t.take,
               matches_text: t.text_hash === l.text_hash,
-              matches_cast: takeMatches(l.text_hash, t, l, cast),
+              matches_cast: takeMatches(l.text_hash, t, l, cast, v),
             };
           }),
         };

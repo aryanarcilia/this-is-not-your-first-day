@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-06T07:38:17+00:00",
+  "updated_at": "2026-12-12T09:47:35+00:00",
   "videos": [
     {
       "id": "V01",
@@ -12,7 +12,9 @@
         "P01",
         "P02",
         "P03",
-        "P04"
+        "P04",
+        "P05",
+        "P06"
       ],
       "implicit": true
     }
@@ -78,12 +80,43 @@
         "roles": [
           "NARRATOR"
         ]
+      },
+      {
+        "part": "P05",
+        "file": "production/SCP-6820/data/script/part05.json",
+        "source": "scripts-en/SCP-6820/part05-review.md",
+        "scenes": 6,
+        "lines": 72,
+        "chars": 6163,
+        "roles": [
+          "NARRATOR",
+          "ROLE_GEARS",
+          "ROLE_GENEVIEVE",
+          "ROLE_O5_10",
+          "ROLE_O5_12",
+          "ROLE_O5_3",
+          "ROLE_O5_7"
+        ]
+      },
+      {
+        "part": "P06",
+        "file": "production/SCP-6820/data/script/part06.json",
+        "source": "scripts-en/SCP-6820/part06-review.md",
+        "scenes": 8,
+        "lines": 62,
+        "chars": 6257,
+        "roles": [
+          "NARRATOR",
+          "ROLE_ENTITY",
+          "ROLE_GENEVIEVE"
+        ]
       }
     ]
   },
   "voice": {
     "cast_roles": {
-      "approved": 5
+      "approved": 10,
+      "proposed": 1
     },
     "parts": [
       {
@@ -119,7 +152,21 @@
         "states": {
           "approved": 78
         },
-        "rendered_duration_s": 732.7
+        "rendered_duration_s": 732.8
+      },
+      {
+        "part": "P05",
+        "states": {
+          "approved": 72
+        },
+        "rendered_duration_s": 394.4
+      },
+      {
+        "part": "P06",
+        "states": {
+          "approved": 62
+        },
+        "rendered_duration_s": 434.8
       }
     ]
   },
@@ -159,41 +206,57 @@
       },
       {
         "part": "P04",
-        "built_at": "2026-12-05T15:54:21+00:00",
+        "built_at": "2026-12-06T10:03:18+00:00",
         "provisional": false,
-        "duration_s": 741.894,
+        "duration_s": 742.294,
         "subtitles": 236,
+        "stale": false
+      },
+      {
+        "part": "P05",
+        "built_at": "2026-12-08T14:41:03+00:00",
+        "provisional": false,
+        "duration_s": 409.791,
+        "subtitles": 141,
+        "stale": false
+      },
+      {
+        "part": "P06",
+        "built_at": "2026-12-12T08:22:05+00:00",
+        "provisional": false,
+        "duration_s": 445.391,
+        "subtitles": 135,
         "stale": false
       }
     ]
   },
   "images": {
     "requests": {
-      "kept": 45
+      "kept": 59
     }
   },
   "sounds": {
     "cues": {
-      "fulfilled": 27,
-      "gap": 6,
+      "fulfilled": 40,
+      "gap": 8,
       "manual": 1
     },
-    "candidates": 974
+    "candidates": 1317
   },
   "assets": {
     "by_type": {
-      "sfx": 29,
-      "image": 78,
+      "sfx": 43,
+      "image": 93,
       "music": 4,
       "clip": 3,
-      "ambience": 3
+      "ambience": 5
     },
     "by_status": {
       "rejected": 7,
-      "cleared": 57,
-      "inspected": 51,
-      "candidate": 2
+      "cleared": 58,
+      "inspected": 82,
+      "candidate": 1
     }
   },
-  "revision": 1424
+  "revision": 2053
 }

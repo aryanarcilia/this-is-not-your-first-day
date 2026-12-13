@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "episode": "SCP-6820",
-  "updated_at": "2026-12-06T06:38:14+00:00",
+  "updated_at": "2026-12-12T09:13:05+00:00",
   "visual_bible": null,
   "requests": [
     {
@@ -1777,7 +1777,602 @@
       "notes": "",
       "created_at": "2026-12-06T04:38:29+00:00",
       "updated_at": "2026-12-06T05:07:31+00:00"
+    },
+    {
+      "id": "IMG-M32-01",
+      "scene_id": "M32",
+      "line_ids": [
+        "P05-M32-005",
+        "P05-M32-006"
+      ],
+      "purpose_vi": "Nữ kỹ thuật viên vẫy về phía camera, nhận ra hình dáng bàn tay từ xa.",
+      "search_note": "Wiki SCP-6820 L1354/L1372 chỉ có mô tả. Kho tập có IMG-INTRO-05 cho hình dáng PH-GOS. Pexels 14251843 có hành lang đỏ trống để mở feed; 19963403 có người đứng nhưng sai hành động.",
+      "aspect_ratio": "16:9",
+      "prompt": "View from a high fixed corner camera. A raw concrete doorway on the far left has a caged red lamp over the lintel. Three white strip lights recede along the back wall towards a right-hand utility bay. A lone female technician in stained grey coveralls stands under the lamp with her face entirely in shadow. Frame her full figure from a distance, left of centre. She holds one bare hand up beside her shoulder, palm broadside to the camera. The wrist and thenar pad are recognisably human and normal sized. The hand ends abruptly across the finger bases: a short nearly straight diagonal across the width of the palm, with two shallow, uneven steps, and a lower blunt notch on the thumb side. The width exceeds the length above the wrist crease. Matte dark discoloration along that transverse edge. At this distance it reads as an amputated palm, not a fist, oval mitt or paddle. Rim light marks the interrupted contour against pale concrete; no separate fingers, pointed tips, exposed tissue or wound close-up. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Fixed high corner security camera, looking diagonally down a service hall. A red practical lamp at rear left rims the subjects. Concrete doorway left, utility bay right. Medium-wide silhouette of one female technician in stained work coveralls. She stands across the threshold facing the lens, her face concealed by shadow. Her raised forearm and the rounded outline of a fingerless hand are visible against the dim wall. Keep the gesture small in frame; intact skin silhouette, no wound detail. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M32-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M32-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "69009ee8ad7f7c946597e829c53e5ec95fdcfb2d1b7b29d1bc40e5e4beb2bcdc",
+          "created_at": "2026-12-10T08:35:40+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "Bàn tay còn trông như có ngón. Người dùng yêu cầu sửa."
+        },
+        {
+          "n": 2,
+          "prompt": "View from a high fixed corner camera. A raw concrete doorway on the far left has a caged red lamp over the lintel. Three white strip lights recede along the back wall towards a right-hand utility bay. A lone female technician in stained grey coveralls stands under the lamp with her face entirely in shadow. Frame her full figure from a distance, left of centre. Her upraised wrist ends in a broad flat palm with one smooth unbroken domed outline, like the rounded end of a paddle. All five digits are absent, including the thumb. Clear side lighting separates this outline from the pale concrete behind it. No curled fist, glove, thumb, individual tips or graphic wound. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M32-01-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M32-01-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "2b8afa9ce58552bbe9d0acedf786c047ee92c90d19c3784c6be90a7f9dc6a3d5",
+          "created_at": "2026-12-10T09:29:05+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "Người dùng yêu cầu bàn tay bớt tròn và nhìn như đã bị cắt mất các ngón."
+        },
+        {
+          "n": 3,
+          "prompt": "View from a high fixed corner camera. A raw concrete doorway on the far left has a caged red lamp over the lintel. Three white strip lights recede along the back wall towards a right-hand utility bay. A lone female technician in stained grey coveralls stands under the lamp with her face entirely in shadow. Frame her full figure from a distance, left of centre. She holds one bare hand up beside her shoulder, palm broadside to the camera. The wrist and thenar pad are recognisably human and normal sized. The hand ends abruptly across the finger bases: a short nearly straight diagonal across the width of the palm, with two shallow, uneven steps, and a lower blunt notch on the thumb side. The width exceeds the length above the wrist crease. Matte dark discoloration along that transverse edge. At this distance it reads as an amputated palm, not a fist, oval mitt or paddle. Rim light marks the interrupted contour against pale concrete; no separate fingers, pointed tips, exposed tissue or wound close-up. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M32-01-a03.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M32-01-a03.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "522b90cd6d6693701cd3283f0d070a6c92e5554442e869ebd40bd77b459a5ef8",
+          "created_at": "2026-12-10T09:43:38+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "Người dùng: Giữ M32-01 bản 3. Dùng góc toàn cho P05-M32-005–006."
+        }
+      ],
+      "asset_id": "IMG-M32-01",
+      "notes": "Sửa đúng khuyết điểm người dùng chỉ định. Theo quy tắc 2026-11-30, tái tạo cùng cảnh, chủ thể, công dụng sau khi người dùng loại bản 2.",
+      "created_at": "2026-12-10T03:42:40+00:00",
+      "updated_at": "2026-12-10T09:43:38+00:00"
+    },
+    {
+      "id": "IMG-M33-01",
+      "scene_id": "M33",
+      "line_ids": [
+        "P05-M33-002"
+      ],
+      "purpose_vi": "Nhìn qua vai các kỹ thuật viên để thấy họ đang di chuyển dây hở ở chân trụ.",
+      "search_note": "Wiki SCP-6820 L1354/L1372 chỉ có mô tả. Kho tập có IMG-INTRO-05 cho hình dáng PH-GOS. Pexels 13820151 là trạm biến áp ngoài trời và 36289775 là sân ga; không khớp thiết kế trụ trong tập. ",
+      "aspect_ratio": "16:9",
+      "prompt": "Fixed high corner security camera, looking diagonally down a service hall. A red practical lamp at rear left rims the subjects. Concrete doorway left, utility bay right. A tall industrial reality-anchor column, about four storeys high, a cylindrical steel core wrapped in stacked copper coil rings, braced by four angled support legs bolted to a concrete pad, a single large round observation lens set in its upper housing, cable trunks connecting it to the chamber wall, small red status lamps along its base. Frame only its lower section through the utility bay on the right. Three technicians bend over loose cables at its base, bareheaded, backs to the lens. More figures enter through the left doorway. No sparks or tools in use. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Fixed high corner security camera, looking diagonally down a service hall. A red practical lamp at rear left rims the subjects. Concrete doorway left, utility bay right. A tall industrial reality-anchor column, about four storeys high, a cylindrical steel core wrapped in stacked copper coil rings, braced by four angled support legs bolted to a concrete pad, a single large round observation lens set in its upper housing, cable trunks connecting it to the chamber wall, small red status lamps along its base. Frame only its lower section through the utility bay on the right. Three technicians bend over loose cables at its base, bareheaded, backs to the lens. More figures enter through the left doorway. No sparks or tools in use. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M33-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M33-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "5cf64d2c3aecbb4471810849bb3eb2428ddd296f9aeb145dae0419ff29f68707",
+          "created_at": "2026-12-10T08:36:10+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "Người dùng: Giữ M33-01, sửa hai ảnh còn lại. Ảnh trụ PH-GOS làm mốc bố cục."
+        }
+      ],
+      "asset_id": "IMG-M33-01",
+      "notes": "",
+      "created_at": "2026-12-10T03:42:41+00:00",
+      "updated_at": "2026-12-10T08:36:10+00:00"
+    },
+    {
+      "id": "IMG-M33-02",
+      "scene_id": "M33",
+      "line_ids": [
+        "P05-M33-003",
+        "P05-M33-004"
+      ],
+      "purpose_vi": "Đám đông tràn lên che ống kính; còn một khe sáng để cắt tín hiệu đúng câu thoại.",
+      "search_note": "Wiki SCP-6820 L1354/L1372 chỉ có mô tả. Kho tập có IMG-INTRO-05 cho hình dáng PH-GOS. Ảnh stock người đứng ở hành lang (Pexels 19963403) thiếu đám đông với lên; ảnh trụ đang có không cho thấy ai che ống kính.",
+      "aspect_ratio": "16:9",
+      "prompt": "View from a high fixed corner camera. A raw concrete doorway on the far left has a caged red lamp over the lintel. Three white strip lights recede along the back wall towards a right-hand utility bay. The lens itself is being covered. Extreme foreground: a grey work sleeve touches the glass from upper left, another forearm crosses from lower right. Both run diagonally into the lens, soft and oversized, fabric weave in focus. A narrow triangular slit near centre reveals red light on concrete and a sliver of a third technician raising an arm towards us. The fabric occludes the entire top edge and all four corners. No horizon, exposed ceiling, wide band of wall, row of bent backs, exposed injuries or visible face. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Fixed high corner security camera, looking diagonally down a service hall. A red practical lamp at rear left rims the subjects. Concrete doorway left, utility bay right. Shoulders and raised sleeves of many technicians now block the equipment beyond them. Dark-stained coveralls, forearms crossing near the lens. One narrow slit of red-lit doorway remains between sleeves. Faces and hands obscured by overlapping silhouettes. No injury close-up, no static overlay. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M33-02-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M33-02-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "6e762f937d207a5ba808eaedf738910ff72cff90672cf5d5b4dec41504a75705",
+          "created_at": "2026-12-10T08:36:36+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "Đám đông đang quay lưng và chưa che ống kính. Người dùng yêu cầu sửa."
+        },
+        {
+          "n": 2,
+          "prompt": "View from a high fixed corner camera. A raw concrete doorway on the far left has a caged red lamp over the lintel. Three white strip lights recede along the back wall towards a right-hand utility bay. The lens itself is being covered. Extreme foreground: a grey work sleeve touches the glass from upper left, another forearm crosses from lower right. Both run diagonally into the lens, soft and oversized, fabric weave in focus. A narrow triangular slit near centre reveals red light on concrete and a sliver of a third technician raising an arm towards us. The fabric occludes the entire top edge and all four corners. No horizon, exposed ceiling, wide band of wall, row of bent backs, exposed injuries or visible face. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M33-02-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M33-02-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "f62f9d03a826fd556769e9fcd0925bc845a1dab55180c23ea04cc1437d2e8762",
+          "created_at": "2026-12-10T09:29:34+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "Người dùng giữ M33-02 bản 2: tay áo áp sát ống kính."
+        }
+      ],
+      "asset_id": "IMG-M33-02",
+      "notes": "Tạo lại để sửa lỗi theo yêu cầu người dùng và quy tắc đã duyệt ngày 2026-11-30. Đám đông đang quay lưng và chưa che ống kính.",
+      "created_at": "2026-12-10T03:42:41+00:00",
+      "updated_at": "2026-12-10T09:29:34+00:00"
+    },
+    {
+      "id": "IMG-M31-01",
+      "scene_id": "M31",
+      "line_ids": [
+        "P05-M31-009",
+        "P05-M31-010",
+        "P05-M32-001",
+        "P05-M32-002",
+        "P05-M33-006",
+        "P05-M33-007"
+      ],
+      "purpose_vi": "Buồng thang đang xuống với sáu người quay lưng (H6 v2): ba O5 chìm trong bóng tối không lộ giới tính, O5-3, Gears, Genevieve; nền cho danh sách người dự và các câu thoại trong thang",
+      "search_note": "Wiki 6820/055/3125/hub: không có ảnh nội dung; Pexels 2026-12-10 (freight elevator, elevator inside, elevator shaft, bunker control room, underground room): không có buồng thang công nghiệp nhiều người hay bunker chỉ huy dùng được, ảnh phòng giám sát lộ mặt; kho tập: IMG-INTRO-01 là buồng thang trống (dùng lại 1,5 s ở M31-009)",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal wide shot, eye level, 24 mm lens, from just inside the closed front gate looking into the carriage. A large industrial freight elevator carriage: a cage of dark weathered steel frames with riveted horizontal rails and square wire-mesh panels on three sides, a double mesh gate at the front, a single caged glass bulkhead lamp at the centre of the ceiling, a small red caged indicator lamp above a grey control box on the right front post, a diamond-plate steel floor with oil stains, dark concrete shaft walls beyond the mesh. The carriage is descending. Six people stand inside with their backs to the camera, all facing the far mesh wall, nobody turns; no face, profile or cheek is visible. On the left, three people in identical long dark overcoats standing in deep shadow on the left side, their heads and shoulders lost in darkness above the reach of the lamp, no hair, no build, no hands visible. In the centre, a woman with dark hair in a low bun, wearing a charcoal overcoat. Right of centre, a man with short salt-and-pepper hair in a dark suit, holding a rugged grey tablet at his side. On the right, a woman in her forties with light-brown wavy shoulder-length hair, wearing a beige blazer over a pale blouse. Everyone lit by the same ceiling lamp. The far wall is plain and empty. Lower quarter of the frame is dark floor plate for captions. No black bars. No blood, no creatures. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal wide shot, eye level, 24 mm lens, from just inside the closed front gate looking into the carriage. A large industrial freight elevator carriage: a cage of dark weathered steel frames with riveted horizontal rails and square wire-mesh panels on three sides, a double mesh gate at the front, a single caged glass bulkhead lamp at the centre of the ceiling, a small red caged indicator lamp above a grey control box on the right front post, a diamond-plate steel floor with oil stains, dark concrete shaft walls beyond the mesh. The carriage is descending. Six people stand inside with their backs to the camera, all facing the far mesh wall, nobody turns; no face, profile or cheek is visible. On the left, three people in identical long dark overcoats standing in deep shadow on the left side, their heads and shoulders lost in darkness above the reach of the lamp, no hair, no build, no hands visible. In the centre, a woman with dark hair in a low bun, wearing a charcoal overcoat. Right of centre, a man with short salt-and-pepper hair in a dark suit, holding a rugged grey tablet at his side. On the right, a woman in her forties with light-brown wavy shoulder-length hair, wearing a beige blazer over a pale blouse. Everyone lit by the same ceiling lamp. The far wall is plain and empty. Lower quarter of the frame is dark floor plate for captions. No black bars. No blood, no creatures. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M31-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M31-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "6d006106bc375e7b3cd5d3ea36ee840f8bb9b60af95dd5021801800bc20ef859",
+          "created_at": "2026-12-10T15:07:47+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User 2026-12-10: chỉ yêu cầu sửa M34-02 và đổi M35-01; giữ a01"
+        }
+      ],
+      "asset_id": "IMG-M31-01",
+      "notes": "",
+      "created_at": "2026-12-10T14:43:28+00:00",
+      "updated_at": "2026-12-10T15:07:47+00:00"
+    },
+    {
+      "id": "IMG-M32-02",
+      "scene_id": "M32",
+      "line_ids": [
+        "P05-M32-003"
+      ],
+      "purpose_vi": "Gears chiếu feed lên vách thang từ máy tính bảng; ô chiếu sáng để trống để ghép hình camera M32–M33 vào",
+      "search_note": "Wiki 6820/055/3125/hub: không có ảnh nội dung; Pexels 2026-12-10 (freight elevator, elevator inside, elevator shaft, bunker control room, underground room): không có buồng thang công nghiệp nhiều người hay bunker chỉ huy dùng được, ảnh phòng giám sát lộ mặt; kho tập: IMG-INTRO-01 là buồng thang trống (dùng lại 1,5 s ở M31-009)",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal over-the-shoulder shot from behind and slightly above a man with short salt-and-pepper hair in a dark suit, inside the elevator carriage. A large industrial freight elevator carriage: a cage of dark weathered steel frames with riveted horizontal rails and square wire-mesh panels on three sides, a double mesh gate at the front, a single caged glass bulkhead lamp at the centre of the ceiling, a small red caged indicator lamp above a grey control box on the right front post, a diamond-plate steel floor with oil stains, dark concrete shaft walls beyond the mesh. Only the back of his head, his right shoulder and his hands are visible; no face or profile. His hands, dark suit cuffs with white shirt cuffs, hold a rugged grey worktablet whose screen glows a blank pale grey. A flat grey steel panel is bolted onto the far mesh wall; on it a large bright blank rectangle of projected cold white light fills the upper centre of the frame, about half the frame width, its edges crisp, completely empty inside, for an image to be placed into it later. Faint light spill from the rectangle on the mesh and on the edge of his shoulder. Lower quarter dark. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal over-the-shoulder shot from behind and slightly above a man with short salt-and-pepper hair in a dark suit, inside the elevator carriage. A large industrial freight elevator carriage: a cage of dark weathered steel frames with riveted horizontal rails and square wire-mesh panels on three sides, a double mesh gate at the front, a single caged glass bulkhead lamp at the centre of the ceiling, a small red caged indicator lamp above a grey control box on the right front post, a diamond-plate steel floor with oil stains, dark concrete shaft walls beyond the mesh. Only the back of his head, his right shoulder and his hands are visible; no face or profile. His hands, dark suit cuffs with white shirt cuffs, hold a rugged grey worktablet whose screen glows a blank pale grey. A flat grey steel panel is bolted onto the far mesh wall; on it a large bright blank rectangle of projected cold white light fills the upper centre of the frame, about half the frame width, its edges crisp, completely empty inside, for an image to be placed into it later. Faint light spill from the rectangle on the mesh and on the edge of his shoulder. Lower quarter dark. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M32-02-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M32-02-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "915b1bc4843486eb2a3444a06599c7dea6e3b3742f672e7af6c600009a0b96d3",
+          "created_at": "2026-12-10T15:08:25+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User 2026-12-10: chỉ yêu cầu sửa M34-02 và đổi M35-01; giữ a01"
+        }
+      ],
+      "asset_id": "IMG-M32-02",
+      "notes": "",
+      "created_at": "2026-12-10T14:43:28+00:00",
+      "updated_at": "2026-12-10T15:08:25+00:00"
+    },
+    {
+      "id": "IMG-M32-03",
+      "scene_id": "M32",
+      "line_ids": [
+        "P05-M32-014"
+      ],
+      "purpose_vi": "O5-7 rời khung: góc thang trống chìm trong tối, không người, không dấu vết; dùng lại khi O5-10, O5-12 biến mất (M34-015)",
+      "search_note": "Wiki 6820/055/3125/hub: không có ảnh nội dung; Pexels 2026-12-10 (freight elevator, elevator inside, elevator shaft, bunker control room, underground room): không có buồng thang công nghiệp nhiều người hay bunker chỉ huy dùng được, ảnh phòng giám sát lộ mặt; kho tập: IMG-INTRO-01 là buồng thang trống (dùng lại 1,5 s ở M31-009)",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal medium shot, eye level, 35 mm lens, of the left rear corner of the elevator carriage. A large industrial freight elevator carriage: a cage of dark weathered steel frames with riveted horizontal rails and square wire-mesh panels on three sides, a double mesh gate at the front, a single caged glass bulkhead lamp at the centre of the ceiling, a small red caged indicator lamp above a grey control box on the right front post, a diamond-plate steel floor with oil stains, dark concrete shaft walls beyond the mesh. The corner is empty: a bare patch of diamond-plate floor where someone stood a moment ago, the mesh wall behind it, the ceiling lamp's light only just reaching it so the corner falls into near-black shadow. A faint cold white spill from off-screen right, as from a projection. Nobody in the frame, no footprints, no objects left behind, no blood. Lower quarter dark floor. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal medium shot, eye level, 35 mm lens, of the left rear corner of the elevator carriage. A large industrial freight elevator carriage: a cage of dark weathered steel frames with riveted horizontal rails and square wire-mesh panels on three sides, a double mesh gate at the front, a single caged glass bulkhead lamp at the centre of the ceiling, a small red caged indicator lamp above a grey control box on the right front post, a diamond-plate steel floor with oil stains, dark concrete shaft walls beyond the mesh. The corner is empty: a bare patch of diamond-plate floor where someone stood a moment ago, the mesh wall behind it, the ceiling lamp's light only just reaching it so the corner falls into near-black shadow. A faint cold white spill from off-screen right, as from a projection. Nobody in the frame, no footprints, no objects left behind, no blood. Lower quarter dark floor. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M32-03-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M32-03-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "2441b0719baa2f98cbccb7f00131c4f96c6657ee0c25bd850a785376f31529c4",
+          "created_at": "2026-12-10T15:08:56+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User 2026-12-10: chỉ yêu cầu sửa M34-02 và đổi M35-01; giữ a01"
+        }
+      ],
+      "asset_id": "IMG-M32-03",
+      "notes": "",
+      "created_at": "2026-12-10T14:43:29+00:00",
+      "updated_at": "2026-12-10T15:08:56+00:00"
+    },
+    {
+      "id": "IMG-M34-01",
+      "scene_id": "M34",
+      "line_ids": [
+        "P05-M34-003",
+        "P05-M36-006"
+      ],
+      "purpose_vi": "Thông báo tới mọi máy tính bảng: nhìn từ trên xuống năm cặp tay cầm tablet sáng, màn trống (chữ dựng CapCut)",
+      "search_note": "Wiki 6820/055/3125/hub: không có ảnh nội dung; Pexels 2026-12-10 (freight elevator, elevator inside, elevator shaft, bunker control room, underground room): không có buồng thang công nghiệp nhiều người hay bunker chỉ huy dùng được, ảnh phòng giám sát lộ mặt; kho tập: IMG-INTRO-01 là buồng thang trống (dùng lại 1,5 s ở M31-009)",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal top-down close shot, camera directly above, inside the dark elevator carriage over a diamond-plate steel floor. Five pairs of hands hold five rugged grey worktablets at waist height, each screen lit with the same blank pale glow that lights the hands from below; the screens show nothing, no text, no interface. Three pairs of hands are in long dark overcoat sleeves, one pair in dark suit cuffs with white shirt cuffs, one pair in beige blazer sleeves. Only hands, forearms and tablets in frame; no heads, no faces. One small red indicator light reflects in a screen edge. 50 mm lens, shallow depth of field. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal top-down close shot, camera directly above, inside the dark elevator carriage over a diamond-plate steel floor. Five pairs of hands hold five rugged grey worktablets at waist height, each screen lit with the same blank pale glow that lights the hands from below; the screens show nothing, no text, no interface. Three pairs of hands are in long dark overcoat sleeves, one pair in dark suit cuffs with white shirt cuffs, one pair in beige blazer sleeves. Only hands, forearms and tablets in frame; no heads, no faces. One small red indicator light reflects in a screen edge. 50 mm lens, shallow depth of field. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M34-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M34-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "3fb6d57f475e384a91ffef87d4378ec4e1a20a6203ad75497fd26034424e0748",
+          "created_at": "2026-12-10T15:09:23+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User 2026-12-10: chỉ yêu cầu sửa M34-02 và đổi M35-01; giữ a01"
+        }
+      ],
+      "asset_id": "IMG-M34-01",
+      "notes": "",
+      "created_at": "2026-12-10T14:43:29+00:00",
+      "updated_at": "2026-12-10T15:09:23+00:00"
+    },
+    {
+      "id": "IMG-M34-02",
+      "scene_id": "M34",
+      "line_ids": [
+        "P05-M34-014",
+        "P05-M34-015"
+      ],
+      "purpose_vi": "Chi đỏ hình ngũ giác vươn vào từ ngoài khung về phía lưng O5-10, O5-12; không cảnh xuyên, không máu, không thấy thân thực thể",
+      "search_note": "Wiki 6820/055/3125/hub: không có ảnh nội dung; Pexels 2026-12-10 (freight elevator, elevator inside, elevator shaft, bunker control room, underground room): không có buồng thang công nghiệp nhiều người hay bunker chỉ huy dùng được, ảnh phòng giám sát lộ mặt; kho tập: IMG-INTRO-01 là buồng thang trống (dùng lại 1,5 s ở M31-009)",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal wide shot, eye level, 24 mm lens, from just inside the front gate of the elevator carriage. A large industrial freight elevator carriage: a cage of dark weathered steel frames with riveted horizontal rails and square wire-mesh panels on three sides, a double mesh gate at the front, a single caged glass bulkhead lamp at the centre of the ceiling, a small red caged indicator lamp above a grey control box on the right front post, a diamond-plate steel floor with oil stains, dark concrete shaft walls beyond the mesh. Two people in identical long dark overcoats stand in the middle left of the carriage with their backs to the camera, their heads and shoulders lost in darkness above the reach of the lamp, no hair, no build, no hands visible. Two long rigid deep-red (#C72E33) forms reach slowly into the frame from outside its bottom-left corner, extending diagonally into depth toward the two figures from behind them. Each form has a five-sided pentagonal cross-section, faceted, slightly irregular and alive-looking rather than machined, ending in a flat five-sided face; the nearer ends large and out of focus in the foreground, the far ends still a short distance from the coats. They are clearly not part of the carriage structure. Their source stays outside the frame. The scene is quiet and eerie, an uncanny presence rather than an attack. No wound, no blood, no creature body, no spider shapes, no web. Lower quarter dark. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal wide shot, eye level, 24 mm lens, from just inside the front gate of the elevator carriage. A large industrial freight elevator carriage: a cage of dark weathered steel frames with riveted horizontal rails and square wire-mesh panels on three sides, a double mesh gate at the front, a single caged glass bulkhead lamp at the centre of the ceiling, a small red caged indicator lamp above a grey control box on the right front post, a diamond-plate steel floor with oil stains, dark concrete shaft walls beyond the mesh. Two people in identical long dark overcoats stand on the left with their backs to the camera, their heads and shoulders lost in darkness above the reach of the lamp, no hair, no build, no hands visible. From outside the near left edge of the frame, three long rigid appendages reach in toward their backs: deep red (#C72E33), straight and smooth, each with a five-sided pentagonal cross-section and a flat five-sided pentagonal tip, slightly glossy, nearly touching the coats but not touching. Their source stays outside the frame. No wound, no blood, no creature body, no spider shapes, no web. The rest of the carriage empty and dim. Lower quarter dark. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M34-02-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M34-02-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "c97e83d6566b74ed6990a22d95bfdb7e1f5c7bcc3a36f7d9ba60b9a73e2d48e8",
+          "created_at": "2026-12-10T15:09:53+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "Chi đỏ nằm ngang từ vách như thanh vịn, không hướng vào lưng (user 2026-12-10: sửa theo đề xuất)"
+        },
+        {
+          "n": 2,
+          "prompt": "Cinematic photoreal wide shot, eye level, 24 mm lens, from just inside the front gate of the elevator carriage. A large industrial freight elevator carriage: a cage of dark weathered steel frames with riveted horizontal rails and square wire-mesh panels on three sides, a double mesh gate at the front, a single caged glass bulkhead lamp at the centre of the ceiling, a small red caged indicator lamp above a grey control box on the right front post, a diamond-plate steel floor with oil stains, dark concrete shaft walls beyond the mesh. Two people in identical long dark overcoats stand in the middle left of the carriage with their backs to the camera, their heads and shoulders lost in darkness above the reach of the lamp, no hair, no build, no hands visible. From behind the camera, outside the bottom-left corner of the frame, two long rigid appendages thrust diagonally forward and slightly upward into depth, converging on the two figures' backs, one aimed at each: deep red (#C72E33), with a five-sided pentagonal cross-section that tapers to a sharp five-sided point, faceted, slightly irregular and alive-looking rather than machined, the nearer ends large and out of focus in the foreground, the tips a hand's width from the coats, not touching. They are clearly not part of the carriage structure. Their source stays outside the frame. No wound, no blood, no creature body, no spider shapes, no web. Lower quarter dark. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": null,
+          "sidecar": null,
+          "width": null,
+          "height": null,
+          "sha256": null,
+          "created_at": "2026-12-10T15:18:49+00:00",
+          "status": "failed",
+          "error": "Image API returned HTTP 400: {\"error\":{\"message\":\"[400]: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID b02a2dba-b113-4ae2-a345-3f3dbb95ce31. safety_violations=[violence].\",\"type\":\"invalid_request_error\",\"code",
+          "notes": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Cinematic photoreal wide shot, eye level, 24 mm lens, from just inside the front gate of the elevator carriage. A large industrial freight elevator carriage: a cage of dark weathered steel frames with riveted horizontal rails and square wire-mesh panels on three sides, a double mesh gate at the front, a single caged glass bulkhead lamp at the centre of the ceiling, a small red caged indicator lamp above a grey control box on the right front post, a diamond-plate steel floor with oil stains, dark concrete shaft walls beyond the mesh. Two people in identical long dark overcoats stand in the middle left of the carriage with their backs to the camera, their heads and shoulders lost in darkness above the reach of the lamp, no hair, no build, no hands visible. Two long rigid deep-red (#C72E33) forms reach slowly into the frame from outside its bottom-left corner, extending diagonally into depth toward the two figures from behind them. Each form has a five-sided pentagonal cross-section, faceted, slightly irregular and alive-looking rather than machined, ending in a flat five-sided face; the nearer ends large and out of focus in the foreground, the far ends still a short distance from the coats. They are clearly not part of the carriage structure. Their source stays outside the frame. The scene is quiet and eerie, an uncanny presence rather than an attack. No wound, no blood, no creature body, no spider shapes, no web. Lower quarter dark. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M34-02-a03.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M34-02-a03.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "0f36cc74e80e4161a95b78a8642abd42fdb629b7b923e787844aa293a247cccf",
+          "created_at": "2026-12-10T15:20:31+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User 2026-12-10: giữ a03"
+        }
+      ],
+      "asset_id": "IMG-M34-02",
+      "notes": "a02 bị bộ lọc an toàn chặn (violence); viết lại mềm hơn, cùng việc",
+      "created_at": "2026-12-10T14:43:29+00:00",
+      "updated_at": "2026-12-10T15:20:31+00:00"
+    },
+    {
+      "id": "IMG-M34-03",
+      "scene_id": "M34",
+      "line_ids": [
+        "P05-M34-017"
+      ],
+      "purpose_vi": "Thang dừng, cửa lưới mở ra buồng trung tâm bunker tối (anchor H8 mới)",
+      "search_note": "Wiki 6820/055/3125/hub: không có ảnh nội dung; Pexels 2026-12-10 (freight elevator, elevator inside, elevator shaft, bunker control room, underground room): không có buồng thang công nghiệp nhiều người hay bunker chỉ huy dùng được, ảnh phòng giám sát lộ mặt; kho tập: IMG-INTRO-01 là buồng thang trống (dùng lại 1,5 s ở M31-009)",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal wide shot, eye level, 24 mm lens, from inside the elevator carriage looking out through its front gate, which has just folded open. In the foreground the edges of the carriage: dark weathered steel frames with square wire mesh and a diamond-plate floor, the caged ceiling lamp light behind the camera. Beyond the open gate: A windowless underground command bunker chamber: a low reinforced-concrete ceiling crossed by heavy beams, one row of cold white caged ceiling lamps, a long command table with a glossy black top at the centre, banks of dark steel consoles with switched-off monitors along the side walls, a few small red status lamps on the consoles, a heavy round-cornered steel blast door in the far wall. The chamber is dark and empty, its consoles unlit, only the small red status lamps glowing; a thin haze in the air. Nobody in the frame. Lower quarter dark. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal wide shot, eye level, 24 mm lens, from inside the elevator carriage looking out through its front gate, which has just folded open. In the foreground the edges of the carriage: dark weathered steel frames with square wire mesh and a diamond-plate floor, the caged ceiling lamp light behind the camera. Beyond the open gate: A windowless underground command bunker chamber: a low reinforced-concrete ceiling crossed by heavy beams, one row of cold white caged ceiling lamps, a long command table with a glossy black top at the centre, banks of dark steel consoles with switched-off monitors along the side walls, a few small red status lamps on the consoles, a heavy round-cornered steel blast door in the far wall. The chamber is dark and empty, its consoles unlit, only the small red status lamps glowing; a thin haze in the air. Nobody in the frame. Lower quarter dark. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M34-03-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M34-03-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "2808edbddd61aa9e3a2e0cd743e1356535db6d79ec8c950fde8b2888dc2b8b10",
+          "created_at": "2026-12-10T15:10:25+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User 2026-12-10: chỉ yêu cầu sửa M34-02 và đổi M35-01; giữ a01"
+        }
+      ],
+      "asset_id": "IMG-M34-03",
+      "notes": "",
+      "created_at": "2026-12-10T14:43:30+00:00",
+      "updated_at": "2026-12-10T15:10:25+00:00"
+    },
+    {
+      "id": "IMG-M35-01",
+      "scene_id": "M35",
+      "line_ids": [
+        "P05-M35-001",
+        "P05-M35-002",
+        "P05-M35-003",
+        "P05-M35-004",
+        "P05-M35-005",
+        "P05-M36-001"
+      ],
+      "purpose_vi": "Buồng trung tâm bunker (H8), ba người còn lại quay vào nhau bàn bạc (user 2026-12-10), nhìn từ trên cao để không lộ mặt; nền chính cho M35–M36",
+      "search_note": "Wiki 6820/055/3125/hub: không có ảnh nội dung; Pexels 2026-12-10 (freight elevator, elevator inside, elevator shaft, bunker control room, underground room): không có buồng thang công nghiệp nhiều người hay bunker chỉ huy dùng được, ảnh phòng giám sát lộ mặt; kho tập: IMG-INTRO-01 là buồng thang trống (dùng lại 1,5 s ở M31-009)",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal overhead shot, camera directly above the end of the command table looking straight down, 28 mm lens. A windowless underground command bunker chamber: a low reinforced-concrete ceiling crossed by heavy beams, one row of cold white caged ceiling lamps, a long command table with a glossy black top at the centre, banks of dark steel consoles with switched-off monitors along the side walls, a few small red status lamps on the consoles, a heavy round-cornered steel blast door in the far wall. Three people stand close together at one end of the glossy black command table, standing upright and turned toward each other in a tight triangle as if in urgent conversation, seen only from directly above: tops of heads, hair, shoulders, arms and hands; nobody looks up and nobody bends over the table, so no face, profile, eye, nose or cheek is visible from this angle; the woman with light-brown hair has her hair covering the side of her face. One: a woman with dark hair in a low bun, wearing a charcoal overcoat, one hand resting on the table. Two: a man with short salt-and-pepper hair in a dark suit. Three: a woman in her forties with light-brown wavy shoulder-length hair, wearing a beige blazer over a pale blouse, one hand raised mid-gesture. All three lit by the same cold ceiling lamp, the tabletop a matte black that shows no reflections. The rest of the chamber dark and empty around them, consoles unlit except a few small red status lamps. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal wide shot, eye level, 28 mm lens. A windowless underground command bunker chamber: a low reinforced-concrete ceiling crossed by heavy beams, one row of cold white caged ceiling lamps, a long command table with a glossy black top at the centre, banks of dark steel consoles with switched-off monitors along the side walls, a few small red status lamps on the consoles, a heavy round-cornered steel blast door in the far wall. Three people stand by the far end of the command table with their backs to the camera, looking at the dark consoles; no face or profile visible. Left: a woman with dark hair in a low bun, wearing a charcoal overcoat. Centre: a man with short salt-and-pepper hair in a dark suit. Right: a woman in her forties with light-brown wavy shoulder-length hair, wearing a beige blazer over a pale blouse. All three lit by the same cold ceiling lamp, long shadows on the table. Empty space around them; the chamber feels too large for three people. Lower quarter dark floor and table edge for captions. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M35-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M35-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "9c44d8732008408f0dd0d8d0bd7a5e11ab680702fa2a4918161366d2d52a7e25",
+          "created_at": "2026-12-10T15:10:51+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "User 2026-12-10: ba người nên nhìn vào nhau"
+        },
+        {
+          "n": 2,
+          "prompt": "Cinematic photoreal high-angle shot, camera high above the command table looking steeply down, 28 mm lens. A windowless underground command bunker chamber: a low reinforced-concrete ceiling crossed by heavy beams, one row of cold white caged ceiling lamps, a long command table with a glossy black top at the centre, banks of dark steel consoles with switched-off monitors along the side walls, a few small red status lamps on the consoles, a heavy round-cornered steel blast door in the far wall. Three people stand close together at one end of the glossy black command table, turned toward each other in a tight triangle as if in urgent conversation, seen only from above: tops of heads, hair, shoulders, arms and hands; every head is tilted toward the others and down, so no face, profile, eye, nose or cheek is visible from this angle. One: a woman with dark hair in a low bun, wearing a charcoal overcoat, one hand resting on the table. Two: a man with short salt-and-pepper hair in a dark suit. Three: a woman in her forties with light-brown wavy shoulder-length hair, wearing a beige blazer over a pale blouse, one hand raised mid-gesture. All three lit by the same cold ceiling lamp, their reflections in the black tabletop. The rest of the chamber dark and empty around them, consoles unlit except a few small red status lamps. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M35-01-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M35-01-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "aa6865a33a24d3115569da664f5c62836285cac26afbf4dfb2816d9dd8fa457b",
+          "created_at": "2026-12-10T15:19:20+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "a02: Genevieve lộ một phần mặt nghiêng; Gears cúi gập bất thường; mặt bàn phản chiếu như mặt người. Sửa lỗi, cùng việc (quy tắc sửa lỗi user 2026-11-30)"
+        },
+        {
+          "n": 3,
+          "prompt": "Cinematic photoreal overhead shot, camera directly above the end of the command table looking straight down, 28 mm lens. A windowless underground command bunker chamber: a low reinforced-concrete ceiling crossed by heavy beams, one row of cold white caged ceiling lamps, a long command table with a glossy black top at the centre, banks of dark steel consoles with switched-off monitors along the side walls, a few small red status lamps on the consoles, a heavy round-cornered steel blast door in the far wall. Three people stand close together at one end of the glossy black command table, standing upright and turned toward each other in a tight triangle as if in urgent conversation, seen only from directly above: tops of heads, hair, shoulders, arms and hands; nobody looks up and nobody bends over the table, so no face, profile, eye, nose or cheek is visible from this angle; the woman with light-brown hair has her hair covering the side of her face. One: a woman with dark hair in a low bun, wearing a charcoal overcoat, one hand resting on the table. Two: a man with short salt-and-pepper hair in a dark suit. Three: a woman in her forties with light-brown wavy shoulder-length hair, wearing a beige blazer over a pale blouse, one hand raised mid-gesture. All three lit by the same cold ceiling lamp, the tabletop a matte black that shows no reflections. The rest of the chamber dark and empty around them, consoles unlit except a few small red status lamps. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M35-01-a03.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M35-01-a03.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "ead1f58d272b25c204abc2e57a7b95e9a3b3a571c39af8a9675b7c9905ce7322",
+          "created_at": "2026-12-10T15:21:06+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "User 2026-12-10: giữ a03 (ba người quay vào nhau, nhìn từ trên)"
+        }
+      ],
+      "asset_id": "IMG-M35-01",
+      "notes": "",
+      "created_at": "2026-12-10T14:43:30+00:00",
+      "updated_at": "2026-12-10T15:21:06+00:00"
+    },
+    {
+      "id": "IMG-M34-04",
+      "scene_id": "M34",
+      "line_ids": [
+        "P05-M34-008",
+        "P05-M34-009"
+      ],
+      "purpose_vi": "SCP-3125: cấu trúc đỏ đối xứng năm cánh, khổng lồ, ngoài thực tại; nhiều phần bị 'trượt khỏi mắt' (antimeme), thay thẻ chữ SCP-3125 + MEME/ANTIMEME",
+      "search_note": "Wiki SCP-3125 không có ảnh (2026-12-12); pixel art @kartonnnyi trên bản EPUB lselden không ghi giấy phép, kiểu pixel lệch phong cách tập; các trang art hub CC BY-SA (crazygrayzee, Dr Whitney) không có 3125. Tham chiếu hình: chi đỏ ngũ giác IMG-M34-02 a03 (nguồn 6820: 'appendages, pentagonal and red')",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal extreme wide shot of a vast dark void beyond reality. Far away and enormous, a deep-red (#C72E33) structure with perfect five-fold symmetry hangs in the darkness: five long tapering arms radiating from a faceted core, each arm with a pentagonal cross-section, ending in flat five-sided faces, the whole shape slightly irregular and alive-looking, its surface like dark red crystal and raw chitin, seamless and organic. It is not a machine, not a spacecraft, not a space station: no lights on it, no windows, no panels, no hull plating, no running lights. Large parts of it are missing from view, as if the eye slides off them: whole sections dissolve into black gaps and blur where they should be, so the shape is never seen whole. Thin red filaments trail from the arms toward the bottom of the frame, where a faint grey-blue haze suggests our world far below. Scale is immense and quiet, dread rather than violence. No creature face, no eyes, no teeth, no blood. Lower quarter dark. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal extreme wide shot of a vast dark void beyond reality. Far away and enormous, a deep-red (#C72E33) structure with perfect five-fold symmetry hangs in the darkness: five long tapering arms radiating from a faceted core, each arm with a pentagonal cross-section, ending in flat five-sided faces, the whole shape slightly irregular and alive-looking. Large parts of it are missing from view, as if the eye slides off them: whole sections dissolve into black gaps and blur where they should be, so the shape is never seen whole. Thin red filaments trail from the arms toward the bottom of the frame, where a faint grey-blue haze suggests our world far below. Scale is immense and quiet, dread rather than violence. No creature face, no eyes, no teeth, no blood. Lower quarter dark. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M34-04-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M34-04-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "1afd150232125a7c7160dc34b0a0e449803214daf1ac30eae34479b08bff131c",
+          "created_at": "2026-12-12T03:28:29+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "a01 lỗi: thân có đèn nhỏ và tấm vỏ như tàu vũ trụ, không giống sinh thể; sửa lỗi cùng chủ thể/cảnh, không cần duyệt prompt (quy tắc 2026-11-30)"
+        },
+        {
+          "n": 2,
+          "prompt": "Cinematic photoreal extreme wide shot of a vast dark void beyond reality. Far away and enormous, a deep-red (#C72E33) structure with perfect five-fold symmetry hangs in the darkness: five long tapering arms radiating from a faceted core, each arm with a pentagonal cross-section, ending in flat five-sided faces, the whole shape slightly irregular and alive-looking, its surface like dark red crystal and raw chitin, seamless and organic. It is not a machine, not a spacecraft, not a space station: no lights on it, no windows, no panels, no hull plating, no running lights. Large parts of it are missing from view, as if the eye slides off them: whole sections dissolve into black gaps and blur where they should be, so the shape is never seen whole. Thin red filaments trail from the arms toward the bottom of the frame, where a faint grey-blue haze suggests our world far below. Scale is immense and quiet, dread rather than violence. No creature face, no eyes, no teeth, no blood. Lower quarter dark. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M34-04-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M34-04-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "040911875a74dc26def7924c4297778f46b1957d4239723b7581acf8729094cc",
+          "created_at": "2026-12-12T03:29:36+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "user 2026-12-12: giữ M34-04 (a02)"
+        }
+      ],
+      "asset_id": "IMG-M34-04",
+      "notes": "",
+      "created_at": "2026-12-12T02:52:02+00:00",
+      "updated_at": "2026-12-12T03:29:36+00:00"
+    },
+    {
+      "id": "IMG-M34-05",
+      "scene_id": "M34",
+      "line_ids": [
+        "P05-M34-011",
+        "P05-M34-012"
+      ],
+      "purpose_vi": "Ai biết quá nhiều về 3125 bị tấn công, mọi dấu vết bị xoá: bàn hồ sơ bỏ trống, mực trên giấy tan dần, bóng đỏ năm cạnh đổ lên bàn; thay thẻ chữ 'attacked · at least partially physical'",
+      "search_note": "Như IMG-M34-04; Pexels chỉ có bàn giấy thường, không có cảnh chữ tan + bóng ngũ giác",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal medium close shot, slightly high angle, of an old institutional desk in a dark records room. Scattered typed pages and an open notebook lie on the desk under a single cold desk lamp. The ink on the pages is fading away as we watch: lines of writing break apart into grey dust and blank paper, some pages already completely empty. A sharp five-sided deep-red (#C72E33) shadow falls across the desk from something outside the frame, its edges faceted and slightly irregular. An empty chair pushed back, a coffee cup knocked on its side with no liquid. No person, no body, no blood, no readable text. Lower quarter dark. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal medium close shot, slightly high angle, of an old institutional desk in a dark records room. Scattered typed pages and an open notebook lie on the desk under a single cold desk lamp. The ink on the pages is fading away as we watch: lines of writing break apart into grey dust and blank paper, some pages already completely empty. A sharp five-sided deep-red (#C72E33) shadow falls across the desk from something outside the frame, its edges faceted and slightly irregular. An empty chair pushed back, a coffee cup knocked on its side with no liquid. No person, no body, no blood, no readable text. Lower quarter dark. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M34-05-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M34-05-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "725b722d3eb3b08010ccc1e71d037bc6016e2b328b3865c88874cdb9e77c9b72",
+          "created_at": "2026-12-12T03:28:59+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "user 2026-12-12: giữ M34-05"
+        }
+      ],
+      "asset_id": "IMG-M34-05",
+      "notes": "",
+      "created_at": "2026-12-12T02:52:02+00:00",
+      "updated_at": "2026-12-12T03:28:59+00:00"
+    },
+    {
+      "id": "IMG-M44-01",
+      "scene_id": "M44",
+      "line_ids": [
+        "P06-M44-003",
+        "P06-M44-005",
+        "P06-M44-007",
+        "P06-M44-009",
+        "P06-M44-011",
+        "P06-M44-019"
+      ],
+      "purpose_vi": "Log Addendum B: Genevieve (quay lưng) đứng trong buồng giam tối, chìa micro về phía bóng tối; ba chấm sáng sẽ vẽ trong CapCut",
+      "search_note": "Wiki: SCP-6820/682 không có ảnh buồng log; Pexels đã kiểm ở P05 (phòng kín có người lộ mặt); cần đúng nhân vật Genevieve (anchor CHARACTER_VISUALS) + buồng H9",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal over-the-shoulder shot from directly behind a standing woman, 35 mm lens, camera at shoulder height. A small windowless containment cell of stained steel panels and bare concrete, a wet floor sloping to a round central drain grate, walls streaked with old corrosion stains, one dim caged lamp high on the near wall, the far end of the cell lost in total darkness. The corrosion stains on the walls are dull rust-brown and grey only: no red streaks, no red drips, nothing that could read as blood; the walls lit only by the cold caged lamp, no red light on them. A short cell, the back wall close enough to be swallowed by darkness, not a long corridor. The woman stands in the middle of the cell with her back fully to the camera: a woman in her forties with light-brown wavy shoulder-length hair, wearing a beige blazer over a pale blouse, her right arm extended forward holding a handheld microphone with a black cable trailing to the floor, as if offering it to something in the darkness ahead. Her head is turned slightly down, the back of her head and hair covering any view of her face. The single caged lamp lights her shoulders and hair from above-left; ahead of her only deep black. Uneasy, disoriented, quiet. No creatures, no eyes, no glowing points in the darkness, no black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal over-the-shoulder shot from directly behind a standing woman, 35 mm lens, camera at shoulder height. A small windowless containment cell of stained steel panels and bare concrete, a wet floor sloping to a round central drain grate, walls streaked with old corrosion stains, one dim caged lamp high on the near wall, the far end of the cell lost in total darkness. The woman stands in the middle of the cell with her back fully to the camera: a woman in her forties with light-brown wavy shoulder-length hair, wearing a beige blazer over a pale blouse, her right arm extended forward holding a handheld microphone with a black cable trailing to the floor, as if offering it to something in the darkness ahead. Her head is turned slightly down, the back of her head and hair covering any view of her face. The single caged lamp lights her shoulders and hair from above-left; ahead of her only deep black. Uneasy, disoriented, quiet. No creatures, no eyes, no glowing points in the darkness, no black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M44-01-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M44-01-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "accca38ca1c731d3f58c13df83e9ac8cea15cccf65cb011f2c57292857b7d16c",
+          "created_at": "2026-12-12T08:54:33+00:00",
+          "status": "rejected",
+          "error": null,
+          "notes": "a01: vệt đỏ chảy trên tường trông như máu (vi phạm 'không máu'); buồng như hành lang dài"
+        },
+        {
+          "n": 2,
+          "prompt": "Cinematic photoreal over-the-shoulder shot from directly behind a standing woman, 35 mm lens, camera at shoulder height. A small windowless containment cell of stained steel panels and bare concrete, a wet floor sloping to a round central drain grate, walls streaked with old corrosion stains, one dim caged lamp high on the near wall, the far end of the cell lost in total darkness. The corrosion stains on the walls are dull rust-brown and grey only: no red streaks, no red drips, nothing that could read as blood; the walls lit only by the cold caged lamp, no red light on them. A short cell, the back wall close enough to be swallowed by darkness, not a long corridor. The woman stands in the middle of the cell with her back fully to the camera: a woman in her forties with light-brown wavy shoulder-length hair, wearing a beige blazer over a pale blouse, her right arm extended forward holding a handheld microphone with a black cable trailing to the floor, as if offering it to something in the darkness ahead. Her head is turned slightly down, the back of her head and hair covering any view of her face. The single caged lamp lights her shoulders and hair from above-left; ahead of her only deep black. Uneasy, disoriented, quiet. No creatures, no eyes, no glowing points in the darkness, no black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M44-01-a02.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M44-01-a02.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "82ec17ff16551ecd23636db81892d16ee070bbeb43759633b4f5d108ea64d256",
+          "created_at": "2026-12-12T08:55:53+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "user 2026-12-12: giữ M44-01 (a02)"
+        }
+      ],
+      "asset_id": "IMG-M44-01",
+      "notes": "",
+      "created_at": "2026-12-12T08:26:17+00:00",
+      "updated_at": "2026-12-12T08:55:53+00:00"
+    },
+    {
+      "id": "IMG-M44-02",
+      "scene_id": "M44",
+      "line_ids": [
+        "P06-M44-016"
+      ],
+      "purpose_vi": "Buồng ngập axit, micro rơi đang tan; không người (cùng buồng H9 với IMG-M44-01)",
+      "search_note": "Kho tập: IMG-M22-03 là axit trong lõi máy, khác bối cảnh; stock không có micro tan trong axit; cần cùng buồng H9",
+      "aspect_ratio": "16:9",
+      "prompt": "Cinematic photoreal low-angle close shot at floor level, 35 mm lens. A small windowless containment cell of stained steel panels and bare concrete, a wet floor sloping to a round central drain grate, walls streaked with old corrosion stains, one dim caged lamp high on the near wall, the far end of the cell lost in total darkness. Pale yellow-green, fuming liquid floods across the wet floor from the darkness and rises around the drain grate. A dropped handheld microphone lies on its side in the rising liquid, its black cable trailing away, the metal grille of the microphone corroding and dissolving in streams of white-grey acid vapour. The caged lamp above reflects in the liquid surface. No person in frame, no hands, no blood, no creatures. Corrosive, sudden, final. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+      "status": "kept",
+      "attempts": [
+        {
+          "n": 1,
+          "prompt": "Cinematic photoreal low-angle close shot at floor level, 35 mm lens. A small windowless containment cell of stained steel panels and bare concrete, a wet floor sloping to a round central drain grate, walls streaked with old corrosion stains, one dim caged lamp high on the near wall, the far end of the cell lost in total darkness. Pale yellow-green, fuming liquid floods across the wet floor from the darkness and rises around the drain grate. A dropped handheld microphone lies on its side in the rising liquid, its black cable trailing away, the metal grille of the microphone corroding and dissolving in streams of white-grey acid vapour. The caged lamp above reflects in the liquid surface. No person in frame, no hands, no blood, no creatures. Corrosive, sudden, final. No black bars. Photoreal cinematic film still, low-key lighting, cold grey-white work lights with deep red (#C72E33) light only from in-scene sources, near-black (#180204) shadows, light haze, fine film grain, muted contrast, contemporary institutional technology, no people unless specified, no faces, no text, no letters, no numbers, no logos, no signage, no watermark.",
+          "model": "cx/gpt-image-2.6-sunburst",
+          "file": "production/SCP-6820/assets/visuals/generated/IMG-M44-02-a01.png",
+          "sidecar": "production/SCP-6820/assets/visuals/generated/IMG-M44-02-a01.md",
+          "width": 1672,
+          "height": 941,
+          "sha256": "a50481cbaeb3325b8c8865d9970b383410ba20c917c932ce63013fbe6ffc336b",
+          "created_at": "2026-12-12T08:54:56+00:00",
+          "status": "kept",
+          "error": null,
+          "notes": "user 2026-12-12: giữ M44-02 (a01)"
+        }
+      ],
+      "asset_id": "IMG-M44-02",
+      "notes": "",
+      "created_at": "2026-12-12T08:26:17+00:00",
+      "updated_at": "2026-12-12T08:54:56+00:00"
     }
   ],
-  "revision": 219
+  "revision": 297
 }

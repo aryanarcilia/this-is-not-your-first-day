@@ -46,7 +46,8 @@ production/SCP-XXXX/
 │   ├── episode.json              identity, doc pointers, parts, stage status
 │   ├── script/partNN.json        THE ID SPINE: scenes + lines (EN, VI, marks)
 │   ├── voice_cast.json           role → voice, auditions, pronunciations
-│   ├── voice/partNN.json         takes + review per line ID
+│   ├── voice/partNN.json         takes + review per line ID (+ compiled ElevenLabs tag delivery)
+│   ├── voice_runs/<scope>/       ElevenLabs preview-vN / approval / ledger-vN (billing evidence; tools only)
 │   ├── images.json               AI image requests → attempts → review
 │   ├── sounds.json               sound cues → candidates → selection
 │   ├── assets.json               every media file: provenance, license, status, uses

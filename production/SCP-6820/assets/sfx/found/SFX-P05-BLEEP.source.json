@@ -1,0 +1,20 @@
+{
+  "asset_id": "SFX-P05-BLEEP",
+  "cue_id": "P05-BLEEP",
+  "candidate_id": "C07",
+  "title": "Censorship beep",
+  "source": "mixkit",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/beep/#sfx-1082",
+  "source_audio_url": "https://assets.mixkit.co/active_storage/sfx/1082/1082.wav",
+  "original_url": "https://assets.mixkit.co/active_storage/sfx/1082/1082.wav",
+  "conversion_note": "",
+  "license": "Mixkit Sound Effects Free License",
+  "license_class": "ok",
+  "creator": "Mixkit",
+  "credit_text": null,
+  "content_type": "audio/wav",
+  "size_bytes": 406108,
+  "downloaded_at_utc": "2026-12-10T15:07:40+00:00",
+  "rights_status": "license text not machine-read; confirm Sound Effects Free License once in a browser",
+  "music": false
+}

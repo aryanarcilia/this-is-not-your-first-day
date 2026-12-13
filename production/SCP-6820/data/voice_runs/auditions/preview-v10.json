@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "kind": "audition",
+  "scope": "ROLE_DOCTOR_UNKNOWN P06-M44-013",
+  "version": 10,
+  "created_at": "2026-12-12T05:18:11+00:00",
+  "output_format": "pcm_24000",
+  "items": [
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/6xPz2opT0y5qtoRh1U1Y/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[urgent] That microphone has only so much gain, move it closer to it!",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "6859004eab76b8525b84e2ec8314028d65ed465250c615fa595f062fb624b345",
+      "fingerprint": "d5a0ab157ac81362697b5788814c3f34d1967b6ab3f7e55d6db9b4210e5ca3ce",
+      "characters": 69,
+      "target": "ROLE_DOCTOR_UNKNOWN:P06-M44-013:6xPz2opT0y5qtoRh1U1Y",
+      "line_id": "P06-M44-013",
+      "role": "ROLE_DOCTOR_UNKNOWN",
+      "voice_id": "6xPz2opT0y5qtoRh1U1Y",
+      "voice_name": "Christian - Serious TV Host",
+      "spoken_text": "That microphone has only so much gain, move it closer to it!",
+      "credits_estimate": 69
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/ZthjuvLPty3kTMaNKVKb/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[urgent] That microphone has only so much gain, move it closer to it!",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "6859004eab76b8525b84e2ec8314028d65ed465250c615fa595f062fb624b345",
+      "fingerprint": "58aab980c69a13eb3ba521798713a5a115c3d23b603c63b597162325371b0c32",
+      "characters": 69,
+      "target": "ROLE_DOCTOR_UNKNOWN:P06-M44-013:ZthjuvLPty3kTMaNKVKb",
+      "line_id": "P06-M44-013",
+      "role": "ROLE_DOCTOR_UNKNOWN",
+      "voice_id": "ZthjuvLPty3kTMaNKVKb",
+      "voice_name": "Peter",
+      "spoken_text": "That microphone has only so much gain, move it closer to it!",
+      "credits_estimate": 69
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/wevlkhfRsG0ND2D2pQHq/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[urgent] That microphone has only so much gain, move it closer to it!",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "6859004eab76b8525b84e2ec8314028d65ed465250c615fa595f062fb624b345",
+      "fingerprint": "a35ab5b809003f9544fb8fb20771a41d6cfcde955a6626adc143f90bdf0c1307",
+      "characters": 69,
+      "target": "ROLE_DOCTOR_UNKNOWN:P06-M44-013:wevlkhfRsG0ND2D2pQHq",
+      "line_id": "P06-M44-013",
+      "role": "ROLE_DOCTOR_UNKNOWN",
+      "voice_id": "wevlkhfRsG0ND2D2pQHq",
+      "voice_name": "Hank - Natural Conversation",
+      "spoken_text": "That microphone has only so much gain, move it closer to it!",
+      "credits_estimate": 69
+    },
+    {
+      "method": "POST",
+      "endpoint": "/v1/text-to-speech/uju3wxzG5OhpWcoi3SMy/with-timestamps?output_format=pcm_24000",
+      "body": {
+        "text": "[urgent] That microphone has only so much gain, move it closer to it!",
+        "model_id": "eleven_v4"
+      },
+      "body_sha256": "6859004eab76b8525b84e2ec8314028d65ed465250c615fa595f062fb624b345",
+      "fingerprint": "75ab1d348a4fd446d6f9c0446b74530606e54d57d01e14baddeab03862417738",
+      "characters": 69,
+      "target": "ROLE_DOCTOR_UNKNOWN:P06-M44-013:uju3wxzG5OhpWcoi3SMy",
+      "line_id": "P06-M44-013",
+      "role": "ROLE_DOCTOR_UNKNOWN",
+      "voice_id": "uju3wxzG5OhpWcoi3SMy",
+      "voice_name": "Michael C. Vincent - Confident, Expressive",
+      "spoken_text": "That microphone has only so much gain, move it closer to it!",
+      "credits_estimate": 69
+    }
+  ],
+  "characters": 276,
+  "credits_estimate": 276,
+  "notes": []
+}

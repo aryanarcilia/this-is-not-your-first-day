@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "preview": "preview-v9.json",
+  "preview_sha256": "a197f1612a4fb7684bb0db9deac614d37d17c1301b0d983cffc3022efd44c545",
+  "entries": {
+    "ROLE_ENTITY:P06-M39-014:Vs5CmVCVJwW4odQS2pVf": {
+      "status": "done",
+      "fingerprint": "888b838267ab4a639bccc6c19bea5f6f6285b15e2733115f2f1e84498bc0df19",
+      "characters": 64,
+      "credits_estimate": 64,
+      "quota_before": 14119,
+      "started_at": "2026-12-12T06:10:40+00:00",
+      "request_id": "UAAwLc3JNKa2DDq2FkVi",
+      "finished_at": "2026-12-12T06:10:45+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_ENTITY/ROLE_ENTITY-EL-Branok-Evil-Villainous-Vs5CmVCV-preview-v9.wav",
+      "quota_after": 14119
+    },
+    "ROLE_ENTITY:P06-M39-014:Lx8FLpMdqPr5gyGNDtNf": {
+      "status": "done",
+      "fingerprint": "5d5d7c2a5d26634414b077a69de193ae482b729c716b1fd3d202e76a34e1053b",
+      "characters": 64,
+      "credits_estimate": 64,
+      "quota_before": 14183,
+      "started_at": "2026-12-12T06:10:52+00:00",
+      "request_id": "FZNuMqny6WapvV8ajtDe",
+      "finished_at": "2026-12-12T06:10:56+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_ENTITY/ROLE_ENTITY-EL-Mortimer-Quiet-and-Mysterious-Lx8FLpMd-preview-v9.wav",
+      "quota_after": 14183
+    },
+    "ROLE_ENTITY:P06-M39-014:S3B28HJQD38WYxWyv9pR": {
+      "status": "done",
+      "fingerprint": "30d3b37445a9e3e60d386e2a77a2ae8274392db63edfc9af4782e63302e87c24",
+      "characters": 64,
+      "credits_estimate": 64,
+      "quota_before": 14183,
+      "started_at": "2026-12-12T06:11:03+00:00",
+      "request_id": "prA1aqFtbHoYdV69SAzb",
+      "finished_at": "2026-12-12T06:11:07+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_ENTITY/ROLE_ENTITY-EL-Saurom-Blackmouth-Cinematic-an-S3B28HJQ-preview-v9.wav",
+      "quota_after": 14183
+    },
+    "ROLE_ENTITY:P06-M39-014:QjEdRoRdZC2i3ncmFpNy": {
+      "status": "done",
+      "fingerprint": "1120491b821e6cb5f169d322e5924ab8cdc09ddb058d7741c4c960bc74eeb4cd",
+      "characters": 64,
+      "credits_estimate": 64,
+      "quota_before": 14183,
+      "started_at": "2026-12-12T06:11:13+00:00",
+      "request_id": "cPtmDgtNooOMOjwN2NQY",
+      "finished_at": "2026-12-12T06:11:16+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_ENTITY/ROLE_ENTITY-EL-Obsidian-Character-QjEdRoRd-preview-v9.wav",
+      "quota_after": 14183
+    },
+    "ROLE_ENTITY:P06-M39-014:XBj5fpH7q2hxSxTHFxMp": {
+      "status": "done",
+      "fingerprint": "58ba8a40c15b9a6f46d3df92abe2af0d01153b8ff3c326b0a2afadf9c823c8dc",
+      "characters": 64,
+      "credits_estimate": 64,
+      "quota_before": 14183,
+      "started_at": "2026-12-12T06:11:24+00:00",
+      "request_id": "PZFi9jauGfChSnVMFsBJ",
+      "finished_at": "2026-12-12T06:11:28+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_ENTITY/ROLE_ENTITY-EL-Whispered-Truths-A-Mysterious--XBj5fpH7-preview-v9.wav",
+      "quota_after": 14183
+    },
+    "ROLE_ENTITY:P06-M39-014:KjuWmOt9t4c5YfNrJTvn": {
+      "status": "done",
+      "fingerprint": "748da0226484153b8bb51b4339c5a90079069892b4cbf2ce371d7b7a69e03305",
+      "characters": 64,
+      "credits_estimate": 64,
+      "quota_before": 14183,
+      "started_at": "2026-12-12T06:11:35+00:00",
+      "request_id": "VLyrT0jcIWJBpfkOgICN",
+      "finished_at": "2026-12-12T06:11:39+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_ENTITY/ROLE_ENTITY-EL-Lord-Nyx-Deep-Demonic-Villain-KjuWmOt9-preview-v9.wav",
+      "quota_after": 14503
+    }
+  }
+}

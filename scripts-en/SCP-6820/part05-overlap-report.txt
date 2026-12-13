@@ -1,0 +1,16 @@
+extracted English words: 1109  (~7.4 min at 150 wpm)
+     156 words | cum   1.0 min | M31 — Chín trên mười ba
+     147 words | cum   2.0 min | M32 — Họ không còn là người
+     116 words | cum   2.8 min | M33 — Camera cuối cùng
+     335 words | cum   5.0 min | M34 — Một memeplex từng gây tận thế
+      74 words | cum   5.5 min | M35 — Đầu đạn
+     255 words | cum   7.2 min | M36 — Một ý niệm phản
+research/SCP-6820/notes.md: 0 secondary-only 5-grams
+research/SCP-6820/SOURCE_DIGEST.md: 2 secondary-only 5-grams
+    is no scp 055 gold
+    no scp 055 gold star
+research/SCP-6820/inbox/01-reddit-18uc3h4.md: 0 secondary-only 5-grams
+research/SCP-6820/sources/reddit/18uc3h4-retrieval-log.md: 0 secondary-only 5-grams
+research/SCP-6820/sources/reddit/R1-notes.md: 0 secondary-only 5-grams
+research/SCP-6820/sources/declass/scpexplained-2719-notes.md: 0 secondary-only 5-grams
+NOTE: lexical check only; ideas/structure need a separate review.

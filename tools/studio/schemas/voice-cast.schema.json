@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Voice cast",
-  "description": "data/voice_cast.json. Role -> Aryice voice (scp-voice-caster). Tools also enforce: stable voices only, no two roles (narrator included, default orbit) share a voice unless allowed.",
+  "description": "data/voice_cast.json. Role -> voice (scp-voice-caster). provider 'aryice' (default when absent; voice = stable Aryice id) or 'elevenlabs' (voice = ElevenLabs voice ID, model pinned per role). Tools also enforce: Aryice ids stable only; no two roles share (provider, voice) unless allowed; audio tags only for elevenlabs roles.",
   "type": "object",
   "required": [
     "schema_version",
@@ -39,23 +39,9 @@
         ],
         "properties": {
           "voice": {
-            "enum": [
-              "breeze",
-              "juniper",
-              "maple",
-              "shimmer",
-              "vale",
-              "harp",
-              "glimmer",
-              "cove",
-              "ember",
-              "orbit",
-              "ridge",
-              "reef",
-              "fathom",
-              "fable",
-              "nova"
-            ]
+            "type": "string",
+            "pattern": "^([a-z]+|[A-Za-z0-9]{16,32})$",
+            "description": "Aryice voice id, or ElevenLabs voice ID when provider is elevenlabs (tool-validated)"
           },
           "status": {
             "enum": [
@@ -95,29 +81,88 @@
               ],
               "properties": {
                 "voice": {
-                  "enum": [
-                    "breeze",
-                    "juniper",
-                    "maple",
-                    "shimmer",
-                    "vale",
-                    "harp",
-                    "glimmer",
-                    "cove",
-                    "ember",
-                    "orbit",
-                    "ridge",
-                    "reef",
-                    "fathom",
-                    "fable",
-                    "nova"
-                  ]
+                  "type": "string",
+                  "pattern": "^([a-z]+|[A-Za-z0-9]{16,32})$"
                 },
                 "rationale_vi": {
                   "type": "string"
+                },
+                "provider": {
+                  "enum": [
+                    "aryice",
+                    "elevenlabs"
+                  ]
+                },
+                "voice_name": {
+                  "type": "string"
+                },
+                "model_id": {
+                  "type": "string"
+                },
+                "public_owner_id": {
+                  "type": "string"
+                },
+                "rate": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "preview_file": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Free Voice Library sample downloaded by el search"
+                },
+                "search": {
+                  "type": "string",
+                  "description": "el search result file this came from"
+                },
+                "meta": {
+                  "type": "object",
+                  "description": "gender/age/accent/descriptive/use_case/notice_period from the library"
                 }
               }
             }
+          },
+          "provider": {
+            "enum": [
+              "aryice",
+              "elevenlabs"
+            ],
+            "description": "Absent = aryice"
+          },
+          "voice_name": {
+            "type": "string"
+          },
+          "model_id": {
+            "type": "string",
+            "description": "ElevenLabs model pinned for this role (default eleven_v4); never mixed within a role"
+          },
+          "voice_settings": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "description": "null/absent = not sent; ElevenLabs uses the voice's saved settings"
+          },
+          "public_owner_id": {
+            "type": "string"
+          },
+          "library_voice_id": {
+            "type": "string",
+            "description": "Voice Library id before it was added to the account"
+          },
+          "rate": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Voice Library credit multiplier (custom-rate voices)"
+          },
+          "words_per_second": {
+            "type": "number"
           }
         }
       }
@@ -210,6 +255,33 @@
                 },
                 "notes": {
                   "type": "string"
+                },
+                "provider": {
+                  "enum": [
+                    "aryice",
+                    "elevenlabs"
+                  ]
+                },
+                "voice_name": {
+                  "type": "string"
+                },
+                "model_id": {
+                  "type": "string"
+                },
+                "delivery_text": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "request_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "credits_estimate": {
+                  "type": "integer"
                 }
               }
             }
@@ -315,6 +387,39 @@
               "null"
             ]
           }
+        }
+      }
+    },
+    "elevenlabs": {
+      "type": "object",
+      "description": "Episode-wide ElevenLabs settings (never the key)",
+      "properties": {
+        "default_model": {
+          "type": "string"
+        },
+        "language_code": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "seed": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "context_text": {
+          "type": "boolean",
+          "description": "send previous_text/next_text (plain neighbours)"
+        },
+        "part_credit_ceiling": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "models": {
+          "type": "object",
+          "description": "preflight record: model -> {max_characters, multiplier, checked_at}"
         }
       }
     }

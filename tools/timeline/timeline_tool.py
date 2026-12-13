@@ -35,14 +35,19 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "studio"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "voice"))
 import redaction  # noqa: E402
 import studio_store as store  # noqa: E402
+import elevenlabs as el  # noqa: E402
 
 DEFAULTS = {
     "gap_same_speaker_s": 0.30, "gap_speaker_change_s": 0.45, "gap_scene_s": 1.20,
     "aligner": "proportional+pauses", "max_line_chars": 42, "max_lines": 2,
     "min_cue_s": 0.8, "max_cue_s": 7.0, "redaction_text": "█████", "speaker_labels": True,
     "estimate_cps": 15.0, "trim_head_pad_s": 0.05, "trim_tail_pad_s": 0.12,
+    # Bleeped profanity (user 2026-12-06, SCP-6820 P05): the script keeps the source word,
+    # the audio leaves a gap for the bleep, the subtitle shows the masked form.
+    "subtitle_masks": {"fuck": "f***", "shit": "s***"},
 }
 CUE_GAP_S = 0.08          # minimum gap between subtitle cues (2 frames at 25 fps)
 SNAP_WINDOW_S = 0.7       # how far a boundary may move to land on a pause
@@ -148,6 +153,8 @@ def speech_span(duration, silences):
 
 def display_text(line, settings):
     text = line["text_marked"].replace("[REDACTION]", settings["redaction_text"])
+    for word, masked in (settings.get("subtitle_masks") or {}).items():
+        text = re.sub(rf"(?<!\w){re.escape(word)}(?!\w)", masked, text, flags=re.I)
     return re.sub(r"\s{2,}", " ", text).strip()
 
 
@@ -359,6 +366,11 @@ def cmd_build(args):
                 pcm = bytearray(b"\x00\x00" * int(round(t * rate)))
             if take_rate != rate:
                 sys.exit(f"{take['wav']}: sample rate {take_rate} differs from {rate}; re-render or convert first")
+            post = None
+            if take.get("provider") == "elevenlabs":
+                # v4 clips are quieter and uneven (whispers up to 10 dB lower): per-clip gain on the
+                # raw take, before redaction noise is placed; the edge fade comes after trimming.
+                frames, post = el.post_process(frames, take_rate, normalize=True, fade=False)
             if line.get("redactions"):
                 frames, hidden = replace_redactions(episode, line, take, frames, rate, warnings)
             raw_duration = len(frames) / 2 / rate
@@ -369,6 +381,9 @@ def cmd_build(args):
             cut0 = max(0.0, r0 - settings["trim_head_pad_s"])
             cut1 = min(raw_duration, r1 + settings["trim_tail_pad_s"])
             frames = frames[int(cut0 * rate) * 2:int(cut1 * rate) * 2]
+            if post is not None:
+                frames, fade_info = el.post_process(frames, rate, normalize=False, fade=True)
+                post.update(fade_info)
             duration = len(frames) / 2 / rate
             silences = [(max(0.0, a - cut0), min(duration, b - cut0)) for a, b in raw_silences if b > cut0 and a < cut1]
             s0, s1 = r0 - cut0, r1 - cut0
@@ -383,6 +398,7 @@ def cmd_build(args):
             pcm.extend(frames)
             estimated = False
         else:
+            post = None
             duration = max(len(line["text"]) / settings["estimate_cps"], 0.6)
             s0, s1 = 0.0, duration
             estimated = True
@@ -391,7 +407,7 @@ def cmd_build(args):
                           "take": take["take"] if take else None, "estimated": estimated,
                           "start_s": round(start, 3), "end_s": round(end, 3),
                           "speech_start_s": round(start + s0, 3), "speech_end_s": round(start + s1, 3),
-                          **({"redactions": hidden} if hidden else {})})
+                          **({"redactions": hidden} if hidden else {}), **({"post": post} if post else {})})
         # Subtitles for the line.
         text = display_text(line, settings)
         # Slack so every cue can be wrapped into lines of max_line_chars at a real space.

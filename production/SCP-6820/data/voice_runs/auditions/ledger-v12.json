@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "preview": "preview-v12.json",
+  "preview_sha256": "88d33e0a3a5d3f0c6266004df8ad674f2c341f413c6b61540060d90d8988e666",
+  "entries": {
+    "ROLE_ENTITY:P06-M44-015:KjuWmOt9t4c5YfNrJTvn": {
+      "status": "done",
+      "fingerprint": "f8e4c43bcbc2849e98fefe8dbd4c52874b8c48fe9e60f5c7e0f1e11192b3f4cd",
+      "characters": 31,
+      "credits_estimate": 31,
+      "quota_before": 14503,
+      "started_at": "2026-12-12T06:24:37+00:00",
+      "request_id": "xxKPrJNVZG0K7wgBESA6",
+      "finished_at": "2026-12-12T06:24:39+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_ENTITY/ROLE_ENTITY-EL-Lord-Nyx-Deep-Demonic-Villain-KjuWmOt9-preview-v12.wav",
+      "quota_after": 14677
+    },
+    "ROLE_ENTITY:P06-M44-015:Vs5CmVCVJwW4odQS2pVf": {
+      "status": "done",
+      "fingerprint": "93da975ee62e92af7a9162969a018d8e831a68f5c00914a44206ee0cf6b0bb47",
+      "characters": 31,
+      "credits_estimate": 31,
+      "quota_before": 14677,
+      "started_at": "2026-12-12T06:24:45+00:00",
+      "request_id": "Wif8cxSbeR0HQD2PMCTd",
+      "finished_at": "2026-12-12T06:24:47+00:00",
+      "note": "production/SCP-6820/voice/auditions/ROLE_ENTITY/ROLE_ENTITY-EL-Branok-Evil-Villainous-Vs5CmVCV-preview-v12.wav",
+      "quota_after": 14677
+    }
+  }
+}
