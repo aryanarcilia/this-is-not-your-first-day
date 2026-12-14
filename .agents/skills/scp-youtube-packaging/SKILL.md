@@ -49,6 +49,11 @@ before writing or checking any credit),
    credits or the export: `check`; re-run `gate` when an export exists. A new
    export cancels an earlier publication approval automatically.
 4. **Upload record** when the user says the video is uploaded and gives the link.
+5. **Extra languages - automatic** once a pair is selected and the English SRT
+   is final: `../scp-youtube-subtitles/SKILL.md` (es, pt-BR, fr, vi; subtitles,
+   title, description; English credits verbatim). `check` shows one
+   `lang-<code>` line per language. Re-localize when the English title or
+   description changes.
 
 ## Process: initial package
 

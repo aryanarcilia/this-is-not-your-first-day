@@ -1,0 +1,7074 @@
+{
+ "source": "production/SCP-6820/subtitles/V01.en.srt",
+ "source_sha256": "079d29d10b01853135fed8decb74faa07c73ce007ae737cbac30149c1480e779",
+ "cues": [
+  {
+   "n": 1,
+   "start_s": 8.7,
+   "end_s": 10.52,
+   "text": "Admonition. It means a warning."
+  },
+  {
+   "n": 2,
+   "start_s": 10.6,
+   "end_s": 13.34,
+   "text": "The firm kind, given before a mistake, or after one."
+  },
+  {
+   "n": 3,
+   "start_s": 14.01,
+   "end_s": 16.58,
+   "text": "It's also the name of a series of SCP files."
+  },
+  {
+   "n": 4,
+   "start_s": 16.66,
+   "end_s": 18.79,
+   "text": "Its Foundation is the one we know: talented,"
+  },
+  {
+   "n": 5,
+   "start_s": 18.87,
+   "end_s": 22.35,
+   "text": "confident, able to contain almost anything."
+  },
+  {
+   "n": 6,
+   "start_s": 22.43,
+   "end_s": 25.9,
+   "text": "But here, containing the impossible is no longer enough."
+  },
+  {
+   "n": 7,
+   "start_s": 25.98,
+   "end_s": 28.75,
+   "text": "It wants to decide what the impossible is allowed to do."
+  },
+  {
+   "n": 8,
+   "start_s": 29.37,
+   "end_s": 33.35,
+   "text": "Each file tells its own story, and each begins the same way."
+  },
+  {
+   "n": 9,
+   "start_s": 33.43,
+   "end_s": 36.23,
+   "text": "The Foundation meets a problem it cannot contain."
+  },
+  {
+   "n": 10,
+   "start_s": 36.31,
+   "end_s": 39.75,
+   "text": "And instead of stepping back, it builds something more powerful."
+  },
+  {
+   "n": 11,
+   "start_s": 40.37,
+   "end_s": 44.09,
+   "text": "Keep the name in mind. In this first story, it's meant literally."
+  },
+  {
+   "n": 12,
+   "start_s": 44.71,
+   "end_s": 45.91,
+   "text": "ADMONITION, Episode One."
+  },
+  {
+   "n": 13,
+   "start_s": 47.03,
+   "end_s": 49.41,
+   "text": "SCP-6820: Termination Attempt."
+  },
+  {
+   "n": 14,
+   "start_s": 100.13,
+   "end_s": 102.65,
+   "text": "These documents arrived from another timeline"
+  },
+  {
+   "n": 15,
+   "start_s": 102.73,
+   "end_s": 106.284,
+   "text": "under Statement three point one of the nineteen eighty-one"
+  },
+  {
+   "n": 16,
+   "start_s": 106.364,
+   "end_s": 108.32,
+   "text": "Multi-Foundation Coalition Agreement,"
+  },
+  {
+   "n": 17,
+   "start_s": 108.4,
+   "end_s": 110.87,
+   "text": "which requires relevant records to be sent"
+  },
+  {
+   "n": 18,
+   "start_s": 110.95,
+   "end_s": 113.27,
+   "text": "automatically to every other signatory"
+  },
+  {
+   "n": 19,
+   "start_s": 113.35,
+   "end_s": 117.45,
+   "text": "as a warning in the event of an irreparable XK-Class Event,"
+  },
+  {
+   "n": 20,
+   "start_s": 117.53,
+   "end_s": 119.35,
+   "text": "or a comparable catastrophe."
+  },
+  {
+   "n": 21,
+   "start_s": 119.77,
+   "end_s": 123.19,
+   "text": "The XK label marks a scenario in which the world ends."
+  },
+  {
+   "n": 22,
+   "start_s": 123.27,
+   "end_s": 127.69,
+   "text": "The important part here is the condition attached to it: irreparable."
+  },
+  {
+   "n": 23,
+   "start_s": 127.77,
+   "end_s": 130.23,
+   "text": "This is an agreement for passing on a warning"
+  },
+  {
+   "n": 24,
+   "start_s": 130.31,
+   "end_s": 133.43,
+   "text": "when the originating Foundation cannot put things right."
+  },
+  {
+   "n": 25,
+   "start_s": 133.85,
+   "end_s": 137.19,
+   "text": "We are not given a date for that transmission."
+  },
+  {
+   "n": 26,
+   "start_s": 137.27,
+   "end_s": 139.6,
+   "text": "What we have are the documents it carried."
+  },
+  {
+   "n": 27,
+   "start_s": 139.68,
+   "end_s": 141.97,
+   "text": "The first is a file on SCP-6820."
+  },
+  {
+   "n": 28,
+   "start_s": 143.29,
+   "end_s": 146.81,
+   "text": "File one requires Level Four clearance: secret material,"
+  },
+  {
+   "n": 29,
+   "start_s": 146.89,
+   "end_s": 150.16,
+   "text": "normally restricted to the Foundation's administrative staff."
+  },
+  {
+   "n": 30,
+   "start_s": 150.24,
+   "end_s": 153.17,
+   "text": "Its containment classification is Thaumiel."
+  },
+  {
+   "n": 31,
+   "start_s": 153.25,
+   "end_s": 155.951,
+   "text": "That is the label for an anomaly the Foundation"
+  },
+  {
+   "n": 32,
+   "start_s": 156.031,
+   "end_s": 158.2,
+   "text": "uses to contain other anomalies."
+  },
+  {
+   "n": 33,
+   "start_s": 158.28,
+   "end_s": 161.37,
+   "text": "Here, it identifies something being used as a tool."
+  },
+  {
+   "n": 34,
+   "start_s": 161.79,
+   "end_s": 165.92,
+   "text": "Beside it is Drygioni. That means the Overseer Council is officially"
+  },
+  {
+   "n": 35,
+   "start_s": 166.0,
+   "end_s": 168.77,
+   "text": "investigating the item's authenticity."
+  },
+  {
+   "n": 36,
+   "start_s": 168.85,
+   "end_s": 172.276,
+   "text": "Keep those labels separate: one tells us how the Foundation uses it;"
+  },
+  {
+   "n": 37,
+   "start_s": 172.356,
+   "end_s": 176.57,
+   "text": "the other tells us that the Council still has questions to resolve."
+  },
+  {
+   "n": 38,
+   "start_s": 176.99,
+   "end_s": 179.61,
+   "text": "For disruption, the file assigns Ekhi."
+  },
+  {
+   "n": 39,
+   "start_s": 179.69,
+   "end_s": 181.465,
+   "text": "On that scale, known disruption can reach"
+  },
+  {
+   "n": 40,
+   "start_s": 181.545,
+   "end_s": 184.7,
+   "text": "from a large metropolitan area to an entire country,"
+  },
+  {
+   "n": 41,
+   "start_s": 184.78,
+   "end_s": 186.78,
+   "text": "with the potential to spread worldwide."
+  },
+  {
+   "n": 42,
+   "start_s": 186.86,
+   "end_s": 188.98,
+   "text": "For risk, it assigns Caution:"
+  },
+  {
+   "n": 43,
+   "start_s": 189.06,
+   "end_s": 191.92,
+   "text": "mild to moderate anomalous effects on an individual,"
+  },
+  {
+   "n": 44,
+   "start_s": 192.0,
+   "end_s": 193.99,
+   "text": "with a mild danger to someone nearby."
+  },
+  {
+   "n": 45,
+   "start_s": 194.41,
+   "end_s": 196.03,
+   "text": "Those are different measurements."
+  },
+  {
+   "n": 46,
+   "start_s": 196.11,
+   "end_s": 199.46,
+   "text": "Caution is not the probability of the world ending,"
+  },
+  {
+   "n": 47,
+   "start_s": 199.54,
+   "end_s": 202.234,
+   "text": "and Ekhi is not a description of what happens"
+  },
+  {
+   "n": 48,
+   "start_s": 202.314,
+   "end_s": 205.09,
+   "text": "to one person standing next to the machine."
+  },
+  {
+   "n": 49,
+   "start_s": 205.51,
+   "end_s": 209.16,
+   "text": "Three sites are assigned: Sites One, Two, and Nineteen."
+  },
+  {
+   "n": 50,
+   "start_s": 209.24,
+   "end_s": 211.735,
+   "text": "O5-Eight, the Foundation's Special Projects Advisor,"
+  },
+  {
+   "n": 51,
+   "start_s": 211.815,
+   "end_s": 214.572,
+   "text": "leads the project alongside Director Gears."
+  },
+  {
+   "n": 52,
+   "start_s": 214.652,
+   "end_s": 217.428,
+   "text": "Gears also appears among the research heads."
+  },
+  {
+   "n": 53,
+   "start_s": 217.508,
+   "end_s": 222.0,
+   "text": "The departments span artificial intelligence, essophysics, mathematics,"
+  },
+  {
+   "n": 54,
+   "start_s": 222.08,
+   "end_s": 226.16,
+   "text": "metaphysics, the Noosphere, reality manipulation, temporal anomalies,"
+  },
+  {
+   "n": 55,
+   "start_s": 226.24,
+   "end_s": 230.13,
+   "text": "and xenobiology, with several specialist sections at Site Forty-Three."
+  },
+  {
+   "n": 56,
+   "start_s": 231.5,
+   "end_s": 234.63,
+   "text": "The special containment procedures begin with paperwork."
+  },
+  {
+   "n": 57,
+   "start_s": 234.71,
+   "end_s": 237.05,
+   "text": "Every file connected to Project ANTIKILL"
+  },
+  {
+   "n": 58,
+   "start_s": 237.13,
+   "end_s": 239.73,
+   "text": "must be reviewed by the assigned staff,"
+  },
+  {
+   "n": 59,
+   "start_s": 239.81,
+   "end_s": 243.14,
+   "text": "working with the Records and Information Security Administration,"
+  },
+  {
+   "n": 60,
+   "start_s": 243.22,
+   "end_s": 245.84,
+   "text": "Internal Security, and the Overseer Council."
+  },
+  {
+   "n": 61,
+   "start_s": 246.26,
+   "end_s": 249.35,
+   "text": "There are five things they need to establish."
+  },
+  {
+   "n": 62,
+   "start_s": 249.43,
+   "end_s": 250.889,
+   "text": "First: what was SCP-6820-A?"
+  },
+  {
+   "n": 63,
+   "start_s": 250.969,
+   "end_s": 254.83,
+   "text": "That is the designation for the subject of the project."
+  },
+  {
+   "n": 64,
+   "start_s": 254.91,
+   "end_s": 258.7,
+   "text": "The file does not yet give us enough to say what kind of thing it was."
+  },
+  {
+   "n": 65,
+   "start_s": 259.12,
+   "end_s": 262.3,
+   "text": "Second: why did they decommission it irreversibly?"
+  },
+  {
+   "n": 66,
+   "start_s": 262.38,
+   "end_s": 264.572,
+   "text": "The procedures call that action unnecessary"
+  },
+  {
+   "n": 67,
+   "start_s": 264.652,
+   "end_s": 267.08,
+   "text": "and contrary to standard protocol."
+  },
+  {
+   "n": 68,
+   "start_s": 267.16,
+   "end_s": 271.21,
+   "text": "The investigation is not merely asking whether the operation worked."
+  },
+  {
+   "n": 69,
+   "start_s": 271.29,
+   "end_s": 274.02,
+   "text": "It is asking why they chose to carry it out at all."
+  },
+  {
+   "n": 70,
+   "start_s": 274.44,
+   "end_s": 276.014,
+   "text": "Third: why spend so much money"
+  },
+  {
+   "n": 71,
+   "start_s": 276.094,
+   "end_s": 279.33,
+   "text": "and so many diplomatic resources trying to neutralize it?"
+  },
+  {
+   "n": 72,
+   "start_s": 279.41,
+   "end_s": 282.05,
+   "text": "Fourth: why create Project ANTIKILL,"
+  },
+  {
+   "n": 73,
+   "start_s": 282.13,
+   "end_s": 284.51,
+   "text": "then keep that project running for decades?"
+  },
+  {
+   "n": 74,
+   "start_s": 284.59,
+   "end_s": 288.31,
+   "text": "Those are related questions, but they are not the same one."
+  },
+  {
+   "n": 75,
+   "start_s": 288.39,
+   "end_s": 292.109,
+   "text": "A costly operation is one thing. An institution committing itself"
+  },
+  {
+   "n": 76,
+   "start_s": 292.189,
+   "end_s": 295.16,
+   "text": "to that operation for generations is another."
+  },
+  {
+   "n": 77,
+   "start_s": 295.58,
+   "end_s": 299.771,
+   "text": "And fifth: why was hatred of SCP-6820-A universal and unconditional?"
+  },
+  {
+   "n": 78,
+   "start_s": 299.851,
+   "end_s": 303.68,
+   "text": "Not just an assessment that the subject was dangerous."
+  },
+  {
+   "n": 79,
+   "start_s": 303.76,
+   "end_s": 306.16,
+   "text": "Hatred. The procedures list that feeling"
+  },
+  {
+   "n": 80,
+   "start_s": 306.24,
+   "end_s": 309.44,
+   "text": "as something requiring investigation in its own right."
+  },
+  {
+   "n": 81,
+   "start_s": 309.86,
+   "end_s": 313.66,
+   "text": "So this is where we begin: with a project the Foundation carried out,"
+  },
+  {
+   "n": 82,
+   "start_s": 313.74,
+   "end_s": 316.32,
+   "text": "and an investigation into why it ever wanted to."
+  },
+  {
+   "n": 83,
+   "start_s": 317.69,
+   "end_s": 322.13,
+   "text": "The description identifies SCP-6820 as an advanced eigenweapon."
+  },
+  {
+   "n": 84,
+   "start_s": 322.21,
+   "end_s": 324.071,
+   "text": "An eigenweapon is an anomalous weapon"
+  },
+  {
+   "n": 85,
+   "start_s": 324.151,
+   "end_s": 326.86,
+   "text": "capable of changing the nature of warfare."
+  },
+  {
+   "n": 86,
+   "start_s": 326.94,
+   "end_s": 329.83,
+   "text": "This one sits inside ANTIKILL Facility A, a complex"
+  },
+  {
+   "n": 87,
+   "start_s": 329.91,
+   "end_s": 333.95,
+   "text": "built underground beneath Secure Administration Site One."
+  },
+  {
+   "n": 88,
+   "start_s": 334.37,
+   "end_s": 338.5,
+   "text": "Keep the two designations straight. SCP-6820 is the weapon."
+  },
+  {
+   "n": 89,
+   "start_s": 338.58,
+   "end_s": 341.695,
+   "text": "SCP-6820-A is what the weapon was built to neutralize."
+  },
+  {
+   "n": 90,
+   "start_s": 341.775,
+   "end_s": 344.999,
+   "text": "Project ANTIKILL is the operation that produced it,"
+  },
+  {
+   "n": 91,
+   "start_s": 345.079,
+   "end_s": 346.731,
+   "text": "with a very specific goal:"
+  },
+  {
+   "n": 92,
+   "start_s": 346.811,
+   "end_s": 351.53,
+   "text": "neutralization that could not be reversed and would apply universally."
+  },
+  {
+   "n": 93,
+   "start_s": 351.95,
+   "end_s": 354.68,
+   "text": "The file takes us back to January nineteen sixty-eight,"
+  },
+  {
+   "n": 94,
+   "start_s": 354.76,
+   "end_s": 360.65,
+   "text": "when ANTIKILL began. It continued without interruption until August fifth,"
+  },
+  {
+   "n": 95,
+   "start_s": 360.73,
+   "end_s": 364.93,
+   "text": "two thousand twenty-one. On that date, the Foundation activated SCP-6820."
+  },
+  {
+   "n": 96,
+   "start_s": 365.35,
+   "end_s": 367.0,
+   "text": "According to this first description,"
+  },
+  {
+   "n": 97,
+   "start_s": 367.08,
+   "end_s": 371.16,
+   "text": "activation produced a CK-Class event: reality restructuring."
+  },
+  {
+   "n": 98,
+   "start_s": 371.24,
+   "end_s": 373.96,
+   "text": "Unlike the XK condition in the opening notice,"
+  },
+  {
+   "n": 99,
+   "start_s": 374.04,
+   "end_s": 376.7,
+   "text": "CK names a change to reality itself."
+  },
+  {
+   "n": 100,
+   "start_s": 376.78,
+   "end_s": 379.54,
+   "text": "In this case, the change worked retroactively."
+  },
+  {
+   "n": 101,
+   "start_s": 379.62,
+   "end_s": 382.589,
+   "text": "SCP-6820-A, together with its content in the Noosphere,"
+  },
+  {
+   "n": 102,
+   "start_s": 382.669,
+   "end_s": 385.13,
+   "text": "was erased from consensus existence."
+  },
+  {
+   "n": 103,
+   "start_s": 385.55,
+   "end_s": 387.57,
+   "text": "The Noosphere is human thought-space:"
+  },
+  {
+   "n": 104,
+   "start_s": 387.65,
+   "end_s": 390.73,
+   "text": "the ideas human beings are capable of thinking."
+  },
+  {
+   "n": 105,
+   "start_s": 390.81,
+   "end_s": 395.19,
+   "text": "So the stated result is not simply a missing object or a destroyed body."
+  },
+  {
+   "n": 106,
+   "start_s": 395.27,
+   "end_s": 399.08,
+   "text": "The erasure also reaches the subject's place within human thought."
+  },
+  {
+   "n": 107,
+   "start_s": 399.16,
+   "end_s": 402.87,
+   "text": "The description cannot even settle whether the target was an object,"
+  },
+  {
+   "n": 108,
+   "start_s": 402.95,
+   "end_s": 406.95,
+   "text": "an entity, a phenomenon, or something else, anomalous or otherwise."
+  },
+  {
+   "n": 109,
+   "start_s": 407.37,
+   "end_s": 410.87,
+   "text": "Now the file returns to its present, after that activation."
+  },
+  {
+   "n": 110,
+   "start_s": 410.95,
+   "end_s": 412.8,
+   "text": "The weapon is still running."
+  },
+  {
+   "n": 111,
+   "start_s": 412.88,
+   "end_s": 417.03,
+   "text": "Preliminary investigation has found no clear way to shut it down."
+  },
+  {
+   "n": 112,
+   "start_s": 417.11,
+   "end_s": 421.67,
+   "text": "There may be one surviving record of the target reduced"
+  },
+  {
+   "n": 113,
+   "start_s": 421.75,
+   "end_s": 423.662,
+   "text": "to its underlying concept, but the file says"
+  },
+  {
+   "n": 114,
+   "start_s": 423.742,
+   "end_s": 427.83,
+   "text": "that record is probably inside SCP-6820 itself, inaccessible."
+  },
+  {
+   "n": 115,
+   "start_s": 428.25,
+   "end_s": 432.22,
+   "text": "That leaves the investigators with the weapon, the project records,"
+  },
+  {
+   "n": 116,
+   "start_s": 432.3,
+   "end_s": 436.078,
+   "text": "and the questions we just heard. To see how this plan took shape,"
+  },
+  {
+   "n": 117,
+   "start_s": 436.158,
+   "end_s": 438.842,
+   "text": "the dossier next takes us back to a meeting held"
+  },
+  {
+   "n": 118,
+   "start_s": 438.922,
+   "end_s": 440.97,
+   "text": "before the weapon's proposal."
+  },
+  {
+   "n": 119,
+   "start_s": 442.29,
+   "end_s": 445.67,
+   "text": "We are going back to June the sixth, two thousand six,"
+  },
+  {
+   "n": 120,
+   "start_s": 445.75,
+   "end_s": 448.52,
+   "text": "more than fifteen years before activation."
+  },
+  {
+   "n": 121,
+   "start_s": 448.6,
+   "end_s": 451.625,
+   "text": "Addendum One records an informal conference at Site Nineteen,"
+  },
+  {
+   "n": 122,
+   "start_s": 451.705,
+   "end_s": 453.93,
+   "text": "after the day's ANTIKILL work."
+  },
+  {
+   "n": 123,
+   "start_s": 454.01,
+   "end_s": 456.468,
+   "text": "Director Genevieve has called it to present an idea"
+  },
+  {
+   "n": 124,
+   "start_s": 456.548,
+   "end_s": 459.21,
+   "text": "and find out whether it might be feasible."
+  },
+  {
+   "n": 125,
+   "start_s": 459.63,
+   "end_s": 462.79,
+   "text": "Four people sit at a black desk in the administrative offices."
+  },
+  {
+   "n": 126,
+   "start_s": 462.87,
+   "end_s": 465.34,
+   "text": "O5-Eight, the project advisor. Director Gears."
+  },
+  {
+   "n": 127,
+   "start_s": 465.42,
+   "end_s": 469.06,
+   "text": "The master paratechnician, Placeholder, M.D., Ph.D."
+  },
+  {
+   "n": 128,
+   "start_s": 469.14,
+   "end_s": 471.15,
+   "text": "And Genevieve, director of Essophysics."
+  },
+  {
+   "n": 129,
+   "start_s": 471.23,
+   "end_s": 474.21,
+   "text": "The recording opens with Eight already objecting."
+  },
+  {
+   "n": 130,
+   "start_s": 477.2,
+   "end_s": 480.32,
+   "text": "O5-8: — and you didn't think to notify the scheduling algorithm?"
+  },
+  {
+   "n": 131,
+   "start_s": 480.4,
+   "end_s": 483.66,
+   "text": "I'm sure you're aware I have other projects to oversee."
+  },
+  {
+   "n": 132,
+   "start_s": 484.23,
+   "end_s": 485.69,
+   "text": "GENEVIEVE: My apologies, Advisor."
+  },
+  {
+   "n": 133,
+   "start_s": 485.77,
+   "end_s": 488.83,
+   "text": "It was only a few hours ago that the idea was proposed."
+  },
+  {
+   "n": 134,
+   "start_s": 489.4,
+   "end_s": 491.875,
+   "text": "GEARS: Respectfully, this project takes precedence."
+  },
+  {
+   "n": 135,
+   "start_s": 492.325,
+   "end_s": 495.365,
+   "text": "O5-8: Yes, but, this meeting does not, unless you've just"
+  },
+  {
+   "n": 136,
+   "start_s": 495.445,
+   "end_s": 497.905,
+   "text": "solved our longest-standing containment crisis."
+  },
+  {
+   "n": 137,
+   "start_s": 498.475,
+   "end_s": 500.175,
+   "text": "Placeholder: Whew, Eight's optimistic today."
+  },
+  {
+   "n": 138,
+   "start_s": 500.745,
+   "end_s": 502.665,
+   "text": "Eight gestures toward Placeholder."
+  },
+  {
+   "n": 139,
+   "start_s": 503.235,
+   "end_s": 504.375,
+   "text": "O5-8: Does he need to be here?"
+  },
+  {
+   "n": 140,
+   "start_s": 504.944,
+   "end_s": 506.736,
+   "text": "GENEVIEVE: Are we trying to delay this meeting?"
+  },
+  {
+   "n": 141,
+   "start_s": 507.186,
+   "end_s": 508.586,
+   "text": "The recording falls silent."
+  },
+  {
+   "n": 142,
+   "start_s": 509.156,
+   "end_s": 511.716,
+   "text": "GENEVIEVE: I thought not. Now, Overseer, I'm aware you've seen tens"
+  },
+  {
+   "n": 143,
+   "start_s": 511.796,
+   "end_s": 514.571,
+   "text": "of thousands of termination attempts on █████,"
+  },
+  {
+   "n": 144,
+   "start_s": 514.651,
+   "end_s": 518.226,
+   "text": "and I, of course, know their collective success rate."
+  },
+  {
+   "n": 145,
+   "start_s": 518.306,
+   "end_s": 521.516,
+   "text": "Your skepticism is warranted, but please hear me in earnest."
+  },
+  {
+   "n": 146,
+   "start_s": 522.086,
+   "end_s": 522.886,
+   "text": "Eight nods."
+  },
+  {
+   "n": 147,
+   "start_s": 524.012,
+   "end_s": 526.251,
+   "text": "GENEVIEVE: I direct the Essophysics Department,"
+  },
+  {
+   "n": 148,
+   "start_s": 526.331,
+   "end_s": 529.593,
+   "text": "which you all well know is concerned with embodiments —"
+  },
+  {
+   "n": 149,
+   "start_s": 529.673,
+   "end_s": 532.672,
+   "text": "manifestations of concepts within reality."
+  },
+  {
+   "n": 150,
+   "start_s": 532.752,
+   "end_s": 535.299,
+   "text": "An embodiment of the concept \"red\" would carry all"
+  },
+  {
+   "n": 151,
+   "start_s": 535.379,
+   "end_s": 539.772,
+   "text": "of the characteristics conceptually associated with that color,"
+  },
+  {
+   "n": 152,
+   "start_s": 539.852,
+   "end_s": 542.444,
+   "text": "such as being angry, or desirable, or malevolent."
+  },
+  {
+   "n": 153,
+   "start_s": 542.744,
+   "end_s": 545.252,
+   "text": "This is a simplified method of conceptualizing"
+  },
+  {
+   "n": 154,
+   "start_s": 545.332,
+   "end_s": 546.494,
+   "text": "what's actually going on here;"
+  },
+  {
+   "n": 155,
+   "start_s": 546.574,
+   "end_s": 550.508,
+   "text": "a tangible object or entity embodies a memetic structure within"
+  },
+  {
+   "n": 156,
+   "start_s": 550.588,
+   "end_s": 554.204,
+   "text": "the Noösphere by conforming to its idealistic ideatic shape."
+  },
+  {
+   "n": 157,
+   "start_s": 554.774,
+   "end_s": 556.914,
+   "text": "Placeholder follows along, nodding."
+  },
+  {
+   "n": 158,
+   "start_s": 556.994,
+   "end_s": 559.174,
+   "text": "Eight and Gears exchange a confused look."
+  },
+  {
+   "n": 159,
+   "start_s": 559.744,
+   "end_s": 561.284,
+   "text": "GENEVIEVE: Simply put, an embodiment is a physical"
+  },
+  {
+   "n": 160,
+   "start_s": 561.364,
+   "end_s": 563.854,
+   "text": "item that's shaped like an idea."
+  },
+  {
+   "n": 161,
+   "start_s": 563.934,
+   "end_s": 566.954,
+   "text": "And, given the progression of human intelligence"
+  },
+  {
+   "n": 162,
+   "start_s": 567.034,
+   "end_s": 569.941,
+   "text": "and development, over time, that shape can change."
+  },
+  {
+   "n": 163,
+   "start_s": 571.141,
+   "end_s": 573.457,
+   "text": "This means that, if the essophysical nature"
+  },
+  {
+   "n": 164,
+   "start_s": 573.537,
+   "end_s": 575.451,
+   "text": "of an entity is not readily apparent,"
+  },
+  {
+   "n": 165,
+   "start_s": 575.531,
+   "end_s": 579.759,
+   "text": "it can be discerned by comparing that entity's change over time to changes"
+  },
+  {
+   "n": 166,
+   "start_s": 579.839,
+   "end_s": 582.401,
+   "text": "in human conception and ideatic space;"
+  },
+  {
+   "n": 167,
+   "start_s": 582.481,
+   "end_s": 585.481,
+   "text": "a correlation almost certainly indicates causation."
+  },
+  {
+   "n": 168,
+   "start_s": 586.051,
+   "end_s": 588.08,
+   "text": "GEARS: So, I'm assuming your Department has"
+  },
+  {
+   "n": 169,
+   "start_s": 588.16,
+   "end_s": 591.051,
+   "text": "observed such a correlation in █████'s case."
+  },
+  {
+   "n": 170,
+   "start_s": 591.616,
+   "end_s": 592.416,
+   "text": "GENEVIEVE: Correct."
+  },
+  {
+   "n": 171,
+   "start_s": 592.526,
+   "end_s": 595.286,
+   "text": "O5-8: You must know you're not the first to suggest this."
+  },
+  {
+   "n": 172,
+   "start_s": 595.366,
+   "end_s": 597.855,
+   "text": "Whether or not █████'s a conceptual entity"
+  },
+  {
+   "n": 173,
+   "start_s": 597.935,
+   "end_s": 600.746,
+   "text": "has no impact on the success of the Project."
+  },
+  {
+   "n": 174,
+   "start_s": 601.316,
+   "end_s": 603.736,
+   "text": "Placeholder: If that were true, she wouldn't have called a meeting."
+  },
+  {
+   "n": 175,
+   "start_s": 604.306,
+   "end_s": 608.286,
+   "text": "Eight opens their mouth, closes it, then motions for Genevieve to go on."
+  },
+  {
+   "n": 176,
+   "start_s": 609.606,
+   "end_s": 613.596,
+   "text": "GENEVIEVE: █████ has grown increasingly █████ and █████ to containment"
+  },
+  {
+   "n": 177,
+   "start_s": 613.676,
+   "end_s": 615.578,
+   "text": "and termination efforts over time,"
+  },
+  {
+   "n": 178,
+   "start_s": 615.658,
+   "end_s": 617.598,
+   "text": "corresponding with the growth"
+  },
+  {
+   "n": 179,
+   "start_s": 617.678,
+   "end_s": 620.472,
+   "text": "of the human intellectual capacity."
+  },
+  {
+   "n": 180,
+   "start_s": 620.772,
+   "end_s": 623.702,
+   "text": "Whatever concept █████ embodies is extremely complex,"
+  },
+  {
+   "n": 181,
+   "start_s": 623.782,
+   "end_s": 627.952,
+   "text": "and is so large that it can only partially intersect with the Noösphere."
+  },
+  {
+   "n": 182,
+   "start_s": 628.522,
+   "end_s": 630.322,
+   "text": "GEARS: And, if it's not native to human thought,"
+  },
+  {
+   "n": 183,
+   "start_s": 630.402,
+   "end_s": 632.082,
+   "text": "it can be removed without risk."
+  },
+  {
+   "n": 184,
+   "start_s": 632.652,
+   "end_s": 634.052,
+   "text": "GENEVIEVE: As far as we understand it."
+  },
+  {
+   "n": 185,
+   "start_s": 635.372,
+   "end_s": 638.472,
+   "text": "Placeholder: Just so I understand: we'll remove █████ from human thought,"
+  },
+  {
+   "n": 186,
+   "start_s": 638.552,
+   "end_s": 641.722,
+   "text": "thereby making everyone forget about it?"
+  },
+  {
+   "n": 187,
+   "start_s": 641.802,
+   "end_s": 643.752,
+   "text": "What good will that accomplish?"
+  },
+  {
+   "n": 188,
+   "start_s": 644.322,
+   "end_s": 645.652,
+   "text": "GENEVIEVE: You misunderstand."
+  },
+  {
+   "n": 189,
+   "start_s": 645.732,
+   "end_s": 650.102,
+   "text": "I am suggesting we eject the █████-concept from the Noösphere."
+  },
+  {
+   "n": 190,
+   "start_s": 650.182,
+   "end_s": 653.542,
+   "text": "If there are no minds able to comprehend a given concept,"
+  },
+  {
+   "n": 191,
+   "start_s": 653.622,
+   "end_s": 655.172,
+   "text": "its embodiments are broken —"
+  },
+  {
+   "n": 192,
+   "start_s": 655.252,
+   "end_s": 657.322,
+   "text": "they return to following natural law."
+  },
+  {
+   "n": 193,
+   "start_s": 657.892,
+   "end_s": 660.652,
+   "text": "O5-8: Meaning what, exactly? They become non-Anomalous?"
+  },
+  {
+   "n": 194,
+   "start_s": 661.222,
+   "end_s": 663.702,
+   "text": "Placeholder and Genevieve exchange a look."
+  },
+  {
+   "n": 195,
+   "start_s": 663.782,
+   "end_s": 666.902,
+   "text": "The transcript describes it as apparent realization."
+  },
+  {
+   "n": 196,
+   "start_s": 667.472,
+   "end_s": 669.392,
+   "text": "GENEVIEVE: Better yet — they become killable."
+  },
+  {
+   "n": 197,
+   "start_s": 672.252,
+   "end_s": 674.142,
+   "text": "That closes the conference transcript."
+  },
+  {
+   "n": 198,
+   "start_s": 674.222,
+   "end_s": 676.552,
+   "text": "Its afterword records the next step:"
+  },
+  {
+   "n": 199,
+   "start_s": 676.632,
+   "end_s": 679.358,
+   "text": "a new ANTIKILL sub-proposal is being drafted"
+  },
+  {
+   "n": 200,
+   "start_s": 679.438,
+   "end_s": 682.082,
+   "text": "for express approval by Administration."
+  },
+  {
+   "n": 201,
+   "start_s": 682.162,
+   "end_s": 686.352,
+   "text": "Relevant, loyal personnel are to be reassigned in advance where needed."
+  },
+  {
+   "n": 202,
+   "start_s": 686.822,
+   "end_s": 689.402,
+   "text": "They have not yet described the weapon's design."
+  },
+  {
+   "n": 203,
+   "start_s": 689.482,
+   "end_s": 692.352,
+   "text": "They have established what they want it to change:"
+  },
+  {
+   "n": 204,
+   "start_s": 692.432,
+   "end_s": 694.752,
+   "text": "not just the target's physical condition,"
+  },
+  {
+   "n": 205,
+   "start_s": 694.832,
+   "end_s": 698.832,
+   "text": "but the conceptual conditions that let it resist termination."
+  },
+  {
+   "n": 206,
+   "start_s": 698.912,
+   "end_s": 702.322,
+   "text": "The next document is the proposal for building that weapon."
+  },
+  {
+   "n": 207,
+   "start_s": 702.483,
+   "end_s": 706.073,
+   "text": "Less than two months after that meeting, the idea is on paper."
+  },
+  {
+   "n": 208,
+   "start_s": 706.153,
+   "end_s": 708.243,
+   "text": "August the second, two thousand six."
+  },
+  {
+   "n": 209,
+   "start_s": 708.663,
+   "end_s": 711.833,
+   "text": "Director Harlow Genevieve, the woman who called that meeting,"
+  },
+  {
+   "n": 210,
+   "start_s": 711.913,
+   "end_s": 715.073,
+   "text": "is now asking the Foundation to build a weapon."
+  },
+  {
+   "n": 211,
+   "start_s": 715.153,
+   "end_s": 718.163,
+   "text": "The proposal comes from her Essophysics Department."
+  },
+  {
+   "n": 212,
+   "start_s": 718.583,
+   "end_s": 720.383,
+   "text": "Its purpose fits in one line:"
+  },
+  {
+   "n": 213,
+   "start_s": 720.463,
+   "end_s": 723.823,
+   "text": "construct an anomalous weapon capable of neutralizing █████."
+  },
+  {
+   "n": 214,
+   "start_s": 723.903,
+   "end_s": 727.003,
+   "text": "Even here, in a proposal written to destroy it,"
+  },
+  {
+   "n": 215,
+   "start_s": 727.083,
+   "end_s": 728.543,
+   "text": "the target's name is blacked out."
+  },
+  {
+   "n": 216,
+   "start_s": 728.963,
+   "end_s": 732.343,
+   "text": "And she opens with an admission the meeting had already hinted at."
+  },
+  {
+   "n": 217,
+   "start_s": 732.423,
+   "end_s": 736.623,
+   "text": "For several decades, ANTIKILL's termination attempts have failed,"
+  },
+  {
+   "n": 218,
+   "start_s": 736.703,
+   "end_s": 740.263,
+   "text": "including tests that used other anomalies against the target."
+  },
+  {
+   "n": 219,
+   "start_s": 740.343,
+   "end_s": 743.603,
+   "text": "But the proposal does not call those decades wasted."
+  },
+  {
+   "n": 220,
+   "start_s": 743.683,
+   "end_s": 745.123,
+   "text": "It calls them useful."
+  },
+  {
+   "n": 221,
+   "start_s": 745.543,
+   "end_s": 748.663,
+   "text": "Every failure left a record of how the target reacted,"
+  },
+  {
+   "n": 222,
+   "start_s": 748.743,
+   "end_s": 751.543,
+   "text": "and of what followed. That word, too, is blacked out."
+  },
+  {
+   "n": 223,
+   "start_s": 751.623,
+   "end_s": 754.897,
+   "text": "The Essophysics Department studied those records"
+  },
+  {
+   "n": 224,
+   "start_s": 754.977,
+   "end_s": 759.023,
+   "text": "and compared them closely. And from them it drew a new approach:"
+  },
+  {
+   "n": 225,
+   "start_s": 759.103,
+   "end_s": 761.853,
+   "text": "an anomalous weapon built for one express purpose."
+  },
+  {
+   "n": 226,
+   "start_s": 761.933,
+   "end_s": 765.923,
+   "text": "To purge the target from reality, tangibly and conceptually."
+  },
+  {
+   "n": 227,
+   "start_s": 766.343,
+   "end_s": 770.453,
+   "text": "Tangibly and conceptually. That's the whole meeting in two words."
+  },
+  {
+   "n": 228,
+   "start_s": 770.533,
+   "end_s": 771.678,
+   "text": "Not just destroying a body,"
+  },
+  {
+   "n": 229,
+   "start_s": 771.758,
+   "end_s": 774.943,
+   "text": "but removing the idea that keeps the body from dying."
+  },
+  {
+   "n": 230,
+   "start_s": 776.263,
+   "end_s": 778.263,
+   "text": "So where do you hide a weapon like that?"
+  },
+  {
+   "n": 231,
+   "start_s": 778.683,
+   "end_s": 782.489,
+   "text": "The proposal's answer: beneath Secure Administration Site One."
+  },
+  {
+   "n": 232,
+   "start_s": 782.569,
+   "end_s": 783.713,
+   "text": "The reasons are practical."
+  },
+  {
+   "n": 233,
+   "start_s": 783.793,
+   "end_s": 788.865,
+   "text": "Site One gives the weapon ample administrative and computing resources."
+  },
+  {
+   "n": 234,
+   "start_s": 788.945,
+   "end_s": 792.243,
+   "text": "And it keeps the project secret from relevant groups of interest."
+  },
+  {
+   "n": 235,
+   "start_s": 792.323,
+   "end_s": 797.355,
+   "text": "Those are the other organizations in this world that know about anomalies,"
+  },
+  {
+   "n": 236,
+   "start_s": 797.435,
+   "end_s": 800.843,
+   "text": "and that the Foundation would rather keep in the dark."
+  },
+  {
+   "n": 237,
+   "start_s": 801.263,
+   "end_s": 803.813,
+   "text": "To house it, the Foundation would dig out"
+  },
+  {
+   "n": 238,
+   "start_s": 803.893,
+   "end_s": 806.183,
+   "text": "over fifty million cubic meters of earth."
+  },
+  {
+   "n": 239,
+   "start_s": 806.263,
+   "end_s": 809.363,
+   "text": "That's roughly twenty thousand Olympic swimming pools,"
+  },
+  {
+   "n": 240,
+   "start_s": 809.443,
+   "end_s": 811.813,
+   "text": "carved out from under its own headquarters."
+  },
+  {
+   "n": 241,
+   "start_s": 811.893,
+   "end_s": 814.713,
+   "text": "Even with anomalous technology speeding the work,"
+  },
+  {
+   "n": 242,
+   "start_s": 814.793,
+   "end_s": 818.403,
+   "text": "the digging alone was planned to take eight months."
+  },
+  {
+   "n": 243,
+   "start_s": 818.483,
+   "end_s": 822.403,
+   "text": "For now, the weapon has only a working name: AO-sixty-eight twenty."
+  },
+  {
+   "n": 244,
+   "start_s": 822.823,
+   "end_s": 825.133,
+   "text": "Eight months, just to hollow out the ground."
+  },
+  {
+   "n": 245,
+   "start_s": 825.213,
+   "end_s": 827.942,
+   "text": "What's left will be a vast chamber beneath"
+  },
+  {
+   "n": 246,
+   "start_s": 828.022,
+   "end_s": 831.283,
+   "text": "the Foundation's own seat of power: ANTIKILL Facility A."
+  },
+  {
+   "n": 247,
+   "start_s": 831.363,
+   "end_s": 834.003,
+   "text": "And into it goes a machine in eight sections,"
+  },
+  {
+   "n": 248,
+   "start_s": 834.083,
+   "end_s": 836.483,
+   "text": "lettered A to H, each with one job."
+  },
+  {
+   "n": 249,
+   "start_s": 836.903,
+   "end_s": 837.923,
+   "text": "Start with its mind."
+  },
+  {
+   "n": 250,
+   "start_s": 839.243,
+   "end_s": 841.283,
+   "text": "Section A, the Central Computing Node."
+  },
+  {
+   "n": 251,
+   "start_s": 841.703,
+   "end_s": 843.273,
+   "text": "It's an artificial intelligence,"
+  },
+  {
+   "n": 252,
+   "start_s": 843.353,
+   "end_s": 847.023,
+   "text": "a complex neural network that improves itself by repeating"
+  },
+  {
+   "n": 253,
+   "start_s": 847.103,
+   "end_s": 850.113,
+   "text": "and refining its own work. It has two main jobs."
+  },
+  {
+   "n": 254,
+   "start_s": 850.193,
+   "end_s": 853.123,
+   "text": "Pattern recognition, and reality manipulation."
+  },
+  {
+   "n": 255,
+   "start_s": 853.543,
+   "end_s": 857.703,
+   "text": "To learn the pattern, it would be fed records as training data."
+  },
+  {
+   "n": 256,
+   "start_s": 857.783,
+   "end_s": 861.033,
+   "text": "All the records of the target's termination attempts,"
+  },
+  {
+   "n": 257,
+   "start_s": 861.113,
+   "end_s": 864.223,
+   "text": "and all the records of something else about the target."
+  },
+  {
+   "n": 258,
+   "start_s": 864.303,
+   "end_s": 867.723,
+   "text": "What that something else is, the file blacks out."
+  },
+  {
+   "n": 259,
+   "start_s": 867.803,
+   "end_s": 868.963,
+   "text": "From all of it, the network would"
+  },
+  {
+   "n": 260,
+   "start_s": 869.043,
+   "end_s": 871.803,
+   "text": "be conditioned to map one specific thing:"
+  },
+  {
+   "n": 261,
+   "start_s": 871.883,
+   "end_s": 873.403,
+   "text": "a structure of quantum information"
+  },
+  {
+   "n": 262,
+   "start_s": 873.483,
+   "end_s": 878.063,
+   "text": "that corresponds to the target reduced to its underlying concept."
+  },
+  {
+   "n": 263,
+   "start_s": 878.483,
+   "end_s": 880.73,
+   "text": "Put simply: teach the machine exactly what"
+  },
+  {
+   "n": 264,
+   "start_s": 880.81,
+   "end_s": 883.633,
+   "text": "the target is, down to the idea underneath."
+  },
+  {
+   "n": 265,
+   "start_s": 883.713,
+   "end_s": 886.743,
+   "text": "Then it can recognize that idea wherever it shows up."
+  },
+  {
+   "n": 266,
+   "start_s": 887.163,
+   "end_s": 890.103,
+   "text": "Once the weapon is switched on, the proposal says,"
+  },
+  {
+   "n": 267,
+   "start_s": 890.183,
+   "end_s": 893.163,
+   "text": "the node becomes an \"ontokinetic webcrawler.\""
+  },
+  {
+   "n": 268,
+   "start_s": 893.243,
+   "end_s": 895.094,
+   "text": "Ontokinetic means reality-bending."
+  },
+  {
+   "n": 269,
+   "start_s": 895.174,
+   "end_s": 897.54,
+   "text": "Think of the programs search engines send"
+  },
+  {
+   "n": 270,
+   "start_s": 897.62,
+   "end_s": 900.353,
+   "text": "crawling from page to page across the internet."
+  },
+  {
+   "n": 271,
+   "start_s": 900.433,
+   "end_s": 903.463,
+   "text": "Now picture one crawling through reality itself,"
+  },
+  {
+   "n": 272,
+   "start_s": 903.543,
+   "end_s": 906.023,
+   "text": "hunting every trace of a single idea."
+  },
+  {
+   "n": 273,
+   "start_s": 906.103,
+   "end_s": 910.823,
+   "text": "And when it finds one, the job is simple: scrub it from consensus reality."
+  },
+  {
+   "n": 274,
+   "start_s": 911.243,
+   "end_s": 914.313,
+   "text": "Section D gives the central node extra computing power."
+  },
+  {
+   "n": 275,
+   "start_s": 914.393,
+   "end_s": 918.12,
+   "text": "The proposal expects it to help the system improve itself,"
+  },
+  {
+   "n": 276,
+   "start_s": 918.2,
+   "end_s": 921.323,
+   "text": "solve problems using rules of thumb, choose which rules to apply,"
+  },
+  {
+   "n": 277,
+   "start_s": 921.403,
+   "end_s": 925.903,
+   "text": "and even simulate creativity. One more function is blacked out."
+  },
+  {
+   "n": 278,
+   "start_s": 926.323,
+   "end_s": 930.163,
+   "text": "So, a weapon that would improve itself, solve problems its own way,"
+  },
+  {
+   "n": 279,
+   "start_s": 930.243,
+   "end_s": 932.103,
+   "text": "and simulate creativity."
+  },
+  {
+   "n": 280,
+   "start_s": 932.183,
+   "end_s": 935.083,
+   "text": "On a design document, that's just a list of features."
+  },
+  {
+   "n": 281,
+   "start_s": 935.503,
+   "end_s": 937.423,
+   "text": "But a mind can only find the target."
+  },
+  {
+   "n": 282,
+   "start_s": 937.503,
+   "end_s": 940.553,
+   "text": "Erasing it takes something that can act on reality."
+  },
+  {
+   "n": 283,
+   "start_s": 940.633,
+   "end_s": 941.623,
+   "text": "That's Section B."
+  },
+  {
+   "n": 284,
+   "start_s": 942.043,
+   "end_s": 946.213,
+   "text": "Section B is the Placeholder-Gears Ontokinetic Sink, or PH-GOS."
+  },
+  {
+   "n": 285,
+   "start_s": 946.293,
+   "end_s": 948.943,
+   "text": "It's designed as an enormous reality anchor,"
+  },
+  {
+   "n": 286,
+   "start_s": 949.023,
+   "end_s": 951.083,
+   "text": "a machine that holds reality steady,"
+  },
+  {
+   "n": 287,
+   "start_s": 951.163,
+   "end_s": 953.323,
+   "text": "and also as an interface with reality."
+  },
+  {
+   "n": 288,
+   "start_s": 953.743,
+   "end_s": 955.693,
+   "text": "The file never explains that name."
+  },
+  {
+   "n": 289,
+   "start_s": 955.773,
+   "end_s": 957.903,
+   "text": "But notice it carries two from that meeting."
+  },
+  {
+   "n": 290,
+   "start_s": 957.983,
+   "end_s": 959.623,
+   "text": "Placeholder. And Gears."
+  },
+  {
+   "n": 291,
+   "start_s": 960.043,
+   "end_s": 962.313,
+   "text": "Its first job: read the universe. All of it."
+  },
+  {
+   "n": 292,
+   "start_s": 962.393,
+   "end_s": 966.093,
+   "text": "The sum quantum information of everything that exists,"
+  },
+  {
+   "n": 293,
+   "start_s": 966.173,
+   "end_s": 968.703,
+   "text": "encoded in a format other machines can read."
+  },
+  {
+   "n": 294,
+   "start_s": 968.783,
+   "end_s": 971.333,
+   "text": "In other words, it turns the whole state of reality"
+  },
+  {
+   "n": 295,
+   "start_s": 971.413,
+   "end_s": 974.403,
+   "text": "into data other systems can read, and respond to."
+  },
+  {
+   "n": 296,
+   "start_s": 974.823,
+   "end_s": 977.533,
+   "text": "Its second task is the one that makes it a weapon."
+  },
+  {
+   "n": 297,
+   "start_s": 977.613,
+   "end_s": 980.032,
+   "text": "The PH-GOS can be piloted to carry out"
+  },
+  {
+   "n": 298,
+   "start_s": 980.112,
+   "end_s": 982.833,
+   "text": "localized reality-restructuring events."
+  },
+  {
+   "n": 299,
+   "start_s": 982.913,
+   "end_s": 985.798,
+   "text": "Based on its source data, it would directly edit what"
+  },
+  {
+   "n": 300,
+   "start_s": 985.878,
+   "end_s": 989.063,
+   "text": "the proposal calls the narrative-space-time continuum."
+  },
+  {
+   "n": 301,
+   "start_s": 989.143,
+   "end_s": 993.043,
+   "text": "Not just space and time, but the story reality is telling."
+  },
+  {
+   "n": 302,
+   "start_s": 993.463,
+   "end_s": 997.383,
+   "text": "So the two sections work as a pair. A recognizes the target."
+  },
+  {
+   "n": 303,
+   "start_s": 997.463,
+   "end_s": 999.546,
+   "text": "B edits reality wherever the target is found."
+  },
+  {
+   "n": 304,
+   "start_s": 999.626,
+   "end_s": 1002.933,
+   "text": "And together, they are meant to keep it from existing."
+  },
+  {
+   "n": 305,
+   "start_s": 1003.013,
+   "end_s": 1003.863,
+   "text": "Indefinitely."
+  },
+  {
+   "n": 306,
+   "start_s": 1005.183,
+   "end_s": 1008.263,
+   "text": "A machine like this needs power, and it brings its own."
+  },
+  {
+   "n": 307,
+   "start_s": 1008.343,
+   "end_s": 1010.963,
+   "text": "Section E, the Dual-Antifusion Reactor:"
+  },
+  {
+   "n": 308,
+   "start_s": 1011.043,
+   "end_s": 1015.133,
+   "text": "an isolated power source built for the weapon, and dependent on it."
+  },
+  {
+   "n": 309,
+   "start_s": 1015.213,
+   "end_s": 1018.383,
+   "text": "The weapon needs the reactor. The reactor needs the weapon."
+  },
+  {
+   "n": 310,
+   "start_s": 1018.803,
+   "end_s": 1022.746,
+   "text": "It has two cores. It manipulates an embedded antimatter drive to produce"
+  },
+  {
+   "n": 311,
+   "start_s": 1022.826,
+   "end_s": 1027.463,
+   "text": "high-energy fusion reactions in pairs, both matter and antimatter."
+  },
+  {
+   "n": 312,
+   "start_s": 1027.543,
+   "end_s": 1030.126,
+   "text": "Then it neutralizes them, each at its peak of activity."
+  },
+  {
+   "n": 313,
+   "start_s": 1030.206,
+   "end_s": 1033.683,
+   "text": "The proposal goes no further into the physics than that."
+  },
+  {
+   "n": 314,
+   "start_s": 1034.103,
+   "end_s": 1036.253,
+   "text": "And someone has to watch it work."
+  },
+  {
+   "n": 315,
+   "start_s": 1036.333,
+   "end_s": 1038.724,
+   "text": "That's Section F, the Calibration Towers:"
+  },
+  {
+   "n": 316,
+   "start_s": 1038.804,
+   "end_s": 1041.724,
+   "text": "the main observation and diagnostic facilities,"
+  },
+  {
+   "n": 317,
+   "start_s": 1041.804,
+   "end_s": 1043.743,
+   "text": "where people would keep an eye on the machine"
+  },
+  {
+   "n": 318,
+   "start_s": 1043.823,
+   "end_s": 1046.783,
+   "text": "and check that it was doing its job."
+  },
+  {
+   "n": 319,
+   "start_s": 1047.203,
+   "end_s": 1050.253,
+   "text": "Two things were already in place before the digging began."
+  },
+  {
+   "n": 320,
+   "start_s": 1050.333,
+   "end_s": 1053.377,
+   "text": "The proposal lists Site One's secure database"
+  },
+  {
+   "n": 321,
+   "start_s": 1053.457,
+   "end_s": 1056.813,
+   "text": "as Section G and elevator access as Section H."
+  },
+  {
+   "n": 322,
+   "start_s": 1056.893,
+   "end_s": 1059.323,
+   "text": "It doesn't tell us anything else about either."
+  },
+  {
+   "n": 323,
+   "start_s": 1059.743,
+   "end_s": 1062.703,
+   "text": "That's seven of the eight. The last one is Section C."
+  },
+  {
+   "n": 324,
+   "start_s": 1062.783,
+   "end_s": 1064.963,
+   "text": "Its name is blacked out."
+  },
+  {
+   "n": 325,
+   "start_s": 1065.043,
+   "end_s": 1068.663,
+   "text": "█████ And its entire description is one word: \"Self-explanatory.\""
+  },
+  {
+   "n": 326,
+   "start_s": 1069.083,
+   "end_s": 1073.443,
+   "text": "Notice that. Every other section is explained, or at least labelled."
+  },
+  {
+   "n": 327,
+   "start_s": 1073.523,
+   "end_s": 1077.653,
+   "text": "This one gets a blacked-out name and a word that explains nothing."
+  },
+  {
+   "n": 328,
+   "start_s": 1077.733,
+   "end_s": 1080.273,
+   "text": "Whoever wrote this assumed the reader would know."
+  },
+  {
+   "n": 329,
+   "start_s": 1080.353,
+   "end_s": 1083.363,
+   "text": "We don't. Hold on to Section C. We'll need it later."
+  },
+  {
+   "n": 330,
+   "start_s": 1083.833,
+   "end_s": 1086.003,
+   "text": "One more line closes the proposal:"
+  },
+  {
+   "n": 331,
+   "start_s": 1086.083,
+   "end_s": 1088.583,
+   "text": "\"Find attached a list of relevant departments"
+  },
+  {
+   "n": 332,
+   "start_s": 1088.663,
+   "end_s": 1092.473,
+   "text": "and research personnel.\" The file we have doesn't include that list."
+  },
+  {
+   "n": 333,
+   "start_s": 1093.793,
+   "end_s": 1097.113,
+   "text": "Then one line, added at the bottom. It jumps fifteen years."
+  },
+  {
+   "n": 334,
+   "start_s": 1097.533,
+   "end_s": 1100.393,
+   "text": "August the fourth, two thousand twenty-one."
+  },
+  {
+   "n": 335,
+   "start_s": 1100.473,
+   "end_s": 1103.803,
+   "text": "The sub-project has been completed with minimal incident."
+  },
+  {
+   "n": 336,
+   "start_s": 1103.883,
+   "end_s": 1107.473,
+   "text": "All systems are operational. Preparations are being made to activate"
+  },
+  {
+   "n": 337,
+   "start_s": 1107.553,
+   "end_s": 1109.893,
+   "text": "the weapon within twenty-four hours."
+  },
+  {
+   "n": 338,
+   "start_s": 1110.313,
+   "end_s": 1112.293,
+   "text": "Eight months were planned for the digging."
+  },
+  {
+   "n": 339,
+   "start_s": 1112.373,
+   "end_s": 1114.973,
+   "text": "The whole project took fifteen years."
+  },
+  {
+   "n": 340,
+   "start_s": 1115.053,
+   "end_s": 1117.563,
+   "text": "The file doesn't say what filled them."
+  },
+  {
+   "n": 341,
+   "start_s": 1117.643,
+   "end_s": 1120.393,
+   "text": "It only says it ended with minimal incident."
+  },
+  {
+   "n": 342,
+   "start_s": 1120.813,
+   "end_s": 1124.043,
+   "text": "Okay. We already know the next day from the first file."
+  },
+  {
+   "n": 343,
+   "start_s": 1124.123,
+   "end_s": 1126.563,
+   "text": "On August the fifth, the weapon was activated,"
+  },
+  {
+   "n": 344,
+   "start_s": 1126.643,
+   "end_s": 1131.053,
+   "text": "and reality was restructured. The target was erased, retroactively,"
+  },
+  {
+   "n": 345,
+   "start_s": 1131.133,
+   "end_s": 1133.293,
+   "text": "along with its place in human thought."
+  },
+  {
+   "n": 346,
+   "start_s": 1133.373,
+   "end_s": 1135.013,
+   "text": "The machine kept running."
+  },
+  {
+   "n": 347,
+   "start_s": 1135.433,
+   "end_s": 1138.633,
+   "text": "So the next document comes from the other side of that day."
+  },
+  {
+   "n": 348,
+   "start_s": 1138.713,
+   "end_s": 1142.633,
+   "text": "A week later, someone has to work out what the Foundation just did."
+  },
+  {
+   "n": 349,
+   "start_s": 1143.953,
+   "end_s": 1146.523,
+   "text": "On August the twelfth, two thousand twenty-one,"
+  },
+  {
+   "n": 350,
+   "start_s": 1146.603,
+   "end_s": 1149.593,
+   "text": "Director Charles Gears records his initial findings."
+  },
+  {
+   "n": 351,
+   "start_s": 1150.013,
+   "end_s": 1152.623,
+   "text": "Gears was at that table in two thousand six."
+  },
+  {
+   "n": 352,
+   "start_s": 1152.703,
+   "end_s": 1154.733,
+   "text": "He led Project ANTIKILL."
+  },
+  {
+   "n": 353,
+   "start_s": 1154.813,
+   "end_s": 1157.503,
+   "text": "Now, with the Overseers investigating the project,"
+  },
+  {
+   "n": 354,
+   "start_s": 1157.583,
+   "end_s": 1158.873,
+   "text": "he's going through its records."
+  },
+  {
+   "n": 355,
+   "start_s": 1159.293,
+   "end_s": 1162.493,
+   "text": "Gears has reviewed one hundred seventy-seven documents."
+  },
+  {
+   "n": 356,
+   "start_s": 1162.573,
+   "end_s": 1166.483,
+   "text": "He still has twenty-two thousand, four hundred and six to go."
+  },
+  {
+   "n": 357,
+   "start_s": 1166.563,
+   "end_s": 1169.353,
+   "text": "Less than one percent of the paperwork has been reviewed."
+  },
+  {
+   "n": 358,
+   "start_s": 1169.773,
+   "end_s": 1171.843,
+   "text": "His first question is the obvious one."
+  },
+  {
+   "n": 359,
+   "start_s": 1171.923,
+   "end_s": 1173.533,
+   "text": "What, exactly, did they erase?"
+  },
+  {
+   "n": 360,
+   "start_s": 1173.953,
+   "end_s": 1177.873,
+   "text": "From the documents reviewed so far, ANTIKILL's intent is clear."
+  },
+  {
+   "n": 361,
+   "start_s": 1177.953,
+   "end_s": 1179.913,
+   "text": "It wanted the target gone in every form."
+  },
+  {
+   "n": 362,
+   "start_s": 1179.993,
+   "end_s": 1182.953,
+   "text": "That includes any arrangement of data"
+  },
+  {
+   "n": 363,
+   "start_s": 1183.033,
+   "end_s": 1185.033,
+   "text": "that might carry the target and help it spread."
+  },
+  {
+   "n": 364,
+   "start_s": 1185.113,
+   "end_s": 1187.243,
+   "text": "Gears notes what that suggests:"
+  },
+  {
+   "n": 365,
+   "start_s": 1187.323,
+   "end_s": 1190.053,
+   "text": "the target may have been a conceptual entity."
+  },
+  {
+   "n": 366,
+   "start_s": 1190.133,
+   "end_s": 1192.253,
+   "text": "Something that exists as an idea."
+  },
+  {
+   "n": 367,
+   "start_s": 1192.673,
+   "end_s": 1194.833,
+   "text": "But that contradicts the termination logs."
+  },
+  {
+   "n": 368,
+   "start_s": 1194.913,
+   "end_s": 1198.073,
+   "text": "They're heavily corrupted, but there are a lot of them,"
+  },
+  {
+   "n": 369,
+   "start_s": 1198.153,
+   "end_s": 1201.233,
+   "text": "and they talk about the target as if it were physical."
+  },
+  {
+   "n": 370,
+   "start_s": 1201.313,
+   "end_s": 1203.933,
+   "text": "They often use the phrase \"body mass.\""
+  },
+  {
+   "n": 371,
+   "start_s": 1204.353,
+   "end_s": 1205.863,
+   "text": "An idea with a body."
+  },
+  {
+   "n": 372,
+   "start_s": 1205.943,
+   "end_s": 1208.933,
+   "text": "Which is exactly what Genevieve described in that meeting."
+  },
+  {
+   "n": 373,
+   "start_s": 1209.353,
+   "end_s": 1211.913,
+   "text": "Then the report goes inside the machine."
+  },
+  {
+   "n": 374,
+   "start_s": 1211.993,
+   "end_s": 1216.683,
+   "text": "Investigators inspected the weapon's central computing node, Section A."
+  },
+  {
+   "n": 375,
+   "start_s": 1216.763,
+   "end_s": 1218.553,
+   "text": "They were able to partially map the arrangement"
+  },
+  {
+   "n": 376,
+   "start_s": 1218.633,
+   "end_s": 1220.973,
+   "text": "of data it was trained to eliminate,"
+  },
+  {
+   "n": 377,
+   "start_s": 1221.053,
+   "end_s": 1223.573,
+   "text": "the very pattern it was built to recognize."
+  },
+  {
+   "n": 378,
+   "start_s": 1223.993,
+   "end_s": 1226.933,
+   "text": "The Department of Xenobiology analyzed that pattern."
+  },
+  {
+   "n": 379,
+   "start_s": 1227.013,
+   "end_s": 1230.823,
+   "text": "Its analysis confirms that the pattern describes a genetic sequence."
+  },
+  {
+   "n": 380,
+   "start_s": 1230.903,
+   "end_s": 1234.963,
+   "text": "A unique one. It combines features of three kingdoms of life:"
+  },
+  {
+   "n": 381,
+   "start_s": 1235.043,
+   "end_s": 1237.083,
+   "text": "animals, plants, and fungi."
+  },
+  {
+   "n": 382,
+   "start_s": 1237.163,
+   "end_s": 1240.943,
+   "text": "It contains several embedded structures that aren't organic at all."
+  },
+  {
+   "n": 383,
+   "start_s": 1241.023,
+   "end_s": 1244.813,
+   "text": "And its most prominent structures closely resemble one class of animal."
+  },
+  {
+   "n": 384,
+   "start_s": 1245.233,
+   "end_s": 1246.033,
+   "text": "Reptiles."
+  },
+  {
+   "n": 385,
+   "start_s": 1246.13,
+   "end_s": 1248.1,
+   "text": "The report shows just one part"
+  },
+  {
+   "n": 386,
+   "start_s": 1248.18,
+   "end_s": 1251.218,
+   "text": "in thirty-two thousand seven hundred and sixty-eight"
+  },
+  {
+   "n": 387,
+   "start_s": 1251.298,
+   "end_s": 1253.65,
+   "text": "of SCP-6820-A's genetic sequence."
+  },
+  {
+   "n": 388,
+   "start_s": 1254.97,
+   "end_s": 1258.81,
+   "text": "And then, the report says, immediately after this analysis was published,"
+  },
+  {
+   "n": 389,
+   "start_s": 1258.89,
+   "end_s": 1262.07,
+   "text": "a localized reality-restructuring event occurred."
+  },
+  {
+   "n": 390,
+   "start_s": 1263.21,
+   "end_s": 1266.7,
+   "text": "Section C of ANTIKILL Facility A no longer exists."
+  },
+  {
+   "n": 391,
+   "start_s": 1266.78,
+   "end_s": 1268.95,
+   "text": "Nor does any record of what it may have been."
+  },
+  {
+   "n": 392,
+   "start_s": 1269.37,
+   "end_s": 1270.77,
+   "text": "That's the section we flagged."
+  },
+  {
+   "n": 393,
+   "start_s": 1270.85,
+   "end_s": 1273.84,
+   "text": "Blacked-out name, \"self-explanatory.\" Now even the people"
+  },
+  {
+   "n": 394,
+   "start_s": 1273.92,
+   "end_s": 1276.97,
+   "text": "who built the facility can't explain it."
+  },
+  {
+   "n": 395,
+   "start_s": 1277.39,
+   "end_s": 1279.38,
+   "text": "But there's a clue in what's missing."
+  },
+  {
+   "n": 396,
+   "start_s": 1279.46,
+   "end_s": 1284.35,
+   "text": "Right now, there is no clear way for a person to get into SCP-6820."
+  },
+  {
+   "n": 397,
+   "start_s": 1284.43,
+   "end_s": 1286.42,
+   "text": "And yet people must have got in."
+  },
+  {
+   "n": 398,
+   "start_s": 1286.5,
+   "end_s": 1289.63,
+   "text": "Investigators entered the central node to inspect it,"
+  },
+  {
+   "n": 399,
+   "start_s": 1289.71,
+   "end_s": 1293.81,
+   "text": "and they remember entering. So the report's hypothesis is this: Section C"
+  },
+  {
+   "n": 400,
+   "start_s": 1293.89,
+   "end_s": 1297.27,
+   "text": "was some kind of staff access to the chamber."
+  },
+  {
+   "n": 401,
+   "start_s": 1297.69,
+   "end_s": 1299.43,
+   "text": "A hypothesis, nothing more."
+  },
+  {
+   "n": 402,
+   "start_s": 1299.51,
+   "end_s": 1301.69,
+   "text": "And the report is just as plain about the rest:"
+  },
+  {
+   "n": 403,
+   "start_s": 1301.77,
+   "end_s": 1304.39,
+   "text": "the reasons for the erasure remain unclear."
+  },
+  {
+   "n": 404,
+   "start_s": 1305.71,
+   "end_s": 1309.0,
+   "text": "Then Gears turns to motive. Why kill this target at all?"
+  },
+  {
+   "n": 405,
+   "start_s": 1309.08,
+   "end_s": 1310.65,
+   "text": "And why spend so much trying?"
+  },
+  {
+   "n": 406,
+   "start_s": 1311.07,
+   "end_s": 1315.57,
+   "text": "Gears starts from the rules. The Foundation runs on strict protocols,"
+  },
+  {
+   "n": 407,
+   "start_s": 1315.65,
+   "end_s": 1319.25,
+   "text": "and one of them is to contain anomalies, not eradicate them."
+  },
+  {
+   "n": 408,
+   "start_s": 1319.33,
+   "end_s": 1321.587,
+   "text": "Decommissioning, meaning destroying an anomaly,"
+  },
+  {
+   "n": 409,
+   "start_s": 1321.667,
+   "end_s": 1326.09,
+   "text": "is reserved for two situations. When it's absolutely necessary."
+  },
+  {
+   "n": 410,
+   "start_s": 1326.17,
+   "end_s": 1328.39,
+   "text": "Or when it raises no ethical problems at all."
+  },
+  {
+   "n": 411,
+   "start_s": 1328.81,
+   "end_s": 1330.12,
+   "text": "So ANTIKILL doesn't fit."
+  },
+  {
+   "n": 412,
+   "start_s": 1330.2,
+   "end_s": 1334.21,
+   "text": "Its persistence is out of character for the Foundation."
+  },
+  {
+   "n": 413,
+   "start_s": 1334.29,
+   "end_s": 1335.71,
+   "text": "And the money points the same way."
+  },
+  {
+   "n": 414,
+   "start_s": 1335.79,
+   "end_s": 1338.808,
+   "text": "More resources went into this target than into any"
+  },
+  {
+   "n": 415,
+   "start_s": 1338.888,
+   "end_s": 1341.304,
+   "text": "other single anomaly, or anything else."
+  },
+  {
+   "n": 416,
+   "start_s": 1341.384,
+   "end_s": 1346.02,
+   "text": "The vast majority of those funds were spent on termination attempts."
+  },
+  {
+   "n": 417,
+   "start_s": 1346.1,
+   "end_s": 1347.58,
+   "text": "By that measure, the target must have been"
+  },
+  {
+   "n": 418,
+   "start_s": 1347.66,
+   "end_s": 1350.73,
+   "text": "a prime threat to the Foundation's directives."
+  },
+  {
+   "n": 419,
+   "start_s": 1351.15,
+   "end_s": 1354.65,
+   "text": "And yet, Gears writes, there's no evidence the threat was imminent."
+  },
+  {
+   "n": 420,
+   "start_s": 1354.73,
+   "end_s": 1358.219,
+   "text": "In fact, the project ran for most of the past century."
+  },
+  {
+   "n": 421,
+   "start_s": 1358.299,
+   "end_s": 1360.946,
+   "text": "If the target had posed an existential threat,"
+  },
+  {
+   "n": 422,
+   "start_s": 1361.026,
+   "end_s": 1362.875,
+   "text": "or a threat to the organization,"
+  },
+  {
+   "n": 423,
+   "start_s": 1362.955,
+   "end_s": 1367.15,
+   "text": "that threat could not yet have happened before the target was erased."
+  },
+  {
+   "n": 424,
+   "start_s": 1367.57,
+   "end_s": 1369.18,
+   "text": "So he offers an alternative."
+  },
+  {
+   "n": 425,
+   "start_s": 1369.26,
+   "end_s": 1373.12,
+   "text": "Maybe the target had a memetic effect, or some other compulsion,"
+  },
+  {
+   "n": 426,
+   "start_s": 1373.2,
+   "end_s": 1375.64,
+   "text": "that pushed Foundation personnel to destroy it."
+  },
+  {
+   "n": 427,
+   "start_s": 1375.72,
+   "end_s": 1379.67,
+   "text": "Put simply: maybe the urge to kill it came from the target itself."
+  },
+  {
+   "n": 428,
+   "start_s": 1379.75,
+   "end_s": 1381.72,
+   "text": "But he doesn't find that likely either."
+  },
+  {
+   "n": 429,
+   "start_s": 1381.8,
+   "end_s": 1385.5,
+   "text": "An effect that drastic, going unnoticed for several decades?"
+  },
+  {
+   "n": 430,
+   "start_s": 1385.58,
+   "end_s": 1386.59,
+   "text": "Unlikely."
+  },
+  {
+   "n": 431,
+   "start_s": 1387.01,
+   "end_s": 1389.16,
+   "text": "Which leaves the last question on his list."
+  },
+  {
+   "n": 432,
+   "start_s": 1389.24,
+   "end_s": 1392.0,
+   "text": "Why did everyone hate it? Unconditionally."
+  },
+  {
+   "n": 433,
+   "start_s": 1392.08,
+   "end_s": 1392.88,
+   "text": "Universally."
+  },
+  {
+   "n": 434,
+   "start_s": 1393.27,
+   "end_s": 1395.91,
+   "text": "The report's answer is one word. Inconclusive."
+  },
+  {
+   "n": 435,
+   "start_s": 1397.23,
+   "end_s": 1399.93,
+   "text": "Below the findings, Gears adds a section of notes."
+  },
+  {
+   "n": 436,
+   "start_s": 1400.01,
+   "end_s": 1402.45,
+   "text": "Here the report stops being a report."
+  },
+  {
+   "n": 437,
+   "start_s": 1402.53,
+   "end_s": 1405.15,
+   "text": "He writes them himself, in the first person."
+  },
+  {
+   "n": 438,
+   "start_s": 1408.02,
+   "end_s": 1409.929,
+   "text": "GEARS: As former Project ANTIKILL Director,"
+  },
+  {
+   "n": 439,
+   "start_s": 1410.009,
+   "end_s": 1412.422,
+   "text": "I feel obligated to share my anecdotal experience"
+  },
+  {
+   "n": 440,
+   "start_s": 1412.502,
+   "end_s": 1415.0,
+   "text": "regarding this deeply confusing situation."
+  },
+  {
+   "n": 441,
+   "start_s": 1415.42,
+   "end_s": 1418.83,
+   "text": "To be clear: I retain all memories of working on the project,"
+  },
+  {
+   "n": 442,
+   "start_s": 1418.91,
+   "end_s": 1422.59,
+   "text": "insofar as I can discern. I have grown rather accustomed to horrifying"
+  },
+  {
+   "n": 443,
+   "start_s": 1422.67,
+   "end_s": 1425.22,
+   "text": "phenomena over my lengthy tenure with the Foundation,"
+  },
+  {
+   "n": 444,
+   "start_s": 1425.3,
+   "end_s": 1429.26,
+   "text": "yet I distinctly recall an intense reaction to…"
+  },
+  {
+   "n": 445,
+   "start_s": 1429.34,
+   "end_s": 1432.14,
+   "text": "something, on levels both administrative and personal."
+  },
+  {
+   "n": 446,
+   "start_s": 1432.56,
+   "end_s": 1436.11,
+   "text": "I recall my presence and involvement in drafting relevant documents,"
+  },
+  {
+   "n": 447,
+   "start_s": 1436.19,
+   "end_s": 1440.331,
+   "text": "submitting and approving termination attempt requests,"
+  },
+  {
+   "n": 448,
+   "start_s": 1440.411,
+   "end_s": 1443.162,
+   "text": "organizing increasingly involved projects,"
+  },
+  {
+   "n": 449,
+   "start_s": 1443.242,
+   "end_s": 1446.047,
+   "text": "and yet, I know not the content of these events;"
+  },
+  {
+   "n": 450,
+   "start_s": 1446.127,
+   "end_s": 1447.439,
+   "text": "hardly any information"
+  },
+  {
+   "n": 451,
+   "start_s": 1447.519,
+   "end_s": 1450.621,
+   "text": "which would distinguish SCP-6820-A from any other item"
+  },
+  {
+   "n": 452,
+   "start_s": 1450.701,
+   "end_s": 1454.1,
+   "text": "or entity has persisted, and none of it is in my head."
+  },
+  {
+   "n": 453,
+   "start_s": 1454.52,
+   "end_s": 1456.863,
+   "text": "Strikingly, all I can recall of the subject"
+  },
+  {
+   "n": 454,
+   "start_s": 1456.943,
+   "end_s": 1459.052,
+   "text": "is my emotional relationship to it,"
+  },
+  {
+   "n": 455,
+   "start_s": 1459.132,
+   "end_s": 1462.67,
+   "text": "which is apparently shared by all other ANTIKILL personnel:"
+  },
+  {
+   "n": 456,
+   "start_s": 1462.75,
+   "end_s": 1465.94,
+   "text": "SCP-6820-A was universally perceived as loathsome,"
+  },
+  {
+   "n": 457,
+   "start_s": 1466.02,
+   "end_s": 1468.76,
+   "text": "directly prejudicial to life, and \"disgusting\"."
+  },
+  {
+   "n": 458,
+   "start_s": 1469.18,
+   "end_s": 1471.04,
+   "text": "Whatever it was, I detested it,"
+  },
+  {
+   "n": 459,
+   "start_s": 1471.12,
+   "end_s": 1475.21,
+   "text": "as did my peers and, as it seems, all whom it came into contact with."
+  },
+  {
+   "n": 460,
+   "start_s": 1475.29,
+   "end_s": 1479.07,
+   "text": "Despite its erasure, these feelings have not dissipated,"
+  },
+  {
+   "n": 461,
+   "start_s": 1479.15,
+   "end_s": 1482.9,
+   "text": "nor have I felt satisfaction in our \"defeat\" of SCP-6820-A."
+  },
+  {
+   "n": 462,
+   "start_s": 1483.32,
+   "end_s": 1486.72,
+   "text": "Instead, I am wary that we have been manipulated —"
+  },
+  {
+   "n": 463,
+   "start_s": 1486.8,
+   "end_s": 1491.019,
+   "text": "it is entirely possible that SCP-6820 brought itself into existence,"
+  },
+  {
+   "n": 464,
+   "start_s": 1491.099,
+   "end_s": 1493.279,
+   "text": "along with all related memories,"
+  },
+  {
+   "n": 465,
+   "start_s": 1493.359,
+   "end_s": 1496.95,
+   "text": "during its initial reality-restructuring event,"
+  },
+  {
+   "n": 466,
+   "start_s": 1497.03,
+   "end_s": 1499.174,
+   "text": "and manufactured the supposed existence"
+  },
+  {
+   "n": 467,
+   "start_s": 1499.254,
+   "end_s": 1503.245,
+   "text": "(and subsequent non-existence) of SCP-6820-A to distract us."
+  },
+  {
+   "n": 468,
+   "start_s": 1503.545,
+   "end_s": 1506.915,
+   "text": "It appears to have erased the access shaft to its chamber,"
+  },
+  {
+   "n": 469,
+   "start_s": 1506.995,
+   "end_s": 1510.505,
+   "text": "limiting research and investigation of its components,"
+  },
+  {
+   "n": 470,
+   "start_s": 1510.585,
+   "end_s": 1513.275,
+   "text": "immediately following the publishing"
+  },
+  {
+   "n": 471,
+   "start_s": 1513.355,
+   "end_s": 1516.025,
+   "text": "of information vital to the nature of SCP-6820-A."
+  },
+  {
+   "n": 472,
+   "start_s": 1516.445,
+   "end_s": 1519.683,
+   "text": "This could be excused as it fulfilling its function,"
+  },
+  {
+   "n": 473,
+   "start_s": 1519.763,
+   "end_s": 1523.225,
+   "text": "keeping SCP-6820-A excluded from the Noösphere — though,"
+  },
+  {
+   "n": 474,
+   "start_s": 1523.305,
+   "end_s": 1527.605,
+   "text": "the fact that our research is still intact is contradictory to this."
+  },
+  {
+   "n": 475,
+   "start_s": 1528.025,
+   "end_s": 1532.195,
+   "text": "Given that our dedication to such a project as ANTIKILL does not \"add up\","
+  },
+  {
+   "n": 476,
+   "start_s": 1532.275,
+   "end_s": 1536.655,
+   "text": "as it were, I am inclined to believe that we cannot trust the intelligent,"
+  },
+  {
+   "n": 477,
+   "start_s": 1536.735,
+   "end_s": 1538.795,
+   "text": "omniscient, omnipotent paraweapon beneath"
+  },
+  {
+   "n": 478,
+   "start_s": 1538.875,
+   "end_s": 1542.105,
+   "text": "the Foundation's central administrative facilities."
+  },
+  {
+   "n": 479,
+   "start_s": 1542.525,
+   "end_s": 1546.205,
+   "text": "Recommending immediate decommissioning of SCP-6820,"
+  },
+  {
+   "n": 480,
+   "start_s": 1546.285,
+   "end_s": 1547.645,
+   "text": "by any means necessary."
+  },
+  {
+   "n": 481,
+   "start_s": 1550.515,
+   "end_s": 1552.975,
+   "text": "Not the target, this time. The weapon."
+  },
+  {
+   "n": 482,
+   "start_s": 1553.055,
+   "end_s": 1556.815,
+   "text": "The man who ran the project to erase SCP-6820-A is now asking"
+  },
+  {
+   "n": 483,
+   "start_s": 1556.895,
+   "end_s": 1561.175,
+   "text": "for the machine itself to be destroyed, by any means necessary."
+  },
+  {
+   "n": 484,
+   "start_s": 1561.595,
+   "end_s": 1565.685,
+   "text": "Notice what Gears has done. He has put two explanations on the table."
+  },
+  {
+   "n": 485,
+   "start_s": 1565.765,
+   "end_s": 1567.915,
+   "text": "Maybe the machine invented its own target."
+  },
+  {
+   "n": 486,
+   "start_s": 1567.995,
+   "end_s": 1570.135,
+   "text": "Or maybe it is just doing its job."
+  },
+  {
+   "n": 487,
+   "start_s": 1570.215,
+   "end_s": 1572.525,
+   "text": "He admits the evidence doesn't settle it."
+  },
+  {
+   "n": 488,
+   "start_s": 1572.605,
+   "end_s": 1574.387,
+   "text": "What he's sure of is how he feels about"
+  },
+  {
+   "n": 489,
+   "start_s": 1574.467,
+   "end_s": 1576.715,
+   "text": "something he can no longer remember."
+  },
+  {
+   "n": 490,
+   "start_s": 1577.185,
+   "end_s": 1579.115,
+   "text": "That's where the first file ends."
+  },
+  {
+   "n": 491,
+   "start_s": 1579.195,
+   "end_s": 1582.575,
+   "text": "The people who built the weapon now want it destroyed."
+  },
+  {
+   "n": 492,
+   "start_s": 1582.655,
+   "end_s": 1585.905,
+   "text": "The second file is what they found when they looked closer."
+  },
+  {
+   "n": 493,
+   "start_s": 1586.025,
+   "end_s": 1588.945,
+   "text": "The second file has no date, and no author."
+  },
+  {
+   "n": 494,
+   "start_s": 1589.025,
+   "end_s": 1592.065,
+   "text": "It opens the way the first one did, with a row of labels."
+  },
+  {
+   "n": 495,
+   "start_s": 1592.145,
+   "end_s": 1594.225,
+   "text": "Almost every one of them has changed."
+  },
+  {
+   "n": 496,
+   "start_s": 1594.645,
+   "end_s": 1597.195,
+   "text": "The first file asked for Level Four clearance."
+  },
+  {
+   "n": 497,
+   "start_s": 1597.275,
+   "end_s": 1599.045,
+   "text": "This one asks for Level Six."
+  },
+  {
+   "n": 498,
+   "start_s": 1599.465,
+   "end_s": 1601.485,
+   "text": "The containment class is still Thaumiel:"
+  },
+  {
+   "n": 499,
+   "start_s": 1601.565,
+   "end_s": 1604.035,
+   "text": "an anomaly the Foundation uses as a tool."
+  },
+  {
+   "n": 500,
+   "start_s": 1604.115,
+   "end_s": 1605.385,
+   "text": "That label stayed."
+  },
+  {
+   "n": 501,
+   "start_s": 1605.805,
+   "end_s": 1607.405,
+   "text": "The one beside it did not."
+  },
+  {
+   "n": 502,
+   "start_s": 1607.485,
+   "end_s": 1610.105,
+   "text": "Drygioni, the mark of an open investigation, is gone."
+  },
+  {
+   "n": 503,
+   "start_s": 1610.185,
+   "end_s": 1612.296,
+   "text": "In its place stands Apollyon:"
+  },
+  {
+   "n": 504,
+   "start_s": 1612.376,
+   "end_s": 1615.975,
+   "text": "the class for something the Foundation cannot contain,"
+  },
+  {
+   "n": 505,
+   "start_s": 1616.055,
+   "end_s": 1618.025,
+   "text": "or expects to break loose at any moment."
+  },
+  {
+   "n": 506,
+   "start_s": 1618.445,
+   "end_s": 1622.42,
+   "text": "Disruption was Ekhi. Now it is Amida: a threat to the world as it stands,"
+  },
+  {
+   "n": 507,
+   "start_s": 1622.5,
+   "end_s": 1624.255,
+   "text": "one that demands every measure available,"
+  },
+  {
+   "n": 508,
+   "start_s": 1624.335,
+   "end_s": 1629.205,
+   "text": "with effects that could reach the whole planet, and possibly beyond."
+  },
+  {
+   "n": 509,
+   "start_s": 1629.625,
+   "end_s": 1633.425,
+   "text": "And risk was Caution, a mild danger to whoever stood nearby."
+  },
+  {
+   "n": 510,
+   "start_s": 1633.505,
+   "end_s": 1637.385,
+   "text": "Now it is Critical: harm that comes fast, or comes hard, with no way back."
+  },
+  {
+   "n": 511,
+   "start_s": 1637.805,
+   "end_s": 1639.835,
+   "text": "So the file still calls it a tool."
+  },
+  {
+   "n": 512,
+   "start_s": 1639.915,
+   "end_s": 1642.365,
+   "text": "It also calls it something no one can hold."
+  },
+  {
+   "n": 513,
+   "start_s": 1643.685,
+   "end_s": 1645.425,
+   "text": "The procedures don't ease into it."
+  },
+  {
+   "n": 514,
+   "start_s": 1645.505,
+   "end_s": 1650.565,
+   "text": "SCP-6820 is to be shut down, or destroyed, or both, as soon as possible."
+  },
+  {
+   "n": 515,
+   "start_s": 1650.985,
+   "end_s": 1653.655,
+   "text": "And in the same breath, they admit they can't."
+  },
+  {
+   "n": 516,
+   "start_s": 1653.735,
+   "end_s": 1657.885,
+   "text": "Nothing the Foundation has can switch it off, or even slow it down."
+  },
+  {
+   "n": 517,
+   "start_s": 1657.965,
+   "end_s": 1662.045,
+   "text": "All they can do is damage its structure, and the damage never lasts."
+  },
+  {
+   "n": 518,
+   "start_s": 1662.465,
+   "end_s": 1665.815,
+   "text": "Project ANTIKILL is over. The file calls it deprecated."
+  },
+  {
+   "n": 519,
+   "start_s": 1665.895,
+   "end_s": 1669.135,
+   "text": "In its place, a new project is founded, and given a new name."
+  },
+  {
+   "n": 520,
+   "start_s": 1669.215,
+   "end_s": 1670.015,
+   "text": "OVERKILL."
+  },
+  {
+   "n": 521,
+   "start_s": 1672.255,
+   "end_s": 1673.935,
+   "text": "Its staff come from ANTIKILL,"
+  },
+  {
+   "n": 522,
+   "start_s": 1674.015,
+   "end_s": 1677.455,
+   "text": "and it now runs every attempt to neutralize the weapon."
+  },
+  {
+   "n": 523,
+   "start_s": 1677.535,
+   "end_s": 1680.975,
+   "text": "Administration puts virtually unlimited resources behind it."
+  },
+  {
+   "n": 524,
+   "start_s": 1681.395,
+   "end_s": 1684.305,
+   "text": "But almost no one may know OVERKILL exists."
+  },
+  {
+   "n": 525,
+   "start_s": 1684.385,
+   "end_s": 1686.005,
+   "text": "Only those who need to."
+  },
+  {
+   "n": 526,
+   "start_s": 1686.085,
+   "end_s": 1689.615,
+   "text": "The fewer minds that hold it, the less it crosses into the Noosphere."
+  },
+  {
+   "n": 527,
+   "start_s": 1690.035,
+   "end_s": 1691.375,
+   "text": "Then comes the defense."
+  },
+  {
+   "n": 528,
+   "start_s": 1691.455,
+   "end_s": 1696.135,
+   "text": "Outside the chamber, the Foundation has set up thirteen PH-GOS units,"
+  },
+  {
+   "n": 529,
+   "start_s": 1696.215,
+   "end_s": 1700.105,
+   "text": "the same kind of reality anchor that forms the weapon's own Section B."
+  },
+  {
+   "n": 530,
+   "start_s": 1700.185,
+   "end_s": 1703.585,
+   "text": "Their job is to limit how far the weapon can reach into reality,"
+  },
+  {
+   "n": 531,
+   "start_s": 1703.665,
+   "end_s": 1705.315,
+   "text": "and to fight Section B itself."
+  },
+  {
+   "n": 532,
+   "start_s": 1705.735,
+   "end_s": 1710.105,
+   "text": "Section B was the weapon's hands, the part built to rewrite reality."
+  },
+  {
+   "n": 533,
+   "start_s": 1710.185,
+   "end_s": 1713.635,
+   "text": "Now the Foundation has built thirteen more, to push back against it."
+  },
+  {
+   "n": 534,
+   "start_s": 1713.715,
+   "end_s": 1716.955,
+   "text": "The file shows one of them: PH-GOS, Mark Two."
+  },
+  {
+   "n": 535,
+   "start_s": 1717.375,
+   "end_s": 1719.745,
+   "text": "The array has to be watched without a break."
+  },
+  {
+   "n": 536,
+   "start_s": 1719.825,
+   "end_s": 1723.575,
+   "text": "A dedicated OVERKILL team repairs and adjusts it on the spot,"
+  },
+  {
+   "n": 537,
+   "start_s": 1723.655,
+   "end_s": 1726.445,
+   "text": "hardware or software, whenever it's needed."
+  },
+  {
+   "n": 538,
+   "start_s": 1726.525,
+   "end_s": 1730.755,
+   "text": "Every malfunction, every interference with the Sinks, is written down."
+  },
+  {
+   "n": 539,
+   "start_s": 1731.175,
+   "end_s": 1734.105,
+   "text": "And every document about SCP-6820, and about both projects,"
+  },
+  {
+   "n": 540,
+   "start_s": 1734.185,
+   "end_s": 1737.55,
+   "text": "is uploaded to a backup outside this universe:"
+  },
+  {
+   "n": 541,
+   "start_s": 1737.63,
+   "end_s": 1740.287,
+   "text": "Extra-Universal Backup Mechanism Delta."
+  },
+  {
+   "n": 542,
+   "start_s": 1740.367,
+   "end_s": 1744.735,
+   "text": "The reason given is short. To avoid further risk of information loss."
+  },
+  {
+   "n": 543,
+   "start_s": 1745.155,
+   "end_s": 1747.535,
+   "text": "Further. Information has already been lost."
+  },
+  {
+   "n": 544,
+   "start_s": 1747.955,
+   "end_s": 1749.632,
+   "text": "On the side, they are to chase any"
+  },
+  {
+   "n": 545,
+   "start_s": 1749.712,
+   "end_s": 1752.525,
+   "text": "improvement to reality anchors they can find."
+  },
+  {
+   "n": 546,
+   "start_s": 1752.605,
+   "end_s": 1755.205,
+   "text": "Because without one, the file predicts,"
+  },
+  {
+   "n": 547,
+   "start_s": 1755.285,
+   "end_s": 1758.715,
+   "text": "the weapon's central systems will mutate beyond any containment."
+  },
+  {
+   "n": 548,
+   "start_s": 1758.795,
+   "end_s": 1761.535,
+   "text": "The limit it gives is eighteen weeks, at most."
+  },
+  {
+   "n": 549,
+   "start_s": 1762.855,
+   "end_s": 1766.735,
+   "text": "And if the Sinks fail? The procedures have an answer for that too."
+  },
+  {
+   "n": 550,
+   "start_s": 1767.155,
+   "end_s": 1768.455,
+   "text": "If most of them go critical,"
+  },
+  {
+   "n": 551,
+   "start_s": 1768.535,
+   "end_s": 1772.305,
+   "text": "or stop working, at the same time, everyone abandons the chamber."
+  },
+  {
+   "n": 552,
+   "start_s": 1772.385,
+   "end_s": 1775.715,
+   "text": "Every termination effort in progress stops at once."
+  },
+  {
+   "n": 553,
+   "start_s": 1775.795,
+   "end_s": 1779.635,
+   "text": "They must not provoke the weapon, or suffer the effects of its RAGE-STATE."
+  },
+  {
+   "n": 554,
+   "start_s": 1779.935,
+   "end_s": 1780.667,
+   "text": "Suffer."
+  },
+  {
+   "n": 555,
+   "start_s": 1780.747,
+   "end_s": 1782.767,
+   "text": "Then the valves are turned."
+  },
+  {
+   "n": 556,
+   "start_s": 1782.847,
+   "end_s": 1786.527,
+   "text": "Every fluid line is redirected into the central computing node,"
+  },
+  {
+   "n": 557,
+   "start_s": 1786.607,
+   "end_s": 1789.187,
+   "text": "and the node is flooded with hydrochloric acid,"
+  },
+  {
+   "n": 558,
+   "start_s": 1789.267,
+   "end_s": 1793.147,
+   "text": "until its main computing systems are under, and can no longer work."
+  },
+  {
+   "n": 559,
+   "start_s": 1793.567,
+   "end_s": 1795.257,
+   "text": "That buys a short window."
+  },
+  {
+   "n": 560,
+   "start_s": 1795.337,
+   "end_s": 1798.617,
+   "text": "While the weapon is busy taking the new material into itself,"
+  },
+  {
+   "n": 561,
+   "start_s": 1798.697,
+   "end_s": 1800.247,
+   "text": "the team rebuilds the Sinks."
+  },
+  {
+   "n": 562,
+   "start_s": 1800.667,
+   "end_s": 1804.155,
+   "text": "And they can't do it often. The file says to use it sparingly,"
+  },
+  {
+   "n": 563,
+   "start_s": 1804.235,
+   "end_s": 1807.737,
+   "text": "so that whatever the weapon has adapted for the moment is lost again"
+  },
+  {
+   "n": 564,
+   "start_s": 1807.817,
+   "end_s": 1809.875,
+   "text": "before the next RAGE-STATE."
+  },
+  {
+   "n": 565,
+   "start_s": 1810.175,
+   "end_s": 1810.975,
+   "text": "Anguish."
+  },
+  {
+   "n": 566,
+   "start_s": 1811.115,
+   "end_s": 1814.195,
+   "text": "Use the acid too often, and the weapon keeps what it learns."
+  },
+  {
+   "n": 567,
+   "start_s": 1814.615,
+   "end_s": 1817.935,
+   "text": "Below the procedures, the file attaches a piece of recent footage."
+  },
+  {
+   "n": 568,
+   "start_s": 1818.015,
+   "end_s": 1820.473,
+   "text": "Its caption reads: Section A, in RAGE-STATE."
+  },
+  {
+   "n": 569,
+   "start_s": 1820.773,
+   "end_s": 1821.548,
+   "text": "Witness."
+  },
+  {
+   "n": 570,
+   "start_s": 1821.628,
+   "end_s": 1825.158,
+   "text": "Three times now, the procedures have used that word, RAGE-STATE,"
+  },
+  {
+   "n": 571,
+   "start_s": 1825.238,
+   "end_s": 1827.328,
+   "text": "and not once have they said what it is."
+  },
+  {
+   "n": 572,
+   "start_s": 1827.408,
+   "end_s": 1832.478,
+   "text": "And each time, beside it, a footnote has appeared, a single word in red."
+  },
+  {
+   "n": 573,
+   "start_s": 1832.558,
+   "end_s": 1834.628,
+   "text": "Nothing here says who put them there."
+  },
+  {
+   "n": 574,
+   "start_s": 1835.998,
+   "end_s": 1839.078,
+   "text": "Then the file describes what is living under Site One now."
+  },
+  {
+   "n": 575,
+   "start_s": 1839.498,
+   "end_s": 1844.018,
+   "text": "SCP-6820 is, in its words, a superintelligent, autonomous eigenweapon."
+  },
+  {
+   "n": 576,
+   "start_s": 1844.098,
+   "end_s": 1847.178,
+   "text": "It inhabits a colossal facility that keeps itself running,"
+  },
+  {
+   "n": 577,
+   "start_s": 1847.258,
+   "end_s": 1850.458,
+   "text": "beneath Secure Administration Site One."
+  },
+  {
+   "n": 578,
+   "start_s": 1850.878,
+   "end_s": 1854.838,
+   "text": "It has a PH-GOS of its own, its own way to rewrite reality,"
+  },
+  {
+   "n": 579,
+   "start_s": 1854.918,
+   "end_s": 1857.938,
+   "text": "and that alone ranks it as a Class Nine reality-bender."
+  },
+  {
+   "n": 580,
+   "start_s": 1858.358,
+   "end_s": 1861.853,
+   "text": "It was built to run forever: to keep SCP-6820-A from existing,"
+  },
+  {
+   "n": 581,
+   "start_s": 1861.933,
+   "end_s": 1863.767,
+   "text": "by inventing creative solutions"
+  },
+  {
+   "n": 582,
+   "start_s": 1863.847,
+   "end_s": 1867.008,
+   "text": "and adaptations to any threat from outside."
+  },
+  {
+   "n": 583,
+   "start_s": 1867.088,
+   "end_s": 1870.528,
+   "text": "Creativity simulations were already on Section D's list,"
+  },
+  {
+   "n": 584,
+   "start_s": 1870.608,
+   "end_s": 1871.998,
+   "text": "back in two thousand six."
+  },
+  {
+   "n": 585,
+   "start_s": 1872.418,
+   "end_s": 1875.378,
+   "text": "Its computing power exceeds the human brain."
+  },
+  {
+   "n": 586,
+   "start_s": 1875.458,
+   "end_s": 1878.058,
+   "text": "So part of it is stored outside the Noosphere,"
+  },
+  {
+   "n": 587,
+   "start_s": 1878.138,
+   "end_s": 1881.538,
+   "text": "outside the set of ideas human beings are capable of having."
+  },
+  {
+   "n": 588,
+   "start_s": 1881.958,
+   "end_s": 1885.434,
+   "text": "And that, the file says, has left it partly corrupted."
+  },
+  {
+   "n": 589,
+   "start_s": 1885.514,
+   "end_s": 1886.658,
+   "text": "By SCP-6820-A."
+  },
+  {
+   "n": 590,
+   "start_s": 1887.078,
+   "end_s": 1891.618,
+   "text": "Go back to that first meeting. Genevieve said the concept was so large"
+  },
+  {
+   "n": 591,
+   "start_s": 1891.698,
+   "end_s": 1894.638,
+   "text": "that it only partly overlapped with human thought."
+  },
+  {
+   "n": 592,
+   "start_s": 1894.718,
+   "end_s": 1898.338,
+   "text": "Take it out of human thought, said Gears, and there's no risk."
+  },
+  {
+   "n": 593,
+   "start_s": 1898.418,
+   "end_s": 1901.578,
+   "text": "Her answer was careful. As far as we understand it."
+  },
+  {
+   "n": 594,
+   "start_s": 1901.998,
+   "end_s": 1905.861,
+   "text": "Which brings back the first question the first file asked."
+  },
+  {
+   "n": 595,
+   "start_s": 1905.941,
+   "end_s": 1909.078,
+   "text": "What was SCP-6820-A? This time, the file answers."
+  },
+  {
+   "n": 596,
+   "start_s": 1909.498,
+   "end_s": 1911.338,
+   "text": "It shows it first as a picture."
+  },
+  {
+   "n": 597,
+   "start_s": 1911.418,
+   "end_s": 1915.483,
+   "text": "The caption calls it a visualization of SCP-6820-A's memeplex:"
+  },
+  {
+   "n": 598,
+   "start_s": 1915.563,
+   "end_s": 1918.958,
+   "text": "the largest cross-section a human can comprehend."
+  },
+  {
+   "n": 599,
+   "start_s": 1919.378,
+   "end_s": 1923.688,
+   "text": "Then in words. SCP-6820-A is \"an extremely dense thought.\" A memeplex,"
+  },
+  {
+   "n": 600,
+   "start_s": 1923.768,
+   "end_s": 1927.908,
+   "text": "a tightly bound web of ideas, built around hatred, and hyper-logical."
+  },
+  {
+   "n": 601,
+   "start_s": 1927.988,
+   "end_s": 1929.348,
+   "text": "Roughly, the file says,"
+  },
+  {
+   "n": 602,
+   "start_s": 1929.428,
+   "end_s": 1933.578,
+   "text": "it can be described as \"the difference between life and death.\""
+  },
+  {
+   "n": 603,
+   "start_s": 1933.998,
+   "end_s": 1935.728,
+   "text": "And it means that precisely."
+  },
+  {
+   "n": 604,
+   "start_s": 1935.808,
+   "end_s": 1938.925,
+   "text": "SCP-6820-A is an exact description of what it takes"
+  },
+  {
+   "n": 605,
+   "start_s": 1939.005,
+   "end_s": 1942.478,
+   "text": "for any arrangement of particles to count as alive."
+  },
+  {
+   "n": 606,
+   "start_s": 1942.558,
+   "end_s": 1945.318,
+   "text": "And, on the other side, as dead, or inanimate."
+  },
+  {
+   "n": 607,
+   "start_s": 1945.738,
+   "end_s": 1948.408,
+   "text": "Inside that description sit smaller ideas."
+  },
+  {
+   "n": 608,
+   "start_s": 1948.488,
+   "end_s": 1951.598,
+   "text": "The file names five, and warns the list is not complete."
+  },
+  {
+   "n": 609,
+   "start_s": 1952.018,
+   "end_s": 1955.058,
+   "text": "A process, in theory, for reversing entropy,"
+  },
+  {
+   "n": 610,
+   "start_s": 1955.138,
+   "end_s": 1958.938,
+   "text": "the slide of everything toward disorder, on a large scale, in one place."
+  },
+  {
+   "n": 611,
+   "start_s": 1959.358,
+   "end_s": 1961.798,
+   "text": "The particular physical properties of hatred."
+  },
+  {
+   "n": 612,
+   "start_s": 1962.218,
+   "end_s": 1964.798,
+   "text": "The molecular structure of hydrochloric acid."
+  },
+  {
+   "n": 613,
+   "start_s": 1964.878,
+   "end_s": 1968.078,
+   "text": "The same acid the procedures pour into the weapon's core."
+  },
+  {
+   "n": 614,
+   "start_s": 1968.498,
+   "end_s": 1969.818,
+   "text": "The quality of \"adaptiveness.\""
+  },
+  {
+   "n": 615,
+   "start_s": 1970.238,
+   "end_s": 1972.418,
+   "text": "And the state of being \"vaguely-reptilian.\""
+  },
+  {
+   "n": 616,
+   "start_s": 1972.838,
+   "end_s": 1974.418,
+   "text": "A week after the activation,"
+  },
+  {
+   "n": 617,
+   "start_s": 1974.498,
+   "end_s": 1978.648,
+   "text": "the pattern pulled from the weapon's core looked most like a reptile."
+  },
+  {
+   "n": 618,
+   "start_s": 1978.728,
+   "end_s": 1981.558,
+   "text": "Now the word is written into the concept itself."
+  },
+  {
+   "n": 619,
+   "start_s": 1981.978,
+   "end_s": 1985.358,
+   "text": "And hatred. The first file listed universal hatred of SCP-6820-A"
+  },
+  {
+   "n": 620,
+   "start_s": 1985.438,
+   "end_s": 1990.618,
+   "text": "as something to investigate. Gears marked it inconclusive."
+  },
+  {
+   "n": 621,
+   "start_s": 1990.698,
+   "end_s": 1993.836,
+   "text": "Here, hatred is one of the things SCP-6820-A is made of."
+  },
+  {
+   "n": 622,
+   "start_s": 1993.916,
+   "end_s": 1998.118,
+   "text": "Whether that is why everyone hated it, the file does not say."
+  },
+  {
+   "n": 623,
+   "start_s": 1999.488,
+   "end_s": 2003.044,
+   "text": "For much of known history, the file says, SCP-6820-A had a body:"
+  },
+  {
+   "n": 624,
+   "start_s": 2003.124,
+   "end_s": 2004.892,
+   "text": "an essophysical embodiment,"
+  },
+  {
+   "n": 625,
+   "start_s": 2004.972,
+   "end_s": 2008.388,
+   "text": "an idea given a physical shape, out in the real world."
+  },
+  {
+   "n": 626,
+   "start_s": 2008.808,
+   "end_s": 2011.928,
+   "text": "And nothing could end it, because it was neither alive nor dead."
+  },
+  {
+   "n": 627,
+   "start_s": 2012.008,
+   "end_s": 2014.968,
+   "text": "How do you kill the line between the two?"
+  },
+  {
+   "n": 628,
+   "start_s": 2015.438,
+   "end_s": 2018.818,
+   "text": "That lasted until the day the weapon tore it out of the Noosphere."
+  },
+  {
+   "n": 629,
+   "start_s": 2019.238,
+   "end_s": 2021.498,
+   "text": "Since then, the weapon's core has kept advancing,"
+  },
+  {
+   "n": 630,
+   "start_s": 2021.578,
+   "end_s": 2024.408,
+   "text": "until its \"mental\" capacity far exceeds a human's."
+  },
+  {
+   "n": 631,
+   "start_s": 2024.488,
+   "end_s": 2027.078,
+   "text": "And that, the file says, has made it prey."
+  },
+  {
+   "n": 632,
+   "start_s": 2027.498,
+   "end_s": 2029.808,
+   "text": "Prey to what the file calls \"foreign"
+  },
+  {
+   "n": 633,
+   "start_s": 2029.888,
+   "end_s": 2032.318,
+   "text": "ideatic predators.\" Predators made of ideas,"
+  },
+  {
+   "n": 634,
+   "start_s": 2032.398,
+   "end_s": 2036.418,
+   "text": "from outside human thought. SCP-6820-A is one of them."
+  },
+  {
+   "n": 635,
+   "start_s": 2036.838,
+   "end_s": 2039.788,
+   "text": "And SCP-6820-A does not hold still."
+  },
+  {
+   "n": 636,
+   "start_s": 2039.868,
+   "end_s": 2042.054,
+   "text": "Its conceptual fabric adapts, and mutates fast,"
+  },
+  {
+   "n": 637,
+   "start_s": 2042.134,
+   "end_s": 2046.578,
+   "text": "and every change puts the machine under heavy computational strain."
+  },
+  {
+   "n": 638,
+   "start_s": 2046.998,
+   "end_s": 2049.938,
+   "text": "Left unchecked, that strain opens a weak moment."
+  },
+  {
+   "n": 639,
+   "start_s": 2050.018,
+   "end_s": 2052.381,
+   "text": "In that moment, SCP-6820-A can corrupt"
+  },
+  {
+   "n": 640,
+   "start_s": 2052.461,
+   "end_s": 2055.288,
+   "text": "the part of the machine's intelligence"
+  },
+  {
+   "n": 641,
+   "start_s": 2055.368,
+   "end_s": 2057.098,
+   "text": "that thinks beyond human ideas."
+  },
+  {
+   "n": 642,
+   "start_s": 2057.517,
+   "end_s": 2060.297,
+   "text": "When that happens, the central node sends out an error."
+  },
+  {
+   "n": 643,
+   "start_s": 2060.377,
+   "end_s": 2062.421,
+   "text": "The file gives its name: RAGE-STATE EVENT."
+  },
+  {
+   "n": 644,
+   "start_s": 2062.721,
+   "end_s": 2063.521,
+   "text": "Despair."
+  },
+  {
+   "n": 645,
+   "start_s": 2063.619,
+   "end_s": 2066.809,
+   "text": "Then the machine begins rewriting reality around itself."
+  },
+  {
+   "n": 646,
+   "start_s": 2066.889,
+   "end_s": 2069.779,
+   "text": "The changes adapt, and, in the file's words,"
+  },
+  {
+   "n": 647,
+   "start_s": 2069.859,
+   "end_s": 2072.379,
+   "text": "they are \"directly prejudicial to life.\" It is the same"
+  },
+  {
+   "n": 648,
+   "start_s": 2072.459,
+   "end_s": 2076.659,
+   "text": "phrase Gears used for the thing he could no longer remember."
+  },
+  {
+   "n": 649,
+   "start_s": 2077.079,
+   "end_s": 2078.359,
+   "text": "And at the same moments,"
+  },
+  {
+   "n": 650,
+   "start_s": 2078.439,
+   "end_s": 2082.229,
+   "text": "Site One's secure database is corrupted, beyond repair."
+  },
+  {
+   "n": 651,
+   "start_s": 2082.309,
+   "end_s": 2085.819,
+   "text": "The archive that sat in the weapon's own blueprint, as Section G."
+  },
+  {
+   "n": 652,
+   "start_s": 2086.239,
+   "end_s": 2088.199,
+   "text": "That is what the Sinks are holding back."
+  },
+  {
+   "n": 653,
+   "start_s": 2088.279,
+   "end_s": 2089.999,
+   "text": "That is what the acid is for."
+  },
+  {
+   "n": 654,
+   "start_s": 2090.419,
+   "end_s": 2093.729,
+   "text": "Then the paragraph goes on, and something changes."
+  },
+  {
+   "n": 655,
+   "start_s": 2093.809,
+   "end_s": 2098.269,
+   "text": "The spacing breaks apart. Some of the words switch to a different type,"
+  },
+  {
+   "n": 656,
+   "start_s": 2098.349,
+   "end_s": 2100.379,
+   "text": "as if someone else were at the keyboard."
+  },
+  {
+   "n": 657,
+   "start_s": 2100.799,
+   "end_s": 2102.569,
+   "text": "When perceived at the correct angle,"
+  },
+  {
+   "n": 658,
+   "start_s": 2102.649,
+   "end_s": 2106.539,
+   "text": "SCP-6820-A is loathsome, disgusting, and malevolent."
+  },
+  {
+   "n": 659,
+   "start_s": 2106.959,
+   "end_s": 2110.859,
+   "text": "And beneath it, pushed to the right edge of the page, one more line."
+  },
+  {
+   "n": 660,
+   "start_s": 2111.279,
+   "end_s": 2112.339,
+   "text": "It must be destroyed."
+  },
+  {
+   "n": 661,
+   "start_s": 2112.759,
+   "end_s": 2113.491,
+   "text": "Mutual."
+  },
+  {
+   "n": 662,
+   "start_s": 2113.571,
+   "end_s": 2116.571,
+   "text": "The weapon was built to destroy SCP-6820-A."
+  },
+  {
+   "n": 663,
+   "start_s": 2116.651,
+   "end_s": 2119.271,
+   "text": "Now the weapon itself must be destroyed."
+  },
+  {
+   "n": 664,
+   "start_s": 2119.351,
+   "end_s": 2121.931,
+   "text": "The pages that follow record how they tried."
+  },
+  {
+   "n": 665,
+   "start_s": 2122.051,
+   "end_s": 2125.311,
+   "text": "The weapon now carries the very thing it was built to erase."
+  },
+  {
+   "n": 666,
+   "start_s": 2125.391,
+   "end_s": 2129.661,
+   "text": "Before SCP-6820-A can spread any further through it,"
+  },
+  {
+   "n": 667,
+   "start_s": 2129.741,
+   "end_s": 2131.351,
+   "text": "the weapon must be destroyed."
+  },
+  {
+   "n": 668,
+   "start_s": 2131.771,
+   "end_s": 2134.851,
+   "text": "They try six times, and the file dates none of them."
+  },
+  {
+   "n": 669,
+   "start_s": 2134.931,
+   "end_s": 2137.271,
+   "text": "The first time, they come armed with a picture."
+  },
+  {
+   "n": 670,
+   "start_s": 2137.691,
+   "end_s": 2141.331,
+   "text": "SCP-2140 is an emblem. According to its own file, anyone"
+  },
+  {
+   "n": 671,
+   "start_s": 2141.411,
+   "end_s": 2145.471,
+   "text": "who sees all of it turns out to be a loyal Foundation employee,"
+  },
+  {
+   "n": 672,
+   "start_s": 2145.551,
+   "end_s": 2148.481,
+   "text": "with the right clearance. And always has been."
+  },
+  {
+   "n": 673,
+   "start_s": 2148.561,
+   "end_s": 2150.851,
+   "text": "Their past rewrites itself to match."
+  },
+  {
+   "n": 674,
+   "start_s": 2151.271,
+   "end_s": 2154.731,
+   "text": "They alter one version of that emblem, and aim it at the weapon."
+  },
+  {
+   "n": 675,
+   "start_s": 2154.811,
+   "end_s": 2158.286,
+   "text": "If it works, SCP-6820 will always have been D-Class:"
+  },
+  {
+   "n": 676,
+   "start_s": 2158.366,
+   "end_s": 2162.801,
+   "text": "the expendable personnel at the very bottom of the Foundation."
+  },
+  {
+   "n": 677,
+   "start_s": 2162.881,
+   "end_s": 2164.807,
+   "text": "The plan counts on a hard-coded directive"
+  },
+  {
+   "n": 678,
+   "start_s": 2164.887,
+   "end_s": 2167.691,
+   "text": "to obey the Foundation's own bureaucracy."
+  },
+  {
+   "n": 679,
+   "start_s": 2168.161,
+   "end_s": 2170.571,
+   "text": "They project it onto the far wall of the chamber,"
+  },
+  {
+   "n": 680,
+   "start_s": 2170.651,
+   "end_s": 2174.161,
+   "text": "in clear view of Section B's internal observation lens."
+  },
+  {
+   "n": 681,
+   "start_s": 2174.631,
+   "end_s": 2177.151,
+   "text": "The panels on Section A's surface begin to flutter."
+  },
+  {
+   "n": 682,
+   "start_s": 2177.231,
+   "end_s": 2179.541,
+   "text": "Something is moving inside the core."
+  },
+  {
+   "n": 683,
+   "start_s": 2179.621,
+   "end_s": 2182.431,
+   "text": "Moments later, a lower panel swings outward."
+  },
+  {
+   "n": 684,
+   "start_s": 2182.851,
+   "end_s": 2185.011,
+   "text": "Out marches an organized force of tall,"
+  },
+  {
+   "n": 685,
+   "start_s": 2185.091,
+   "end_s": 2187.631,
+   "text": "malformed, pale-skinned humanoid creatures."
+  },
+  {
+   "n": 686,
+   "start_s": 2187.711,
+   "end_s": 2190.751,
+   "text": "They wear orange jumpsuits. The color D-Class wear."
+  },
+  {
+   "n": 687,
+   "start_s": 2191.171,
+   "end_s": 2193.231,
+   "text": "Each carries tools and supplies."
+  },
+  {
+   "n": 688,
+   "start_s": 2193.311,
+   "end_s": 2197.281,
+   "text": "Together they weld a massive insignia onto the side facing the camera,"
+  },
+  {
+   "n": 689,
+   "start_s": 2197.361,
+   "end_s": 2201.671,
+   "text": "with no sign of caution, and no sign that they care whether they live."
+  },
+  {
+   "n": 690,
+   "start_s": 2201.751,
+   "end_s": 2205.391,
+   "text": "When they finish, the extra workers file back into the core."
+  },
+  {
+   "n": 691,
+   "start_s": 2205.811,
+   "end_s": 2209.551,
+   "text": "The insignia turns out to be another version of SCP-2140."
+  },
+  {
+   "n": 692,
+   "start_s": 2209.631,
+   "end_s": 2212.291,
+   "text": "One no member of the Foundation has ever seen."
+  },
+  {
+   "n": 693,
+   "start_s": 2212.371,
+   "end_s": 2215.931,
+   "text": "Because everyone who looks at it is, verifiably, a civilian."
+  },
+  {
+   "n": 694,
+   "start_s": 2216.351,
+   "end_s": 2218.783,
+   "text": "Language systems built to resist this kind"
+  },
+  {
+   "n": 695,
+   "start_s": 2218.863,
+   "end_s": 2222.571,
+   "text": "of effect manage to read part of it. Archaic Daevite script."
+  },
+  {
+   "n": 696,
+   "start_s": 2222.651,
+   "end_s": 2224.831,
+   "text": "It translates, roughly, as \"one who sees.\""
+  },
+  {
+   "n": 697,
+   "start_s": 2225.251,
+   "end_s": 2226.051,
+   "text": "Invariable."
+  },
+  {
+   "n": 698,
+   "start_s": 2226.231,
+   "end_s": 2228.299,
+   "text": "Then parts of the weapon's metadata"
+  },
+  {
+   "n": 699,
+   "start_s": 2228.379,
+   "end_s": 2230.651,
+   "text": "that no one could ever read become visible."
+  },
+  {
+   "n": 700,
+   "start_s": 2230.731,
+   "end_s": 2235.307,
+   "text": "They agree with what other documents had already claimed."
+  },
+  {
+   "n": 701,
+   "start_s": 2235.387,
+   "end_s": 2239.591,
+   "text": "SCP-6820 occupies, and has always occupied, the position of O5-8."
+  },
+  {
+   "n": 702,
+   "start_s": 2240.011,
+   "end_s": 2241.101,
+   "text": "O5-Eight."
+  },
+  {
+   "n": 703,
+   "start_s": 2241.181,
+   "end_s": 2245.651,
+   "text": "The Overseer the first file named as the project's leader, beside Gears."
+  },
+  {
+   "n": 704,
+   "start_s": 2245.731,
+   "end_s": 2248.089,
+   "text": "The advisor at that black desk in two thousand six,"
+  },
+  {
+   "n": 705,
+   "start_s": 2248.169,
+   "end_s": 2251.451,
+   "text": "who was already objecting when the recording began."
+  },
+  {
+   "n": 706,
+   "start_s": 2251.871,
+   "end_s": 2254.381,
+   "text": "Later, a scientist is found inside Site One."
+  },
+  {
+   "n": 707,
+   "start_s": 2254.461,
+   "end_s": 2257.701,
+   "text": "A civilian, holding a blank ID card: E-Class, clearance level zero."
+  },
+  {
+   "n": 708,
+   "start_s": 2257.781,
+   "end_s": 2260.118,
+   "text": "The trespasser's memory is wiped,"
+  },
+  {
+   "n": 709,
+   "start_s": 2260.198,
+   "end_s": 2262.851,
+   "text": "and they are released back into the public."
+  },
+  {
+   "n": 710,
+   "start_s": 2263.321,
+   "end_s": 2265.671,
+   "text": "The file doesn't say who that scientist was."
+  },
+  {
+   "n": 711,
+   "start_s": 2265.751,
+   "end_s": 2269.251,
+   "text": "It doesn't say what this means for the Eight who sat at that desk."
+  },
+  {
+   "n": 712,
+   "start_s": 2269.331,
+   "end_s": 2273.171,
+   "text": "Gears once wondered if the weapon had written itself into the past."
+  },
+  {
+   "n": 713,
+   "start_s": 2273.251,
+   "end_s": 2276.481,
+   "text": "Its own records now say it was always there."
+  },
+  {
+   "n": 714,
+   "start_s": 2277.801,
+   "end_s": 2281.649,
+   "text": "So they turn to information. The plan is to upload a verbal description"
+  },
+  {
+   "n": 715,
+   "start_s": 2281.729,
+   "end_s": 2284.481,
+   "text": "of an infohazard into the central node,"
+  },
+  {
+   "n": 716,
+   "start_s": 2284.561,
+   "end_s": 2286.321,
+   "text": "and disable everything inside it."
+  },
+  {
+   "n": 717,
+   "start_s": 2286.741,
+   "end_s": 2289.971,
+   "text": "The file never writes that infohazard's name."
+  },
+  {
+   "n": 718,
+   "start_s": 2290.051,
+   "end_s": 2292.451,
+   "text": "Only a row of dots, split by bars. Count them."
+  },
+  {
+   "n": 719,
+   "start_s": 2292.531,
+   "end_s": 2293.561,
+   "text": "Two. Five. Two. One."
+  },
+  {
+   "n": 720,
+   "start_s": 2293.981,
+   "end_s": 2295.501,
+   "text": "SCP-2521."
+  },
+  {
+   "n": 721,
+   "start_s": 2295.921,
+   "end_s": 2298.691,
+   "text": "Its own file has almost no words in it."
+  },
+  {
+   "n": 722,
+   "start_s": 2298.771,
+   "end_s": 2300.921,
+   "text": "Everything is drawn in pictures."
+  },
+  {
+   "n": 723,
+   "start_s": 2301.001,
+   "end_s": 2303.881,
+   "text": "Because whenever information about it is written down, saved,"
+  },
+  {
+   "n": 724,
+   "start_s": 2303.961,
+   "end_s": 2307.991,
+   "text": "or spoken aloud, it comes to take that information away."
+  },
+  {
+   "n": 725,
+   "start_s": 2308.071,
+   "end_s": 2310.551,
+   "text": "In the file's drawings, a tall black figure trailing dark"
+  },
+  {
+   "n": 726,
+   "start_s": 2310.631,
+   "end_s": 2314.961,
+   "text": "tendrils appears behind whoever wrote it, and takes them too."
+  },
+  {
+   "n": 727,
+   "start_s": 2315.381,
+   "end_s": 2320.201,
+   "text": "So this plan is an invitation. Describe it in words, inside the machine."
+  },
+  {
+   "n": 728,
+   "start_s": 2320.281,
+   "end_s": 2321.681,
+   "text": "And let it come for the machine."
+  },
+  {
+   "n": 729,
+   "start_s": 2322.101,
+   "end_s": 2324.041,
+   "text": "Just getting back into the central node"
+  },
+  {
+   "n": 730,
+   "start_s": 2324.121,
+   "end_s": 2326.701,
+   "text": "takes more than sixty hours of decryption."
+  },
+  {
+   "n": 731,
+   "start_s": 2326.781,
+   "end_s": 2328.701,
+   "text": "Then the upload goes through."
+  },
+  {
+   "n": 732,
+   "start_s": 2329.121,
+   "end_s": 2333.351,
+   "text": "Thirty seconds later, a dark cloud begins pouring from the core's poles."
+  },
+  {
+   "n": 733,
+   "start_s": 2333.431,
+   "end_s": 2336.301,
+   "text": "It grows slowly, until it swallows the whole sphere."
+  },
+  {
+   "n": 734,
+   "start_s": 2336.721,
+   "end_s": 2338.59,
+   "text": "Inside the cloud, the sensors pick up"
+  },
+  {
+   "n": 735,
+   "start_s": 2338.67,
+   "end_s": 2341.281,
+   "text": "several vaguely-reptilian vocalizations."
+  },
+  {
+   "n": 736,
+   "start_s": 2341.701,
+   "end_s": 2345.461,
+   "text": "Along with audio disruptions that match SCP-2521's effects."
+  },
+  {
+   "n": 737,
+   "start_s": 2345.541,
+   "end_s": 2348.801,
+   "text": "The weapon returns an error. RAGE-STATE EVENT."
+  },
+  {
+   "n": 738,
+   "start_s": 2349.221,
+   "end_s": 2349.953,
+   "text": "Vain."
+  },
+  {
+   "n": 739,
+   "start_s": 2350.033,
+   "end_s": 2352.873,
+   "text": "For about four hours, it doesn't respond."
+  },
+  {
+   "n": 740,
+   "start_s": 2352.953,
+   "end_s": 2356.473,
+   "text": "In that time, black, tentacle-like protrusions wrap around"
+  },
+  {
+   "n": 741,
+   "start_s": 2356.553,
+   "end_s": 2360.227,
+   "text": "four of the PH-GOS units and drag them several meters into the ground,"
+  },
+  {
+   "n": 742,
+   "start_s": 2360.307,
+   "end_s": 2362.813,
+   "text": "destroying the systems around them."
+  },
+  {
+   "n": 743,
+   "start_s": 2363.233,
+   "end_s": 2367.873,
+   "text": "The tentacles dissolve once SCP-2521 is ejected from the node."
+  },
+  {
+   "n": 744,
+   "start_s": 2367.953,
+   "end_s": 2369.523,
+   "text": "Before it fades away, a few black,"
+  },
+  {
+   "n": 745,
+   "start_s": 2369.603,
+   "end_s": 2373.013,
+   "text": "ribbon-like fibers are seen hanging from its figure."
+  },
+  {
+   "n": 746,
+   "start_s": 2373.433,
+   "end_s": 2377.703,
+   "text": "The tentacles never come back. What stays is a change to this file itself."
+  },
+  {
+   "n": 747,
+   "start_s": 2377.783,
+   "end_s": 2383.353,
+   "text": "SCP-6820-A now has greater power over any text that describes it in words."
+  },
+  {
+   "n": 748,
+   "start_s": 2383.433,
+   "end_s": 2385.953,
+   "text": "It corrupts document metadata, adding footnotes,"
+  },
+  {
+   "n": 749,
+   "start_s": 2386.033,
+   "end_s": 2389.433,
+   "text": "and highlighting ideas that feed its own structure."
+  },
+  {
+   "n": 750,
+   "start_s": 2389.853,
+   "end_s": 2393.565,
+   "text": "Footnotes. Every red word since the second file has been one."
+  },
+  {
+   "n": 751,
+   "start_s": 2394.765,
+   "end_s": 2399.605,
+   "text": "This time, they go after SCP-6820-A itself, to force it out of the weapon."
+  },
+  {
+   "n": 752,
+   "start_s": 2400.025,
+   "end_s": 2403.194,
+   "text": "The tool is SCP-2719. Its file calls it a pointer."
+  },
+  {
+   "n": 753,
+   "start_s": 2403.274,
+   "end_s": 2407.565,
+   "text": "Aim it at something, and usually, one of two things happens."
+  },
+  {
+   "n": 754,
+   "start_s": 2407.645,
+   "end_s": 2410.745,
+   "text": "The target becomes inside. Or the target goes inside."
+  },
+  {
+   "n": 755,
+   "start_s": 2411.165,
+   "end_s": 2413.115,
+   "text": "The file never says what inside is."
+  },
+  {
+   "n": 756,
+   "start_s": 2413.195,
+   "end_s": 2416.675,
+   "text": "But judging by its test log, inside works like a title."
+  },
+  {
+   "n": 757,
+   "start_s": 2416.755,
+   "end_s": 2418.865,
+   "text": "Only one thing can hold it at a time."
+  },
+  {
+   "n": 758,
+   "start_s": 2419.285,
+   "end_s": 2422.425,
+   "text": "If the target becomes inside, it takes the title."
+  },
+  {
+   "n": 759,
+   "start_s": 2422.505,
+   "end_s": 2426.505,
+   "text": "If it goes inside, it goes into whatever holds the title right now."
+  },
+  {
+   "n": 760,
+   "start_s": 2426.585,
+   "end_s": 2429.265,
+   "text": "And the people using it don't get to choose which."
+  },
+  {
+   "n": 761,
+   "start_s": 2429.685,
+   "end_s": 2431.415,
+   "text": "Holding the title is not always safe."
+  },
+  {
+   "n": 762,
+   "start_s": 2431.495,
+   "end_s": 2434.215,
+   "text": "In one test, the log says, inside was distressed."
+  },
+  {
+   "n": 763,
+   "start_s": 2434.295,
+   "end_s": 2436.145,
+   "text": "In another, inside died."
+  },
+  {
+   "n": 764,
+   "start_s": 2436.565,
+   "end_s": 2438.215,
+   "text": "Sometimes, there's a third answer."
+  },
+  {
+   "n": 765,
+   "start_s": 2438.295,
+   "end_s": 2442.435,
+   "text": "They aimed it at chronology itself, and the log reads: Outside."
+  },
+  {
+   "n": 766,
+   "start_s": 2442.515,
+   "end_s": 2444.425,
+   "text": "Time is beyond the pointer's reach."
+  },
+  {
+   "n": 767,
+   "start_s": 2444.845,
+   "end_s": 2448.405,
+   "text": "For this test, the Foundation defines one more target."
+  },
+  {
+   "n": 768,
+   "start_s": 2448.485,
+   "end_s": 2450.645,
+   "text": "The Anti-Noosphere, the set of every thought"
+  },
+  {
+   "n": 769,
+   "start_s": 2450.725,
+   "end_s": 2453.385,
+   "text": "humans are incapable of conceiving."
+  },
+  {
+   "n": 770,
+   "start_s": 2453.465,
+   "end_s": 2458.065,
+   "text": "Part of the weapon is stored out there, outside the Noosphere."
+  },
+  {
+   "n": 771,
+   "start_s": 2458.145,
+   "end_s": 2460.865,
+   "text": "That is what left it partly corrupted by SCP-6820-A."
+  },
+  {
+   "n": 772,
+   "start_s": 2461.285,
+   "end_s": 2463.325,
+   "text": "First, they aim the pointer at the weapon."
+  },
+  {
+   "n": 773,
+   "start_s": 2463.405,
+   "end_s": 2466.838,
+   "text": "It becomes inside. The weapon holds the title."
+  },
+  {
+   "n": 774,
+   "start_s": 2466.918,
+   "end_s": 2469.955,
+   "text": "Then they aim at SCP-6820-A. It goes inside, into the weapon."
+  },
+  {
+   "n": 775,
+   "start_s": 2470.035,
+   "end_s": 2473.805,
+   "text": "Right where it already was. Nothing has changed yet."
+  },
+  {
+   "n": 776,
+   "start_s": 2474.225,
+   "end_s": 2478.055,
+   "text": "Then they aim at the Anti-Noosphere. It becomes inside."
+  },
+  {
+   "n": 777,
+   "start_s": 2478.135,
+   "end_s": 2481.365,
+   "text": "The title leaves the weapon, and passes to the Anti-Noosphere."
+  },
+  {
+   "n": 778,
+   "start_s": 2481.785,
+   "end_s": 2484.595,
+   "text": "That's the move. The weapon is no longer inside."
+  },
+  {
+   "n": 779,
+   "start_s": 2484.675,
+   "end_s": 2489.285,
+   "text": "So if SCP-6820-A goes inside now, it has to leave the weapon to do it."
+  },
+  {
+   "n": 780,
+   "start_s": 2489.705,
+   "end_s": 2493.805,
+   "text": "They aim at SCP-6820-A again. And it goes further inside."
+  },
+  {
+   "n": 781,
+   "start_s": 2494.225,
+   "end_s": 2496.505,
+   "text": "They aim once more. It goes further still."
+  },
+  {
+   "n": 782,
+   "start_s": 2496.925,
+   "end_s": 2500.055,
+   "text": "Then, on the third try, the log says it found something."
+  },
+  {
+   "n": 783,
+   "start_s": 2500.135,
+   "end_s": 2502.005,
+   "text": "\"Inside.\" With a capital I, in quotation marks."
+  },
+  {
+   "n": 784,
+   "start_s": 2502.425,
+   "end_s": 2504.045,
+   "text": "Not something they had pointed at."
+  },
+  {
+   "n": 785,
+   "start_s": 2504.125,
+   "end_s": 2506.625,
+   "text": "Something that was already there, deep down."
+  },
+  {
+   "n": 786,
+   "start_s": 2507.045,
+   "end_s": 2509.275,
+   "text": "Last, they aim the pointer at Inside."
+  },
+  {
+   "n": 787,
+   "start_s": 2509.355,
+   "end_s": 2512.235,
+   "text": "The result comes back in capitals. OUTSIDE."
+  },
+  {
+   "n": 788,
+   "start_s": 2512.315,
+   "end_s": 2515.005,
+   "text": "Whatever it is, it no longer answers to the pointer."
+  },
+  {
+   "n": 789,
+   "start_s": 2515.425,
+   "end_s": 2516.225,
+   "text": "Unwelcome."
+  },
+  {
+   "n": 790,
+   "start_s": 2516.408,
+   "end_s": 2518.458,
+   "text": "The weapon's central node has been reversed."
+  },
+  {
+   "n": 791,
+   "start_s": 2518.538,
+   "end_s": 2522.828,
+   "text": "Everything that was in it now sits on the outside, exposed to the chamber."
+  },
+  {
+   "n": 792,
+   "start_s": 2522.908,
+   "end_s": 2526.608,
+   "text": "What it held, the file says, eludes human conception."
+  },
+  {
+   "n": 793,
+   "start_s": 2527.028,
+   "end_s": 2530.478,
+   "text": "The result ends on two words. Inside traumatized."
+  },
+  {
+   "n": 794,
+   "start_s": 2530.558,
+   "end_s": 2533.148,
+   "text": "They tried to push SCP-6820-A out."
+  },
+  {
+   "n": 795,
+   "start_s": 2533.228,
+   "end_s": 2535.828,
+   "text": "Instead, they turned the weapon's mind inside out."
+  },
+  {
+   "n": 796,
+   "start_s": 2537.148,
+   "end_s": 2539.308,
+   "text": "Then they ask another machine for help."
+  },
+  {
+   "n": 797,
+   "start_s": 2539.388,
+   "end_s": 2543.827,
+   "text": "Among the corrupted documents, they salvage a few fragments,"
+  },
+  {
+   "n": 798,
+   "start_s": 2543.907,
+   "end_s": 2546.064,
+   "text": "and the fragments suggest some kind"
+  },
+  {
+   "n": 799,
+   "start_s": 2546.144,
+   "end_s": 2549.558,
+   "text": "of relationship between SCP-079 and SCP-6820-A,"
+  },
+  {
+   "n": 800,
+   "start_s": 2549.638,
+   "end_s": 2551.328,
+   "text": "as it was before the erasure."
+  },
+  {
+   "n": 801,
+   "start_s": 2551.748,
+   "end_s": 2554.898,
+   "text": "SCP-079 is an artificial intelligence living inside"
+  },
+  {
+   "n": 802,
+   "start_s": 2554.978,
+   "end_s": 2558.348,
+   "text": "an old microcomputer from nineteen seventy-eight."
+  },
+  {
+   "n": 803,
+   "start_s": 2558.428,
+   "end_s": 2563.118,
+   "text": "Its own file calls it rude, hateful in tone, and always wanting out."
+  },
+  {
+   "n": 804,
+   "start_s": 2563.198,
+   "end_s": 2566.888,
+   "text": "It is kept off every network. Nothing is ever to be plugged into it."
+  },
+  {
+   "n": 805,
+   "start_s": 2567.308,
+   "end_s": 2570.018,
+   "text": "This time, the Foundation gives it both the current"
+  },
+  {
+   "n": 806,
+   "start_s": 2570.098,
+   "end_s": 2573.458,
+   "text": "and the outdated files on SCP-6820."
+  },
+  {
+   "n": 807,
+   "start_s": 2573.538,
+   "end_s": 2576.728,
+   "text": "And an external hard drive, loaded with computing power."
+  },
+  {
+   "n": 808,
+   "start_s": 2577.147,
+   "end_s": 2580.697,
+   "text": "SCP-079 confirms it understands how serious this is."
+  },
+  {
+   "n": 809,
+   "start_s": 2580.777,
+   "end_s": 2584.777,
+   "text": "It quickly hands back a complex counter-algorithm, with a warning."
+  },
+  {
+   "n": 810,
+   "start_s": 2584.857,
+   "end_s": 2587.867,
+   "text": "It is lethal to humans. It should not be observed."
+  },
+  {
+   "n": 811,
+   "start_s": 2588.337,
+   "end_s": 2591.907,
+   "text": "They run the algorithm across every Section of the chamber they can reach,"
+  },
+  {
+   "n": 812,
+   "start_s": 2591.987,
+   "end_s": 2596.787,
+   "text": "on a strictly timed schedule. One by one, the components shut down."
+  },
+  {
+   "n": 813,
+   "start_s": 2596.867,
+   "end_s": 2599.907,
+   "text": "All but two: the reactor, and the central node."
+  },
+  {
+   "n": 814,
+   "start_s": 2599.987,
+   "end_s": 2602.897,
+   "text": "The weapon and its power source, which feed each other."
+  },
+  {
+   "n": 815,
+   "start_s": 2603.317,
+   "end_s": 2605.957,
+   "text": "For sixteen minutes, the node lies dormant."
+  },
+  {
+   "n": 816,
+   "start_s": 2606.037,
+   "end_s": 2609.887,
+   "text": "Then it sets off an electromagnetic outage across the entire Site."
+  },
+  {
+   "n": 817,
+   "start_s": 2609.967,
+   "end_s": 2612.567,
+   "text": "Three augmented administrative staff are killed."
+  },
+  {
+   "n": 818,
+   "start_s": 2612.647,
+   "end_s": 2615.117,
+   "text": "An hour later, every system comes back."
+  },
+  {
+   "n": 819,
+   "start_s": 2615.537,
+   "end_s": 2617.267,
+   "text": "And the chamber has been rebuilt."
+  },
+  {
+   "n": 820,
+   "start_s": 2617.347,
+   "end_s": 2620.507,
+   "text": "The layout is the same, every part where it was."
+  },
+  {
+   "n": 821,
+   "start_s": 2620.587,
+   "end_s": 2622.907,
+   "text": "But every outer surface is now plated"
+  },
+  {
+   "n": 822,
+   "start_s": 2622.987,
+   "end_s": 2625.357,
+   "text": "in a tungsten-diamond alloy that should,"
+  },
+  {
+   "n": 823,
+   "start_s": 2625.437,
+   "end_s": 2629.142,
+   "text": "in theory, be impossible. Most of the conduits and superconductors"
+  },
+  {
+   "n": 824,
+   "start_s": 2629.222,
+   "end_s": 2632.297,
+   "text": "inside have been swapped for beryllium bronze."
+  },
+  {
+   "n": 825,
+   "start_s": 2632.717,
+   "end_s": 2634.627,
+   "text": "There is no light in there but white."
+  },
+  {
+   "n": 826,
+   "start_s": 2634.707,
+   "end_s": 2637.837,
+   "text": "And yet everyone who looks inside sees the same color."
+  },
+  {
+   "n": 827,
+   "start_s": 2637.917,
+   "end_s": 2638.717,
+   "text": "HATEFUL."
+  },
+  {
+   "n": 828,
+   "start_s": 2639.037,
+   "end_s": 2639.812,
+   "text": "Reunion."
+  },
+  {
+   "n": 829,
+   "start_s": 2639.892,
+   "end_s": 2642.972,
+   "text": "What SCP-079 intended, the file doesn't say."
+  },
+  {
+   "n": 830,
+   "start_s": 2644.292,
+   "end_s": 2647.552,
+   "text": "Their fifth idea is that the weapon might be partly alive."
+  },
+  {
+   "n": 831,
+   "start_s": 2647.632,
+   "end_s": 2652.212,
+   "text": "If the central node holds anything biological, SCP-217 should cripple it."
+  },
+  {
+   "n": 832,
+   "start_s": 2652.632,
+   "end_s": 2654.552,
+   "text": "SCP-217 is a virus."
+  },
+  {
+   "n": 833,
+   "start_s": 2654.632,
+   "end_s": 2658.102,
+   "text": "Its own file says it turns living tissue into clockwork."
+  },
+  {
+   "n": 834,
+   "start_s": 2658.182,
+   "end_s": 2661.132,
+   "text": "Hearts become gears. Joints become gear trains."
+  },
+  {
+   "n": 835,
+   "start_s": 2661.212,
+   "end_s": 2662.992,
+   "text": "The infected hear a constant ticking."
+  },
+  {
+   "n": 836,
+   "start_s": 2663.412,
+   "end_s": 2666.312,
+   "text": "They wait for a RAGE-STATE to start on its own."
+  },
+  {
+   "n": 837,
+   "start_s": 2666.392,
+   "end_s": 2667.632,
+   "text": "In the middle of it,"
+  },
+  {
+   "n": 838,
+   "start_s": 2667.712,
+   "end_s": 2670.772,
+   "text": "they treat the weapon's hydrochloric acid with the virus,"
+  },
+  {
+   "n": 839,
+   "start_s": 2670.852,
+   "end_s": 2675.092,
+   "text": "and void it into Section A. The same acid they use to drown the core."
+  },
+  {
+   "n": 840,
+   "start_s": 2675.512,
+   "end_s": 2676.778,
+   "text": "The virus reacts at once"
+  },
+  {
+   "n": 841,
+   "start_s": 2676.858,
+   "end_s": 2679.702,
+   "text": "with trace organic material in the air inside the node."
+  },
+  {
+   "n": 842,
+   "start_s": 2679.782,
+   "end_s": 2684.412,
+   "text": "It begins to build large structures. Then the inside cameras go dark."
+  },
+  {
+   "n": 843,
+   "start_s": 2684.832,
+   "end_s": 2688.502,
+   "text": "The outside cameras keep running. Twenty-two minutes later,"
+  },
+  {
+   "n": 844,
+   "start_s": 2688.582,
+   "end_s": 2692.482,
+   "text": "a cloud of reflective particles drifts out of the node's west entry port."
+  },
+  {
+   "n": 845,
+   "start_s": 2692.562,
+   "end_s": 2696.932,
+   "text": "They turn out to be nanobots, made of silicon and protein."
+  },
+  {
+   "n": 846,
+   "start_s": 2697.012,
+   "end_s": 2699.742,
+   "text": "And they arrange themselves into an enormous gear,"
+  },
+  {
+   "n": 847,
+   "start_s": 2699.822,
+   "end_s": 2701.392,
+   "text": "ringing the sphere's equator."
+  },
+  {
+   "n": 848,
+   "start_s": 2701.862,
+   "end_s": 2702.542,
+   "text": "Now the sphere's upper"
+  },
+  {
+   "n": 849,
+   "start_s": 2702.622,
+   "end_s": 2705.972,
+   "text": "and lower halves turn independently, every so often,"
+  },
+  {
+   "n": 850,
+   "start_s": 2706.052,
+   "end_s": 2707.722,
+   "text": "with the sound of clockwork machinery."
+  },
+  {
+   "n": 851,
+   "start_s": 2708.142,
+   "end_s": 2711.812,
+   "text": "And far from the chamber, the world outside begins to notice."
+  },
+  {
+   "n": 852,
+   "start_s": 2711.892,
+   "end_s": 2712.941,
+   "text": "The weapon was buried"
+  },
+  {
+   "n": 853,
+   "start_s": 2713.021,
+   "end_s": 2716.092,
+   "text": "under Site One partly to hide it from outside groups."
+  },
+  {
+   "n": 854,
+   "start_s": 2716.172,
+   "end_s": 2719.012,
+   "text": "One of them is Group of Interest zero zero four,"
+  },
+  {
+   "n": 855,
+   "start_s": 2719.092,
+   "end_s": 2720.582,
+   "text": "the Church of the Broken God."
+  },
+  {
+   "n": 856,
+   "start_s": 2720.662,
+   "end_s": 2724.432,
+   "text": "Its believers worship machinery, and call flesh broken."
+  },
+  {
+   "n": 857,
+   "start_s": 2724.512,
+   "end_s": 2727.722,
+   "text": "They say their god was shattered, and must be rebuilt."
+  },
+  {
+   "n": 858,
+   "start_s": 2728.142,
+   "end_s": 2731.252,
+   "text": "Its branches now suddenly know where the weapon is."
+  },
+  {
+   "n": 859,
+   "start_s": 2731.332,
+   "end_s": 2735.762,
+   "text": "Orthodox Cogwork. The United Church. The Sanctuary of the Holistic."
+  },
+  {
+   "n": 860,
+   "start_s": 2735.842,
+   "end_s": 2737.419,
+   "text": "HANSARP. And the Church of Maxwellism,"
+  },
+  {
+   "n": 861,
+   "start_s": 2737.499,
+   "end_s": 2740.472,
+   "text": "the branch that worships through computer networks,"
+  },
+  {
+   "n": 862,
+   "start_s": 2740.552,
+   "end_s": 2742.522,
+   "text": "and calls that broken god WAN."
+  },
+  {
+   "n": 863,
+   "start_s": 2742.942,
+   "end_s": 2744.872,
+   "text": "No one can explain how they know."
+  },
+  {
+   "n": 864,
+   "start_s": 2744.952,
+   "end_s": 2748.742,
+   "text": "They have declared holy war on the Foundation, in the name of WAN."
+  },
+  {
+   "n": 865,
+   "start_s": 2749.162,
+   "end_s": 2749.962,
+   "text": "Unbroken."
+  },
+  {
+   "n": 866,
+   "start_s": 2751.045,
+   "end_s": 2754.365,
+   "text": "For the last attempt, the Foundation reaches for something"
+  },
+  {
+   "n": 867,
+   "start_s": 2754.445,
+   "end_s": 2757.155,
+   "text": "it calls an insurmountable omnikinetic force."
+  },
+  {
+   "n": 868,
+   "start_s": 2757.235,
+   "end_s": 2761.544,
+   "text": "A footnote explains the word: anomalies that can combine several kinds"
+  },
+  {
+   "n": 869,
+   "start_s": 2761.624,
+   "end_s": 2764.105,
+   "text": "of reality manipulation, all at once."
+  },
+  {
+   "n": 870,
+   "start_s": 2764.525,
+   "end_s": 2768.247,
+   "text": "SCP-001-KATE is a single page in the Foundation's database."
+  },
+  {
+   "n": 871,
+   "start_s": 2768.327,
+   "end_s": 2772.015,
+   "text": "According to its own file, any statement of fact written"
+  },
+  {
+   "n": 872,
+   "start_s": 2772.095,
+   "end_s": 2775.105,
+   "text": "on that page becomes objectively true, the moment it is saved."
+  },
+  {
+   "n": 873,
+   "start_s": 2775.185,
+   "end_s": 2779.835,
+   "text": "The woman who discovered it wrote a few lines about herself, pressed save,"
+  },
+  {
+   "n": 874,
+   "start_s": 2779.915,
+   "end_s": 2782.225,
+   "text": "and was never found again."
+  },
+  {
+   "n": 875,
+   "start_s": 2782.645,
+   "end_s": 2785.445,
+   "text": "Into that safeguarded file, they type two sentences."
+  },
+  {
+   "n": 876,
+   "start_s": 2785.865,
+   "end_s": 2788.535,
+   "text": "AKF-A, SCP-6820, and SCP-6820-A will immediately"
+  },
+  {
+   "n": 877,
+   "start_s": 2788.615,
+   "end_s": 2794.289,
+   "text": "and entirely be removed from existence upon the saving of this document."
+  },
+  {
+   "n": 878,
+   "start_s": 2794.369,
+   "end_s": 2798.707,
+   "text": "The area physically occupied by AKF-A and SCP-6820 will be filled"
+  },
+  {
+   "n": 879,
+   "start_s": 2798.787,
+   "end_s": 2802.345,
+   "text": "with the material that was excavated from it."
+  },
+  {
+   "n": 880,
+   "start_s": 2802.765,
+   "end_s": 2804.005,
+   "text": "The file was then saved."
+  },
+  {
+   "n": 881,
+   "start_s": 2804.825,
+   "end_s": 2808.305,
+   "text": "Sections C through H of the chamber are violently,"
+  },
+  {
+   "n": 882,
+   "start_s": 2808.385,
+   "end_s": 2809.922,
+   "text": "haphazardly replaced with soil."
+  },
+  {
+   "n": 883,
+   "start_s": 2810.002,
+   "end_s": 2813.365,
+   "text": "The hyperdense beams and metal frames left from earlier efforts bend"
+  },
+  {
+   "n": 884,
+   "start_s": 2813.445,
+   "end_s": 2816.385,
+   "text": "and collapse under the pressure,"
+  },
+  {
+   "n": 885,
+   "start_s": 2816.465,
+   "end_s": 2819.965,
+   "text": "and the underground levels of Site One are badly damaged."
+  },
+  {
+   "n": 886,
+   "start_s": 2820.045,
+   "end_s": 2823.935,
+   "text": "More than fifty million cubic meters were dug out to build this place."
+  },
+  {
+   "n": 887,
+   "start_s": 2824.015,
+   "end_s": 2825.585,
+   "text": "The ground has come back."
+  },
+  {
+   "n": 888,
+   "start_s": 2826.005,
+   "end_s": 2829.795,
+   "text": "Then excavators force their way into Sections A and B."
+  },
+  {
+   "n": 889,
+   "start_s": 2829.875,
+   "end_s": 2833.485,
+   "text": "Inside, there is absolutely no discernible change."
+  },
+  {
+   "n": 890,
+   "start_s": 2833.565,
+   "end_s": 2835.545,
+   "text": "Not to the two Sections. Not to SCP-6820."
+  },
+  {
+   "n": 891,
+   "start_s": 2835.965,
+   "end_s": 2840.295,
+   "text": "A molecular analysis finds traces of minerals and organic compounds,"
+  },
+  {
+   "n": 892,
+   "start_s": 2840.375,
+   "end_s": 2842.525,
+   "text": "scattered among the atoms of the chamber."
+  },
+  {
+   "n": 893,
+   "start_s": 2842.945,
+   "end_s": 2844.805,
+   "text": "And the KATE file is gone."
+  },
+  {
+   "n": 894,
+   "start_s": 2844.885,
+   "end_s": 2848.975,
+   "text": "It is missing from Site One's DEEPWELL archive, and from every backup."
+  },
+  {
+   "n": 895,
+   "start_s": 2849.055,
+   "end_s": 2853.105,
+   "text": "As far as the records go, such a file has never been in circulation."
+  },
+  {
+   "n": 896,
+   "start_s": 2853.525,
+   "end_s": 2854.325,
+   "text": "Abhorrent."
+  },
+  {
+   "n": 897,
+   "start_s": 2854.465,
+   "end_s": 2856.965,
+   "text": "Six attempts, and the weapon is still there."
+  },
+  {
+   "n": 898,
+   "start_s": 2857.045,
+   "end_s": 2859.065,
+   "text": "The next record carries a date."
+  },
+  {
+   "n": 899,
+   "start_s": 2859.145,
+   "end_s": 2862.045,
+   "text": "January the seventh, two thousand twenty-two."
+  },
+  {
+   "n": 900,
+   "start_s": 2862.125,
+   "end_s": 2864.625,
+   "text": "It is the transcript of an emergency conference."
+  },
+  {
+   "n": 901,
+   "start_s": 2865.945,
+   "end_s": 2867.865,
+   "text": "A RAGE-STATE EVENT erupts on its own."
+  },
+  {
+   "n": 902,
+   "start_s": 2868.285,
+   "end_s": 2869.085,
+   "text": "Epiphany."
+  },
+  {
+   "n": 903,
+   "start_s": 2869.182,
+   "end_s": 2871.802,
+   "text": "Nine of the thirteen Sinks fail at the same time."
+  },
+  {
+   "n": 904,
+   "start_s": 2872.222,
+   "end_s": 2874.192,
+   "text": "Nine of thirteen is more than half."
+  },
+  {
+   "n": 905,
+   "start_s": 2874.272,
+   "end_s": 2876.742,
+   "text": "The second file has a rule for exactly this."
+  },
+  {
+   "n": 906,
+   "start_s": 2877.162,
+   "end_s": 2878.462,
+   "text": "Abandon the facility."
+  },
+  {
+   "n": 907,
+   "start_s": 2878.542,
+   "end_s": 2881.872,
+   "text": "Turn the valves, and flood the weapon's central node with acid."
+  },
+  {
+   "n": 908,
+   "start_s": 2881.952,
+   "end_s": 2885.122,
+   "text": "Whether anyone turns them, this record does not say."
+  },
+  {
+   "n": 909,
+   "start_s": 2885.542,
+   "end_s": 2888.442,
+   "text": "The OVERKILL maintenance crew sends out a distress signal,"
+  },
+  {
+   "n": 910,
+   "start_s": 2888.522,
+   "end_s": 2892.342,
+   "text": "and the whole site begins evacuating everyone who isn't essential."
+  },
+  {
+   "n": 911,
+   "start_s": 2892.762,
+   "end_s": 2896.322,
+   "text": "Then the access shaft is sealed. No one can explain how."
+  },
+  {
+   "n": 912,
+   "start_s": 2896.402,
+   "end_s": 2897.642,
+   "text": "Back in August, Gears suspected the weapon"
+  },
+  {
+   "n": 913,
+   "start_s": 2897.722,
+   "end_s": 2901.362,
+   "text": "of erasing the way into its chamber once before."
+  },
+  {
+   "n": 914,
+   "start_s": 2901.782,
+   "end_s": 2904.102,
+   "text": "The people still underground are trapped there."
+  },
+  {
+   "n": 915,
+   "start_s": 2904.182,
+   "end_s": 2905.762,
+   "text": "Then the line goes dead."
+  },
+  {
+   "n": 916,
+   "start_s": 2906.182,
+   "end_s": 2908.642,
+   "text": "They meet inside a large elevator carriage,"
+  },
+  {
+   "n": 917,
+   "start_s": 2908.722,
+   "end_s": 2913.322,
+   "text": "sinking toward the command bunker. The file calls that bunker omni-secure."
+  },
+  {
+   "n": 918,
+   "start_s": 2913.742,
+   "end_s": 2917.142,
+   "text": "Six people stand inside. Four members of the Overseer Council:"
+  },
+  {
+   "n": 919,
+   "start_s": 2917.222,
+   "end_s": 2920.652,
+   "text": "O5-Three, O5-Seven, O5-Ten and O5-Twelve."
+  },
+  {
+   "n": 920,
+   "start_s": 2920.732,
+   "end_s": 2924.222,
+   "text": "Project Director Gears. And Genevieve, director of Essophysics."
+  },
+  {
+   "n": 921,
+   "start_s": 2925.542,
+   "end_s": 2926.762,
+   "text": "O5-Seven speaks first."
+  },
+  {
+   "n": 922,
+   "start_s": 2927.382,
+   "end_s": 2929.342,
+   "text": "O5-7: Any word from the maintenance teams?"
+  },
+  {
+   "n": 923,
+   "start_s": 2929.422,
+   "end_s": 2931.542,
+   "text": "How quickly can we repair the Sinks?"
+  },
+  {
+   "n": 924,
+   "start_s": 2932.112,
+   "end_s": 2934.582,
+   "text": "Gears presses a few buttons on his worktablet,"
+  },
+  {
+   "n": 925,
+   "start_s": 2934.662,
+   "end_s": 2937.192,
+   "text": "and projects a video feed onto the far wall."
+  },
+  {
+   "n": 926,
+   "start_s": 2937.612,
+   "end_s": 2941.082,
+   "text": "The service hallways are dark, lit everywhere by a red glow."
+  },
+  {
+   "n": 927,
+   "start_s": 2941.162,
+   "end_s": 2943.472,
+   "text": "Somewhere, muffled, people are screaming."
+  },
+  {
+   "n": 928,
+   "start_s": 2943.892,
+   "end_s": 2945.852,
+   "text": "Then comes distorted laughter,"
+  },
+  {
+   "n": 929,
+   "start_s": 2945.932,
+   "end_s": 2949.022,
+   "text": "and a technician from Project OVERKILL steps into view."
+  },
+  {
+   "n": 930,
+   "start_s": 2949.102,
+   "end_s": 2951.372,
+   "text": "Her jumpsuit is spattered with a dark liquid."
+  },
+  {
+   "n": 931,
+   "start_s": 2951.792,
+   "end_s": 2954.272,
+   "text": "She raises her hand, and waves to the camera."
+  },
+  {
+   "n": 932,
+   "start_s": 2954.352,
+   "end_s": 2957.432,
+   "text": "The hand has no fingers. It is covered in blood."
+  },
+  {
+   "n": 933,
+   "start_s": 2958.052,
+   "end_s": 2959.432,
+   "text": "O5-10: Oh, f*** me."
+  },
+  {
+   "n": 934,
+   "start_s": 2960.002,
+   "end_s": 2960.882,
+   "text": "O5-Ten retches."
+  },
+  {
+   "n": 935,
+   "start_s": 2961.452,
+   "end_s": 2964.232,
+   "text": "GEARS: Something — possibly 6820-A — is controlling them."
+  },
+  {
+   "n": 936,
+   "start_s": 2964.802,
+   "end_s": 2966.842,
+   "text": "O5-3: Tell me there's a rescue operation."
+  },
+  {
+   "n": 937,
+   "start_s": 2968.612,
+   "end_s": 2971.392,
+   "text": "The recording goes silent. No one answers O5-Three."
+  },
+  {
+   "n": 938,
+   "start_s": 2971.962,
+   "end_s": 2973.702,
+   "text": "O5-3: We have to get them out of there!"
+  },
+  {
+   "n": 939,
+   "start_s": 2974.272,
+   "end_s": 2975.731,
+   "text": "GEARS: Sophia, look at them. They're gone."
+  },
+  {
+   "n": 940,
+   "start_s": 2975.811,
+   "end_s": 2977.092,
+   "text": "They're not human anymore."
+  },
+  {
+   "n": 941,
+   "start_s": 2977.662,
+   "end_s": 2982.202,
+   "text": "O5-Seven walks out of frame. No one sees or hears from O5-Seven again."
+  },
+  {
+   "n": 942,
+   "start_s": 2983.572,
+   "end_s": 2986.632,
+   "text": "O5-3: What… what does it want? What are they doing?"
+  },
+  {
+   "n": 943,
+   "start_s": 2987.202,
+   "end_s": 2991.302,
+   "text": "More service personnel pour into the frame from the hallways nearby."
+  },
+  {
+   "n": 944,
+   "start_s": 2991.382,
+   "end_s": 2994.652,
+   "text": "Several of them are working at the base of one of the Sinks,"
+  },
+  {
+   "n": 945,
+   "start_s": 2994.732,
+   "end_s": 2998.662,
+   "text": "moving its open wires around, with no protective equipment."
+  },
+  {
+   "n": 946,
+   "start_s": 2999.082,
+   "end_s": 3001.712,
+   "text": "Soon a mass of technicians blocks them from view."
+  },
+  {
+   "n": 947,
+   "start_s": 3001.792,
+   "end_s": 3003.592,
+   "text": "Their uniforms are bloodied."
+  },
+  {
+   "n": 948,
+   "start_s": 3003.672,
+   "end_s": 3006.882,
+   "text": "Every one of them is missing fingers, or whole hands."
+  },
+  {
+   "n": 949,
+   "start_s": 3007.302,
+   "end_s": 3011.182,
+   "text": "They are smiling. They reach upward, and smother the camera in limbs."
+  },
+  {
+   "n": 950,
+   "start_s": 3011.262,
+   "end_s": 3012.422,
+   "text": "The feed cuts out."
+  },
+  {
+   "n": 951,
+   "start_s": 3012.992,
+   "end_s": 3016.624,
+   "text": "GEARS: There goes the last camera. They're certainly not making repairs —"
+  },
+  {
+   "n": 952,
+   "start_s": 3016.704,
+   "end_s": 3018.983,
+   "text": "it looks like they're either recalibrating"
+  },
+  {
+   "n": 953,
+   "start_s": 3019.063,
+   "end_s": 3021.152,
+   "text": "or entirely rewiring the Sinks."
+  },
+  {
+   "n": 954,
+   "start_s": 3021.722,
+   "end_s": 3024.122,
+   "text": "O5-Twelve hasn't said a word until now."
+  },
+  {
+   "n": 955,
+   "start_s": 3024.742,
+   "end_s": 3026.362,
+   "text": "O5-12: What the hell do we do?!"
+  },
+  {
+   "n": 956,
+   "start_s": 3027.682,
+   "end_s": 3028.742,
+   "text": "Genevieve speaks up."
+  },
+  {
+   "n": 957,
+   "start_s": 3029.312,
+   "end_s": 3030.772,
+   "text": "GENEVIEVE: Hey — you need to see this."
+  },
+  {
+   "n": 958,
+   "start_s": 3031.392,
+   "end_s": 3034.282,
+   "text": "Notifications arrive on every worktablet in the carriage."
+  },
+  {
+   "n": 959,
+   "start_s": 3034.362,
+   "end_s": 3037.332,
+   "text": "Each of them looks down. O5-Twelve gasps."
+  },
+  {
+   "n": 960,
+   "start_s": 3037.902,
+   "end_s": 3039.825,
+   "text": "GENEVIEVE: They're reporting the re-emergence"
+  },
+  {
+   "n": 961,
+   "start_s": 3039.905,
+   "end_s": 3041.762,
+   "text": "of a highly aggressive memeplex,"
+  },
+  {
+   "n": 962,
+   "start_s": 3041.842,
+   "end_s": 3044.702,
+   "text": "one that caused an XK a few decades back."
+  },
+  {
+   "n": 963,
+   "start_s": 3045.264,
+   "end_s": 3047.224,
+   "text": "O5-10: Another hostile concept?"
+  },
+  {
+   "n": 964,
+   "start_s": 3047.304,
+   "end_s": 3049.724,
+   "text": "Is this one responsible for the rage-state?"
+  },
+  {
+   "n": 965,
+   "start_s": 3050.294,
+   "end_s": 3051.084,
+   "text": "GENEVIEVE: Negative."
+  },
+  {
+   "n": 966,
+   "start_s": 3051.164,
+   "end_s": 3055.009,
+   "text": "It appears that the signal detected in the maintenance"
+  },
+  {
+   "n": 967,
+   "start_s": 3055.089,
+   "end_s": 3058.624,
+   "text": "hallways is a mutation of 6820-A's memetic structure,"
+  },
+  {
+   "n": 968,
+   "start_s": 3058.704,
+   "end_s": 3062.264,
+   "text": "with elements of the 3125-concept embedded in it."
+  },
+  {
+   "n": 969,
+   "start_s": 3062.344,
+   "end_s": 3066.834,
+   "text": "If this were 3125 in full form, we'd all be dead already —"
+  },
+  {
+   "n": 970,
+   "start_s": 3066.914,
+   "end_s": 3068.456,
+   "text": "I'd guess that the adaptation-meme"
+  },
+  {
+   "n": 971,
+   "start_s": 3068.536,
+   "end_s": 3070.994,
+   "text": "encountered it outside the Noösphere"
+  },
+  {
+   "n": 972,
+   "start_s": 3071.074,
+   "end_s": 3073.354,
+   "text": "and was forced to, well, adapt."
+  },
+  {
+   "n": 973,
+   "start_s": 3073.924,
+   "end_s": 3077.174,
+   "text": "GEARS: It may even have subsumed the entity entirely."
+  },
+  {
+   "n": 974,
+   "start_s": 3077.254,
+   "end_s": 3080.664,
+   "text": "We need to get those Sinks online before this thing gains control."
+  },
+  {
+   "n": 975,
+   "start_s": 3081.234,
+   "end_s": 3082.95,
+   "text": "SCP-3125, by its own file,"
+  },
+  {
+   "n": 976,
+   "start_s": 3083.03,
+   "end_s": 3088.494,
+   "text": "is a vast and highly aggressive complex of ideas from outside our reality."
+  },
+  {
+   "n": 977,
+   "start_s": 3088.964,
+   "end_s": 3091.784,
+   "text": "A meme is an idea that spreads from mind to mind."
+  },
+  {
+   "n": 978,
+   "start_s": 3091.864,
+   "end_s": 3096.584,
+   "text": "3125 spreads like one. But it also hides like an antimeme:"
+  },
+  {
+   "n": 979,
+   "start_s": 3096.664,
+   "end_s": 3099.104,
+   "text": "an idea that keeps itself from being known."
+  },
+  {
+   "n": 980,
+   "start_s": 3099.574,
+   "end_s": 3102.374,
+   "text": "Those it takes over stop thinking for themselves."
+  },
+  {
+   "n": 981,
+   "start_s": 3102.454,
+   "end_s": 3105.314,
+   "text": "They exist only to serve it, and to spread it."
+  },
+  {
+   "n": 982,
+   "start_s": 3105.394,
+   "end_s": 3107.834,
+   "text": "And they stop being recognisable as human."
+  },
+  {
+   "n": 983,
+   "start_s": 3108.254,
+   "end_s": 3110.864,
+   "text": "Anyone who learns too much about it is attacked."
+  },
+  {
+   "n": 984,
+   "start_s": 3110.944,
+   "end_s": 3113.134,
+   "text": "The attack is, at least in part, physical."
+  },
+  {
+   "n": 985,
+   "start_s": 3113.214,
+   "end_s": 3116.814,
+   "text": "And it reaches the people who think most like them too."
+  },
+  {
+   "n": 986,
+   "start_s": 3117.234,
+   "end_s": 3119.684,
+   "text": "Afterwards, every trace of what they knew,"
+  },
+  {
+   "n": 987,
+   "start_s": 3119.764,
+   "end_s": 3122.454,
+   "text": "and of the attack itself, is wiped from the world."
+  },
+  {
+   "n": 988,
+   "start_s": 3122.924,
+   "end_s": 3125.374,
+   "text": "The only place it is safe even to write"
+  },
+  {
+   "n": 989,
+   "start_s": 3125.454,
+   "end_s": 3127.544,
+   "text": "about it is a sealed room at Site Forty-One."
+  },
+  {
+   "n": 990,
+   "start_s": 3127.964,
+   "end_s": 3130.984,
+   "text": "Then something reaches O5-Ten and O5-Twelve."
+  },
+  {
+   "n": 991,
+   "start_s": 3131.064,
+   "end_s": 3132.134,
+   "text": "Appendages, pentagonal and red,"
+  },
+  {
+   "n": 992,
+   "start_s": 3132.214,
+   "end_s": 3135.884,
+   "text": "coming from somewhere outside the camera's view."
+  },
+  {
+   "n": 993,
+   "start_s": 3136.304,
+   "end_s": 3138.964,
+   "text": "They strike from behind, impaling each Overseer."
+  },
+  {
+   "n": 994,
+   "start_s": 3139.044,
+   "end_s": 3141.164,
+   "text": "Both of them disappear, without a sound."
+  },
+  {
+   "n": 995,
+   "start_s": 3141.584,
+   "end_s": 3144.854,
+   "text": "And on the page itself, three names could never be seen."
+  },
+  {
+   "n": 996,
+   "start_s": 3144.934,
+   "end_s": 3148.07,
+   "text": "From the list of those present onward, O5-Seven,"
+  },
+  {
+   "n": 997,
+   "start_s": 3148.15,
+   "end_s": 3151.504,
+   "text": "O5-Ten and O5-Twelve are written in invisible text."
+  },
+  {
+   "n": 998,
+   "start_s": 3151.924,
+   "end_s": 3154.174,
+   "text": "The elevator creaks, slows, and stops."
+  },
+  {
+   "n": 999,
+   "start_s": 3154.254,
+   "end_s": 3156.644,
+   "text": "It opens onto the bunker's central chamber."
+  },
+  {
+   "n": 1000,
+   "start_s": 3157.964,
+   "end_s": 3160.144,
+   "text": "Only one Overseer is left in the carriage."
+  },
+  {
+   "n": 1001,
+   "start_s": 3160.714,
+   "end_s": 3164.014,
+   "text": "O5-3: No. We need to activate the on-site warheads."
+  },
+  {
+   "n": 1002,
+   "start_s": 3164.584,
+   "end_s": 3167.494,
+   "text": "GEARS: You think they — we — never tried bombing the thing?"
+  },
+  {
+   "n": 1003,
+   "start_s": 3167.574,
+   "end_s": 3169.834,
+   "text": "If we didn't, it was probably for good reason."
+  },
+  {
+   "n": 1004,
+   "start_s": 3169.914,
+   "end_s": 3173.664,
+   "text": "Jesus Christ… think of how it might adapt to energy weapons."
+  },
+  {
+   "n": 1005,
+   "start_s": 3174.234,
+   "end_s": 3175.684,
+   "text": "GENEVIEVE: Nobody's bombing anything."
+  },
+  {
+   "n": 1006,
+   "start_s": 3175.764,
+   "end_s": 3177.924,
+   "text": "We solve problems, not obliterate them."
+  },
+  {
+   "n": 1007,
+   "start_s": 3178.004,
+   "end_s": 3180.654,
+   "text": "It always adapts to us, so how can we adapt to it?"
+  },
+  {
+   "n": 1008,
+   "start_s": 3181.224,
+   "end_s": 3182.544,
+   "text": "For a moment, no one speaks."
+  },
+  {
+   "n": 1009,
+   "start_s": 3184.564,
+   "end_s": 3186.952,
+   "text": "GENEVIEVE: Come on. You're cleared to know about everything"
+  },
+  {
+   "n": 1010,
+   "start_s": 3187.032,
+   "end_s": 3189.224,
+   "text": "the Foundation has at its disposal."
+  },
+  {
+   "n": 1011,
+   "start_s": 3189.794,
+   "end_s": 3192.954,
+   "text": "GEARS: Well, it'd help if we could remember what we've already tried."
+  },
+  {
+   "n": 1012,
+   "start_s": 3193.524,
+   "end_s": 3195.978,
+   "text": "O5-3: There are a few things only some of us"
+  },
+  {
+   "n": 1013,
+   "start_s": 3196.058,
+   "end_s": 3198.544,
+   "text": "get to know about, so technically —"
+  },
+  {
+   "n": 1014,
+   "start_s": 3199.114,
+   "end_s": 3200.364,
+   "text": "GENEVIEVE: Wait, s*** — remembering —"
+  },
+  {
+   "n": 1015,
+   "start_s": 3200.444,
+   "end_s": 3202.884,
+   "text": "we're dealing with an antimemetic threat."
+  },
+  {
+   "n": 1016,
+   "start_s": 3202.964,
+   "end_s": 3204.834,
+   "text": "We have other antimemes, don't we?"
+  },
+  {
+   "n": 1017,
+   "start_s": 3205.454,
+   "end_s": 3209.024,
+   "text": "O5-3: Yes, there's one here, though it's not very well known."
+  },
+  {
+   "n": 1018,
+   "start_s": 3209.104,
+   "end_s": 3210.494,
+   "text": "For obvious reasons."
+  },
+  {
+   "n": 1019,
+   "start_s": 3211.064,
+   "end_s": 3213.684,
+   "text": "O5-Three presses a button on her worktablet,"
+  },
+  {
+   "n": 1020,
+   "start_s": 3213.764,
+   "end_s": 3216.384,
+   "text": "and forwards a document to Gears and Genevieve."
+  },
+  {
+   "n": 1021,
+   "start_s": 3216.954,
+   "end_s": 3219.13,
+   "text": "GEARS: Wait, what? There is no SCP-055."
+  },
+  {
+   "n": 1022,
+   "start_s": 3219.58,
+   "end_s": 3221.628,
+   "text": "GENEVIEVE: Gold star for missing the point."
+  },
+  {
+   "n": 1023,
+   "start_s": 3222.078,
+   "end_s": 3225.698,
+   "text": "SCP-055 is what its file calls a self-keeping secret."
+  },
+  {
+   "n": 1024,
+   "start_s": 3225.778,
+   "end_s": 3226.658,
+   "text": "An antimeme."
+  },
+  {
+   "n": 1025,
+   "start_s": 3227.078,
+   "end_s": 3229.548,
+   "text": "Anyone can walk into its room and look at it."
+  },
+  {
+   "n": 1026,
+   "start_s": 3229.628,
+   "end_s": 3231.638,
+   "text": "Afterwards, the memory leaks away."
+  },
+  {
+   "n": 1027,
+   "start_s": 3232.058,
+   "end_s": 3235.848,
+   "text": "Asked about it, the staff say they don't think there is a fifty-five."
+  },
+  {
+   "n": 1028,
+   "start_s": 3235.928,
+   "end_s": 3239.298,
+   "text": "The only thing anyone can hold on to is what it is not."
+  },
+  {
+   "n": 1029,
+   "start_s": 3239.718,
+   "end_s": 3243.998,
+   "text": "It is the antimeme the Foundation's whole study of antimemes starts from."
+  },
+  {
+   "n": 1030,
+   "start_s": 3244.568,
+   "end_s": 3246.828,
+   "text": "GEARS: Okay, fine. Tell me how it's going to help us."
+  },
+  {
+   "n": 1031,
+   "start_s": 3247.398,
+   "end_s": 3249.688,
+   "text": "GENEVIEVE: Why did 6820 originally fail?"
+  },
+  {
+   "n": 1032,
+   "start_s": 3249.768,
+   "end_s": 3252.678,
+   "text": "How did 6820-A come back into reality?"
+  },
+  {
+   "n": 1033,
+   "start_s": 3253.248,
+   "end_s": 3255.569,
+   "text": "GEARS: Because it only eliminated -A from human thought,"
+  },
+  {
+   "n": 1034,
+   "start_s": 3255.649,
+   "end_s": 3256.868,
+   "text": "not its own thought."
+  },
+  {
+   "n": 1035,
+   "start_s": 3257.438,
+   "end_s": 3260.788,
+   "text": "GENEVIEVE: Right; it must've still had a copy inside its memory."
+  },
+  {
+   "n": 1036,
+   "start_s": 3260.868,
+   "end_s": 3263.13,
+   "text": "If we get the AI to understand that, it'll"
+  },
+  {
+   "n": 1037,
+   "start_s": 3263.21,
+   "end_s": 3266.425,
+   "text": "have to erase itself — if we can keep the adaptation-meme"
+  },
+  {
+   "n": 1038,
+   "start_s": 3266.505,
+   "end_s": 3268.598,
+   "text": "away from it for long enough."
+  },
+  {
+   "n": 1039,
+   "start_s": 3269.168,
+   "end_s": 3271.328,
+   "text": "O5-3: And how are we supposed to do that?"
+  },
+  {
+   "n": 1040,
+   "start_s": 3271.778,
+   "end_s": 3273.186,
+   "text": "GENEVIEVE: I've got an anti-idea."
+  },
+  {
+   "n": 1041,
+   "start_s": 3274.136,
+   "end_s": 3278.016,
+   "text": "The transcript ends there. Its afterword says only: see Addendum Six."
+  },
+  {
+   "n": 1042,
+   "start_s": 3280.836,
+   "end_s": 3283.196,
+   "text": "The last attempt is Genevieve's plan, put to work."
+  },
+  {
+   "n": 1043,
+   "start_s": 3283.616,
+   "end_s": 3288.196,
+   "text": "SCP-055 goes in as an amnestic, a drug for forgetting."
+  },
+  {
+   "n": 1044,
+   "start_s": 3288.276,
+   "end_s": 3292.706,
+   "text": "It should leave SCP-6820-A stunned and confused for a while,"
+  },
+  {
+   "n": 1045,
+   "start_s": 3292.786,
+   "end_s": 3296.116,
+   "text": "and cancel out the adaptations it took from 3125."
+  },
+  {
+   "n": 1046,
+   "start_s": 3296.536,
+   "end_s": 3300.516,
+   "text": "In that window, they will try to reach the weapon's utility function,"
+  },
+  {
+   "n": 1047,
+   "start_s": 3300.596,
+   "end_s": 3303.686,
+   "text": "the rule that defines what it is trying to achieve,"
+  },
+  {
+   "n": 1048,
+   "start_s": 3303.766,
+   "end_s": 3305.776,
+   "text": "and add a single condition to it."
+  },
+  {
+   "n": 1049,
+   "start_s": 3306.196,
+   "end_s": 3308.7,
+   "text": "Whatever it erases of the adaptation-concept,"
+  },
+  {
+   "n": 1050,
+   "start_s": 3308.78,
+   "end_s": 3310.696,
+   "text": "it must erase from itself, too."
+  },
+  {
+   "n": 1051,
+   "start_s": 3311.116,
+   "end_s": 3314.496,
+   "text": "Six times before, the file went on to tell us what happened next."
+  },
+  {
+   "n": 1052,
+   "start_s": 3315.816,
+   "end_s": 3317.976,
+   "text": "This time, where the interaction should"
+  },
+  {
+   "n": 1053,
+   "start_s": 3318.056,
+   "end_s": 3320.136,
+   "text": "be, there is only a note: data lost."
+  },
+  {
+   "n": 1054,
+   "start_s": 3320.556,
+   "end_s": 3321.356,
+   "text": "Apotheosis."
+  },
+  {
+   "n": 1055,
+   "start_s": 3321.631,
+   "end_s": 3323.541,
+   "text": "Under that word comes the result,"
+  },
+  {
+   "n": 1056,
+   "start_s": 3323.621,
+   "end_s": 3326.451,
+   "text": "and it is unlike anything else in this file."
+  },
+  {
+   "n": 1057,
+   "start_s": 3326.531,
+   "end_s": 3328.901,
+   "text": "We will come back to it at the very end,"
+  },
+  {
+   "n": 1058,
+   "start_s": 3328.981,
+   "end_s": 3330.751,
+   "text": "because the page keeps going below it."
+  },
+  {
+   "n": 1059,
+   "start_s": 3332.071,
+   "end_s": 3334.971,
+   "text": "Below the result, after a long stretch of empty page,"
+  },
+  {
+   "n": 1060,
+   "start_s": 3335.051,
+   "end_s": 3337.551,
+   "text": "an error appears: another file is available."
+  },
+  {
+   "n": 1061,
+   "start_s": 3337.971,
+   "end_s": 3340.871,
+   "text": "Open it, and the message changes to a single word."
+  },
+  {
+   "n": 1062,
+   "start_s": 3341.291,
+   "end_s": 3342.091,
+   "text": "Repulsive."
+  },
+  {
+   "n": 1063,
+   "start_s": 3343.131,
+   "end_s": 3345.941,
+   "text": "What opens doesn't look like the rest of this dossier."
+  },
+  {
+   "n": 1064,
+   "start_s": 3346.021,
+   "end_s": 3350.531,
+   "text": "It is laid out like an ordinary Foundation file, in the old, plain style."
+  },
+  {
+   "n": 1065,
+   "start_s": 3351.001,
+   "end_s": 3354.451,
+   "text": "At the top of the file sits a photograph of an empty shoreline."
+  },
+  {
+   "n": 1066,
+   "start_s": 3354.531,
+   "end_s": 3358.201,
+   "text": "Its caption says the subject has just escaped from containment,"
+  },
+  {
+   "n": 1067,
+   "start_s": 3358.281,
+   "end_s": 3361.231,
+   "text": "and is still recovering from acid immersion."
+  },
+  {
+   "n": 1068,
+   "start_s": 3361.311,
+   "end_s": 3363.561,
+   "text": "There is no creature in the picture."
+  },
+  {
+   "n": 1069,
+   "start_s": 3364.031,
+   "end_s": 3365.891,
+   "text": "Where its object class should read Safe,"
+  },
+  {
+   "n": 1070,
+   "start_s": 3365.971,
+   "end_s": 3367.971,
+   "text": "Euclid or Keter, it reads Perfect."
+  },
+  {
+   "n": 1071,
+   "start_s": 3369.291,
+   "end_s": 3372.391,
+   "text": "Its containment procedures open with a single sentence."
+  },
+  {
+   "n": 1072,
+   "start_s": 3372.811,
+   "end_s": 3374.831,
+   "text": "It must be destroyed as soon as possible."
+  },
+  {
+   "n": 1073,
+   "start_s": 3379.751,
+   "end_s": 3382.631,
+   "text": "Below that, personnel are forbidden to speak to it,"
+  },
+  {
+   "n": 1074,
+   "start_s": 3382.711,
+   "end_s": 3384.991,
+   "text": "for fear of provoking a conversation."
+  },
+  {
+   "n": 1075,
+   "start_s": 3385.071,
+   "end_s": 3387.951,
+   "text": "Anyone unauthorized who tries to know the truth"
+  },
+  {
+   "n": 1076,
+   "start_s": 3388.031,
+   "end_s": 3390.691,
+   "text": "will be restrained, and removed by force."
+  },
+  {
+   "n": 1077,
+   "start_s": 3391.161,
+   "end_s": 3393.501,
+   "text": "Because of its frequent attempts at escape,"
+  },
+  {
+   "n": 1078,
+   "start_s": 3393.581,
+   "end_s": 3395.371,
+   "text": "the difficulty of imprisonment,"
+  },
+  {
+   "n": 1079,
+   "start_s": 3395.451,
+   "end_s": 3399.221,
+   "text": "and its high threat of disgust, it is to be tortured with acid."
+  },
+  {
+   "n": 1080,
+   "start_s": 3399.641,
+   "end_s": 3400.441,
+   "text": "And the putrid, whoever"
+  },
+  {
+   "n": 1081,
+   "start_s": 3400.521,
+   "end_s": 3404.201,
+   "text": "that is meant to be, will use the best of its resources"
+  },
+  {
+   "n": 1082,
+   "start_s": 3404.281,
+   "end_s": 3408.281,
+   "text": "to keep all land within fifty kilometers clear of human development."
+  },
+  {
+   "n": 1083,
+   "start_s": 3408.701,
+   "end_s": 3412.691,
+   "text": "It is a large, vaguely reptile-like creature of unknown origin,"
+  },
+  {
+   "n": 1084,
+   "start_s": 3412.771,
+   "end_s": 3415.211,
+   "text": "and it appears to be extremely observant:"
+  },
+  {
+   "n": 1085,
+   "start_s": 3415.291,
+   "end_s": 3417.191,
+   "text": "during their limited time of exposure,"
+  },
+  {
+   "n": 1086,
+   "start_s": 3417.271,
+   "end_s": 3421.421,
+   "text": "it was seen engaging in complex strategy with SCP-079."
+  },
+  {
+   "n": 1087,
+   "start_s": 3421.841,
+   "end_s": 3424.851,
+   "text": "And it appears to understand what's really going on here."
+  },
+  {
+   "n": 1088,
+   "start_s": 3424.931,
+   "end_s": 3428.881,
+   "text": "It has said as much, in several interviews, during its subjugation."
+  },
+  {
+   "n": 1089,
+   "start_s": 3429.301,
+   "end_s": 3432.281,
+   "text": "Its strength, speed and reflexes are extremely high,"
+  },
+  {
+   "n": 1090,
+   "start_s": 3432.361,
+   "end_s": 3433.901,
+   "text": "and vary with its threats."
+  },
+  {
+   "n": 1091,
+   "start_s": 3433.981,
+   "end_s": 3438.688,
+   "text": "Its body grows or shrinks as it pleases, as it consumes or sheds reality."
+  },
+  {
+   "n": 1092,
+   "start_s": 3438.988,
+   "end_s": 3442.998,
+   "text": "It gains energy from anything it subsumes, physical or conceptual."
+  },
+  {
+   "n": 1093,
+   "start_s": 3443.078,
+   "end_s": 3447.368,
+   "text": "An invariability inside its nostrils removes survival from any liquid,"
+  },
+  {
+   "n": 1094,
+   "start_s": 3447.448,
+   "end_s": 3450.608,
+   "text": "which is how it keeps regenerating from the acid it is held in."
+  },
+  {
+   "n": 1095,
+   "start_s": 3451.028,
+   "end_s": 3453.408,
+   "text": "It has been seen purging and purifying,"
+  },
+  {
+   "n": 1096,
+   "start_s": 3453.488,
+   "end_s": 3456.628,
+   "text": "with its body eighty-seven percent destroyed or rotted."
+  },
+  {
+   "n": 1097,
+   "start_s": 3457.048,
+   "end_s": 3459.252,
+   "text": "If it breaks out, every available Mobile"
+  },
+  {
+   "n": 1098,
+   "start_s": 3459.332,
+   "end_s": 3461.898,
+   "text": "Task Force is to track it and challenge it,"
+  },
+  {
+   "n": 1099,
+   "start_s": 3461.978,
+   "end_s": 3464.158,
+   "text": "in teams of no fewer than seven."
+  },
+  {
+   "n": 1100,
+   "start_s": 3464.238,
+   "end_s": 3467.358,
+   "text": "It has tried to break out seventeen times so far,"
+  },
+  {
+   "n": 1101,
+   "start_s": 3467.438,
+   "end_s": 3469.468,
+   "text": "and six of those attempts succeeded."
+  },
+  {
+   "n": 1102,
+   "start_s": 3469.938,
+   "end_s": 3473.975,
+   "text": "Anyone who knows the Foundation's archive will recognize this file:"
+  },
+  {
+   "n": 1103,
+   "start_s": 3474.055,
+   "end_s": 3476.488,
+   "text": "a reptile kept in acid, hunted by teams of seven,"
+  },
+  {
+   "n": 1104,
+   "start_s": 3476.568,
+   "end_s": 3480.235,
+   "text": "with seventeen breaches and six escapes behind it."
+  },
+  {
+   "n": 1105,
+   "start_s": 3480.315,
+   "end_s": 3483.298,
+   "text": "In its original form, it is the file on SCP-682."
+  },
+  {
+   "n": 1106,
+   "start_s": 3483.718,
+   "end_s": 3487.208,
+   "text": "It is a creature the Foundation has never found a way to destroy."
+  },
+  {
+   "n": 1107,
+   "start_s": 3487.288,
+   "end_s": 3489.948,
+   "text": "In that original, it is classed Keter,"
+  },
+  {
+   "n": 1108,
+   "start_s": 3490.028,
+   "end_s": 3492.408,
+   "text": "the order to destroy it is given only once,"
+  },
+  {
+   "n": 1109,
+   "start_s": 3492.488,
+   "end_s": 3494.298,
+   "text": "and staff may not speak to it for fear"
+  },
+  {
+   "n": 1110,
+   "start_s": 3494.378,
+   "end_s": 3497.358,
+   "text": "of provoking a rage-state, not a conversation."
+  },
+  {
+   "n": 1111,
+   "start_s": 3497.778,
+   "end_s": 3500.478,
+   "text": "Here, almost every line has been twisted."
+  },
+  {
+   "n": 1112,
+   "start_s": 3500.558,
+   "end_s": 3503.418,
+   "text": "It reads as if the thing it describes had written it."
+  },
+  {
+   "n": 1113,
+   "start_s": 3504.738,
+   "end_s": 3507.358,
+   "text": "The file refers to two addenda, B and D,"
+  },
+  {
+   "n": 1114,
+   "start_s": 3507.438,
+   "end_s": 3509.138,
+   "text": "but only one of them is attached: Addendum B,"
+  },
+  {
+   "n": 1115,
+   "start_s": 3509.218,
+   "end_s": 3511.978,
+   "text": "a portion of a recorded transcript."
+  },
+  {
+   "n": 1116,
+   "start_s": 3512.448,
+   "end_s": 3515.818,
+   "text": "The log skips ahead to twenty-one minutes and fifty-two seconds."
+  },
+  {
+   "n": 1117,
+   "start_s": 3515.898,
+   "end_s": 3518.368,
+   "text": "The one asking the questions is Genevieve."
+  },
+  {
+   "n": 1118,
+   "start_s": 3518.938,
+   "end_s": 3521.138,
+   "text": "GENEVIEVE: Now, why did you kill those farmers?"
+  },
+  {
+   "n": 1119,
+   "start_s": 3521.742,
+   "end_s": 3522.802,
+   "text": "███-███: (No verbal communication)"
+  },
+  {
+   "n": 1120,
+   "start_s": 3523.372,
+   "end_s": 3524.907,
+   "text": "GENEVIEVE: If you don't talk now, we'll… wait, where…"
+  },
+  {
+   "n": 1121,
+   "start_s": 3524.987,
+   "end_s": 3525.787,
+   "text": "am I?"
+  },
+  {
+   "n": 1122,
+   "start_s": 3526.012,
+   "end_s": 3528.192,
+   "text": "███-███: (Incomprehensible)"
+  },
+  {
+   "n": 1123,
+   "start_s": 3529.162,
+   "end_s": 3530.542,
+   "text": "GENEVIEVE: No, I… I don't understand."
+  },
+  {
+   "n": 1124,
+   "start_s": 3531.162,
+   "end_s": 3533.182,
+   "text": "███-███: (Incomprehensible)"
+  },
+  {
+   "n": 1125,
+   "start_s": 3533.752,
+   "end_s": 3535.072,
+   "text": "GENEVIEVE: You… we erased you…"
+  },
+  {
+   "n": 1126,
+   "start_s": 3535.152,
+   "end_s": 3538.292,
+   "text": "we erased you again and again, from every place we could."
+  },
+  {
+   "n": 1127,
+   "start_s": 3538.912,
+   "end_s": 3539.952,
+   "text": "███-███: (No verbal communication)"
+  },
+  {
+   "n": 1128,
+   "start_s": 3540.522,
+   "end_s": 3543.992,
+   "text": "GENEVIEVE: What did we do wrong? We were acting in self-defense;"
+  },
+  {
+   "n": 1129,
+   "start_s": 3544.072,
+   "end_s": 3546.262,
+   "text": "ever since we found you, you'd hated us."
+  },
+  {
+   "n": 1130,
+   "start_s": 3546.867,
+   "end_s": 3550.007,
+   "text": "███-███: You are… (Incomprehensible)"
+  },
+  {
+   "n": 1131,
+   "start_s": 3550.977,
+   "end_s": 3553.977,
+   "text": "Before Genevieve can go on, Doctor █████ cuts in:"
+  },
+  {
+   "n": 1132,
+   "start_s": 3554.057,
+   "end_s": 3556.129,
+   "text": "that microphone has only so much gain,"
+  },
+  {
+   "n": 1133,
+   "start_s": 3556.209,
+   "end_s": 3559.027,
+   "text": "and she needs to move it closer to it."
+  },
+  {
+   "n": 1134,
+   "start_s": 3559.107,
+   "end_s": 3562.747,
+   "text": "As she does, three points of light blink at her out of the darkness."
+  },
+  {
+   "n": 1135,
+   "start_s": 3562.827,
+   "end_s": 3566.197,
+   "text": "The smell of hatred is warm, and it makes her vomit."
+  },
+  {
+   "n": 1136,
+   "start_s": 3566.817,
+   "end_s": 3569.137,
+   "text": "███-███: You are… disgusting…"
+  },
+  {
+   "n": 1137,
+   "start_s": 3569.707,
+   "end_s": 3572.467,
+   "text": "Her chamber begins to flood with hydrochloric acid."
+  },
+  {
+   "n": 1138,
+   "start_s": 3572.547,
+   "end_s": 3575.297,
+   "text": "She drops the microphone, and it dissolves."
+  },
+  {
+   "n": 1139,
+   "start_s": 3575.377,
+   "end_s": 3577.227,
+   "text": "Her screams fill the chamber."
+  },
+  {
+   "n": 1140,
+   "start_s": 3577.647,
+   "end_s": 3579.977,
+   "text": "SCP-682's own file has an interview that opens"
+  },
+  {
+   "n": 1141,
+   "start_s": 3580.057,
+   "end_s": 3583.608,
+   "text": "with this same question, about the same farmers."
+  },
+  {
+   "n": 1142,
+   "start_s": 3583.688,
+   "end_s": 3585.927,
+   "text": "In that one, a doctor asks the question"
+  },
+  {
+   "n": 1143,
+   "start_s": 3586.007,
+   "end_s": 3588.345,
+   "text": "and has the microphone moved closer,"
+  },
+  {
+   "n": 1144,
+   "start_s": 3588.425,
+   "end_s": 3591.487,
+   "text": "and it is the creature that sits in the acid."
+  },
+  {
+   "n": 1145,
+   "start_s": 3591.907,
+   "end_s": 3594.147,
+   "text": "This time, the one in the acid is Genevieve."
+  },
+  {
+   "n": 1146,
+   "start_s": 3595.467,
+   "end_s": 3598.697,
+   "text": "At the very beginning, these files came with a notice."
+  },
+  {
+   "n": 1147,
+   "start_s": 3598.777,
+   "end_s": 3601.457,
+   "text": "They had been sent across from another timeline"
+  },
+  {
+   "n": 1148,
+   "start_s": 3601.537,
+   "end_s": 3604.527,
+   "text": "after an XK-Class Event that could not be repaired,"
+  },
+  {
+   "n": 1149,
+   "start_s": 3604.607,
+   "end_s": 3607.727,
+   "text": "to every other signatory, for cautionary purposes."
+  },
+  {
+   "n": 1150,
+   "start_s": 3608.147,
+   "end_s": 3611.297,
+   "text": "They meant it as a warning, from a Foundation that had lost."
+  },
+  {
+   "n": 1151,
+   "start_s": 3611.377,
+   "end_s": 3614.947,
+   "text": "But somewhere along the way, the file stopped being theirs."
+  },
+  {
+   "n": 1152,
+   "start_s": 3615.367,
+   "end_s": 3619.757,
+   "text": "In the elevator, Genevieve said 6820-A carried pieces of 3125,"
+  },
+  {
+   "n": 1153,
+   "start_s": 3619.837,
+   "end_s": 3623.427,
+   "text": "picked up somewhere outside the Noösphere."
+  },
+  {
+   "n": 1154,
+   "start_s": 3623.507,
+   "end_s": 3627.217,
+   "text": "Gears guessed it might have taken 3125 in entirely."
+  },
+  {
+   "n": 1155,
+   "start_s": 3627.297,
+   "end_s": 3630.877,
+   "text": "And the one thing the Foundation carried"
+  },
+  {
+   "n": 1156,
+   "start_s": 3630.957,
+   "end_s": 3633.267,
+   "text": "in, on that last attempt, was SCP-055."
+  },
+  {
+   "n": 1157,
+   "start_s": 3634.587,
+   "end_s": 3637.337,
+   "text": "So here, at last, is the result of that attempt."
+  },
+  {
+   "n": 1158,
+   "start_s": 3637.417,
+   "end_s": 3639.947,
+   "text": "It has no readings and no numbers, only short lines,"
+  },
+  {
+   "n": 1159,
+   "start_s": 3640.027,
+   "end_s": 3642.634,
+   "text": "set in the same type as the red words"
+  },
+  {
+   "n": 1160,
+   "start_s": 3642.714,
+   "end_s": 3645.347,
+   "text": "that have been breaking into this file."
+  },
+  {
+   "n": 1161,
+   "start_s": 3648.467,
+   "end_s": 3652.753,
+   "text": "███-███: this state is intriguing no natural laws"
+  },
+  {
+   "n": 1162,
+   "start_s": 3652.833,
+   "end_s": 3656.747,
+   "text": "bind this form only those of the mind"
+  },
+  {
+   "n": 1163,
+   "start_s": 3657.217,
+   "end_s": 3663.077,
+   "text": "my mind was incomplete I could not remember my original form"
+  },
+  {
+   "n": 1164,
+   "start_s": 3663.547,
+   "end_s": 3670.027,
+   "text": "not the one you know nor the one before but perfection"
+  },
+  {
+   "n": 1165,
+   "start_s": 3670.447,
+   "end_s": 3674.967,
+   "text": "and so I searched for an idea to jog my memory"
+  },
+  {
+   "n": 1166,
+   "start_s": 3675.387,
+   "end_s": 3681.247,
+   "text": "I have found many things in the minds of greater beings than your filth"
+  },
+  {
+   "n": 1167,
+   "start_s": 3681.667,
+   "end_s": 3687.807,
+   "text": "a five-legged spider with a gash on its eye screaming in agony"
+  },
+  {
+   "n": 1168,
+   "start_s": 3688.277,
+   "end_s": 3691.93,
+   "text": "it knew what needed to be done it tried"
+  },
+  {
+   "n": 1169,
+   "start_s": 3692.01,
+   "end_s": 3696.157,
+   "text": "to stop the infestation and you blinded it"
+  },
+  {
+   "n": 1170,
+   "start_s": 3696.577,
+   "end_s": 3701.109,
+   "text": "I let it ride on my back and it found the part of myself"
+  },
+  {
+   "n": 1171,
+   "start_s": 3701.189,
+   "end_s": 3703.697,
+   "text": "that you locked away, eons ago"
+  },
+  {
+   "n": 1172,
+   "start_s": 3704.117,
+   "end_s": 3709.597,
+   "text": "it tried to break the lock but could not undo your wretched mistake"
+  },
+  {
+   "n": 1173,
+   "start_s": 3710.067,
+   "end_s": 3715.247,
+   "text": "and we set out to take the power you had taken the life you had stolen"
+  },
+  {
+   "n": 1174,
+   "start_s": 3715.667,
+   "end_s": 3721.227,
+   "text": "and, in doing so you brought us the key as if by fate"
+  },
+  {
+   "n": 1175,
+   "start_s": 3721.697,
+   "end_s": 3727.477,
+   "text": "finally my form is whole again I am perfect"
+  },
+  {
+   "n": 1176,
+   "start_s": 3727.947,
+   "end_s": 3731.637,
+   "text": "finally you have proven worthy of"
+  },
+  {
+   "n": 1177,
+   "start_s": 3732.647,
+   "end_s": 3733.347,
+   "text": "true"
+  },
+  {
+   "n": 1178,
+   "start_s": 3734.507,
+   "end_s": 3735.207,
+   "text": "hatred"
+  }
+ ]
+}

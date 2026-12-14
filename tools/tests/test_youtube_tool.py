@@ -156,6 +156,79 @@ class YoutubeToolTest(unittest.TestCase):
         self.assertFalse(yt.load_doc(EP)["videos"]["V01"]["handoff"]["ready"])
         self.assertEqual(store.validate_episode(EP), [])
 
+    def test_subtitle_translation_and_localization(self):
+        subs = yt.subs
+        old_repo = subs.REPO
+        subs.REPO = self.repo.root
+        self.addCleanup(setattr, subs, "REPO", old_repo)
+        sd = self.ep / "subtitles"
+        sd.mkdir()
+        (sd / "V01.en.srt").write_text(
+            "1\n00:00:01,000 --> 00:00:04,000\nHello there.\n\n"
+            "2\n00:00:41,000 --> 00:00:45,000\nA fairly long sentence that must be split into two balanced lines.\n", encoding="utf-8")
+        long_es = "Una frase bastante larga que hay que partir en dos líneas equilibradas."
+        tr = {"lang": "es", "source_sha256": subs.sha256(sd / "V01.en.srt"), "cues": ["Hola.", long_es]}
+        (sd / "V01.es.json").write_text(json.dumps(tr), encoding="utf-8")
+        out = subs.build(EP, "V01", "es")
+        blocks = out.read_text(encoding="utf-8").strip().split("\n\n")
+        self.assertEqual(blocks[1].splitlines()[1], "00:00:41,000 --> 00:00:45,000")
+        self.assertEqual(len(blocks[1].splitlines()), 4)  # n, timing, two wrapped lines
+        self.assertTrue(all(len(l) <= 42 for l in blocks[1].splitlines()[2:]))
+        self.assertEqual(subs.check(EP, "V01", "es")["problems"], [])
+        # a changed English master invalidates the translation
+        (sd / "V01.en.srt").write_text((sd / "V01.en.srt").read_text() + "\n", encoding="utf-8")
+        with self.assertRaises(ValueError):
+            subs.build(EP, "V01", "es")
+        tr["source_sha256"] = subs.sha256(sd / "V01.en.srt")
+        (sd / "V01.es.json").write_text(json.dumps(tr), encoding="utf-8")
+        subs.build(EP, "V01", "es")
+        # localized title + description: translated chapter labels, English credits verbatim
+        doc = yt.load_doc(EP)
+        with self.assertRaises(yt.ToolError):
+            yt.do_localize(doc["videos"]["V01"], "es", {"title": "T"}, "ready")
+        yt.do_localize(doc["videos"]["V01"], "es", {
+            "title": "SCP-0000: Título", "description_intro": "Historia.", "chapters_heading": "CAPÍTULOS",
+            "chapter_labels": ["Inicio", "Parte uno", "Parte dos"], "credits_heading": "CRÉDITOS"}, "ready")
+        store.save(EP, "youtube", doc)
+        loc = self.report()["localizations"][0]
+        self.assertEqual(loc["lang"], "es")
+        self.assertIn("0:40 Parte uno", loc["description"])
+        self.assertIn(PACKAGE["credits_block"], loc["description"])
+        self.assertEqual(loc["problems"], [])
+        self.assertEqual(self.check(self.report(), "lang-es")["status"], "pass")
+        # FAR: manual errors + automatic readability; a sample can be scored on an archived SRT
+        (sd / "archive").mkdir()
+        (sd / "archive" / "V01.es.v1.srt").write_text(
+            "1\n00:00:01,000 --> 00:00:04,000\nHola.\n\n"
+            "2\n00:00:41,000 --> 00:00:45,000\n" + long_es + " Y mucho, mucho más texto aquí.\n", encoding="utf-8")
+        (sd / "V01.es.far.json").write_text(json.dumps({"samples": {
+            "v1": {"cues": [1, 2], "srt": "archive/V01.es.v1.srt", "errors": [
+                {"cue": 1, "area": "F", "type": "semantic", "severity": "standard", "note": "x"}]},
+            "v2": {"cues": [1, 2], "errors": []}}}), encoding="utf-8")
+        r1, r2 = subs.far(EP, "V01", "es", "v1"), subs.far(EP, "V01", "es", "v2")
+        self.assertEqual(r1["by_area"]["F"], 1)
+        self.assertIn("R", r1["by_area"])  # archived cue 2 is long and fast
+        self.assertNotIn("F", r2["by_area"])
+        self.assertLess(r2["points"], r1["points"])
+
+    def test_handoff_zip_packs_folder_and_flags_stale(self):
+        import zipfile
+        run(yt, "handoff", "--episode", EP)
+        out, code = run(yt, "handoff-zip", "--episode", EP)
+        self.assertEqual(code, 0, out)
+        z = self.ep / "handoff" / f"{EP}-V01-handoff.zip"
+        with zipfile.ZipFile(z) as zf:
+            names = zf.namelist()
+        self.assertIn(f"{EP}-V01/index.html", names)
+        video = yt.load_doc(EP)["videos"]["V01"]
+        listing = yt.handoff_listing(EP, "V01", video)
+        self.assertEqual(listing["zip"]["stale_vi"], [])
+        self.assertTrue(any(f["name"] == "index.html" for f in listing["files"]))
+        self.assertEqual(store.validate_episode(EP), [])
+        run(yt, "handoff", "--episode", EP)  # regenerated after zipping -> zip is stale
+        listing = yt.handoff_listing(EP, "V01", yt.load_doc(EP)["videos"]["V01"])
+        self.assertTrue(listing["zip"]["stale_vi"])
+
 
 if __name__ == "__main__":
     unittest.main()

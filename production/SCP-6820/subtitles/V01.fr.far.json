@@ -1,0 +1,1407 @@
+{
+ "samples": {
+  "v1": {
+   "cues": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+   ],
+   "errors": [
+    {
+     "cue": 1,
+     "area": "A",
+     "type": "idiomaticity",
+     "severity": "minor",
+     "note": "\"Cela veut dire un avertissement\""
+    },
+    {
+     "cue": 2,
+     "area": "A",
+     "type": "idiomaticity",
+     "severity": "standard",
+     "note": "\"Du genre ferme\" calque"
+    },
+    {
+     "cue": 4,
+     "area": "F",
+     "type": "semantic",
+     "severity": "standard",
+     "note": "\"Sa Fondation\": référent ambigu"
+    },
+    {
+     "cue": 13,
+     "area": "F",
+     "type": "semantic",
+     "severity": "minor",
+     "note": "\"Terminaison\" vs branche \"extermination\""
+    },
+    {
+     "cue": 26,
+     "area": "A",
+     "type": "idiomaticity",
+     "severity": "minor",
+     "note": "\"qu'elle contenait\""
+    },
+    {
+     "cue": 33,
+     "area": "A",
+     "type": "grammar",
+     "severity": "standard",
+     "note": "\"quelque chose utilisé\" (→ d'utilisé)"
+    },
+    {
+     "cue": 36,
+     "area": "A",
+     "type": "spelling",
+     "severity": "minor",
+     "note": "point-virgule (Netflix fr: non)"
+    },
+    {
+     "cue": 38,
+     "area": "A",
+     "type": "idiomaticity",
+     "severity": "standard",
+     "note": "\"Pour la perturbation\" calque"
+    },
+    {
+     "cue": 42,
+     "area": "A",
+     "type": "idiomaticity",
+     "severity": "minor",
+     "note": "\"Pour le risque\""
+    },
+    {
+     "cue": 54,
+     "area": "F",
+     "type": "semantic",
+     "severity": "minor",
+     "note": "\"le temps\" perd \"anomalies temporelles\""
+    }
+   ],
+   "note_vi": "Bản dịch v1 (2026-12-13), mẫu 60 cue đầu, chấm 2026-12-14",
+   "result": {
+    "points": 20.25,
+    "per_cue": 0.338,
+    "by_area": {
+     "A": 2.5,
+     "F": 2.0,
+     "R": 15.75
+    },
+    "serious": 0,
+    "auto_rows": [
+     {
+      "cue": 1,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "24.2 cps, dài hơn English"
+     },
+     {
+      "cue": 3,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.3 cps"
+     },
+     {
+      "cue": 4,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "27.2 cps, dài hơn English"
+     },
+     {
+      "cue": 4,
+      "area": "R",
+      "type": "segmentation",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "ngắt sau 'que'"
+     },
+     {
+      "cue": 5,
+      "area": "R",
+      "type": "segmentation",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "ngắt sau 'de'"
+     },
+     {
+      "cue": 7,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "22.0 cps, dài hơn English"
+     },
+     {
+      "cue": 7,
+      "area": "R",
+      "type": "segmentation",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "ngắt sau 'que'"
+     },
+     {
+      "cue": 8,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.8 cps"
+     },
+     {
+      "cue": 9,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "22.9 cps, dài hơn English"
+     },
+     {
+      "cue": 10,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "20.1 cps, dài hơn English"
+     },
+     {
+      "cue": 11,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.8 cps"
+     },
+     {
+      "cue": 14,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "21.8 cps, dài hơn English"
+     },
+     {
+      "cue": 17,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "21.9 cps, dài hơn English"
+     },
+     {
+      "cue": 18,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.4 cps"
+     },
+     {
+      "cue": 18,
+      "area": "R",
+      "type": "segmentation",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "ngắt sau 'tous'"
+     },
+     {
+      "cue": 20,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "17.6 cps"
+     },
+     {
+      "cue": 21,
+      "area": "R",
+      "type": "segmentation",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "ngắt sau 'un'"
+     },
+     {
+      "cue": 23,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.9 cps"
+     },
+     {
+      "cue": 23,
+      "area": "R",
+      "type": "segmentation",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "ngắt sau 'pour'"
+     },
+     {
+      "cue": 26,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "25.3 cps, dài hơn English"
+     },
+     {
+      "cue": 26,
+      "area": "R",
+      "type": "segmentation",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "ngắt sau 'les'"
+     },
+     {
+      "cue": 27,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "17.0 cps"
+     },
+     {
+      "cue": 28,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.6 cps"
+     },
+     {
+      "cue": 29,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.6 cps"
+     },
+     {
+      "cue": 31,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.1 cps"
+     },
+     {
+      "cue": 32,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.9 cps"
+     },
+     {
+      "cue": 33,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "17.8 cps"
+     },
+     {
+      "cue": 35,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.1 cps"
+     },
+     {
+      "cue": 35,
+      "area": "R",
+      "type": "segmentation",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "ngắt sau 'sur'"
+     },
+     {
+      "cue": 36,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "21.9 cps, dài hơn English"
+     },
+     {
+      "cue": 37,
+      "area": "R",
+      "type": "segmentation",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "ngắt sau 'a'"
+     },
+     {
+      "cue": 38,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "17.9 cps"
+     },
+     {
+      "cue": 38,
+      "area": "R",
+      "type": "segmentation",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "ngắt sau 'le'"
+     },
+     {
+      "cue": 39,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "29.3 cps, dài hơn English"
+     },
+     {
+      "cue": 39,
+      "area": "R",
+      "type": "segmentation",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "ngắt sau 'la'"
+     },
+     {
+      "cue": 42,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "17.5 cps"
+     },
+     {
+      "cue": 43,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.5 cps"
+     },
+     {
+      "cue": 44,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "24.1 cps, dài hơn English"
+     },
+     {
+      "cue": 44,
+      "area": "R",
+      "type": "segmentation",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "ngắt sau 'pour'"
+     },
+     {
+      "cue": 50,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "21.6 cps, dài hơn English"
+     },
+     {
+      "cue": 51,
+      "area": "R",
+      "type": "segmentation",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "ngắt sau 'aux'"
+     },
+     {
+      "cue": 52,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "17.3 cps"
+     },
+     {
+      "cue": 54,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "17.2 cps"
+     },
+     {
+      "cue": 54,
+      "area": "R",
+      "type": "segmentation",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "ngắt sau 'la'"
+     },
+     {
+      "cue": 56,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "22.7 cps, dài hơn English"
+     },
+     {
+      "cue": 58,
+      "area": "R",
+      "type": "segmentation",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "ngắt sau 'par'"
+     },
+     {
+      "cue": 59,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "21.0 cps, dài hơn English"
+     },
+     {
+      "cue": 60,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.5 cps"
+     },
+     {
+      "cue": 60,
+      "area": "R",
+      "type": "segmentation",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "ngắt sau 'le'"
+     }
+    ]
+   },
+   "srt": "archive/V01.fr.v1.srt"
+  },
+  "v2": {
+   "cues": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+   ],
+   "errors": [
+    {
+     "cue": 14,
+     "area": "A",
+     "type": "idiomaticity",
+     "severity": "minor",
+     "note": "\"chronologie\" cho timeline; phần sau dùng \"ligne temporelle\" — chưa thống nhất"
+    }
+   ],
+   "note_vi": "v2 (2026-12-14), cùng mẫu cue 1–60 như v1 để so sánh.",
+   "result": {
+    "points": 4.0,
+    "per_cue": 0.067,
+    "by_area": {
+     "A": 0.25,
+     "R": 3.75
+    },
+    "serious": 0,
+    "auto_rows": [
+     {
+      "cue": 3,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.3 cps"
+     },
+     {
+      "cue": 4,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "21.1 cps, dài hơn English"
+     },
+     {
+      "cue": 9,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "17.9 cps"
+     },
+     {
+      "cue": 14,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.7 cps"
+     },
+     {
+      "cue": 18,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.8 cps"
+     },
+     {
+      "cue": 23,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.9 cps"
+     },
+     {
+      "cue": 27,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "17.0 cps"
+     },
+     {
+      "cue": 39,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "24.8 cps, dài hơn English"
+     },
+     {
+      "cue": 43,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.9 cps"
+     },
+     {
+      "cue": 44,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.1 cps"
+     },
+     {
+      "cue": 56,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.5 cps"
+     },
+     {
+      "cue": 59,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "21.0 cps, dài hơn English"
+     }
+    ]
+   },
+   "srt": "archive/V01.fr.v2.srt"
+  },
+  "v2-dialogue": {
+   "cues": [
+    921,
+    922,
+    923,
+    924,
+    925,
+    926,
+    927,
+    928,
+    929,
+    930,
+    931,
+    932,
+    933,
+    934,
+    935,
+    936,
+    937,
+    938,
+    939,
+    940,
+    941,
+    942,
+    943,
+    944,
+    945,
+    946,
+    947,
+    948,
+    949,
+    950,
+    951,
+    952,
+    953,
+    954,
+    955,
+    956,
+    957,
+    958,
+    959,
+    960,
+    1116,
+    1117,
+    1118,
+    1119,
+    1120,
+    1121,
+    1122,
+    1123,
+    1124,
+    1125,
+    1126,
+    1127,
+    1128,
+    1129,
+    1130,
+    1131,
+    1132,
+    1133,
+    1134,
+    1135,
+    1136,
+    1137,
+    1138,
+    1139
+   ],
+   "errors": [
+    {
+     "cue": 1123,
+     "area": "F",
+     "type": "stylistic",
+     "severity": "minor",
+     "note": "bỏ tiếng lắp \"je… je\" để kịp tốc độ đọc"
+    }
+   ],
+   "note_vi": "v2: thoại loại 1 — họp trong thang máy (921–960) và phỏng vấn Phụ lục B (1116–1139).",
+   "result": {
+    "points": 6.25,
+    "per_cue": 0.098,
+    "by_area": {
+     "F": 0.25,
+     "R": 6.0
+    },
+    "serious": 0,
+    "auto_rows": [
+     {
+      "cue": 923,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.3 cps"
+     },
+     {
+      "cue": 924,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.8 cps"
+     },
+     {
+      "cue": 926,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.4 cps"
+     },
+     {
+      "cue": 929,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.1 cps"
+     },
+     {
+      "cue": 930,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "20.3 cps, dài hơn English"
+     },
+     {
+      "cue": 932,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "17.5 cps"
+     },
+     {
+      "cue": 934,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "27.3 cps, dài hơn English"
+     },
+     {
+      "cue": 937,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.7 cps"
+     },
+     {
+      "cue": 939,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "31.5 cps, dài hơn English"
+     },
+     {
+      "cue": 942,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.0 cps"
+     },
+     {
+      "cue": 947,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.9 cps"
+     },
+     {
+      "cue": 949,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.3 cps"
+     },
+     {
+      "cue": 955,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "20.4 cps, dài hơn English"
+     },
+     {
+      "cue": 956,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.8 cps"
+     },
+     {
+      "cue": 958,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "20.8 cps, dài hơn English"
+     },
+     {
+      "cue": 1128,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.9 cps"
+     },
+     {
+      "cue": 1129,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.7 cps"
+     },
+     {
+      "cue": 1131,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.7 cps"
+     },
+     {
+      "cue": 1137,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.9 cps"
+     }
+    ]
+   },
+   "srt": "archive/V01.fr.v2.srt"
+  },
+  "v3": {
+   "cues": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+   ],
+   "errors": [
+    {
+     "cue": 14,
+     "area": "A",
+     "type": "idiomaticity",
+     "severity": "minor",
+     "note": "\"chronologie\" cho timeline; phần sau dùng \"ligne temporelle\" — chưa thống nhất"
+    }
+   ],
+   "note_vi": "v3 (2026-12-14): v2 + đối chiếu bản dịch nhánh; cùng mẫu 1–60.",
+   "result": {
+    "points": 4.0,
+    "per_cue": 0.067,
+    "by_area": {
+     "A": 0.25,
+     "R": 3.75
+    },
+    "serious": 0,
+    "auto_rows": [
+     {
+      "cue": 3,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.3 cps"
+     },
+     {
+      "cue": 4,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "21.1 cps, dài hơn English"
+     },
+     {
+      "cue": 9,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "17.9 cps"
+     },
+     {
+      "cue": 14,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.7 cps"
+     },
+     {
+      "cue": 18,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.8 cps"
+     },
+     {
+      "cue": 23,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.9 cps"
+     },
+     {
+      "cue": 27,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "17.0 cps"
+     },
+     {
+      "cue": 39,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "24.8 cps, dài hơn English"
+     },
+     {
+      "cue": 43,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.9 cps"
+     },
+     {
+      "cue": 44,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.1 cps"
+     },
+     {
+      "cue": 56,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.5 cps"
+     },
+     {
+      "cue": 59,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "21.0 cps, dài hơn English"
+     }
+    ]
+   }
+  },
+  "v3-dialogue": {
+   "cues": [
+    921,
+    922,
+    923,
+    924,
+    925,
+    926,
+    927,
+    928,
+    929,
+    930,
+    931,
+    932,
+    933,
+    934,
+    935,
+    936,
+    937,
+    938,
+    939,
+    940,
+    941,
+    942,
+    943,
+    944,
+    945,
+    946,
+    947,
+    948,
+    949,
+    950,
+    951,
+    952,
+    953,
+    954,
+    955,
+    956,
+    957,
+    958,
+    959,
+    960,
+    1116,
+    1117,
+    1118,
+    1119,
+    1120,
+    1121,
+    1122,
+    1123,
+    1124,
+    1125,
+    1126,
+    1127,
+    1128,
+    1129,
+    1130,
+    1131,
+    1132,
+    1133,
+    1134,
+    1135,
+    1136,
+    1137,
+    1138,
+    1139
+   ],
+   "errors": [],
+   "note_vi": "v3: thoại loại 1 như v2-dialogue.",
+   "result": {
+    "points": 8.0,
+    "per_cue": 0.125,
+    "by_area": {
+     "R": 8.0
+    },
+    "serious": 0,
+    "auto_rows": [
+     {
+      "cue": 923,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.3 cps"
+     },
+     {
+      "cue": 924,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.8 cps"
+     },
+     {
+      "cue": 926,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.4 cps"
+     },
+     {
+      "cue": 929,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.1 cps"
+     },
+     {
+      "cue": 930,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "20.3 cps, dài hơn English"
+     },
+     {
+      "cue": 932,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "17.5 cps"
+     },
+     {
+      "cue": 934,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "27.3 cps, dài hơn English"
+     },
+     {
+      "cue": 937,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.7 cps"
+     },
+     {
+      "cue": 939,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "31.5 cps, dài hơn English"
+     },
+     {
+      "cue": 942,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.0 cps"
+     },
+     {
+      "cue": 947,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "18.9 cps"
+     },
+     {
+      "cue": 949,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.3 cps"
+     },
+     {
+      "cue": 955,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "20.4 cps, dài hơn English"
+     },
+     {
+      "cue": 956,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.8 cps"
+     },
+     {
+      "cue": 958,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "20.8 cps, dài hơn English"
+     },
+     {
+      "cue": 1118,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "25.5 cps, dài hơn English"
+     },
+     {
+      "cue": 1120,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "39.7 cps, dài hơn English"
+     },
+     {
+      "cue": 1125,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "31.1 cps, dài hơn English"
+     },
+     {
+      "cue": 1128,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "21.9 cps, dài hơn English"
+     },
+     {
+      "cue": 1129,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "standard",
+      "points": 0.5,
+      "note": "22.8 cps, dài hơn English"
+     },
+     {
+      "cue": 1131,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.7 cps"
+     },
+     {
+      "cue": 1137,
+      "area": "R",
+      "type": "reading-speed",
+      "severity": "minor",
+      "points": 0.25,
+      "note": "19.9 cps"
+     }
+    ]
+   }
+  }
+ }
+}

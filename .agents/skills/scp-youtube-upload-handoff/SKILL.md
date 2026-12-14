@@ -20,9 +20,10 @@ changing or recording a date, or using Analytics.
 |---|---|
 | `index.html` | One page for the uploader, in Vietnamese, works offline: readiness banner, proposed date/time (Viet Nam, UTC, New York, London), copy boxes for title, description (chapters + credits included), tags, settings, pinned comment, ordered YouTube Studio steps, three embedded screenshots (`tools/youtube/upload-guide/`) |
 | `ban-giao.txt` | Same text without images |
-| `SCP-XXXX-V01.mp4` | Hard link of `exports/V01.production.mp4` (no extra disk; Drive-excluded) |
+| `SCP-XXXX-V01.<ext>` | Hard link of the gated export (`gate.render.path`, e.g. `exports/SCP-6820-V01-r33.mov`; extension kept; no extra disk; Drive-excluded) |
 | `thumbnail.jpg` | The selected, QA-passed thumbnail |
 | `SCP-XXXX-V01.en.srt` | Upload as English captions ("with timing") |
+| `SCP-XXXX-V01.<lang>.srt` | One per extra language (`../scp-youtube-subtitles/SKILL.md`); the page adds that language's title and description boxes and the "Phụ đề → Thêm ngôn ngữ" step |
 
 The page never contains internal reviews, QC dumps, local paths of other
 files, or a second chapter list. It never calls itself publication approval.
@@ -30,13 +31,23 @@ When anything is missing it says **CHƯA SẴN SÀNG ĐĂNG** with the reasons a
 tells the uploader to save as Private.
 
 `handoff.ready` is true only when: the live checks have no fail or
-needs-creator item, the recorded gate is `ready_for_publish_approval`, there is
-an upcoming date, both settings are the user's decisions, and tags exist.
+needs-creator item, the recorded gate is `ready_for_publish_approval`, the user
+approved publication of that exact export (sha256), there is an upcoming date,
+both settings are the user's decisions, and tags exist.
+
+**One file to send (user, 2026-12-13):** `youtube_tool.py handoff-zip` (Studio:
+"Nén thành 1 file ZIP" on the YouTube page) packs the folder into
+`handoff/SCP-XXXX-V01-handoff.zip` (top folder `SCP-XXXX-V01/`; video and
+images stored, text deflated; refused if the disk would keep < 1 GB; Drive-
+excluded). It is a full copy (~ size of the export): ask before zipping when
+disk is tight. Studio lists the folder's files and marks the zip stale when the
+handoff was regenerated after it; download via `/api/projects/SCP-XXXX/youtube/handoff/V01/zip`.
 
 ## Workflow
 
 1. Packaging done and gate run (packaging skill). Do not pick files by age: the
-   export is exactly `exports/<VIDEO>.production.mp4`, bound by sha256.
+   export is the one the gate ran on (`gate --render <path>`, default
+   `exports/<VIDEO>.production.mp4`), bound by sha256.
 2. Dates: `youtube_tool.py schedule list` (all projects), then `schedule plan`
    for the video if it has none. Proposed only; confirmed only on the user's
    words (`schedule record --status confirmed --source "..."`).

@@ -33,8 +33,18 @@ export class YoutubeService {
     if (!body || typeof body.action !== 'string' || typeof body.revision !== 'number') {
       throw new BadRequestException('Cần action và revision');
     }
-    await this.python.write(['youtube', '--episode', id, '--payload', JSON.stringify(body)]);
+    // Zipping a full export (several GB) takes minutes; everything else is quick.
+    const timeout = body.action === 'handoff-zip' ? 30 * 60_000 : undefined;
+    await this.python.write(['youtube', '--episode', id, '--payload', JSON.stringify(body)], timeout);
     return this.report(id);
+  }
+
+  handoffZipPath(id: string, video: string): string {
+    this.check(id);
+    if (!/^V\d{2}$/.test(video)) throw new BadRequestException('Video dạng V01');
+    const rel = `production/${id}/handoff/${id}-${video}-handoff.zip`;
+    if (!this.repo.exists(rel)) throw new NotFoundException('Chưa nén gói bàn giao');
+    return this.repo.abs(rel);
   }
 
   handoffPath(id: string, video: string): string {

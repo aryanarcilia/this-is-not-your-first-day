@@ -150,6 +150,14 @@ and sample scripts do not override it.
   `assets.json`; copyright and credits are the critical part), then the
   uploader handoff with `.agents/skills/scp-youtube-upload-handoff/SKILL.md`
   (another person uploads; the handoff page is the video's final result).
+  **Extra languages, automatic for every video (user, 2026-12-13):** once the
+  title pair is selected and the English SRT is final, translate subtitles,
+  title and description into es, pt-BR, fr, vi with
+  `.agents/skills/scp-youtube-subtitles/SKILL.md` (assistant translates in
+  full, no user review; credit block stays English) before the handoff.
+  **Translation craft and quality (user, 2026-12-14: vi v1 "thô"):**
+  `.agents/skills/scp-subtitle-translation/SKILL.md` — translate from meaning,
+  condense to reading speed, branch-wiki terms, FAR review + audit file.
   Data `data/youtube.json` via `tools/youtube/youtube_tool.py`; Studio page
   `/projects/SCP-XXXX/youtube`. Thumbnail bases are AI-generated after prompt
   approval; required attributions stay in the description, per-file credits in

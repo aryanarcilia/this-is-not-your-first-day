@@ -45,13 +45,17 @@ d.text((x,y),"SCP-6820",font=big,fill=(245,238,232))
 tb=d.textbbox((x+6,y+300),"TERMINATION ATTEMPT",font=small)
 d.rectangle((tb[0]-14,tb[1]-12,tb[2]+14,tb[3]+12),fill=(199,46,51))
 d.text((x+6,y+300),"TERMINATION ATTEMPT",font=small,fill=(12,4,4))
-if len(sys.argv)>2 and sys.argv[2]=="adm":
-    tag=ImageFont.truetype(F,64); tb=d.textbbox((x+8,y-70),"[ADMONITION]",font=tag)
-    sh2=Image.new("RGBA",(W,H),(0,0,0,0)); ImageDraw.Draw(sh2).text((x+8,y-70),"[ADMONITION]",font=tag,fill=(0,0,0,220))
-    img=Image.alpha_composite(img.convert("RGBA"),sh2.filter(ImageFilter.GaussianBlur(8))).convert("RGB"); d=ImageDraw.Draw(img)
-    d.text((x+8,y-70),"[ADMONITION]",font=tag,fill=(220,60,60))
+flags=set(sys.argv[2:])
+if "adm" in flags:
+    # series mark (SERIES_IDENTITY.md): ADMONITION tag on a dark plate above the number
+    tag=ImageFont.truetype(F,66); tx,ty=x+10,y-92
+    tb=d.textbbox((tx,ty),"ADMONITION",font=tag)
+    plate=Image.new("RGBA",(W,H),(0,0,0,0)); pd=ImageDraw.Draw(plate)
+    pd.rectangle((tb[0]-18,tb[1]-14,tb[2]+18,tb[3]+14),fill=(8,2,3,215),outline=(199,46,51,255),width=4)
+    img=Image.alpha_composite(img.convert("RGBA"),plate).convert("RGB"); d=ImageDraw.Draw(img)
+    d.text((tx,ty),"ADMONITION",font=tag,fill=(245,238,232))
 out=sys.argv[1]
-full=len(sys.argv)>2 and sys.argv[2]=="full"
+full="full" in flags
 if not full: img=img.resize((1280,720),Image.LANCZOS)
 q=92
 while True:

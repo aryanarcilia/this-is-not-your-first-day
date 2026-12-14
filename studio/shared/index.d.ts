@@ -579,6 +579,22 @@ export interface YoutubeLive {
   credits: YoutubeCredit[];
   thumbnail: { asset_id: string; path: string; width: number; height: number; bytes: number } | null;
   thumbnail_candidates: YoutubeThumbCandidates[];
+  /** extra languages: translated title + description and subtitles (tools/youtube/subtitles_tool.py) */
+  localizations?: YoutubeLocalization[];
+}
+
+export interface YoutubeLocalization {
+  lang: string;
+  youtube_name: string;
+  name_vi: string;
+  title: string;
+  description: string;
+  description_chars: number;
+  status: 'draft' | 'ready';
+  subtitle: { status: 'pass' | 'warn' | 'fail'; problems: string[]; warnings: string[]; cues: number; path: string | null };
+  problems: string[];
+  warnings: string[];
+  check: 'pass' | 'warn' | 'fail';
 }
 
 export interface YoutubeThumbCandidate {
@@ -599,7 +615,23 @@ export interface YoutubeThumbCandidates {
 
 export interface YoutubeReport {
   revision: number;
-  videos: Record<string, { record: YoutubeVideoRecord; live: YoutubeLive; handoff_problems_vi: string[]; schedule_label: string; title: string }>;
+  videos: Record<string, { record: YoutubeVideoRecord; live: YoutubeLive; handoff_problems_vi: string[]; handoff_files: YoutubeHandoffFiles; schedule_label: string; title: string }>;
+}
+
+export interface YoutubeHandoffFile {
+  name: string;
+  path: string;
+  bytes: number;
+  modified_at: string;
+}
+
+export interface YoutubeHandoffFiles {
+  folder: string;
+  exists: boolean;
+  files: YoutubeHandoffFile[];
+  total_bytes: number;
+  free_bytes: number | null;
+  zip: { name: string; path: string; bytes: number; created_at: string; files: string[]; stale_vi: string[] } | null;
 }
 
 export type YoutubeAction =
@@ -610,4 +642,4 @@ export type YoutubeAction =
   | { action: 'schedule-record'; video: string; revision: number; status: 'confirmed' | 'scheduled' | 'published' | 'cancelled'; reason_vi?: string; actual_published_at?: string; user_said?: string }
   | { action: 'record-upload'; video: string; revision: number; url: string; user_said?: string }
   | { action: 'approve-publication'; video: string; revision: number; user_said?: string }
-  | { action: 'gate' | 'handoff'; video: string; revision: number };
+  | { action: 'gate' | 'handoff' | 'handoff-zip'; video: string; revision: number };

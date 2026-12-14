@@ -148,6 +148,11 @@ Skills: `.agents/skills/scp-youtube-packaging/SKILL.md` then
    draft handoff.
 2. The user chooses a pair, approves prompts, decides settings and date; the
    thumbnail is composed locally and checked at 320×180.
+   Then, automatically, extra languages (es, pt-BR, fr, vi): subtitles, title
+   and description per `.agents/skills/scp-youtube-subtitles/SKILL.md`
+   (`tools/youtube/subtitles_tool.py`, `youtube_tool.py localize`); no review
+   gate; credits stay English. Translation craft and FAR quality check:
+   `.agents/skills/scp-subtitle-translation/SKILL.md`.
 3. **Export** from CapCut to `exports/<VIDEO>.production.mp4` → final gate
    (bound to the export's sha256, duration = draft, SRT, thumbnail, credits,
    settings) → regenerate the handoff `production/SCP-XXXX/handoff/<VIDEO>/`.

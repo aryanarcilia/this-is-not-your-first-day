@@ -98,10 +98,30 @@
         }
       }
     },
+    "localization": {
+      "type": "object",
+      "description": "One extra YouTube language: translated title + description (YouTube Studio > Subtitles > Add language > Title & description) and a subtitle file with the English cues' timings. Credits stay in English (licence attribution).",
+      "required": ["title", "description_intro", "chapters_heading", "chapter_labels", "credits_heading", "status", "updated_at"],
+      "properties": {
+        "title": {"type": "string"},
+        "description_intro": {"type": "string"},
+        "chapters_heading": {"type": "string"},
+        "chapter_labels": {"type": "array", "items": {"type": "string"}},
+        "credits_heading": {"type": "string", "description": "One translated line placed before the English credits block"},
+        "status": {"enum": ["draft", "ready"]},
+        "method_vi": {"type": "string"},
+        "updated_at": {"type": "string"}
+      }
+    },
     "video": {
       "type": "object",
       "required": ["package", "upload_settings", "rights", "gate", "publication_approval", "schedule", "upload", "observations", "handoff"],
       "properties": {
+        "localizations": {
+          "type": "object",
+          "propertyNames": {"pattern": "^[a-z]{2}(-[A-Z]{2})?$"},
+          "additionalProperties": {"$ref": "#/$defs/localization"}
+        },
         "package": {
           "type": "object",
           "required": ["status", "source_work", "titles", "pairs", "description", "credits_block", "pinned_comment", "tags", "chapters", "thumbnail", "updated_at"],
@@ -257,7 +277,18 @@
             "path": {"type": ["string", "null"]},
             "ready": {"type": "boolean"},
             "problems_vi": {"type": "array", "items": {"type": "string"}},
-            "video_sha256": {"type": ["string", "null"]}
+            "video_sha256": {"type": ["string", "null"]},
+            "zip": {
+              "type": "object",
+              "required": ["path", "bytes", "created_at", "files"],
+              "properties": {
+                "path": {"type": "string"},
+                "bytes": {"type": "integer", "minimum": 0},
+                "created_at": {"type": "string"},
+                "files": {"type": "array", "items": {"type": "string"}},
+                "ready": {"type": "boolean"}
+              }
+            }
           }
         }
       }

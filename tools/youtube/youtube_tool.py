@@ -24,6 +24,9 @@ stated (quoted in user_said), or what the user reported having done.
   record-upload --url URL --user-said ".."             user reports the video is uploaded
   observe   --file metrics.json                        store a 24h/7d/28d Analytics snapshot
   handoff                                              write production/E/handoff/V01/ (index.html, ban-giao.txt, files)
+  localize  --lang es --file loc.json [--status ready]  translated title/description for one language
+                                                       (subtitles: tools/youtube/subtitles_tool.py)
+  handoff-zip                                          pack handoff/V01/ into handoff/E-V01-handoff.zip (one file to send)
   report    --json                                     everything Studio needs (read-only)
 
 Write commands accept --revision N (youtube.json revision the edit is based on).
@@ -44,6 +47,8 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "studio"))
 import studio_store as store  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import subtitles_tool as subs  # noqa: E402
 
 DESCRIPTION_LIMIT = 5000
 TITLE_LIMIT = 100
@@ -181,6 +186,53 @@ def assemble_description(episode, vid, video):
     if pkg["credits_block"].strip():
         parts.append(pkg["credits_block"].strip())
     return "\n\n".join(p for p in parts if p), chapters, problems
+
+
+def assemble_localized(episode, vid, video, lang):
+    """Translated description for one extra language: translated intro and chapter labels,
+    same chapter times, then one translated heading line and the English credits block
+    verbatim (licence attribution is not translated)."""
+    loc = (video.get("localizations") or {}).get(lang)
+    if not loc:
+        raise ToolError(f"chưa có bản {lang}")
+    spans = read_spans(episode) or {}
+    total = next((s["duration_s"] for s in spans.get("spans", []) if s["label"] == vid), None)
+    chapters, problems = resolve_chapters(episode, vid, video)
+    problems = list(problems)
+    parts = [loc["description_intro"].strip()]
+    if chapters and not problems:
+        labels = loc["chapter_labels"]
+        if len(labels) != len(chapters):
+            problems.append(f"{len(labels)} tên chương dịch, bản English có {len(chapters)}")
+        else:
+            parts.append(loc["chapters_heading"].strip() + "\n" + "\n".join(chapter_lines([(at, lab) for (at, _), lab in zip(chapters, labels)], total)))
+    credits = video["package"]["credits_block"].strip()
+    if credits:
+        parts.append(loc["credits_heading"].strip() + "\n\n" + credits)
+    return "\n\n".join(p for p in parts if p), problems
+
+
+def localization_report(episode, vid, video):
+    out = []
+    for lang, loc in sorted((video.get("localizations") or {}).items()):
+        desc, problems = assemble_localized(episode, vid, video, lang)
+        sub = subs.check(episode, vid, lang)
+        problems += [f"phụ đề: {p}" for p in sub["problems"]]
+        if len(loc["title"]) > TITLE_LIMIT or re.search(r"[<>]", loc["title"]):
+            problems.append(f"title {len(loc['title'])}/{TITLE_LIMIT} ký tự hoặc có < >")
+        if len(desc) > DESCRIPTION_LIMIT:
+            problems.append(f"mô tả {len(desc)}/{DESCRIPTION_LIMIT} ký tự")
+        if re.search(r"[<>]", desc):
+            problems.append("mô tả có ký tự < >")
+        warnings = [f"phụ đề: {w}" for w in sub["warnings"]]
+        if loc["status"] != "ready":
+            warnings.append("bản dịch còn ở draft")
+        name_en, name_vi = subs.LANGS.get(lang, (lang, lang))
+        out.append({"lang": lang, "youtube_name": name_en, "name_vi": name_vi, "title": loc["title"],
+                    "description": desc, "description_chars": len(desc), "status": loc["status"],
+                    "subtitle": sub, "problems": problems, "warnings": warnings,
+                    "check": "fail" if problems else ("warn" if warnings else "pass")})
+    return out
 
 
 # ------------------------------------------------------------------ which assets are in the video
@@ -610,6 +662,11 @@ def build_report(episode, vid, video, render=None, hash_render=False):
         checks.append({"id": key, "status": "pass" if ok else "needs_creator",
                        "detail_vi": f"{label}: " + (("Có" if d["value"] else "Không") + " (user chốt)" if ok
                                                      else "chưa được user chốt" + (f" (đề xuất: {'Có' if d['value'] else 'Không'})" if d["value"] is not None else ""))})
+    locs = localization_report(episode, vid, video)
+    for loc in locs:
+        checks.append({"id": f"lang-{loc['lang']}", "status": loc["check"],
+                       "detail_vi": f"{loc['name_vi']}: title + mô tả {loc['description_chars']}/{DESCRIPTION_LIMIT} ký tự, phụ đề {loc['subtitle']['cues']} cue"
+                                    + ("" if not (loc["problems"] + loc["warnings"]) else " — " + "; ".join(loc["problems"] + loc["warnings"]))})
     statuses = {c["status"] for c in checks}
     status = "blocked" if "fail" in statuses else ("needs_creator" if "needs_creator" in statuses else "ready_for_publish_approval")
     return {
@@ -623,6 +680,7 @@ def build_report(episode, vid, video, render=None, hash_render=False):
                      "evidence": x["evidence"], "via": x["via"]} for aid, x in sorted(included.items())],
         "thumbnail": thumb,
         "thumbnail_candidates": thumbnail_candidates(episode, vid, video),
+        "localizations": locs,
     }
 
 
@@ -756,12 +814,13 @@ def guide_figures():
 def handoff_html(episode, vid, title, fields, steps, problems, files):
     esc = html.escape
     field = lambda label, value: (f'<section><h3>{esc(label)}</h3><button type="button">Sao chép</button>'
-                                  f'<textarea readonly rows="{18 if label.startswith("Mô tả") or label.startswith("Bình luận") else 2}">{esc(value)}</textarea><small></small></section>')
+                                  f'<textarea readonly rows="{18 if ("Mô tả" in label or label.startswith("Bình luận")) else 2}">{esc(value)}</textarea><small></small></section>')
     warn = ("" if not problems else
             '<div class="warning"><strong>CHƯA SẴN SÀNG ĐĂNG.</strong> Chỉ tải lên và lưu ở chế độ Riêng tư; chờ chủ kênh xác nhận.<ul>'
             + "".join(f"<li>{esc(p)}</li>" for p in problems) + "</ul></div>")
     attach = "".join(f"<li><code>{esc(v)}</code> — {esc(k)}</li>" for k, v in
-                     (("video", files["video"]), ("thumbnail", files["thumbnail"]), ("phụ đề English", files["srt"])))
+                     (("video", files["video"]), ("thumbnail", files["thumbnail"]), ("phụ đề English", files["srt"]),
+                      *((f"phụ đề {name}", f) for name, f in files.get("lang_srts", []))))
     return f"""<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bàn giao YouTube — {esc(episode)} {esc(vid)}</title><style>
 body{{font:16px/1.6 system-ui,sans-serif;background:#120607;color:#f1e7e7;max-width:980px;margin:auto;padding:24px}}
@@ -807,8 +866,25 @@ def write_handoff(episode, vid, video):
     srt = ep_dir(episode) / "subtitles" / f"{vid}.en.srt"
     if srt.is_file():
         shutil.copy2(srt, out / files["srt"])
+    for old in out.glob(f"{episode}-{vid}.*.srt"):
+        if old.name != files["srt"]:
+            old.unlink()
+    files["lang_srts"] = []
+    for loc in report.get("localizations", []):
+        src = ep_dir(episode) / "subtitles" / f"{vid}.{loc['lang']}.srt"
+        if src.is_file():
+            name = f"{episode}-{vid}.{loc['lang']}.srt"
+            shutil.copy2(src, out / name)
+            files["lang_srts"].append((loc["name_vi"], name))
     fields = recipient_fields(video, report, title, entry)
+    for loc in report.get("localizations", []):
+        fields.append((f"{loc['name_vi']} — Tiêu đề", loc["title"]))
+        fields.append((f"{loc['name_vi']} — Mô tả", loc["description"]))
     steps = upload_steps(video, entry, files)
+    if report.get("localizations"):
+        langs = ", ".join(f"{l['youtube_name']} ({l['name_vi']})" for l in report["localizations"])
+        steps.insert(6, "Ngôn ngữ khác: Phụ đề → Thêm ngôn ngữ, lần lượt " + langs + ". Ở mỗi dòng ngôn ngữ: cột “Tiêu đề và nội dung mô tả” → Thêm → dán ô Tiêu đề và Mô tả của ngôn ngữ đó (bên dưới) → Xuất bản; cột “Phụ đề” → Thêm → Tải tệp lên → “Có thời gian” → chọn đúng file "
+                     + ", ".join(f for _, f in files["lang_srts"]) + " (mã ngôn ngữ ở cuối tên file). Phần credit tiếng Anh trong mô tả dịch là bắt buộc: không xoá.")
     (out / "index.html").write_text(handoff_html(episode, vid, title, fields, steps, problems, files), encoding="utf-8")
     text = [title or vid, ""]
     if problems:
@@ -1216,6 +1292,135 @@ def cmd_observe(args):
     print("đã lưu snapshot Analytics")
 
 
+VIDEO_EXT = {".mp4", ".mov", ".mkv", ".webm"}
+
+
+def handoff_dir(episode, vid):
+    return ep_dir(episode) / "handoff" / vid
+
+
+def handoff_zip_path(episode, vid):
+    return ep_dir(episode) / "handoff" / f"{episode}-{vid}-handoff.zip"
+
+
+def handoff_listing(episode, vid, video):
+    """Files of the handoff folder and the zip, for Studio. Read-only, no hashing."""
+    folder = handoff_dir(episode, vid)
+    files = []
+    if folder.is_dir():
+        for f in sorted(folder.iterdir()):
+            if f.is_file() and not f.name.startswith("."):
+                st = f.stat()
+                files.append({"name": f.name, "path": rel(f), "bytes": st.st_size,
+                              "modified_at": datetime.fromtimestamp(st.st_mtime, timezone.utc).isoformat(timespec="seconds")})
+    z = handoff_zip_path(episode, vid)
+    zip_info = None
+    if z.is_file():
+        st = z.stat()
+        rec = (video.get("handoff") or {}).get("zip") or {}
+        gen = (video.get("handoff") or {}).get("generated_at")
+        newest = max((x["modified_at"] for x in files), default=None)
+        made = datetime.fromtimestamp(st.st_mtime, timezone.utc).isoformat(timespec="seconds")
+        stale = []
+        if rec.get("bytes") != st.st_size:
+            stale.append("file zip không khớp bản đã ghi")
+        if newest and newest > made:
+            stale.append("thư mục bàn giao có file mới hơn file zip")
+        if gen and gen > (rec.get("created_at") or ""):
+            stale.append("gói bàn giao được tạo lại sau khi nén")
+        zip_info = {"name": z.name, "path": rel(z), "bytes": st.st_size, "created_at": rec.get("created_at") or made,
+                    "files": rec.get("files") or [], "stale_vi": stale}
+    free = shutil.disk_usage(ep_dir(episode)).free if ep_dir(episode).is_dir() else None
+    return {"folder": rel(folder), "exists": folder.is_dir(), "files": files, "total_bytes": sum(x["bytes"] for x in files),
+            "zip": zip_info, "free_bytes": free}
+
+
+def zip_handoff(episode, vid, video):
+    """Pack handoff/<VID>/ into handoff/<EP>-<VID>-handoff.zip (top folder <EP>-<VID>/).
+    Video is stored (already compressed), text/images deflated. Written to a temp file,
+    then renamed; refuses when the disk would be left with < 1 GB."""
+    import zipfile
+    folder = handoff_dir(episode, vid)
+    if not folder.is_dir():
+        raise ToolError("chưa có thư mục bàn giao: tạo gói bàn giao trước")
+    files = [f for f in sorted(folder.iterdir()) if f.is_file() and not f.name.startswith(".")]
+    if not files:
+        raise ToolError("thư mục bàn giao trống")
+    need = sum(f.stat().st_size for f in files)
+    free = shutil.disk_usage(folder).free
+    if free - need < 1024 ** 3:
+        raise ToolError(f"không đủ chỗ trống: cần ~{need / 1024 ** 3:.1f} GB, còn {free / 1024 ** 3:.1f} GB (giữ lại ít nhất 1 GB)")
+    out = handoff_zip_path(episode, vid)
+    tmp = out.with_suffix(".zip.part")
+    top = f"{episode}-{vid}"
+    try:
+        with zipfile.ZipFile(tmp, "w", allowZip64=True) as zf:
+            for f in files:
+                method = zipfile.ZIP_STORED if f.suffix.lower() in VIDEO_EXT | {".jpg", ".jpeg", ".png"} else zipfile.ZIP_DEFLATED
+                zf.write(f, f"{top}/{f.name}", compress_type=method)
+        with zipfile.ZipFile(tmp) as zf:
+            names = zf.namelist()
+            sizes = {i.filename: i.file_size for i in zf.infolist()}
+        for f in files:
+            if sizes.get(f"{top}/{f.name}") != f.stat().st_size:
+                raise ToolError(f"zip lỗi: {f.name} sai kích thước")
+        os.replace(tmp, out)
+    finally:
+        if tmp.exists():
+            tmp.unlink()
+    video.setdefault("handoff", {})["zip"] = {"path": rel(out), "bytes": out.stat().st_size, "created_at": store.now(),
+                                              "files": [n.split("/", 1)[1] for n in names],
+                                              "ready": bool(video.get("handoff", {}).get("ready"))}
+    return out
+
+
+def cmd_handoff_zip(args):
+    doc = load_doc(args.episode, args.revision)
+    video = video_of(doc, args.video)
+    out = zip_handoff(args.episode, args.video, video)
+    save(args, doc)
+    z = video["handoff"]["zip"]
+    print(f"{rel(out)}: {len(z['files'])} file, {z['bytes'] / 1024 ** 3:.2f} GB" + ("" if z["ready"] else " (gói CHƯA SẴN SÀNG)"))
+
+
+LOC_FIELDS = {"title", "description_intro", "chapters_heading", "chapter_labels", "credits_heading", "method_vi"}
+
+
+def do_localize(video, lang, payload, status=None):
+    if not re.fullmatch(r"[a-z]{2}(-[A-Z]{2})?", lang):
+        raise ToolError(f"mã ngôn ngữ {lang} không hợp lệ (vd. es, pt-BR)")
+    unknown = set(payload) - LOC_FIELDS
+    if unknown:
+        raise ToolError(f"trường không hỗ trợ: {sorted(unknown)}")
+    locs = video.setdefault("localizations", {})
+    loc = locs.get(lang) or {"title": "", "description_intro": "", "chapters_heading": "", "chapter_labels": [],
+                             "credits_heading": "", "status": "draft"}
+    loc.update(payload)
+    if status:
+        loc["status"] = status
+    loc["updated_at"] = store.now()
+    missing = [k for k in ("title", "description_intro", "chapters_heading", "credits_heading") if not loc.get(k, "").strip()]
+    if missing and loc["status"] == "ready":
+        raise ToolError(f"{lang}: thiếu {missing}, chưa thể ready")
+    locs[lang] = loc
+
+
+def cmd_localize(args):
+    doc = load_doc(args.episode, args.revision)
+    video = video_of(doc, args.video)
+    payload = json.loads(Path(args.file).read_text(encoding="utf-8")) if args.file else {}
+    if args.remove:
+        (video.get("localizations") or {}).pop(args.lang, None)
+    else:
+        do_localize(video, args.lang, payload, args.status)
+    save(args, doc)
+    if not args.remove:
+        desc, problems = assemble_localized(args.episode, args.video, video, args.lang)
+        print(f"{args.lang}: {video['localizations'][args.lang]['status']}, mô tả {len(desc)} ký tự" + "".join(f"\n  - {p}" for p in problems))
+    else:
+        print(f"{args.lang}: đã bỏ")
+
+
 def cmd_handoff(args):
     doc = load_doc(args.episode, args.revision)
     video = video_of(doc, args.video)
@@ -1232,6 +1437,7 @@ def cmd_report(args):
         report = build_report(args.episode, vid, video)
         _, title, entry, problems = handoff_payload(args.episode, vid, video)
         out["videos"][vid] = {"record": video, "live": report, "handoff_problems_vi": problems,
+                              "handoff_files": handoff_listing(args.episode, vid, video),
                               "schedule_label": schedule_label(entry), "title": title}
     print(json.dumps(out, ensure_ascii=False))
 
@@ -1264,6 +1470,8 @@ def apply_payload(episode, payload):
         video["publication_approval"] = {"status": "approved", "video_sha256": gate["render"]["sha256"], "user_said": said, "at": store.now()}
     elif action == "handoff":
         write_handoff(episode, vid, video)
+    elif action == "handoff-zip":
+        zip_handoff(episode, vid, video)
     elif action == "gate":
         report = build_report(episode, vid, video, hash_render=True)
         video["gate"] = {"status": report["status"], "checked_at": store.now(), "render": report["render"],
@@ -1342,6 +1550,12 @@ def main():
     p = common(sub.add_parser("observe"))
     p.add_argument("--file", required=True)
     common(sub.add_parser("handoff"))
+    common(sub.add_parser("handoff-zip"))
+    p = common(sub.add_parser("localize"))
+    p.add_argument("--lang", required=True)
+    p.add_argument("--file")
+    p.add_argument("--status", choices=["draft", "ready"])
+    p.add_argument("--remove", action="store_true")
     p = common(sub.add_parser("report"), video=False)
     p.add_argument("--json", action="store_true")
     args = parser.parse_args()
@@ -1352,7 +1566,7 @@ def main():
     command = {"init": cmd_init, "set": cmd_set, "select": cmd_select, "thumbnail": cmd_thumbnail,
                "settings": cmd_settings, "risk": cmd_risk, "exclude": cmd_exclude, "check": cmd_check,
                "gate": cmd_gate, "approve-publication": cmd_approve_publication, "schedule": cmd_schedule,
-               "record-upload": cmd_record_upload, "observe": cmd_observe, "handoff": cmd_handoff,
+               "record-upload": cmd_record_upload, "observe": cmd_observe, "handoff": cmd_handoff, "handoff-zip": cmd_handoff_zip, "localize": cmd_localize,
                "report": cmd_report}[args.command]
     try:
         command(args)

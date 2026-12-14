@@ -25,14 +25,14 @@ export class PythonService {
   constructor(private readonly repo: RepoService) {}
 
   /** Run studio.py; returns the parsed result even when ok=false. */
-  raw(args: string[]): Promise<StudioResult> {
+  raw(args: string[], timeoutMs = 120_000): Promise<StudioResult> {
     const script = path.join(this.repo.root, 'tools/studio/studio.py');
     const run = () =>
       new Promise<StudioResult>((resolve, reject) => {
         execFile(
           this.python,
           [script, '--json', ...args],
-          { cwd: this.repo.root, timeout: 120_000, maxBuffer: 32 * 1024 * 1024, env: { ...process.env, PYTHONIOENCODING: 'utf-8' } },
+          { cwd: this.repo.root, timeout: timeoutMs, maxBuffer: 32 * 1024 * 1024, env: { ...process.env, PYTHONIOENCODING: 'utf-8' } },
           (err, stdout, stderr) => {
             const line = stdout.trim().split('\n').pop() || '';
             try {
@@ -71,8 +71,8 @@ export class PythonService {
   }
 
   /** Run a write command; maps failures to HTTP 409 (conflict) / 422 (rejected). */
-  async write(args: string[]): Promise<StudioResult> {
-    const res = await this.raw(args);
+  async write(args: string[], timeoutMs?: number): Promise<StudioResult> {
+    const res = await this.raw(args, timeoutMs);
     if (res.conflict) {
       throw new ConflictException({ statusCode: 409, conflict: true, message: `Dữ liệu vừa được sửa ở nơi khác. Tải lại rồi làm lại. (${res.error})` });
     }

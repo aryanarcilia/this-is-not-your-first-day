@@ -1,4 +1,4 @@
-import type { YoutubeAction, YoutubeCheckStatus, YoutubeReport, YoutubeThumbCandidate } from '@studio/shared';
+import type { YoutubeAction, YoutubeCheckStatus, YoutubeHandoffFiles, YoutubeLocalization, YoutubeReport, YoutubeThumbCandidate } from '@studio/shared';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { useState } from 'react';
 import { Link, useParams } from 'react-router';
@@ -119,6 +119,122 @@ function PairCard({ id, pair, title, candidates, busy, onSelect }: {
   );
 }
 
+const gb = (n: number) => (n >= 1024 ** 3 ? `${(n / 1024 ** 3).toFixed(2)} GB` : n >= 1024 ** 2 ? `${(n / 1024 ** 2).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
+
+function LocalizationsCard({ vid, locs }: { vid: string; locs: YoutubeLocalization[] | undefined }) {
+  if (!locs || !locs.length) return null;
+  const tone = { pass: 'done', warn: 'review', fail: 'blocker' } as const;
+  const label = { pass: 'Đạt', warn: 'Lưu ý', fail: 'Lỗi' } as const;
+  return (
+    <Card title={`Ngôn ngữ khác ${vid}: tiêu đề, mô tả, phụ đề (${locs.length})`}>
+      <p className="mb-3 text-xs text-ink-400">
+        Người upload dán ở YouTube Studio → Phụ đề → Thêm ngôn ngữ. Credit trong mô tả dịch giữ nguyên tiếng Anh. Thumbnail dùng chung.
+      </p>
+      <div className="space-y-4">
+        {locs.map((l) => (
+          <div key={l.lang} className="rounded border border-ink-800 p-3">
+            <div className="mb-2 flex flex-wrap items-center gap-2 text-sm">
+              <Badge tone={tone[l.check]}>{label[l.check]}</Badge>
+              <span className="font-mono text-xs text-ink-500">{l.lang}</span>
+              <span>{l.name_vi}</span>
+              <span className="text-xs text-ink-500">({l.youtube_name}) · {l.status === 'ready' ? 'bản dịch xong' : 'nháp'} · phụ đề {l.subtitle.cues} cue · mô tả {l.description_chars}/5000</span>
+              {l.subtitle.path && <PathLink path={l.subtitle.path} />}
+            </div>
+            {[...l.problems, ...l.warnings].length > 0 && (
+              <ul className="mb-2 list-disc pl-5 text-xs text-amber-300">{[...l.problems, ...l.warnings].map((p) => <li key={p}>{p}</li>)}</ul>
+            )}
+            <CopyField label="Tiêu đề" value={l.title} rows={1} />
+            <CopyField label="Mô tả" value={l.description} rows={8} />
+          </div>
+        ))}
+      </div>
+    </Card>
+  );
+}
+
+function HandoffFilesCard({ id, vid, files, ready, problems, busy, pending, onMake, onZip }: {
+  id: string;
+  vid: string;
+  files: YoutubeHandoffFiles | undefined;
+  ready: boolean;
+  problems: string[];
+  busy: boolean;
+  pending: boolean;
+  onMake: () => void;
+  onZip: () => void;
+}) {
+  if (!files) return null;
+  const zip = files.zip;
+  const lowSpace = files.free_bytes !== null && files.free_bytes - files.total_bytes < 1024 ** 3;
+  return (
+    <Card
+      title={`Thư mục bàn giao ${vid} (${ready ? 'sẵn sàng' : 'chưa sẵn sàng'})`}
+      actions={
+        <>
+          <button className={button} disabled={busy} onClick={onMake}>Tạo lại gói bàn giao</button>
+          <ConfirmButton confirm={zip ? 'Bấm lần nữa: nén lại (ghi đè zip cũ)' : 'Bấm lần nữa để nén'} className={primaryButton}
+            disabled={busy || !files.files.length || lowSpace} onConfirm={onZip}>
+            {pending ? 'Đang nén… (vài phút với video lớn)' : zip ? 'Nén lại thành ZIP' : 'Nén thành 1 file ZIP'}
+          </ConfirmButton>
+        </>
+      }
+    >
+      <div className="space-y-3 text-sm">
+        <div className="flex flex-wrap items-center gap-2">
+          <PathLink path={files.folder} />
+          <span className="text-xs text-ink-500">{files.files.length} file · {gb(files.total_bytes)}{files.free_bytes !== null ? ` · ổ còn trống ${gb(files.free_bytes)}` : ''}</span>
+        </div>
+        {!ready && problems.length > 0 && (
+          <ul className="list-disc pl-5 text-xs text-amber-300">{problems.map((p) => <li key={p}>{p}</li>)}</ul>
+        )}
+        {files.files.length ? (
+          <table className="w-full text-xs">
+            <thead className="text-left text-ink-500">
+              <tr><th className="py-1">File</th><th>Dung lượng</th><th>Cập nhật</th><th /></tr>
+            </thead>
+            <tbody className="divide-y divide-ink-800">
+              {files.files.map((f) => (
+                <tr key={f.name}>
+                  <td className="py-1 font-mono">{f.name}</td>
+                  <td>{gb(f.bytes)}</td>
+                  <td className="text-ink-400">{timeAgo(f.modified_at)}</td>
+                  <td className="text-right">
+                    {f.name === 'index.html' ? (
+                      <a className="text-sky-300 hover:underline" href={`/api/projects/${id}/youtube/handoff/${vid}`} target="_blank" rel="noreferrer">Mở</a>
+                    ) : /\.(jpe?g|png)$/i.test(f.name) ? (
+                      <a className="text-sky-300 hover:underline" href={mediaUrl(id, f.path)} target="_blank" rel="noreferrer">Xem</a>
+                    ) : null}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        ) : (
+          <p className="text-xs text-ink-500">Chưa có file. Bấm “Tạo lại gói bàn giao”.</p>
+        )}
+        {lowSpace && <p className="text-xs text-red-300">Ổ không đủ chỗ để nén (cần ~{gb(files.total_bytes)} và giữ lại 1 GB).</p>}
+        <div className="rounded border border-ink-700 p-2">
+          <div className="mb-1 text-xs font-semibold">File ZIP để gửi người upload</div>
+          {zip ? (
+            <div className="space-y-1 text-xs">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="font-mono">{zip.name}</span>
+                <span className="text-ink-400">{gb(zip.bytes)} · nén {timeAgo(zip.created_at)}</span>
+                {zip.stale_vi.length ? <Badge tone="review">Cũ: nén lại</Badge> : <Badge tone="done">Khớp thư mục</Badge>}
+                <a className="text-sky-300 hover:underline" href={`/api/projects/${id}/youtube/handoff/${vid}/zip`}>Tải về</a>
+              </div>
+              {zip.stale_vi.length > 0 && <div className="text-amber-300">{zip.stale_vi.join('; ')}</div>}
+              <PathLink path={zip.path} />
+            </div>
+          ) : (
+            <p className="text-xs text-ink-500">Chưa nén. Video giữ nguyên (không nén lại), file ZIP lớn gần bằng cả thư mục.</p>
+          )}
+        </div>
+      </div>
+    </Card>
+  );
+}
+
 export function YoutubePage() {
   const { id = '' } = useParams();
   const { data, error, isLoading } = useYoutube(id);
@@ -208,6 +324,12 @@ export function YoutubePage() {
         </ul>
         {rec.handoff.path && <div className="mt-2"><PathLink path={rec.handoff.path} /> · {timeAgo(rec.handoff.generated_at)}</div>}
       </Card>
+
+      <HandoffFilesCard id={id} vid={vid} files={v.handoff_files} ready={rec.handoff.ready} problems={v.handoff_problems_vi}
+        busy={act.isPending} pending={act.isPending && act.variables?.action === 'handoff-zip'}
+        onMake={() => run({ action: 'handoff' })} onZip={() => run({ action: 'handoff-zip' })} />
+
+      <LocalizationsCard vid={vid} locs={live.localizations} />
 
       <Card title={`Cặp title + thumbnail (${pkg.status === 'selected' ? 'đã chọn' : 'chờ chọn'})`}>
         <div className="space-y-3">

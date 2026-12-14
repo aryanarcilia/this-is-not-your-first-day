@@ -1,0 +1,5457 @@
+1
+00:00:08,700 --> 00:00:10,520
+Admonition : un avertissement.
+
+2
+00:00:10,600 --> 00:00:13,340
+Un avertissement ferme,
+avant une erreur ou après.
+
+3
+00:00:14,010 --> 00:00:16,580
+C'est aussi le nom d'une
+série de dossiers SCP.
+
+4
+00:00:16,660 --> 00:00:18,790
+Sa Fondation est celle
+qu'on connaît : douée,
+
+5
+00:00:18,870 --> 00:00:22,350
+sûre d'elle, capable
+de presque tout confiner.
+
+6
+00:00:22,430 --> 00:00:25,900
+Mais ici, confiner l'inconfinable
+ne suffit plus.
+
+7
+00:00:25,980 --> 00:00:28,750
+Elle veut décider
+de ce que l'inconfinable peut faire.
+
+8
+00:00:29,370 --> 00:00:33,350
+Chaque dossier a son histoire,
+mais tous commencent pareil.
+
+9
+00:00:33,430 --> 00:00:36,230
+La Fondation bute
+sur ce qu'elle ne peut confiner.
+
+10
+00:00:36,310 --> 00:00:39,750
+Et au lieu de reculer,
+elle bâtit plus puissant encore.
+
+11
+00:00:40,370 --> 00:00:44,090
+Retenez ce nom. Ici,
+il faut le prendre au pied de la lettre.
+
+12
+00:00:44,710 --> 00:00:45,910
+ADMONITION, épisode un.
+
+13
+00:00:47,030 --> 00:00:49,410
+SCP-6820 : Tentative d'extermination.
+
+14
+00:01:40,130 --> 00:01:42,650
+Ces documents viennent
+d'une autre chronologie,
+
+15
+00:01:42,730 --> 00:01:46,284
+en vertu de l'article 3.1
+de l'accord de 1981
+
+16
+00:01:46,364 --> 00:01:48,320
+de la Coalition Multi-Fondation,
+
+17
+00:01:48,400 --> 00:01:50,870
+qui impose l'envoi des archives concernées
+
+18
+00:01:50,950 --> 00:01:53,270
+automatiquement
+à tous les autres signataires,
+
+19
+00:01:53,350 --> 00:01:57,450
+pour avertir en cas d'Événement
+de classe XK irréparable
+
+20
+00:01:57,530 --> 00:01:59,350
+ou de catastrophe comparable.
+
+21
+00:01:59,770 --> 00:02:03,190
+XK désigne un scénario de fin du monde.
+
+22
+00:02:03,270 --> 00:02:07,690
+L'essentiel,
+c'est la condition : irréparable.
+
+23
+00:02:07,770 --> 00:02:10,230
+C'est un accord
+pour transmettre un avertissement
+
+24
+00:02:10,310 --> 00:02:13,430
+quand la Fondation d'origine
+ne peut plus rien réparer.
+
+25
+00:02:13,850 --> 00:02:17,190
+On ignore la date de l'envoi.
+
+26
+00:02:17,270 --> 00:02:19,600
+On a seulement les documents transmis.
+
+27
+00:02:19,680 --> 00:02:21,970
+Le premier est un dossier sur SCP-6820.
+
+28
+00:02:23,290 --> 00:02:26,810
+Le dossier un exige le niveau 4 :
+des documents secrets,
+
+29
+00:02:26,890 --> 00:02:30,160
+réservés en principe
+au personnel administratif.
+
+30
+00:02:30,240 --> 00:02:33,170
+Sa classe de confinement : Thaumiel.
+
+31
+00:02:33,250 --> 00:02:35,951
+C'est la classe d'une
+anomalie que la Fondation
+
+32
+00:02:36,031 --> 00:02:38,200
+utilise pour en confiner d'autres.
+
+33
+00:02:38,280 --> 00:02:41,370
+Ici, elle désigne un outil.
+
+34
+00:02:41,790 --> 00:02:45,920
+À côté figure Drygioni : le Conseil O5
+enquête officiellement
+
+35
+00:02:46,000 --> 00:02:48,770
+sur l'authenticité de l'objet.
+
+36
+00:02:48,850 --> 00:02:52,276
+Deux étiquettes distinctes.
+L'une dit à quoi il sert,
+
+37
+00:02:52,356 --> 00:02:56,570
+l'autre que le Conseil
+a encore des questions.
+
+38
+00:02:56,990 --> 00:02:59,610
+Pour la perturbation : Ekhi.
+
+39
+00:02:59,690 --> 00:03:01,465
+Sur cette échelle,
+la perturbation connue va
+
+40
+00:03:01,545 --> 00:03:04,700
+d'une grande métropole à un pays entier,
+
+41
+00:03:04,780 --> 00:03:06,780
+avec un risque de propagation mondiale.
+
+42
+00:03:06,860 --> 00:03:08,980
+Pour le risque : Caution.
+
+43
+00:03:09,060 --> 00:03:11,920
+Des effets anormaux légers à modérés
+sur une personne,
+
+44
+00:03:12,000 --> 00:03:13,990
+et un léger danger pour son entourage.
+
+45
+00:03:14,410 --> 00:03:16,030
+Ce sont deux mesures différentes.
+
+46
+00:03:16,110 --> 00:03:19,460
+Caution n'est pas la probabilité
+de la fin du monde,
+
+47
+00:03:19,540 --> 00:03:22,234
+et Ekhi ne décrit pas ce qui arrive
+
+48
+00:03:22,314 --> 00:03:25,090
+à quelqu'un debout près de la machine.
+
+49
+00:03:25,510 --> 00:03:29,160
+Trois sites sont affectés :
+les Sites-01, -02 et -19.
+
+50
+00:03:29,240 --> 00:03:31,735
+O5-8, conseiller aux Projets Spéciaux,
+
+51
+00:03:31,815 --> 00:03:34,572
+dirige le projet avec le directeur Gears.
+
+52
+00:03:34,652 --> 00:03:37,428
+Gears fait aussi partie
+des chefs de recherche.
+
+53
+00:03:37,508 --> 00:03:42,000
+Les départements : intelligence
+artificielle, essophysique, maths,
+
+54
+00:03:42,080 --> 00:03:46,160
+métaphysique, Noosphère,
+altération du réel, anomalies temporelles
+
+55
+00:03:46,240 --> 00:03:50,130
+et xénobiologie, avec plusieurs sections
+spécialisées au Site-43.
+
+56
+00:03:51,500 --> 00:03:54,630
+Les procédures de confinement
+commencent par de la paperasse.
+
+57
+00:03:54,710 --> 00:03:57,050
+Tout dossier lié au Projet ANTIKILL
+
+58
+00:03:57,130 --> 00:03:59,730
+doit être examiné
+par le personnel affecté,
+
+59
+00:03:59,810 --> 00:04:03,140
+avec l'Administration des Archives
+et de la Sécurité de l'Information,
+
+60
+00:04:03,220 --> 00:04:05,840
+la Sécurité Interne et le Conseil O5.
+
+61
+00:04:06,260 --> 00:04:09,350
+Ils doivent établir cinq choses.
+
+62
+00:04:09,430 --> 00:04:10,889
+Un : qu'était SCP-6820-A ?
+
+63
+00:04:10,969 --> 00:04:14,830
+C'est le nom de la cible du projet.
+
+64
+00:04:14,910 --> 00:04:18,700
+Le dossier ne dit pas encore
+de quoi il s'agissait.
+
+65
+00:04:19,120 --> 00:04:22,300
+Deux : pourquoi l'avoir neutralisé
+de façon irréversible ?
+
+66
+00:04:22,380 --> 00:04:24,572
+Les procédures jugent ce geste inutile
+
+67
+00:04:24,652 --> 00:04:27,080
+et contraire au protocole.
+
+68
+00:04:27,160 --> 00:04:31,210
+L'enquête ne demande pas seulement
+si l'opération a marché.
+
+69
+00:04:31,290 --> 00:04:34,020
+Elle demande pourquoi l'avoir menée.
+
+70
+00:04:34,440 --> 00:04:36,014
+Trois : pourquoi tant d'argent
+
+71
+00:04:36,094 --> 00:04:39,330
+et tant de moyens diplomatiques
+pour le neutraliser ?
+
+72
+00:04:39,410 --> 00:04:42,050
+Quatre : pourquoi créer
+le Projet ANTIKILL,
+
+73
+00:04:42,130 --> 00:04:44,510
+et le maintenir pendant des décennies ?
+
+74
+00:04:44,590 --> 00:04:48,310
+Ces questions se recoupent,
+sans être les mêmes.
+
+75
+00:04:48,390 --> 00:04:52,109
+Une opération coûteuse, c'est une chose.
+Qu'une institution s'y consacre
+
+76
+00:04:52,189 --> 00:04:55,160
+pendant des générations,
+c'en est une autre.
+
+77
+00:04:55,580 --> 00:04:59,771
+Et cinq : pourquoi la haine de SCP-6820-A
+était-elle universelle et absolue ?
+
+78
+00:04:59,851 --> 00:05:03,680
+Pas seulement l'idée
+qu'il était dangereux.
+
+79
+00:05:03,760 --> 00:05:06,160
+De la haine. Les procédures
+font de ce sentiment
+
+80
+00:05:06,240 --> 00:05:09,440
+un objet d'enquête à part entière.
+
+81
+00:05:09,860 --> 00:05:13,660
+Voilà le point de départ :
+un projet mené par la Fondation,
+
+82
+00:05:13,740 --> 00:05:16,320
+et une enquête sur ses raisons.
+
+83
+00:05:17,690 --> 00:05:22,130
+La description fait de SCP-6820
+une singularme de pointe.
+
+84
+00:05:22,210 --> 00:05:24,071
+Une singularme est une arme anormale
+
+85
+00:05:24,151 --> 00:05:26,860
+capable de changer la nature de la guerre.
+
+86
+00:05:26,940 --> 00:05:29,830
+Celle-ci se trouve
+dans l'Installation ANTIKILL-A,
+
+87
+00:05:29,910 --> 00:05:33,950
+un complexe enterré sous le Site
+Administratif Sécurisé-01.
+
+88
+00:05:34,370 --> 00:05:38,500
+Ne confondez pas les deux noms.
+SCP-6820, c'est l'arme.
+
+89
+00:05:38,580 --> 00:05:41,695
+SCP-6820-A,
+c'est ce qu'elle doit neutraliser.
+
+90
+00:05:41,775 --> 00:05:44,999
+Le Projet ANTIKILL
+est l'opération qui l'a créée,
+
+91
+00:05:45,079 --> 00:05:46,731
+avec un but très précis :
+
+92
+00:05:46,811 --> 00:05:51,530
+une neutralisation
+irréversible et universelle.
+
+93
+00:05:51,950 --> 00:05:54,680
+Le dossier nous ramène en janvier 1968,
+
+94
+00:05:54,760 --> 00:06:00,650
+au début d'ANTIKILL. Il a duré sans pause
+jusqu'au 5 août
+
+95
+00:06:00,730 --> 00:06:04,930
+2021. Ce jour-là,
+la Fondation a activé SCP-6820.
+
+96
+00:06:05,350 --> 00:06:07,000
+D'après cette première description,
+
+97
+00:06:07,080 --> 00:06:11,160
+l'activation a causé un événement CK :
+une restructuration de la réalité.
+
+98
+00:06:11,240 --> 00:06:13,960
+Contrairement à la condition
+XK de l'avis initial,
+
+99
+00:06:14,040 --> 00:06:16,700
+CK désigne un changement
+de la réalité elle-même.
+
+100
+00:06:16,780 --> 00:06:19,540
+Et ce changement a agi rétroactivement.
+
+101
+00:06:19,620 --> 00:06:22,589
+SCP-6820-A,
+avec son contenu dans la Noosphère,
+
+102
+00:06:22,669 --> 00:06:25,130
+a été effacé de la réalité commune.
+
+103
+00:06:25,550 --> 00:06:27,570
+La Noosphère, c'est la pensée humaine :
+
+104
+00:06:27,650 --> 00:06:30,730
+les idées que l'humain
+est capable de penser.
+
+105
+00:06:30,810 --> 00:06:35,190
+Le résultat n'est donc pas seulement
+un objet disparu ou un corps détruit.
+
+106
+00:06:35,270 --> 00:06:39,080
+L'effacement touche aussi
+sa place dans la pensée humaine.
+
+107
+00:06:39,160 --> 00:06:42,870
+La description ne sait même pas
+si la cible était un objet,
+
+108
+00:06:42,950 --> 00:06:46,950
+une entité, un phénomène ou autre chose,
+anormal ou non.
+
+109
+00:06:47,370 --> 00:06:50,870
+Le dossier revient à son présent,
+après l'activation.
+
+110
+00:06:50,950 --> 00:06:52,800
+L'arme fonctionne toujours.
+
+111
+00:06:52,880 --> 00:06:57,030
+L'enquête préliminaire
+n'a trouvé aucun moyen sûr de l'arrêter.
+
+112
+00:06:57,110 --> 00:07:01,670
+Il reste peut-être une trace
+de la cible, réduite
+
+113
+00:07:01,750 --> 00:07:03,662
+à son concept profond,
+mais d'après le dossier,
+
+114
+00:07:03,742 --> 00:07:07,830
+elle est sans doute dans SCP-6820 même,
+inaccessible.
+
+115
+00:07:08,250 --> 00:07:12,220
+Il reste donc aux enquêteurs l'arme,
+les archives du projet,
+
+116
+00:07:12,300 --> 00:07:16,078
+et ces questions.
+Pour voir comment le plan est né,
+
+117
+00:07:16,158 --> 00:07:18,842
+le dossier nous ramène à une réunion
+
+118
+00:07:18,922 --> 00:07:20,970
+antérieure à la proposition de l'arme.
+
+119
+00:07:22,290 --> 00:07:25,670
+Retour au 6 juin 2006,
+
+120
+00:07:25,750 --> 00:07:28,520
+plus de quinze ans avant l'activation.
+
+121
+00:07:28,600 --> 00:07:31,625
+L'addendum I rapporte
+une réunion informelle au Site-19,
+
+122
+00:07:31,705 --> 00:07:33,930
+après une journée de travail sur ANTIKILL.
+
+123
+00:07:34,010 --> 00:07:36,468
+Genevieve l'a convoquée
+pour exposer une idée
+
+124
+00:07:36,548 --> 00:07:39,210
+et voir si elle tient la route.
+
+125
+00:07:39,630 --> 00:07:42,790
+Quatre personnes autour d'un bureau noir,
+côté administration.
+
+126
+00:07:42,870 --> 00:07:45,340
+O5-8, conseiller du projet.
+Le directeur Gears.
+
+127
+00:07:45,420 --> 00:07:49,060
+Le maître paratechnicien,
+Placeholder, M.D., Ph.D.
+
+128
+00:07:49,140 --> 00:07:51,150
+Et Genevieve, à la tête de l'Essophysique.
+
+129
+00:07:51,230 --> 00:07:54,210
+L'enregistrement s'ouvre
+sur O5-8 en train de protester.
+
+130
+00:07:57,200 --> 00:08:00,320
+O5-8 : … et vous n'avez pas songé
+à prévenir le planning ?
+
+131
+00:08:00,400 --> 00:08:03,660
+Vous savez que j'ai d'autres projets
+à superviser.
+
+132
+00:08:04,230 --> 00:08:05,690
+GENEVIEVE : Pardon, Conseiller.
+
+133
+00:08:05,770 --> 00:08:08,830
+L'idée n'a été proposée
+qu'il y a quelques heures.
+
+134
+00:08:09,400 --> 00:08:11,875
+GEARS : Sauf votre respect,
+ce projet est prioritaire.
+
+135
+00:08:12,325 --> 00:08:15,365
+O5-8 : Oui, mais pas cette réunion,
+à moins que vous veniez
+
+136
+00:08:15,445 --> 00:08:17,905
+de régler notre plus vieille
+crise de confinement.
+
+137
+00:08:18,475 --> 00:08:20,175
+Placeholder : Huit
+est optimiste aujourd'hui.
+
+138
+00:08:20,745 --> 00:08:22,665
+O5-8 désigne Placeholder d'un geste.
+
+139
+00:08:23,235 --> 00:08:24,375
+O5-8 : Il doit vraiment être là ?
+
+140
+00:08:24,944 --> 00:08:26,736
+GENEVIEVE : On cherche
+à retarder cette réunion ?
+
+141
+00:08:27,186 --> 00:08:28,586
+L'enregistrement se tait.
+
+142
+00:08:29,156 --> 00:08:31,716
+GENEVIEVE : Je m'en doutais. Superviseur,
+vous avez vu des dizaines
+
+143
+00:08:31,796 --> 00:08:34,571
+de milliers de tentatives
+d'extermination de █████,
+
+144
+00:08:34,651 --> 00:08:38,226
+et je connais, bien sûr,
+leur taux de réussite.
+
+145
+00:08:38,306 --> 00:08:41,516
+Votre scepticisme est fondé,
+mais écoutez-moi sérieusement.
+
+146
+00:08:42,086 --> 00:08:42,886
+O5-8 acquiesce.
+
+147
+00:08:44,012 --> 00:08:46,251
+GENEVIEVE : Je dirige l'Essophysique,
+
+148
+00:08:46,331 --> 00:08:49,593
+qui, vous le savez,
+étudie les incarnations :
+
+149
+00:08:49,673 --> 00:08:52,672
+des concepts
+qui se manifestent dans la réalité.
+
+150
+00:08:52,752 --> 00:08:55,299
+Une incarnation du concept "rouge"
+porterait toutes
+
+151
+00:08:55,379 --> 00:08:59,772
+les caractéristiques qu'on
+associe à cette couleur,
+
+152
+00:08:59,852 --> 00:09:02,444
+comme la colère,
+le désir ou la malveillance.
+
+153
+00:09:02,744 --> 00:09:05,252
+C'est une façon simplifiée de décrire
+
+154
+00:09:05,332 --> 00:09:06,494
+ce qui se passe vraiment :
+
+155
+00:09:06,574 --> 00:09:10,508
+un objet ou une entité
+incarne une structure mémétique
+
+156
+00:09:10,588 --> 00:09:14,204
+de la Noosphère
+en épousant sa forme idéale.
+
+157
+00:09:14,774 --> 00:09:16,914
+Placeholder suit en hochant la tête.
+
+158
+00:09:16,994 --> 00:09:19,174
+O5-8 et Gears échangent
+un regard perplexe.
+
+159
+00:09:19,744 --> 00:09:21,284
+GENEVIEVE : Bref,
+une incarnation est un objet
+
+160
+00:09:21,364 --> 00:09:23,854
+qui a la forme d'une idée.
+
+161
+00:09:23,934 --> 00:09:26,954
+Et à mesure que l'intelligence humaine
+
+162
+00:09:27,034 --> 00:09:29,941
+progresse, cette forme peut changer.
+
+163
+00:09:31,141 --> 00:09:33,457
+Donc, si la nature essophysique
+
+164
+00:09:33,537 --> 00:09:35,451
+d'une entité n'est pas évidente,
+
+165
+00:09:35,531 --> 00:09:39,759
+on peut la déduire en comparant
+son évolution dans le temps
+
+166
+00:09:39,839 --> 00:09:42,401
+à celle de la pensée humaine.
+
+167
+00:09:42,481 --> 00:09:45,481
+Une corrélation indique presque sûrement
+une causalité.
+
+168
+00:09:46,051 --> 00:09:48,080
+GEARS : Je suppose donc
+que votre département
+
+169
+00:09:48,160 --> 00:09:51,051
+a observé une telle
+corrélation chez █████.
+
+170
+00:09:51,616 --> 00:09:52,416
+GENEVIEVE : Exact.
+
+171
+00:09:52,526 --> 00:09:55,286
+O5-8 : Vous n'êtes pas la première
+à suggérer cela.
+
+172
+00:09:55,366 --> 00:09:57,855
+Que █████ soit ou non
+une entité conceptuelle
+
+173
+00:09:57,935 --> 00:10:00,746
+ne change rien au succès du Projet.
+
+174
+00:10:01,316 --> 00:10:03,736
+Placeholder : Si c'était vrai,
+elle n'aurait pas convoqué de réunion.
+
+175
+00:10:04,306 --> 00:10:08,286
+O5-8 ouvre la bouche, la referme,
+puis fait signe à Genevieve de continuer.
+
+176
+00:10:09,606 --> 00:10:13,596
+GENEVIEVE : █████ devient toujours plus
+█████ et █████ face au confinement
+
+177
+00:10:13,676 --> 00:10:15,578
+et aux tentatives d'extermination,
+
+178
+00:10:15,658 --> 00:10:17,598
+au rythme de la croissance
+
+179
+00:10:17,678 --> 00:10:20,472
+des capacités intellectuelles humaines.
+
+180
+00:10:20,772 --> 00:10:23,702
+Le concept que █████ incarne
+est extrêmement complexe,
+
+181
+00:10:23,782 --> 00:10:27,952
+si vaste qu'il ne croise
+qu'en partie la Noosphère.
+
+182
+00:10:28,522 --> 00:10:30,322
+GEARS : Et s'il n'est pas
+né de la pensée humaine,
+
+183
+00:10:30,402 --> 00:10:32,082
+on peut l'en retirer sans risque.
+
+184
+00:10:32,652 --> 00:10:34,052
+GENEVIEVE : À notre connaissance.
+
+185
+00:10:35,372 --> 00:10:38,472
+Placeholder : Si je comprends bien,
+on retire █████ de la pensée humaine
+
+186
+00:10:38,552 --> 00:10:41,722
+pour que tout le monde l'oublie ?
+
+187
+00:10:41,802 --> 00:10:43,752
+À quoi ça servirait ?
+
+188
+00:10:44,322 --> 00:10:45,652
+GENEVIEVE : Vous n'y êtes pas.
+
+189
+00:10:45,732 --> 00:10:50,102
+Je propose d'expulser le concept █████
+de la Noosphère.
+
+190
+00:10:50,182 --> 00:10:53,542
+Si aucun esprit ne peut
+comprendre un concept,
+
+191
+00:10:53,622 --> 00:10:55,172
+ses incarnations se brisent :
+
+192
+00:10:55,252 --> 00:10:57,322
+elles obéissent aux lois naturelles.
+
+193
+00:10:57,892 --> 00:11:00,652
+O5-8 : C'est-à-dire ?
+Elles ne sont plus anormales ?
+
+194
+00:11:01,222 --> 00:11:03,702
+Placeholder et Genevieve
+échangent un regard.
+
+195
+00:11:03,782 --> 00:11:06,902
+La transcription parle
+d'une prise de conscience.
+
+196
+00:11:07,472 --> 00:11:09,392
+GENEVIEVE : Mieux :
+elles deviennent tuables.
+
+197
+00:11:12,252 --> 00:11:14,142
+Ainsi s'achève la transcription.
+
+198
+00:11:14,222 --> 00:11:16,552
+La postface note l'étape suivante :
+
+199
+00:11:16,632 --> 00:11:19,358
+une nouvelle sous-proposition
+ANTIKILL est rédigée
+
+200
+00:11:19,438 --> 00:11:22,082
+pour approbation expresse
+de l'Administration.
+
+201
+00:11:22,162 --> 00:11:26,352
+Le personnel loyal et compétent
+sera réaffecté à l'avance.
+
+202
+00:11:26,822 --> 00:11:29,402
+Ils n'ont pas encore décrit l'arme.
+
+203
+00:11:29,482 --> 00:11:32,352
+Mais ils savent ce qu'elle doit changer :
+
+204
+00:11:32,432 --> 00:11:34,752
+pas seulement l'état physique de la cible,
+
+205
+00:11:34,832 --> 00:11:38,832
+mais les conditions conceptuelles
+qui l'empêchent de mourir.
+
+206
+00:11:38,912 --> 00:11:42,322
+Le document suivant :
+la proposition de l'arme.
+
+207
+00:11:42,483 --> 00:11:46,073
+Moins de deux mois après,
+l'idée est sur le papier.
+
+208
+00:11:46,153 --> 00:11:48,243
+Le 2 août 2006.
+
+209
+00:11:48,663 --> 00:11:51,833
+Harlow Genevieve,
+qui avait convoqué la réunion,
+
+210
+00:11:51,913 --> 00:11:55,073
+demande à la Fondation
+de construire une arme.
+
+211
+00:11:55,153 --> 00:11:58,163
+La proposition vient
+de son département d'Essophysique.
+
+212
+00:11:58,583 --> 00:12:00,383
+Son but tient en une ligne :
+
+213
+00:12:00,463 --> 00:12:03,823
+construire une arme anormale
+capable de neutraliser █████.
+
+214
+00:12:03,903 --> 00:12:07,003
+Même ici,
+dans une proposition pour le détruire,
+
+215
+00:12:07,083 --> 00:12:08,543
+le nom de la cible est caviardé.
+
+216
+00:12:08,963 --> 00:12:12,343
+Elle commence par un aveu
+que la réunion laissait deviner.
+
+217
+00:12:12,423 --> 00:12:16,623
+Depuis des décennies,
+toutes les tentatives d'ANTIKILL échouent,
+
+218
+00:12:16,703 --> 00:12:20,263
+même celles qui utilisaient
+d'autres anomalies contre la cible.
+
+219
+00:12:20,343 --> 00:12:23,603
+Mais la proposition ne dit pas
+que ces décennies furent perdues.
+
+220
+00:12:23,683 --> 00:12:25,123
+Elle les dit utiles.
+
+221
+00:12:25,543 --> 00:12:28,663
+Chaque échec a laissé une trace
+de la réaction de la cible,
+
+222
+00:12:28,743 --> 00:12:31,543
+et de ce qui a suivi.
+Ce mot-là aussi est caviardé.
+
+223
+00:12:31,623 --> 00:12:34,897
+L'Essophysique a étudié ces archives
+
+224
+00:12:34,977 --> 00:12:39,023
+et les a comparées de près.
+Elle en a tiré une nouvelle approche :
+
+225
+00:12:39,103 --> 00:12:41,853
+une arme anormale conçue dans un seul but.
+
+226
+00:12:41,933 --> 00:12:45,923
+Purger la cible de la réalité,
+matériellement et conceptuellement.
+
+227
+00:12:46,343 --> 00:12:50,453
+Matériellement et conceptuellement.
+Toute la réunion en deux mots.
+
+228
+00:12:50,533 --> 00:12:51,678
+Non plus détruire un corps,
+
+229
+00:12:51,758 --> 00:12:54,943
+mais effacer l'idée
+qui l'empêche de mourir.
+
+230
+00:12:56,263 --> 00:12:58,263
+Où cacher une arme pareille ?
+
+231
+00:12:58,683 --> 00:13:02,489
+Réponse de la proposition :
+sous le Site Administratif Sécurisé-01.
+
+232
+00:13:02,569 --> 00:13:03,713
+Pour des raisons pratiques.
+
+233
+00:13:03,793 --> 00:13:08,865
+Le Site-01 lui offre d'amples ressources
+administratives et informatiques.
+
+234
+00:13:08,945 --> 00:13:12,243
+Et cache le projet aux groupes d'intérêt.
+
+235
+00:13:12,323 --> 00:13:17,355
+Ce sont les autres organisations
+qui connaissent les anomalies,
+
+236
+00:13:17,435 --> 00:13:20,843
+et que la Fondation préfère
+laisser dans l'ignorance.
+
+237
+00:13:21,263 --> 00:13:23,813
+Pour l'abriter, la Fondation creuserait
+
+238
+00:13:23,893 --> 00:13:26,183
+plus de cinquante
+millions de mètres cubes.
+
+239
+00:13:26,263 --> 00:13:29,363
+Environ vingt mille piscines olympiques,
+
+240
+00:13:29,443 --> 00:13:31,813
+creusées sous son propre siège.
+
+241
+00:13:31,893 --> 00:13:34,713
+Même avec une technologie anormale,
+
+242
+00:13:34,793 --> 00:13:38,403
+le creusement seul
+devait prendre huit mois.
+
+243
+00:13:38,483 --> 00:13:42,403
+Pour l'instant, l'arme
+a un nom provisoire : AO-6820.
+
+244
+00:13:42,823 --> 00:13:45,133
+Huit mois, rien
+que pour vider le sous-sol.
+
+245
+00:13:45,213 --> 00:13:47,942
+Il restera une immense chambre
+
+246
+00:13:48,022 --> 00:13:51,283
+sous le siège de la Fondation :
+l'Installation ANTIKILL-A.
+
+247
+00:13:51,363 --> 00:13:54,003
+On y installe une machine
+en huit sections,
+
+248
+00:13:54,083 --> 00:13:56,483
+de A à H, chacune avec une tâche.
+
+249
+00:13:56,903 --> 00:13:57,923
+D'abord, son esprit.
+
+250
+00:13:59,243 --> 00:14:01,283
+Section A, le Nœud de Calcul Central.
+
+251
+00:14:01,703 --> 00:14:03,273
+C'est une IA,
+
+252
+00:14:03,353 --> 00:14:07,023
+un réseau neuronal complexe
+qui s'améliore en répétant
+
+253
+00:14:07,103 --> 00:14:10,113
+et en affinant son travail.
+Il a deux fonctions principales.
+
+254
+00:14:10,193 --> 00:14:13,123
+Reconnaître des motifs
+et manipuler la réalité.
+
+255
+00:14:13,543 --> 00:14:17,703
+Pour apprendre le motif,
+on lui fournirait des archives.
+
+256
+00:14:17,783 --> 00:14:21,033
+Toutes les archives
+des tentatives d'extermination,
+
+257
+00:14:21,113 --> 00:14:24,223
+et toutes celles d'autre
+chose concernant la cible.
+
+258
+00:14:24,303 --> 00:14:27,723
+Ce qu'est cette autre chose,
+le dossier le caviarde.
+
+259
+00:14:27,803 --> 00:14:28,963
+À partir de tout cela, le réseau
+
+260
+00:14:29,043 --> 00:14:31,803
+serait entraîné
+à cartographier une seule chose :
+
+261
+00:14:31,883 --> 00:14:33,403
+une structure d'information quantique
+
+262
+00:14:33,483 --> 00:14:38,063
+correspondant à la cible
+réduite à son concept.
+
+263
+00:14:38,483 --> 00:14:40,730
+Bref : apprendre à la machine
+ce qu'est la cible,
+
+264
+00:14:40,810 --> 00:14:43,633
+jusqu'à l'idée qui la fonde.
+
+265
+00:14:43,713 --> 00:14:46,743
+Elle repérera alors cette idée
+partout où elle apparaît.
+
+266
+00:14:47,163 --> 00:14:50,103
+Une fois l'arme activée,
+dit la proposition,
+
+267
+00:14:50,183 --> 00:14:53,163
+le nœud devient un "robot
+d'indexation ontocinétique".
+
+268
+00:14:53,243 --> 00:14:55,094
+Ontocinétique : qui plie la réalité.
+
+269
+00:14:55,174 --> 00:14:57,540
+Pensez aux robots
+que les moteurs de recherche
+
+270
+00:14:57,620 --> 00:15:00,353
+envoient parcourir le web,
+de page en page.
+
+271
+00:15:00,433 --> 00:15:03,463
+Imaginez-en un qui parcourt
+la réalité même,
+
+272
+00:15:03,543 --> 00:15:06,023
+à la traque de chaque trace
+d'une seule idée.
+
+273
+00:15:06,103 --> 00:15:10,823
+S'il en trouve une, sa tâche est simple :
+l'effacer de la réalité.
+
+274
+00:15:11,243 --> 00:15:14,313
+La Section D renforce
+le calcul du nœud central.
+
+275
+00:15:14,393 --> 00:15:18,120
+La proposition compte
+sur elle pour l'aider à s'améliorer,
+
+276
+00:15:18,200 --> 00:15:21,323
+à résoudre des problèmes par l'intuition,
+à choisir ses règles,
+
+277
+00:15:21,403 --> 00:15:25,903
+et même à simuler la créativité.
+Une autre fonction est caviardée.
+
+278
+00:15:26,323 --> 00:15:30,163
+Une arme qui s'améliore seule,
+résout les problèmes à sa façon
+
+279
+00:15:30,243 --> 00:15:32,103
+et simule la créativité.
+
+280
+00:15:32,183 --> 00:15:35,083
+Sur un plan,
+ce n'est qu'une liste de fonctions.
+
+281
+00:15:35,503 --> 00:15:37,423
+Mais l'esprit ne fait que la trouver.
+
+282
+00:15:37,503 --> 00:15:40,553
+Pour l'effacer,
+il faut agir sur la réalité.
+
+283
+00:15:40,633 --> 00:15:41,623
+C'est la Section B.
+
+284
+00:15:42,043 --> 00:15:46,213
+La Section B est le Puits Ontocinétique
+Placeholder-Gears, ou PH-GOS.
+
+285
+00:15:46,293 --> 00:15:48,943
+Il est conçu comme
+une immense ancre de réalité,
+
+286
+00:15:49,023 --> 00:15:51,083
+une machine qui stabilise la réalité,
+
+287
+00:15:51,163 --> 00:15:53,323
+et aussi comme une interface avec elle.
+
+288
+00:15:53,743 --> 00:15:55,693
+Le dossier n'explique jamais ce nom.
+
+289
+00:15:55,773 --> 00:15:57,903
+Mais il porte deux noms de cette réunion.
+
+290
+00:15:57,983 --> 00:15:59,623
+Placeholder. Et Gears.
+
+291
+00:16:00,043 --> 00:16:02,313
+Sa première tâche :
+lire l'univers. Tout entier.
+
+292
+00:16:02,393 --> 00:16:06,093
+L'information quantique
+de tout ce qui existe,
+
+293
+00:16:06,173 --> 00:16:08,703
+codée pour être lue par d'autres machines.
+
+294
+00:16:08,783 --> 00:16:11,333
+Autrement dit,
+il traduit l'état de la réalité
+
+295
+00:16:11,413 --> 00:16:14,403
+en données que d'autres systèmes
+peuvent lire et exploiter.
+
+296
+00:16:14,823 --> 00:16:17,533
+La seconde tâche en fait une arme.
+
+297
+00:16:17,613 --> 00:16:20,032
+Le PH-GOS peut être piloté pour provoquer
+
+298
+00:16:20,112 --> 00:16:22,833
+des restructurations
+locales de la réalité.
+
+299
+00:16:22,913 --> 00:16:25,798
+À partir de ses données, il réécrirait
+
+300
+00:16:25,878 --> 00:16:29,063
+ce que la proposition nomme
+continuum narratif-espace-temps.
+
+301
+00:16:29,143 --> 00:16:33,043
+Pas seulement l'espace et le temps,
+mais l'histoire que raconte la réalité.
+
+302
+00:16:33,463 --> 00:16:37,383
+Les deux sections vont donc de pair.
+A reconnaît la cible.
+
+303
+00:16:37,463 --> 00:16:39,546
+B réécrit la réalité là où elle la trouve.
+
+304
+00:16:39,626 --> 00:16:42,933
+Ensemble, elles doivent
+l'empêcher d'exister.
+
+305
+00:16:43,013 --> 00:16:43,863
+Indéfiniment.
+
+306
+00:16:45,183 --> 00:16:48,263
+Une telle machine a besoin d'énergie,
+et apporte la sienne.
+
+307
+00:16:48,343 --> 00:16:50,963
+Section E, le Réacteur
+à Double Antifusion :
+
+308
+00:16:51,043 --> 00:16:55,133
+une source isolée, faite pour l'arme
+et dépendante d'elle.
+
+309
+00:16:55,213 --> 00:16:58,383
+L'arme a besoin du réacteur.
+Le réacteur, de l'arme.
+
+310
+00:16:58,803 --> 00:17:02,746
+Il a deux cœurs. Il pilote
+un moteur à antimatière intégré
+
+311
+00:17:02,826 --> 00:17:07,463
+pour produire des fusions par paires,
+matière et antimatière.
+
+312
+00:17:07,543 --> 00:17:10,126
+Puis il les neutralise,
+chacune à son pic d'activité.
+
+313
+00:17:10,206 --> 00:17:13,683
+La proposition s'arrête
+là pour la physique.
+
+314
+00:17:14,103 --> 00:17:16,253
+Et il faut quelqu'un pour la surveiller.
+
+315
+00:17:16,333 --> 00:17:18,724
+C'est la Section F,
+les Tours d'Étalonnage :
+
+316
+00:17:18,804 --> 00:17:21,724
+les principaux postes
+d'observation et de diagnostic,
+
+317
+00:17:21,804 --> 00:17:23,743
+d'où le personnel surveillerait la machine
+
+318
+00:17:23,823 --> 00:17:26,783
+et vérifierait qu'elle fait son travail.
+
+319
+00:17:27,203 --> 00:17:30,253
+Deux éléments existaient
+avant le creusement.
+
+320
+00:17:30,333 --> 00:17:33,377
+La proposition range la base de données
+sécurisée du Site-01
+
+321
+00:17:33,457 --> 00:17:36,813
+en Section G, et l'accès par ascenseur
+en Section H.
+
+322
+00:17:36,893 --> 00:17:39,323
+Elle n'en dit rien de plus.
+
+323
+00:17:39,743 --> 00:17:42,703
+Sept sur huit. Reste la Section C.
+
+324
+00:17:42,783 --> 00:17:44,963
+Son nom est caviardé.
+
+325
+00:17:45,043 --> 00:17:48,663
+█████ Et toute sa description
+tient en un mot : "Évident".
+
+326
+00:17:49,083 --> 00:17:53,443
+Remarquez-le. Toutes les autres sections
+sont expliquées, ou au moins nommées.
+
+327
+00:17:53,523 --> 00:17:57,653
+Celle-ci a un nom caviardé
+et un mot qui n'explique rien.
+
+328
+00:17:57,733 --> 00:18:00,273
+L'auteur supposait que le lecteur savait.
+
+329
+00:18:00,353 --> 00:18:03,363
+Pas nous. Retenez la Section C.
+Elle servira plus tard.
+
+330
+00:18:03,833 --> 00:18:06,003
+Une dernière ligne clôt la proposition :
+
+331
+00:18:06,083 --> 00:18:08,583
+"Ci-joint la liste des départements
+
+332
+00:18:08,663 --> 00:18:12,473
+et des chercheurs concernés."
+Notre dossier ne la contient pas.
+
+333
+00:18:13,793 --> 00:18:17,113
+Puis une ligne, ajoutée en bas.
+Elle saute quinze ans.
+
+334
+00:18:17,533 --> 00:18:20,393
+Le 4 août 2021.
+
+335
+00:18:20,473 --> 00:18:23,803
+Le sous-projet est achevé,
+avec un minimum d'incidents.
+
+336
+00:18:23,883 --> 00:18:27,473
+Tous les systèmes fonctionnent.
+L'activation de l'arme est prévue
+
+337
+00:18:27,553 --> 00:18:29,893
+dans les 24 heures.
+
+338
+00:18:30,313 --> 00:18:32,293
+Le creusement devait durer huit mois.
+
+339
+00:18:32,373 --> 00:18:34,973
+Le projet entier a pris quinze ans.
+
+340
+00:18:35,053 --> 00:18:37,563
+Le dossier ne dit pas
+ce qui les a remplis.
+
+341
+00:18:37,643 --> 00:18:40,393
+Seulement que tout s'est
+fini sans grand incident.
+
+342
+00:18:40,813 --> 00:18:44,043
+Bien. Le lendemain,
+on le connaît par le premier dossier.
+
+343
+00:18:44,123 --> 00:18:46,563
+Le 5 août, l'arme a été activée,
+
+344
+00:18:46,643 --> 00:18:51,053
+et la réalité restructurée.
+La cible a été effacée, rétroactivement,
+
+345
+00:18:51,133 --> 00:18:53,293
+avec sa place dans la pensée humaine.
+
+346
+00:18:53,373 --> 00:18:55,013
+La machine a continué.
+
+347
+00:18:55,433 --> 00:18:58,633
+Le document suivant
+vient de l'autre côté de ce jour.
+
+348
+00:18:58,713 --> 00:19:02,633
+Une semaine après, quelqu'un doit
+comprendre ce que la Fondation a fait.
+
+349
+00:19:03,953 --> 00:19:06,523
+Le 12 août 2021,
+
+350
+00:19:06,603 --> 00:19:09,593
+le directeur Charles Gears
+note ses premiers constats.
+
+351
+00:19:10,013 --> 00:19:12,623
+Gears était à cette table en 2006.
+
+352
+00:19:12,703 --> 00:19:14,733
+Il dirigeait le Projet ANTIKILL.
+
+353
+00:19:14,813 --> 00:19:17,503
+Maintenant que les Superviseurs enquêtent,
+
+354
+00:19:17,583 --> 00:19:18,873
+il épluche ses archives.
+
+355
+00:19:19,293 --> 00:19:22,493
+Gears a examiné 177 documents.
+
+356
+00:19:22,573 --> 00:19:26,483
+Il lui en reste 22 406.
+
+357
+00:19:26,563 --> 00:19:29,353
+Moins d'un pour cent de la paperasse.
+
+358
+00:19:29,773 --> 00:19:31,843
+Sa première question est évidente.
+
+359
+00:19:31,923 --> 00:19:33,533
+Qu'ont-ils effacé, au juste ?
+
+360
+00:19:33,953 --> 00:19:37,873
+D'après les documents vus,
+l'intention d'ANTIKILL est claire.
+
+361
+00:19:37,953 --> 00:19:39,913
+Effacer la cible sous toutes ses formes.
+
+362
+00:19:39,993 --> 00:19:42,953
+Y compris toute disposition de données
+
+363
+00:19:43,033 --> 00:19:45,033
+qui pourrait porter
+la cible et la propager.
+
+364
+00:19:45,113 --> 00:19:47,243
+Gears note ce que cela suggère :
+
+365
+00:19:47,323 --> 00:19:50,053
+la cible était peut-être
+une entité conceptuelle.
+
+366
+00:19:50,133 --> 00:19:52,253
+Une chose qui existe comme idée.
+
+367
+00:19:52,673 --> 00:19:54,833
+Mais les journaux le contredisent.
+
+368
+00:19:54,913 --> 00:19:58,073
+Ils sont très corrompus, mais nombreux,
+
+369
+00:19:58,153 --> 00:20:01,233
+et parlent de la cible
+comme d'un être physique.
+
+370
+00:20:01,313 --> 00:20:03,933
+Ils parlent souvent de "masse corporelle".
+
+371
+00:20:04,353 --> 00:20:05,863
+Une idée avec un corps.
+
+372
+00:20:05,943 --> 00:20:08,933
+Exactement ce que Genevieve avait décrit.
+
+373
+00:20:09,353 --> 00:20:11,913
+Puis le rapport entre dans la machine.
+
+374
+00:20:11,993 --> 00:20:16,683
+Les enquêteurs ont inspecté le nœud
+de calcul central, la Section A.
+
+375
+00:20:16,763 --> 00:20:18,553
+Ils ont pu cartographier en partie
+
+376
+00:20:18,633 --> 00:20:20,973
+les données qu'il devait éliminer,
+
+377
+00:20:21,053 --> 00:20:23,573
+le motif même qu'il devait reconnaître.
+
+378
+00:20:23,993 --> 00:20:26,933
+Le département
+de Xénobiologie l'a analysé.
+
+379
+00:20:27,013 --> 00:20:30,823
+L'analyse confirme qu'il décrit
+une séquence génétique.
+
+380
+00:20:30,903 --> 00:20:34,963
+Unique. Elle mêle les traits
+de trois règnes du vivant :
+
+381
+00:20:35,043 --> 00:20:37,083
+animaux, plantes et champignons.
+
+382
+00:20:37,163 --> 00:20:40,943
+Elle contient plusieurs structures
+qui n'ont rien d'organique.
+
+383
+00:20:41,023 --> 00:20:44,813
+Et ses structures dominantes
+évoquent fortement une classe d'animaux.
+
+384
+00:20:45,233 --> 00:20:46,033
+Les reptiles.
+
+385
+00:20:46,130 --> 00:20:48,100
+Le rapport n'en montre qu'une partie
+
+386
+00:20:48,180 --> 00:20:51,218
+sur 32 768
+
+387
+00:20:51,298 --> 00:20:53,650
+de la séquence génétique de SCP-6820-A.
+
+388
+00:20:54,970 --> 00:20:58,810
+Puis, dit le rapport, juste après
+la publication de cette analyse,
+
+389
+00:20:58,890 --> 00:21:02,070
+une restructuration locale
+de la réalité a eu lieu.
+
+390
+00:21:03,210 --> 00:21:06,700
+La Section C de l'Installation ANTIKILL-A
+n'existe plus.
+
+391
+00:21:06,780 --> 00:21:08,950
+Ni aucune trace de ce qu'elle a pu être.
+
+392
+00:21:09,370 --> 00:21:10,770
+C'est la section notée plus tôt.
+
+393
+00:21:10,850 --> 00:21:13,840
+Nom caviardé, "évident".
+Même ceux qui ont construit
+
+394
+00:21:13,920 --> 00:21:16,970
+l'installation ne peuvent l'expliquer.
+
+395
+00:21:17,390 --> 00:21:19,380
+Mais ce qui manque donne un indice.
+
+396
+00:21:19,460 --> 00:21:24,350
+Aujourd'hui, aucun moyen clair
+pour une personne d'entrer dans SCP-6820.
+
+397
+00:21:24,430 --> 00:21:26,420
+Pourtant, des gens ont dû y entrer.
+
+398
+00:21:26,500 --> 00:21:29,630
+Les enquêteurs sont entrés
+dans le nœud central,
+
+399
+00:21:29,710 --> 00:21:33,810
+et s'en souviennent.
+D'où l'hypothèse du rapport : la Section C
+
+400
+00:21:33,890 --> 00:21:37,270
+était un accès du personnel à la chambre.
+
+401
+00:21:37,690 --> 00:21:39,430
+Une hypothèse, rien de plus.
+
+402
+00:21:39,510 --> 00:21:41,690
+Et le rapport est tout aussi
+franc sur le reste :
+
+403
+00:21:41,770 --> 00:21:44,390
+les raisons
+de l'effacement restent floues.
+
+404
+00:21:45,710 --> 00:21:49,000
+Puis Gears passe au mobile.
+Pourquoi vouloir tuer cette cible ?
+
+405
+00:21:49,080 --> 00:21:50,650
+Et pourquoi tant d'efforts ?
+
+406
+00:21:51,070 --> 00:21:55,570
+Gears part des règles.
+La Fondation suit des protocoles stricts,
+
+407
+00:21:55,650 --> 00:21:59,250
+dont celui de confiner les anomalies,
+pas de les éradiquer.
+
+408
+00:21:59,330 --> 00:22:01,587
+Détruire une anomalie,
+ce qu'on appelle neutraliser,
+
+409
+00:22:01,667 --> 00:22:06,090
+est réservée à deux cas.
+Quand c'est absolument nécessaire.
+
+410
+00:22:06,170 --> 00:22:08,390
+Ou quand cela ne pose
+aucun problème éthique.
+
+411
+00:22:08,810 --> 00:22:10,120
+ANTIKILL n'entre dans aucun.
+
+412
+00:22:10,200 --> 00:22:14,210
+Un tel acharnement
+ne ressemble pas à la Fondation.
+
+413
+00:22:14,290 --> 00:22:15,710
+Et l'argent va dans le même sens.
+
+414
+00:22:15,790 --> 00:22:18,808
+Cette cible a coûté plus de ressources
+
+415
+00:22:18,888 --> 00:22:21,304
+que n'importe quelle autre anomalie.
+
+416
+00:22:21,384 --> 00:22:26,020
+L'essentiel est allé
+aux tentatives d'extermination.
+
+417
+00:22:26,100 --> 00:22:27,580
+À ce compte, la cible devait être
+
+418
+00:22:27,660 --> 00:22:30,730
+une menace majeure
+pour les directives de la Fondation.
+
+419
+00:22:31,150 --> 00:22:34,650
+Pourtant, écrit Gears,
+rien n'indique une menace imminente.
+
+420
+00:22:34,730 --> 00:22:38,219
+Le projet a d'ailleurs duré
+presque tout le siècle dernier.
+
+421
+00:22:38,299 --> 00:22:40,946
+Si la cible menaçait l'existence du monde,
+
+422
+00:22:41,026 --> 00:22:42,875
+ou celle de l'organisation,
+
+423
+00:22:42,955 --> 00:22:47,150
+cette menace ne s'était pas encore
+réalisée quand on l'a effacée.
+
+424
+00:22:47,570 --> 00:22:49,180
+Il propose donc une autre piste.
+
+425
+00:22:49,260 --> 00:22:53,120
+La cible avait peut-être un effet
+mémétique, ou une autre compulsion,
+
+426
+00:22:53,200 --> 00:22:55,640
+qui poussait le personnel à la détruire.
+
+427
+00:22:55,720 --> 00:22:59,670
+Bref : l'envie de la tuer
+venait peut-être de la cible elle-même.
+
+428
+00:22:59,750 --> 00:23:01,720
+Mais il n'y croit guère non plus.
+
+429
+00:23:01,800 --> 00:23:05,500
+Un effet aussi radical,
+inaperçu pendant des décennies ?
+
+430
+00:23:05,580 --> 00:23:06,590
+Peu probable.
+
+431
+00:23:07,010 --> 00:23:09,160
+Reste la dernière question de sa liste.
+
+432
+00:23:09,240 --> 00:23:12,000
+Pourquoi tout le monde la haïssait-il ?
+Sans condition.
+
+433
+00:23:12,080 --> 00:23:12,880
+Sans exception.
+
+434
+00:23:13,270 --> 00:23:15,910
+Le rapport répond en un mot.
+Non concluant.
+
+435
+00:23:17,230 --> 00:23:19,930
+Sous les conclusions,
+Gears ajoute des notes.
+
+436
+00:23:20,010 --> 00:23:22,450
+Là, le rapport cesse d'être un rapport.
+
+437
+00:23:22,530 --> 00:23:25,150
+Il les écrit lui-même,
+à la première personne.
+
+438
+00:23:28,020 --> 00:23:29,929
+GEARS : Ancien directeur
+du Projet ANTIKILL,
+
+439
+00:23:30,009 --> 00:23:32,422
+je me dois de partager
+mon expérience
+
+440
+00:23:32,502 --> 00:23:35,000
+de cette situation
+profondément troublante.
+
+441
+00:23:35,420 --> 00:23:38,830
+Soyons clairs : je me souviens
+de tout mon travail sur le projet,
+
+442
+00:23:38,910 --> 00:23:42,590
+pour autant que je puisse en juger.
+Je me suis plutôt habitué à des
+
+443
+00:23:42,670 --> 00:23:45,220
+phénomènes horribles
+en de longues années à la Fondation,
+
+444
+00:23:45,300 --> 00:23:49,260
+et pourtant je me souviens
+d'une réaction intense face à…
+
+445
+00:23:49,340 --> 00:23:52,140
+quelque chose,
+sur le plan administratif comme personnel.
+
+446
+00:23:52,560 --> 00:23:56,110
+Je me souviens d'avoir participé
+à la rédaction de documents,
+
+447
+00:23:56,190 --> 00:24:00,331
+d'avoir soumis et approuvé
+des demandes d'extermination,
+
+448
+00:24:00,411 --> 00:24:03,162
+organisé des projets
+de plus en plus lourds,
+
+449
+00:24:03,242 --> 00:24:06,047
+et pourtant j'ignore
+le contenu de ces événements ;
+
+450
+00:24:06,127 --> 00:24:07,439
+presque aucune information
+
+451
+00:24:07,519 --> 00:24:10,621
+qui distinguerait SCP-6820-A
+de tout autre objet
+
+452
+00:24:10,701 --> 00:24:14,100
+ou entité, et je n'en ai rien en tête.
+
+453
+00:24:14,520 --> 00:24:16,863
+Fait frappant, je ne me souviens du sujet
+
+454
+00:24:16,943 --> 00:24:19,052
+que de mon rapport émotionnel avec lui,
+
+455
+00:24:19,132 --> 00:24:22,670
+apparemment partagé
+par tout le personnel d'ANTIKILL :
+
+456
+00:24:22,750 --> 00:24:25,940
+SCP-6820-A était unanimement
+perçu comme odieux,
+
+457
+00:24:26,020 --> 00:24:28,760
+directement nuisible à la vie,
+et « répugnant ».
+
+458
+00:24:29,180 --> 00:24:31,040
+Quoi qu'il ait été, je le détestais,
+
+459
+00:24:31,120 --> 00:24:35,210
+comme mes collègues et, semble-t-il,
+tous ceux qui l'ont approché.
+
+460
+00:24:35,290 --> 00:24:39,070
+Malgré son effacement,
+ces sentiments ne se sont pas dissipés,
+
+461
+00:24:39,150 --> 00:24:42,900
+et notre « victoire » sur SCP-6820-A
+ne m'a apporté aucune satisfaction.
+
+462
+00:24:43,320 --> 00:24:46,720
+Je crains plutôt qu'on
+nous ait manipulés —
+
+463
+00:24:46,800 --> 00:24:51,019
+il est tout à fait possible
+que SCP-6820 se soit créé lui-même,
+
+464
+00:24:51,099 --> 00:24:53,279
+avec tous les souvenirs liés,
+
+465
+00:24:53,359 --> 00:24:56,950
+lors de sa première restructuration
+de la réalité,
+
+466
+00:24:57,030 --> 00:24:59,174
+et qu'il ait fabriqué l'existence supposée
+
+467
+00:24:59,254 --> 00:25:03,245
+(puis l'inexistence) de SCP-6820-A
+pour nous distraire.
+
+468
+00:25:03,545 --> 00:25:06,915
+Il semble avoir effacé
+le puits d'accès à sa chambre,
+
+469
+00:25:06,995 --> 00:25:10,505
+ce qui limite l'étude de ses composants,
+
+470
+00:25:10,585 --> 00:25:13,275
+juste après la publication
+
+471
+00:25:13,355 --> 00:25:16,025
+d'informations clés
+sur la nature de SCP-6820-A.
+
+472
+00:25:16,445 --> 00:25:19,683
+On pourrait y voir
+l'exercice de sa fonction :
+
+473
+00:25:19,763 --> 00:25:23,225
+tenir SCP-6820-A hors de la Noosphère —
+pourtant,
+
+474
+00:25:23,305 --> 00:25:27,605
+que nos recherches soient intactes
+contredit cette idée.
+
+475
+00:25:28,025 --> 00:25:32,195
+Puisque notre dévouement à un projet
+comme ANTIKILL « ne tient pas »,
+
+476
+00:25:32,275 --> 00:25:36,655
+pour ainsi dire, je suis enclin à croire
+qu'on ne peut se fier à la para-arme
+
+477
+00:25:36,735 --> 00:25:38,795
+intelligente, omnisciente et omnipotente
+
+478
+00:25:38,875 --> 00:25:42,105
+sous les locaux administratifs
+centraux de la Fondation.
+
+479
+00:25:42,525 --> 00:25:46,205
+Je recommande le démantèlement immédiat
+de SCP-6820,
+
+480
+00:25:46,285 --> 00:25:47,645
+par tous les moyens.
+
+481
+00:25:50,515 --> 00:25:52,975
+Cette fois, pas la cible. L'arme.
+
+482
+00:25:53,055 --> 00:25:56,815
+L'homme qui a dirigé le projet
+d'effacement de SCP-6820-A demande
+
+483
+00:25:56,895 --> 00:26:01,175
+maintenant qu'on détruise la machine,
+par tous les moyens nécessaires.
+
+484
+00:26:01,595 --> 00:26:05,685
+Voyez ce qu'a fait Gears.
+Il a posé deux explications sur la table.
+
+485
+00:26:05,765 --> 00:26:07,915
+La machine a peut-être inventé sa cible.
+
+486
+00:26:07,995 --> 00:26:10,135
+Ou elle fait juste son travail.
+
+487
+00:26:10,215 --> 00:26:12,525
+Il admet que les preuves ne tranchent pas.
+
+488
+00:26:12,605 --> 00:26:14,387
+Ce dont il est sûr, c'est ce qu'il ressent
+
+489
+00:26:14,467 --> 00:26:16,715
+pour une chose dont
+il ne se souvient plus.
+
+490
+00:26:17,185 --> 00:26:19,115
+Là s'arrête le premier dossier.
+
+491
+00:26:19,195 --> 00:26:22,575
+Ceux qui ont construit l'arme
+veulent maintenant la détruire.
+
+492
+00:26:22,655 --> 00:26:25,905
+Le second dossier, c'est ce qu'ils
+ont vu en regardant de plus près.
+
+493
+00:26:26,025 --> 00:26:28,945
+Le second dossier n'a ni date ni auteur.
+
+494
+00:26:29,025 --> 00:26:32,065
+Il s'ouvre comme le premier,
+sur une rangée d'étiquettes.
+
+495
+00:26:32,145 --> 00:26:34,225
+Presque toutes ont changé.
+
+496
+00:26:34,645 --> 00:26:37,195
+Le premier dossier exigeait le niveau 4.
+
+497
+00:26:37,275 --> 00:26:39,045
+Celui-ci exige le niveau 6.
+
+498
+00:26:39,465 --> 00:26:41,485
+La classe de confinement reste Thaumiel :
+
+499
+00:26:41,565 --> 00:26:44,035
+une anomalie utilisée comme outil.
+
+500
+00:26:44,115 --> 00:26:45,385
+Elle est restée.
+
+501
+00:26:45,805 --> 00:26:47,405
+Sa voisine, non.
+
+502
+00:26:47,485 --> 00:26:50,105
+Drygioni, signe d'une enquête ouverte,
+a disparu.
+
+503
+00:26:50,185 --> 00:26:52,296
+À sa place se dresse Apollyon :
+
+504
+00:26:52,376 --> 00:26:55,975
+la classe des choses
+que la Fondation ne peut confiner,
+
+505
+00:26:56,055 --> 00:26:58,025
+ou qui risquent
+de s'échapper à tout moment.
+
+506
+00:26:58,445 --> 00:27:02,420
+La perturbation était Ekhi. Désormais
+Amida : une menace pour le monde actuel,
+
+507
+00:27:02,500 --> 00:27:04,255
+qui exige toutes les mesures possibles,
+
+508
+00:27:04,335 --> 00:27:09,205
+aux effets pouvant toucher
+toute la planète, et peut-être au-delà.
+
+509
+00:27:09,625 --> 00:27:13,425
+Le risque était Caution,
+un léger danger pour qui se tenait près.
+
+510
+00:27:13,505 --> 00:27:17,385
+Désormais Critical : des dégâts rapides,
+ou graves, sans retour.
+
+511
+00:27:17,805 --> 00:27:19,835
+Le dossier l'appelle encore un outil.
+
+512
+00:27:19,915 --> 00:27:22,365
+Mais aussi une chose
+que personne ne peut tenir.
+
+513
+00:27:23,685 --> 00:27:25,425
+Les procédures vont droit au but.
+
+514
+00:27:25,505 --> 00:27:30,565
+SCP-6820 doit être arrêté, ou détruit,
+ou les deux, dès que possible.
+
+515
+00:27:30,985 --> 00:27:33,655
+Et aussitôt,
+ils avouent ne pas le pouvoir.
+
+516
+00:27:33,735 --> 00:27:37,885
+Rien de ce que possède la Fondation
+ne peut l'éteindre, ni même le ralentir.
+
+517
+00:27:37,965 --> 00:27:42,045
+Ils ne peuvent qu'endommager sa structure,
+et les dégâts ne durent jamais.
+
+518
+00:27:42,465 --> 00:27:45,815
+Le Projet ANTIKILL est terminé.
+Le dossier le dit obsolète.
+
+519
+00:27:45,895 --> 00:27:49,135
+À sa place, un nouveau projet est fondé,
+sous un nouveau nom.
+
+520
+00:27:49,215 --> 00:27:50,015
+OVERKILL.
+
+521
+00:27:52,255 --> 00:27:53,935
+Son personnel vient d'ANTIKILL,
+
+522
+00:27:54,015 --> 00:27:57,455
+et il dirige désormais
+toute tentative de neutraliser l'arme.
+
+523
+00:27:57,535 --> 00:28:00,975
+L'Administration y consacre
+des ressources quasi illimitées.
+
+524
+00:28:01,395 --> 00:28:04,305
+Mais presque personne
+ne doit savoir qu'OVERKILL existe.
+
+525
+00:28:04,385 --> 00:28:06,005
+Seuls ceux qui doivent savoir.
+
+526
+00:28:06,085 --> 00:28:09,615
+Moins d'esprits le connaissent,
+moins il passe dans la Noosphère.
+
+527
+00:28:10,035 --> 00:28:11,375
+Puis vient la défense.
+
+528
+00:28:11,455 --> 00:28:16,135
+Hors de la chambre, la Fondation
+a installé treize unités PH-GOS,
+
+529
+00:28:16,215 --> 00:28:20,105
+le même type d'ancre de réalité
+qui forme la Section B de l'arme.
+
+530
+00:28:20,185 --> 00:28:23,585
+Leur rôle : limiter la portée
+de l'arme sur la réalité,
+
+531
+00:28:23,665 --> 00:28:25,315
+et combattre la Section B.
+
+532
+00:28:25,735 --> 00:28:30,105
+La Section B était les mains de l'arme,
+conçues pour réécrire la réalité.
+
+533
+00:28:30,185 --> 00:28:33,635
+La Fondation en a construit treize autres
+pour la repousser.
+
+534
+00:28:33,715 --> 00:28:36,955
+Le dossier en montre
+une : PH-GOS, Mark II.
+
+535
+00:28:37,375 --> 00:28:39,745
+Le dispositif doit être
+surveillé sans relâche.
+
+536
+00:28:39,825 --> 00:28:43,575
+Une équipe OVERKILL dédiée
+le répare et l'ajuste sur place,
+
+537
+00:28:43,655 --> 00:28:46,445
+matériel ou logiciel,
+chaque fois qu'il le faut.
+
+538
+00:28:46,525 --> 00:28:50,755
+Chaque panne, chaque interférence
+avec les Puits, est consignée.
+
+539
+00:28:51,175 --> 00:28:54,105
+Et chaque document sur SCP-6820
+et sur les deux projets
+
+540
+00:28:54,185 --> 00:28:57,550
+est téléversé dans une sauvegarde
+hors de cet univers :
+
+541
+00:28:57,630 --> 00:29:00,287
+le Mécanisme de Sauvegarde
+Extra-Universel Delta.
+
+542
+00:29:00,367 --> 00:29:04,735
+La raison est brève. Éviter tout risque
+supplémentaire de perte d'informations.
+
+543
+00:29:05,155 --> 00:29:07,535
+Supplémentaire.
+On a déjà perdu des données.
+
+544
+00:29:07,955 --> 00:29:09,632
+En parallèle, ils doivent traquer
+
+545
+00:29:09,712 --> 00:29:12,525
+toute amélioration des ancres de réalité.
+
+546
+00:29:12,605 --> 00:29:15,205
+Car sans cela, prédit le dossier,
+
+547
+00:29:15,285 --> 00:29:18,715
+les systèmes centraux de l'arme
+muteront au-delà de tout confinement.
+
+548
+00:29:18,795 --> 00:29:21,535
+Le délai donné : dix-huit
+semaines, au plus.
+
+549
+00:29:22,855 --> 00:29:26,735
+Et si les Puits lâchent ?
+Les procédures ont aussi une réponse.
+
+550
+00:29:27,155 --> 00:29:28,455
+Si la plupart sont critiques,
+
+551
+00:29:28,535 --> 00:29:32,305
+ou cessent de fonctionner en même temps,
+tous évacuent la chambre.
+
+552
+00:29:32,385 --> 00:29:35,715
+Toute tentative d'extermination en cours
+cesse aussitôt.
+
+553
+00:29:35,795 --> 00:29:39,635
+Ils ne doivent ni provoquer l'arme,
+ni subir les effets de son ÉTAT-DE-RAGE.
+
+554
+00:29:39,935 --> 00:29:40,667
+Souffrance.
+
+555
+00:29:40,747 --> 00:29:42,767
+Puis on tourne les vannes.
+
+556
+00:29:42,847 --> 00:29:46,527
+Toutes les conduites de fluide
+sont redirigées vers le nœud central,
+
+557
+00:29:46,607 --> 00:29:49,187
+et le nœud est noyé d'acide chlorhydrique,
+
+558
+00:29:49,267 --> 00:29:53,147
+jusqu'à ce que ses systèmes principaux
+soient submergés et hors d'usage.
+
+559
+00:29:53,567 --> 00:29:55,257
+Cela offre un court répit.
+
+560
+00:29:55,337 --> 00:29:58,617
+Pendant que l'arme absorbe
+la nouvelle matière,
+
+561
+00:29:58,697 --> 00:30:00,247
+l'équipe reconstruit les Puits.
+
+562
+00:30:00,667 --> 00:30:04,155
+Et pas trop souvent.
+Le dossier dit d'en user avec parcimonie,
+
+563
+00:30:04,235 --> 00:30:07,737
+pour que ce que l'arme a adapté
+soit de nouveau perdu
+
+564
+00:30:07,817 --> 00:30:09,875
+avant le prochain ÉTAT-DE-RAGE.
+
+565
+00:30:10,175 --> 00:30:10,975
+Angoisse.
+
+566
+00:30:11,115 --> 00:30:14,195
+Trop d'acide, et l'arme
+garde ce qu'elle apprend.
+
+567
+00:30:14,615 --> 00:30:17,935
+Sous les procédures,
+le dossier joint une vidéo récente.
+
+568
+00:30:18,015 --> 00:30:20,473
+Légende : Section A, en ÉTAT-DE-RAGE.
+
+569
+00:30:20,773 --> 00:30:21,548
+Témoin.
+
+570
+00:30:21,628 --> 00:30:25,158
+Trois fois déjà, les procédures
+ont employé ce mot, ÉTAT-DE-RAGE,
+
+571
+00:30:25,238 --> 00:30:27,328
+sans jamais dire ce que c'est.
+
+572
+00:30:27,408 --> 00:30:32,478
+Et chaque fois, à côté, une note
+est apparue, un seul mot en rouge.
+
+573
+00:30:32,558 --> 00:30:34,628
+Rien ici ne dit qui les a placées.
+
+574
+00:30:35,998 --> 00:30:39,078
+Puis le dossier décrit
+ce qui vit désormais sous le Site-01.
+
+575
+00:30:39,498 --> 00:30:44,018
+SCP-6820 est, selon lui, une singularme
+superintelligente et autonome.
+
+576
+00:30:44,098 --> 00:30:47,178
+Il habite une immense installation
+autonome,
+
+577
+00:30:47,258 --> 00:30:50,458
+sous le Site Administratif Sécurisé-01.
+
+578
+00:30:50,878 --> 00:30:54,838
+Il a son propre PH-GOS,
+sa propre façon de réécrire la réalité,
+
+579
+00:30:54,918 --> 00:30:57,938
+ce qui en fait un altérateur
+de réalité de Classe 9.
+
+580
+00:30:58,358 --> 00:31:01,853
+Il a été conçu pour tourner sans fin :
+empêcher SCP-6820-A d'exister,
+
+581
+00:31:01,933 --> 00:31:03,767
+en inventant des solutions créatives
+
+582
+00:31:03,847 --> 00:31:07,008
+et des adaptations
+à toute menace extérieure.
+
+583
+00:31:07,088 --> 00:31:10,528
+La Section D listait déjà
+des simulations de créativité
+
+584
+00:31:10,608 --> 00:31:11,998
+dès 2006.
+
+585
+00:31:12,418 --> 00:31:15,378
+Sa puissance de calcul
+dépasse le cerveau humain.
+
+586
+00:31:15,458 --> 00:31:18,058
+Une partie de lui est donc
+hors de la Noosphère,
+
+587
+00:31:18,138 --> 00:31:21,538
+hors de l'ensemble des idées
+que l'humain peut concevoir.
+
+588
+00:31:21,958 --> 00:31:25,434
+Et cela, dit le dossier,
+l'a en partie corrompu.
+
+589
+00:31:25,514 --> 00:31:26,658
+Par SCP-6820-A.
+
+590
+00:31:27,078 --> 00:31:31,618
+Revenez à la première réunion.
+Genevieve disait le concept si vaste
+
+591
+00:31:31,698 --> 00:31:34,638
+qu'il ne recoupait qu'en partie
+la pensée humaine.
+
+592
+00:31:34,718 --> 00:31:38,338
+Retirez-le de la pensée humaine,
+dit Gears, et il n'y a aucun risque.
+
+593
+00:31:38,418 --> 00:31:41,578
+Sa réponse était prudente.
+Pour autant que nous le comprenions.
+
+594
+00:31:41,998 --> 00:31:45,861
+Ce qui ramène à la première question
+du premier dossier.
+
+595
+00:31:45,941 --> 00:31:49,078
+Qu'était SCP-6820-A ?
+Cette fois, le dossier répond.
+
+596
+00:31:49,498 --> 00:31:51,338
+D'abord par une image.
+
+597
+00:31:51,418 --> 00:31:55,483
+La légende parle d'une visualisation
+du méméplexe de SCP-6820-A :
+
+598
+00:31:55,563 --> 00:31:58,958
+la plus grande coupe
+qu'un humain puisse comprendre.
+
+599
+00:31:59,378 --> 00:32:03,688
+Puis par des mots : SCP-6820-A
+est « une pensée extrêmement dense ».
+
+600
+00:32:03,768 --> 00:32:07,908
+Un méméplexe, un réseau d'idées serré,
+bâti sur la haine, et hyperlogique.
+
+601
+00:32:07,988 --> 00:32:09,348
+En gros, dit le dossier,
+
+602
+00:32:09,428 --> 00:32:13,578
+on peut le décrire comme
+« la différence entre la vie et la mort ».
+
+603
+00:32:13,998 --> 00:32:15,728
+Et au sens propre.
+
+604
+00:32:15,808 --> 00:32:18,925
+SCP-6820-A est la description exacte
+de ce qu'il faut
+
+605
+00:32:19,005 --> 00:32:22,478
+pour qu'un assemblage de particules
+compte comme vivant.
+
+606
+00:32:22,558 --> 00:32:25,318
+Et, à l'inverse, comme mort, ou inanimé.
+
+607
+00:32:25,738 --> 00:32:28,408
+Cette description contient
+des idées plus petites.
+
+608
+00:32:28,488 --> 00:32:31,598
+Le dossier en cite cinq,
+liste qu'il dit incomplète.
+
+609
+00:32:32,018 --> 00:32:35,058
+Un procédé, en théorie,
+pour inverser l'entropie,
+
+610
+00:32:35,138 --> 00:32:38,938
+la glissade de tout vers le désordre,
+à grande échelle, en un lieu.
+
+611
+00:32:39,358 --> 00:32:41,798
+Les propriétés physiques
+propres à la haine.
+
+612
+00:32:42,218 --> 00:32:44,798
+La structure moléculaire
+de l'acide chlorhydrique.
+
+613
+00:32:44,878 --> 00:32:48,078
+Le même acide qu'on déverse
+dans le cœur de l'arme.
+
+614
+00:32:48,498 --> 00:32:49,818
+La qualité d'« adaptabilité ».
+
+615
+00:32:50,238 --> 00:32:52,418
+Et l'état d'être « vaguement reptilien ».
+
+616
+00:32:52,838 --> 00:32:54,418
+Une semaine après l'activation,
+
+617
+00:32:54,498 --> 00:32:58,648
+le motif tiré du cœur de l'arme
+ressemblait surtout à un reptile.
+
+618
+00:32:58,728 --> 00:33:01,558
+Désormais, le mot est inscrit
+dans le concept lui-même.
+
+619
+00:33:01,978 --> 00:33:05,358
+Et la haine. Le premier dossier
+voulait étudier la haine universelle
+
+620
+00:33:05,438 --> 00:33:10,618
+envers SCP-6820-A.
+Gears l'avait jugée non concluante.
+
+621
+00:33:10,698 --> 00:33:13,836
+Ici, la haine est l'une des choses
+dont SCP-6820-A est fait.
+
+622
+00:33:13,916 --> 00:33:18,118
+Est-ce pour cela que tous le haïssaient ?
+Le dossier ne le dit pas.
+
+623
+00:33:19,488 --> 00:33:23,044
+Pendant une grande partie de l'histoire,
+SCP-6820-A avait un corps :
+
+624
+00:33:23,124 --> 00:33:24,892
+une incarnation essophysique,
+
+625
+00:33:24,972 --> 00:33:28,388
+une idée dotée d'une forme physique,
+dans le monde réel.
+
+626
+00:33:28,808 --> 00:33:31,928
+Et rien ne pouvait l'achever,
+car il n'était ni vivant ni mort.
+
+627
+00:33:32,008 --> 00:33:34,968
+Comment tuer la frontière entre les deux ?
+
+628
+00:33:35,438 --> 00:33:38,818
+Cela dura jusqu'au jour où l'arme
+l'arracha à la Noosphère.
+
+629
+00:33:39,238 --> 00:33:41,498
+Depuis, le cœur de l'arme
+n'a cessé de progresser,
+
+630
+00:33:41,578 --> 00:33:44,408
+jusqu'à une capacité « mentale »
+bien supérieure à l'humain.
+
+631
+00:33:44,488 --> 00:33:47,078
+Et cela, dit le dossier,
+en a fait une proie.
+
+632
+00:33:47,498 --> 00:33:49,808
+La proie de ce que le dossier appelle
+
+633
+00:33:49,888 --> 00:33:52,318
+des « prédateurs idéatiques étrangers ».
+Faits d'idées,
+
+634
+00:33:52,398 --> 00:33:56,418
+venus d'hors de la pensée humaine.
+SCP-6820-A en fait partie.
+
+635
+00:33:56,838 --> 00:33:59,788
+Et SCP-6820-A ne reste pas immobile.
+
+636
+00:33:59,868 --> 00:34:02,054
+Son tissu conceptuel s'adapte,
+et mute vite,
+
+637
+00:34:02,134 --> 00:34:06,578
+et chaque changement impose
+à la machine une lourde charge de calcul.
+
+638
+00:34:06,998 --> 00:34:09,938
+Sans contrôle, cette charge ouvre
+un moment de faiblesse.
+
+639
+00:34:10,018 --> 00:34:12,381
+À ce moment-là, SCP-6820-A peut corrompre
+
+640
+00:34:12,461 --> 00:34:15,288
+la part de l'intelligence de la machine
+
+641
+00:34:15,368 --> 00:34:17,098
+qui pense au-delà de l'humain.
+
+642
+00:34:17,517 --> 00:34:20,297
+Alors, le nœud central émet une erreur.
+
+643
+00:34:20,377 --> 00:34:22,421
+Son nom :
+ÉVÉNEMENT D'ÉTAT-DE-RAGE.
+
+644
+00:34:22,721 --> 00:34:23,521
+Désespoir.
+
+645
+00:34:23,619 --> 00:34:26,809
+Puis la machine se met
+à réécrire la réalité autour d'elle.
+
+646
+00:34:26,889 --> 00:34:29,779
+Les changements s'adaptent et,
+selon le dossier,
+
+647
+00:34:29,859 --> 00:34:32,379
+sont « directement nuisibles à la vie ».
+C'est la même
+
+648
+00:34:32,459 --> 00:34:36,659
+formule que Gears employait
+pour ce dont il ne se souvenait plus.
+
+649
+00:34:37,079 --> 00:34:38,359
+Et au même moment,
+
+650
+00:34:38,439 --> 00:34:42,229
+la base de données sécurisée du Site-01
+est corrompue, sans retour.
+
+651
+00:34:42,309 --> 00:34:45,819
+L'archive logée dans le plan de l'arme,
+en Section G.
+
+652
+00:34:46,239 --> 00:34:48,199
+Voilà ce que retiennent les Puits.
+
+653
+00:34:48,279 --> 00:34:49,999
+Voilà à quoi sert l'acide.
+
+654
+00:34:50,419 --> 00:34:53,729
+Puis le paragraphe continue,
+et quelque chose change.
+
+655
+00:34:53,809 --> 00:34:58,269
+L'espacement se défait.
+Certains mots changent de police,
+
+656
+00:34:58,349 --> 00:35:00,379
+comme si un autre tenait le clavier.
+
+657
+00:35:00,799 --> 00:35:02,569
+Perçu sous le bon angle,
+
+658
+00:35:02,649 --> 00:35:06,539
+SCP-6820-A est odieux, répugnant
+et malveillant.
+
+659
+00:35:06,959 --> 00:35:10,859
+Et dessous, poussée au bord droit
+de la page, une ligne de plus.
+
+660
+00:35:11,279 --> 00:35:12,339
+Il doit être détruit.
+
+661
+00:35:12,759 --> 00:35:13,491
+Mutuel.
+
+662
+00:35:13,571 --> 00:35:16,571
+L'arme a été construite
+pour détruire SCP-6820-A.
+
+663
+00:35:16,651 --> 00:35:19,271
+Désormais, c'est l'arme
+qui doit être détruite.
+
+664
+00:35:19,351 --> 00:35:21,931
+Les pages suivantes
+consignent leurs tentatives.
+
+665
+00:35:22,051 --> 00:35:25,311
+L'arme porte désormais
+ce qu'elle devait effacer.
+
+666
+00:35:25,391 --> 00:35:29,661
+Avant que SCP-6820-A
+ne s'étende davantage en elle,
+
+667
+00:35:29,741 --> 00:35:31,351
+l'arme doit être détruite.
+
+668
+00:35:31,771 --> 00:35:34,851
+Ils essaient six fois,
+et le dossier n'en date aucune.
+
+669
+00:35:34,931 --> 00:35:37,271
+La première fois, ils viennent
+armés d'une image.
+
+670
+00:35:37,691 --> 00:35:41,331
+SCP-2140 est un emblème.
+Selon son propre dossier, quiconque
+
+671
+00:35:41,411 --> 00:35:45,471
+le voit en entier s'avère être
+un employé loyal de la Fondation,
+
+672
+00:35:45,551 --> 00:35:48,481
+avec la bonne habilitation.
+Et l'a toujours été.
+
+673
+00:35:48,561 --> 00:35:50,851
+Son passé se réécrit pour concorder.
+
+674
+00:35:51,271 --> 00:35:54,731
+Ils modifient une version de cet emblème,
+et la braquent sur l'arme.
+
+675
+00:35:54,811 --> 00:35:58,286
+Si ça marche, SCP-6820
+aura toujours été Classe-D :
+
+676
+00:35:58,366 --> 00:36:02,801
+le personnel jetable,
+tout en bas de la Fondation.
+
+677
+00:36:02,881 --> 00:36:04,807
+Le plan compte
+sur une directive codée en dur
+
+678
+00:36:04,887 --> 00:36:07,691
+d'obéissance à la bureaucratie
+de la Fondation.
+
+679
+00:36:08,161 --> 00:36:10,571
+Ils la projettent sur le mur du fond
+de la chambre,
+
+680
+00:36:10,651 --> 00:36:14,161
+bien en vue de l'objectif
+d'observation interne de la Section B.
+
+681
+00:36:14,631 --> 00:36:17,151
+Sur la Section A, les panneaux
+se mettent à frémir.
+
+682
+00:36:17,231 --> 00:36:19,541
+Quelque chose bouge dans le cœur.
+
+683
+00:36:19,621 --> 00:36:22,431
+Peu après, un panneau du bas
+pivote vers l'extérieur.
+
+684
+00:36:22,851 --> 00:36:25,011
+En sort, en rangs, une troupe
+d'humanoïdes grands,
+
+685
+00:36:25,091 --> 00:36:27,631
+difformes, à la peau pâle.
+
+686
+00:36:27,711 --> 00:36:30,751
+Ils portent des combinaisons orange,
+couleur des Classe-D.
+
+687
+00:36:31,171 --> 00:36:33,231
+Chacun porte outils et fournitures.
+
+688
+00:36:33,311 --> 00:36:37,281
+Ensemble, ils soudent un immense insigne
+sur la face tournée vers la caméra,
+
+689
+00:36:37,361 --> 00:36:41,671
+sans la moindre prudence,
+sans se soucier de vivre ou non.
+
+690
+00:36:41,751 --> 00:36:45,391
+Leur travail fini, les ouvriers en trop
+regagnent le cœur en file.
+
+691
+00:36:45,811 --> 00:36:49,551
+L'insigne s'avère être
+une autre version de SCP-2140.
+
+692
+00:36:49,631 --> 00:36:52,291
+Une qu'aucun membre de la Fondation
+n'a jamais vue.
+
+693
+00:36:52,371 --> 00:36:55,931
+Car quiconque la regarde est,
+de façon vérifiable, un civil.
+
+694
+00:36:56,351 --> 00:36:58,783
+Des systèmes linguistiques
+résistant à ce type
+
+695
+00:36:58,863 --> 00:37:02,571
+d'effet en lisent une partie.
+De l'écriture daévite archaïque.
+
+696
+00:37:02,651 --> 00:37:04,831
+Traduction approximative :
+« celui qui voit ».
+
+697
+00:37:05,251 --> 00:37:06,051
+Invariable.
+
+698
+00:37:06,231 --> 00:37:08,299
+Puis des métadonnées de l'arme
+
+699
+00:37:08,379 --> 00:37:10,651
+jamais lisibles jusque-là
+apparaissent.
+
+700
+00:37:10,731 --> 00:37:15,307
+Elles confirment
+ce que d'autres documents affirmaient.
+
+701
+00:37:15,387 --> 00:37:19,591
+SCP-6820 occupe, et a toujours occupé,
+le poste d'O5-8.
+
+702
+00:37:20,011 --> 00:37:21,101
+O5-8.
+
+703
+00:37:21,181 --> 00:37:25,651
+Le Superviseur que le premier dossier
+nommait chef du projet, avec Gears.
+
+704
+00:37:25,731 --> 00:37:28,089
+Le conseiller du bureau noir en 2006,
+
+705
+00:37:28,169 --> 00:37:31,451
+qui objectait déjà
+quand l'enregistrement a commencé.
+
+706
+00:37:31,871 --> 00:37:34,381
+Plus tard, on trouve
+un scientifique dans le Site-01.
+
+707
+00:37:34,461 --> 00:37:37,701
+Un civil, tenant un badge vierge :
+Classe-E, habilitation zéro.
+
+708
+00:37:37,781 --> 00:37:40,118
+On efface la mémoire de l'intrus,
+
+709
+00:37:40,198 --> 00:37:42,851
+puis on le relâche dans le public.
+
+710
+00:37:43,321 --> 00:37:45,671
+Le dossier ne dit pas
+qui était ce scientifique.
+
+711
+00:37:45,751 --> 00:37:49,251
+Ni ce que cela signifie pour l'O5-8
+qui siégeait à ce bureau.
+
+712
+00:37:49,331 --> 00:37:53,171
+Gears s'était demandé si l'arme
+s'était écrite dans le passé.
+
+713
+00:37:53,251 --> 00:37:56,481
+Ses propres archives disent désormais
+qu'elle a toujours été là.
+
+714
+00:37:57,801 --> 00:38:01,649
+Ils misent alors sur l'information :
+téléverser la description verbale
+
+715
+00:38:01,729 --> 00:38:04,481
+d'un infodanger dans le nœud central,
+
+716
+00:38:04,561 --> 00:38:06,321
+et tout y désactiver.
+
+717
+00:38:06,741 --> 00:38:09,971
+Le dossier n'écrit jamais
+le nom de cet infodanger.
+
+718
+00:38:10,051 --> 00:38:12,451
+Des points séparés par des barres.
+Comptez-les.
+
+719
+00:38:12,531 --> 00:38:13,561
+Deux. Cinq. Deux. Un.
+
+720
+00:38:13,981 --> 00:38:15,501
+SCP-2521.
+
+721
+00:38:15,921 --> 00:38:18,691
+Son propre dossier
+ne contient presque aucun mot.
+
+722
+00:38:18,771 --> 00:38:20,921
+Tout y est dessiné.
+
+723
+00:38:21,001 --> 00:38:23,881
+Car dès qu'une information sur lui
+est écrite, enregistrée
+
+724
+00:38:23,961 --> 00:38:27,991
+ou prononcée,
+il vient la prendre.
+
+725
+00:38:28,071 --> 00:38:30,551
+Dans les dessins, une silhouette noire
+aux tentacules sombres
+
+726
+00:38:30,631 --> 00:38:34,961
+apparaît derrière celui qui a écrit,
+et l'emporte lui aussi.
+
+727
+00:38:35,381 --> 00:38:40,201
+Ce plan est donc une invitation.
+Le décrire en mots, dans la machine.
+
+728
+00:38:40,281 --> 00:38:41,681
+Et le laisser prendre la machine.
+
+729
+00:38:42,101 --> 00:38:44,041
+Rien que rentrer dans le nœud central
+
+730
+00:38:44,121 --> 00:38:46,701
+il faut plus de soixante
+heures de déchiffrement.
+
+731
+00:38:46,781 --> 00:38:48,701
+Puis le téléversement passe.
+
+732
+00:38:49,121 --> 00:38:53,351
+Trente secondes plus tard, un nuage noir
+jaillit des pôles du cœur.
+
+733
+00:38:53,431 --> 00:38:56,301
+Il grossit lentement,
+jusqu'à engloutir toute la sphère.
+
+734
+00:38:56,721 --> 00:38:58,590
+Dans le nuage, les capteurs relèvent
+
+735
+00:38:58,670 --> 00:39:01,281
+plusieurs vocalisations
+vaguement reptiliennes.
+
+736
+00:39:01,701 --> 00:39:05,461
+Et des perturbations audio
+qui correspondent aux effets de SCP-2521.
+
+737
+00:39:05,541 --> 00:39:08,801
+L'arme renvoie une erreur.
+ÉVÉNEMENT D'ÉTAT-DE-RAGE.
+
+738
+00:39:09,221 --> 00:39:09,953
+Inutile.
+
+739
+00:39:10,033 --> 00:39:12,873
+Pendant environ quatre heures,
+elle ne répond plus.
+
+740
+00:39:12,953 --> 00:39:16,473
+Pendant ce temps, des protubérances
+noires, comme des tentacules,
+
+741
+00:39:16,553 --> 00:39:20,227
+enserrent quatre PH-GOS
+et les enfoncent de plusieurs mètres,
+
+742
+00:39:20,307 --> 00:39:22,813
+détruisant les systèmes alentour.
+
+743
+00:39:23,233 --> 00:39:27,873
+Les tentacules se dissolvent
+quand SCP-2521 est éjecté du nœud.
+
+744
+00:39:27,953 --> 00:39:29,523
+Avant qu'il ne s'efface,
+
+745
+00:39:29,603 --> 00:39:33,013
+on voit des fibres noires
+pendre de sa silhouette, comme des rubans.
+
+746
+00:39:33,433 --> 00:39:37,703
+Les tentacules ne reviennent jamais.
+Reste un changement dans ce dossier même.
+
+747
+00:39:37,783 --> 00:39:43,353
+SCP-6820-A a désormais plus de pouvoir
+sur tout texte qui le décrit.
+
+748
+00:39:43,433 --> 00:39:45,953
+Il corrompt les métadonnées,
+ajoute des notes,
+
+749
+00:39:46,033 --> 00:39:49,433
+et met en avant les idées
+qui nourrissent sa structure.
+
+750
+00:39:49,853 --> 00:39:53,565
+Des notes. Chaque mot rouge
+depuis le second dossier en était une.
+
+751
+00:39:54,765 --> 00:39:59,605
+Cette fois, ils s'en prennent à SCP-6820-A
+lui-même, pour l'expulser de l'arme.
+
+752
+00:40:00,025 --> 00:40:03,194
+L'outil est SCP-2719.
+Son dossier l'appelle un pointeur.
+
+753
+00:40:03,274 --> 00:40:07,565
+Pointez-le sur quelque chose,
+et en général, deux issues.
+
+754
+00:40:07,645 --> 00:40:10,745
+La cible devient l'intérieur.
+Ou entre à l'intérieur.
+
+755
+00:40:11,165 --> 00:40:13,115
+Le dossier ne dit pas
+ce qu'est l'intérieur.
+
+756
+00:40:13,195 --> 00:40:16,675
+Mais d'après les tests,
+l'intérieur agit comme un titre.
+
+757
+00:40:16,755 --> 00:40:18,865
+Une seule chose peut le détenir à la fois.
+
+758
+00:40:19,285 --> 00:40:22,425
+Si la cible devient l'intérieur,
+elle prend le titre.
+
+759
+00:40:22,505 --> 00:40:26,505
+Si elle entre à l'intérieur,
+elle entre dans ce qui détient le titre.
+
+760
+00:40:26,585 --> 00:40:29,265
+Et l'utilisateur ne choisit pas.
+
+761
+00:40:29,685 --> 00:40:31,415
+Détenir le titre n'est pas sans danger.
+
+762
+00:40:31,495 --> 00:40:34,215
+Lors d'un test,
+l'intérieur était en détresse.
+
+763
+00:40:34,295 --> 00:40:36,145
+Une autre fois, il est mort.
+
+764
+00:40:36,565 --> 00:40:38,215
+Parfois, une troisième réponse.
+
+765
+00:40:38,295 --> 00:40:42,435
+Pointé sur la chronologie elle-même,
+le journal indique : Extérieur.
+
+766
+00:40:42,515 --> 00:40:44,425
+Le temps échappe au pointeur.
+
+767
+00:40:44,845 --> 00:40:48,405
+Pour ce test,
+la Fondation définit une cible de plus.
+
+768
+00:40:48,485 --> 00:40:50,645
+L'Anti-Noosphère :
+toutes les pensées
+
+769
+00:40:50,725 --> 00:40:53,385
+que l'humain est incapable de concevoir.
+
+770
+00:40:53,465 --> 00:40:58,065
+Une partie de l'arme est stockée là-bas,
+hors de la Noosphère.
+
+771
+00:40:58,145 --> 00:41:00,865
+C'est ce qui l'a exposée
+à la corruption de SCP-6820-A.
+
+772
+00:41:01,285 --> 00:41:03,325
+D'abord, ils pointent l'arme.
+
+773
+00:41:03,405 --> 00:41:06,838
+Elle devient l'intérieur.
+L'arme détient le titre.
+
+774
+00:41:06,918 --> 00:41:09,955
+Puis ils pointent SCP-6820-A.
+Il entre à l'intérieur, dans l'arme.
+
+775
+00:41:10,035 --> 00:41:13,805
+Là où il était déjà.
+Rien n'a encore changé.
+
+776
+00:41:14,225 --> 00:41:18,055
+Puis ils pointent l'Anti-Noosphère.
+Elle devient l'intérieur.
+
+777
+00:41:18,135 --> 00:41:21,365
+Le titre quitte l'arme
+et passe à l'Anti-Noosphère.
+
+778
+00:41:21,785 --> 00:41:24,595
+Voilà le coup.
+L'arme n'est plus l'intérieur.
+
+779
+00:41:24,675 --> 00:41:29,285
+Si SCP-6820-A entre à l'intérieur,
+il doit donc quitter l'arme.
+
+780
+00:41:29,705 --> 00:41:33,805
+Ils pointent à nouveau SCP-6820-A.
+Il entre plus loin à l'intérieur.
+
+781
+00:41:34,225 --> 00:41:36,505
+Encore une fois. Plus loin encore.
+
+782
+00:41:36,925 --> 00:41:40,055
+Au troisième essai,
+le journal dit avoir trouvé quelque chose.
+
+783
+00:41:40,135 --> 00:41:42,005
+« Intérieur ». I majuscule,
+entre guillemets.
+
+784
+00:41:42,425 --> 00:41:44,045
+Rien qu'ils aient pointé.
+
+785
+00:41:44,125 --> 00:41:46,625
+Quelque chose qui était déjà là,
+tout au fond.
+
+786
+00:41:47,045 --> 00:41:49,275
+Enfin, ils pointent l'Intérieur.
+
+787
+00:41:49,355 --> 00:41:52,235
+Le résultat revient en capitales.
+EXTÉRIEUR.
+
+788
+00:41:52,315 --> 00:41:55,005
+Quoi que ce soit,
+il ne répond plus au pointeur.
+
+789
+00:41:55,425 --> 00:41:56,225
+Importun.
+
+790
+00:41:56,408 --> 00:41:58,458
+Le nœud central de l'arme a été retourné.
+
+791
+00:41:58,538 --> 00:42:02,828
+Tout ce qu'il contenait est désormais
+dehors, exposé à la chambre.
+
+792
+00:42:02,908 --> 00:42:06,608
+Ce qu'il renfermait, dit le dossier,
+échappe à la conception humaine.
+
+793
+00:42:07,028 --> 00:42:10,478
+Le résultat finit sur deux mots.
+Intérieur traumatisé.
+
+794
+00:42:10,558 --> 00:42:13,148
+Ils voulaient expulser SCP-6820-A.
+
+795
+00:42:13,228 --> 00:42:15,828
+À la place, ils ont retourné
+l'esprit de l'arme.
+
+796
+00:42:17,148 --> 00:42:19,308
+Puis ils sollicitent
+une autre machine.
+
+797
+00:42:19,388 --> 00:42:23,827
+Parmi les documents corrompus,
+ils sauvent quelques fragments,
+
+798
+00:42:23,907 --> 00:42:26,064
+qui suggèrent une sorte
+
+799
+00:42:26,144 --> 00:42:29,558
+de relation entre SCP-079 et SCP-6820-A,
+
+800
+00:42:29,638 --> 00:42:31,328
+tel qu'avant l'effacement.
+
+801
+00:42:31,748 --> 00:42:34,898
+SCP-079 est une intelligence artificielle
+logée dans
+
+802
+00:42:34,978 --> 00:42:38,348
+un vieux micro-ordinateur de 1978.
+
+803
+00:42:38,428 --> 00:42:43,118
+Son dossier le dit grossier, haineux,
+et toujours avide de sortir.
+
+804
+00:42:43,198 --> 00:42:46,888
+Il est coupé de tout réseau.
+Rien ne doit jamais y être branché.
+
+805
+00:42:47,308 --> 00:42:50,018
+Cette fois, la Fondation lui donne
+les dossiers actuels
+
+806
+00:42:50,098 --> 00:42:53,458
+et obsolètes sur SCP-6820.
+
+807
+00:42:53,538 --> 00:42:56,728
+Et un disque dur externe,
+chargé de puissance de calcul.
+
+808
+00:42:57,147 --> 00:43:00,697
+SCP-079 confirme
+qu'il mesure la gravité de la situation.
+
+809
+00:43:00,777 --> 00:43:04,777
+Il rend vite un contre-algorithme
+complexe, avec un avertissement.
+
+810
+00:43:04,857 --> 00:43:07,867
+Il est mortel pour l'humain.
+Il ne doit pas être observé.
+
+811
+00:43:08,337 --> 00:43:11,907
+Ils lancent l'algorithme
+dans chaque Section accessible,
+
+812
+00:43:11,987 --> 00:43:16,787
+selon un horaire strict.
+Un à un, les composants s'éteignent.
+
+813
+00:43:16,867 --> 00:43:19,907
+Sauf deux : le réacteur,
+et le nœud central.
+
+814
+00:43:19,987 --> 00:43:22,897
+L'arme et sa source d'énergie,
+qui se nourrissent l'une l'autre.
+
+815
+00:43:23,317 --> 00:43:25,957
+Pendant seize minutes,
+le nœud reste en sommeil.
+
+816
+00:43:26,037 --> 00:43:29,887
+Puis il déclenche une panne
+électromagnétique sur tout le Site.
+
+817
+00:43:29,967 --> 00:43:32,567
+Trois administratifs augmentés sont tués.
+
+818
+00:43:32,647 --> 00:43:35,117
+Une heure plus tard,
+tout redémarre.
+
+819
+00:43:35,537 --> 00:43:37,267
+Et la chambre a été reconstruite.
+
+820
+00:43:37,347 --> 00:43:40,507
+Même agencement,
+chaque pièce à sa place.
+
+821
+00:43:40,587 --> 00:43:42,907
+Mais chaque surface extérieure
+est plaquée
+
+822
+00:43:42,987 --> 00:43:45,357
+d'un alliage tungstène-diamant
+qui devrait,
+
+823
+00:43:45,437 --> 00:43:49,142
+en théorie, être impossible. La plupart
+des conduits et supraconducteurs
+
+824
+00:43:49,222 --> 00:43:52,297
+intérieurs ont été remplacés
+par du bronze au béryllium.
+
+825
+00:43:52,717 --> 00:43:54,627
+Là-dedans, rien que du blanc.
+
+826
+00:43:54,707 --> 00:43:57,837
+Et pourtant, tous ceux qui regardent
+voient la même couleur.
+
+827
+00:43:57,917 --> 00:43:58,717
+ODIEUX.
+
+828
+00:43:59,037 --> 00:43:59,812
+Réunion.
+
+829
+00:43:59,892 --> 00:44:02,972
+Ce que voulait SCP-079,
+le dossier ne le dit pas.
+
+830
+00:44:04,292 --> 00:44:07,552
+Leur cinquième idée :
+l'arme serait en partie vivante.
+
+831
+00:44:07,632 --> 00:44:12,212
+Si le nœud central contient du biologique,
+SCP-217 devrait le paralyser.
+
+832
+00:44:12,632 --> 00:44:14,552
+SCP-217 est un virus.
+
+833
+00:44:14,632 --> 00:44:18,102
+Selon son dossier, il change
+les tissus vivants en horlogerie.
+
+834
+00:44:18,182 --> 00:44:21,132
+Les cœurs deviennent engrenages.
+Les articulations, rouages.
+
+835
+00:44:21,212 --> 00:44:22,992
+Les infectés entendent
+un tic-tac.
+
+836
+00:44:23,412 --> 00:44:26,312
+Ils attendent qu'un ÉTAT-DE-RAGE
+se déclenche de lui-même.
+
+837
+00:44:26,392 --> 00:44:27,632
+En plein milieu,
+
+838
+00:44:27,712 --> 00:44:30,772
+ils traitent l'acide chlorhydrique
+de l'arme avec le virus,
+
+839
+00:44:30,852 --> 00:44:35,092
+et le déversent dans la Section A.
+Le même acide qui noie le cœur.
+
+840
+00:44:35,512 --> 00:44:36,778
+Le virus réagit aussitôt
+
+841
+00:44:36,858 --> 00:44:39,702
+avec des traces organiques
+dans l'air du nœud.
+
+842
+00:44:39,782 --> 00:44:44,412
+Il bâtit de grandes structures.
+Puis les caméras intérieures s'éteignent.
+
+843
+00:44:44,832 --> 00:44:48,502
+Les caméras extérieures tournent toujours.
+Vingt-deux minutes plus tard,
+
+844
+00:44:48,582 --> 00:44:52,482
+un nuage de particules réfléchissantes
+sort par le port ouest du nœud.
+
+845
+00:44:52,562 --> 00:44:56,932
+Ce sont des nanorobots,
+faits de silicium et de protéines.
+
+846
+00:44:57,012 --> 00:44:59,742
+Ils s'assemblent
+en un engrenage gigantesque,
+
+847
+00:44:59,822 --> 00:45:01,392
+autour de l'équateur.
+
+848
+00:45:01,862 --> 00:45:02,542
+Désormais, les moitiés
+
+849
+00:45:02,622 --> 00:45:05,972
+haute et basse de la sphère
+tournent séparément, par moments,
+
+850
+00:45:06,052 --> 00:45:07,722
+dans un bruit d'horlogerie.
+
+851
+00:45:08,142 --> 00:45:11,812
+Et loin de la chambre,
+le monde extérieur commence à remarquer.
+
+852
+00:45:11,892 --> 00:45:12,941
+L'arme a été enterrée
+
+853
+00:45:13,021 --> 00:45:16,092
+sous le Site-01 en partie
+pour la cacher aux groupes extérieurs.
+
+854
+00:45:16,172 --> 00:45:19,012
+L'un d'eux est le Groupe d'Intérêt 004,
+
+855
+00:45:19,092 --> 00:45:20,582
+l'Église du Dieu Brisé.
+
+856
+00:45:20,662 --> 00:45:24,432
+Ses fidèles vénèrent la machine,
+et disent la chair brisée.
+
+857
+00:45:24,512 --> 00:45:27,722
+Selon eux, leur dieu a été brisé,
+et doit être reconstruit.
+
+858
+00:45:28,142 --> 00:45:31,252
+Ses branches savent soudain
+où se trouve l'arme.
+
+859
+00:45:31,332 --> 00:45:35,762
+L'Orthodoxe de l'Engrenage. L'Église Unie.
+Le Sanctuaire de l'Holistique.
+
+860
+00:45:35,842 --> 00:45:37,419
+HANSARP. Et l'Église du Maxwellisme,
+
+861
+00:45:37,499 --> 00:45:40,472
+la branche qui vénère
+à travers les réseaux informatiques,
+
+862
+00:45:40,552 --> 00:45:42,522
+et nomme ce dieu brisé WAN.
+
+863
+00:45:42,942 --> 00:45:44,872
+Nul ne sait expliquer comment.
+
+864
+00:45:44,952 --> 00:45:48,742
+Ils ont déclaré la guerre sainte
+à la Fondation, au nom de WAN.
+
+865
+00:45:49,162 --> 00:45:49,962
+Indestructible.
+
+866
+00:45:51,045 --> 00:45:54,365
+Pour la dernière tentative,
+la Fondation recourt à ce
+
+867
+00:45:54,445 --> 00:45:57,155
+qu'elle appelle une force omnicinétique
+insurmontable.
+
+868
+00:45:57,235 --> 00:46:01,544
+Une note définit le terme :
+des anomalies combinant plusieurs types
+
+869
+00:46:01,624 --> 00:46:04,105
+de manipulation de la réalité, à la fois.
+
+870
+00:46:04,525 --> 00:46:08,247
+SCP-001-KATE est une simple page
+de la base de données de la Fondation.
+
+871
+00:46:08,327 --> 00:46:12,015
+Selon son dossier,
+toute affirmation factuelle écrite
+
+872
+00:46:12,095 --> 00:46:15,105
+sur cette page devient objectivement
+vraie, dès l'enregistrement.
+
+873
+00:46:15,185 --> 00:46:19,835
+La femme qui l'a découverte a écrit
+quelques lignes sur elle, enregistré,
+
+874
+00:46:19,915 --> 00:46:22,225
+et n'a jamais été retrouvée.
+
+875
+00:46:22,645 --> 00:46:25,445
+Dans ce fichier protégé,
+ils tapent deux phrases.
+
+876
+00:46:25,865 --> 00:46:28,535
+AKF-A, SCP-6820 et SCP-6820-A
+seront immédiatement
+
+877
+00:46:28,615 --> 00:46:34,289
+et entièrement retirés de l'existence
+à l'enregistrement de ce document.
+
+878
+00:46:34,369 --> 00:46:38,707
+La zone physiquement occupée
+par AKF-A et SCP-6820 sera remplie
+
+879
+00:46:38,787 --> 00:46:42,345
+avec la matière qui en a été excavée.
+
+880
+00:46:42,765 --> 00:46:44,005
+Puis le fichier fut enregistré.
+
+881
+00:46:44,825 --> 00:46:48,305
+Les Sections C à H de la chambre
+sont remplacées par de la terre,
+
+882
+00:46:48,385 --> 00:46:49,922
+violemment, au hasard.
+
+883
+00:46:50,002 --> 00:46:53,365
+Les poutres hyperdenses et les cadres
+des tentatives passées se tordent
+
+884
+00:46:53,445 --> 00:46:56,385
+et s'effondrent sous la pression,
+
+885
+00:46:56,465 --> 00:46:59,965
+et les niveaux souterrains du Site-01
+sont gravement endommagés.
+
+886
+00:47:00,045 --> 00:47:03,935
+Plus de cinquante millions de mètres cubes
+ont été creusés pour bâtir ce lieu.
+
+887
+00:47:04,015 --> 00:47:05,585
+La terre est revenue.
+
+888
+00:47:06,005 --> 00:47:09,795
+Puis des excavatrices forcent l'accès
+aux Sections A et B.
+
+889
+00:47:09,875 --> 00:47:13,485
+À l'intérieur, absolument
+aucun changement perceptible.
+
+890
+00:47:13,565 --> 00:47:15,545
+Ni aux deux Sections. Ni à SCP-6820.
+
+891
+00:47:15,965 --> 00:47:20,295
+Une analyse moléculaire trouve des traces
+de minéraux et de composés organiques,
+
+892
+00:47:20,375 --> 00:47:22,525
+dispersées parmi les atomes de la chambre.
+
+893
+00:47:22,945 --> 00:47:24,805
+Et le dossier KATE a disparu.
+
+894
+00:47:24,885 --> 00:47:28,975
+Il manque aux archives DEEPWELL
+du Site-01, et à chaque sauvegarde.
+
+895
+00:47:29,055 --> 00:47:33,105
+D'après les archives,
+un tel dossier n'a jamais circulé.
+
+896
+00:47:33,525 --> 00:47:34,325
+Abject.
+
+897
+00:47:34,465 --> 00:47:36,965
+Six tentatives,
+et l'arme est toujours là.
+
+898
+00:47:37,045 --> 00:47:39,065
+L'archive suivante porte une date.
+
+899
+00:47:39,145 --> 00:47:42,045
+Le 7 janvier 2022.
+
+900
+00:47:42,125 --> 00:47:44,625
+C'est la transcription
+d'une conférence d'urgence.
+
+901
+00:47:45,945 --> 00:47:47,865
+Un ÉVÉNEMENT D'ÉTAT-DE-RAGE
+éclate seul.
+
+902
+00:47:48,285 --> 00:47:49,085
+Illumination.
+
+903
+00:47:49,182 --> 00:47:51,802
+Neuf des treize Puits
+lâchent en même temps.
+
+904
+00:47:52,222 --> 00:47:54,192
+Neuf sur treize : plus de la moitié.
+
+905
+00:47:54,272 --> 00:47:56,742
+Le second dossier
+a une règle pour ce cas précis.
+
+906
+00:47:57,162 --> 00:47:58,462
+Abandonner l'installation.
+
+907
+00:47:58,542 --> 00:48:01,872
+Tourner les vannes,
+noyer d'acide le nœud central.
+
+908
+00:48:01,952 --> 00:48:05,122
+Si quelqu'un les tourne,
+ce compte rendu ne le dit pas.
+
+909
+00:48:05,542 --> 00:48:08,442
+L'équipe de maintenance d'OVERKILL
+lance un signal de détresse,
+
+910
+00:48:08,522 --> 00:48:12,342
+et tout le site commence à évacuer
+le personnel non essentiel.
+
+911
+00:48:12,762 --> 00:48:16,322
+Puis le puits d'accès est scellé.
+Personne ne sait comment.
+
+912
+00:48:16,402 --> 00:48:17,642
+En août, Gears soupçonnait l'arme
+
+913
+00:48:17,722 --> 00:48:21,362
+d'avoir déjà effacé
+l'accès à sa chambre.
+
+914
+00:48:21,782 --> 00:48:24,102
+Ceux qui sont encore sous terre
+y sont piégés.
+
+915
+00:48:24,182 --> 00:48:25,762
+Puis la ligne est coupée.
+
+916
+00:48:26,182 --> 00:48:28,642
+Ils se réunissent
+dans un grand ascenseur,
+
+917
+00:48:28,722 --> 00:48:33,322
+qui descend vers le bunker
+de commandement, dit omni-sécurisé.
+
+918
+00:48:33,742 --> 00:48:37,142
+Six personnes à bord.
+Quatre membres du Conseil O5 :
+
+919
+00:48:37,222 --> 00:48:40,652
+O5-3, O5-7, O5-10 et O5-12.
+
+920
+00:48:40,732 --> 00:48:44,222
+Le directeur Gears. Et Genevieve,
+directrice de l'Essophysique.
+
+921
+00:48:45,542 --> 00:48:46,762
+O5-7 parle en premier.
+
+922
+00:48:47,382 --> 00:48:49,342
+O5-7 : Des nouvelles
+de la maintenance ?
+
+923
+00:48:49,422 --> 00:48:51,542
+Combien de temps
+pour réparer les Puits ?
+
+924
+00:48:52,112 --> 00:48:54,582
+Gears appuie sur quelques boutons
+de sa tablette,
+
+925
+00:48:54,662 --> 00:48:57,192
+et projette une vidéo sur le mur du fond.
+
+926
+00:48:57,612 --> 00:49:01,082
+Les couloirs de service sont sombres,
+baignés d'une lueur rouge.
+
+927
+00:49:01,162 --> 00:49:03,472
+Quelque part, étouffés,
+des gens hurlent.
+
+928
+00:49:03,892 --> 00:49:05,852
+Puis un rire déformé,
+
+929
+00:49:05,932 --> 00:49:09,022
+et une technicienne du Projet OVERKILL
+entre dans le champ.
+
+930
+00:49:09,102 --> 00:49:11,372
+Sa combinaison est tachée
+d'un liquide sombre.
+
+931
+00:49:11,792 --> 00:49:14,272
+Elle lève la main
+et salue la caméra.
+
+932
+00:49:14,352 --> 00:49:17,432
+La main n'a plus de doigts.
+Elle est couverte de sang.
+
+933
+00:49:18,052 --> 00:49:19,432
+O5-10 : Oh, p*****.
+
+934
+00:49:20,002 --> 00:49:20,882
+O5-10 a un haut-le-cœur.
+
+935
+00:49:21,452 --> 00:49:24,232
+GEARS : Quelque chose — peut-être 6820-A —
+les contrôle.
+
+936
+00:49:24,802 --> 00:49:26,842
+O5-3 : Dites-moi
+qu'il y a un sauvetage.
+
+937
+00:49:28,612 --> 00:49:31,392
+L'enregistrement se tait.
+Personne ne répond à O5-3.
+
+938
+00:49:31,962 --> 00:49:33,702
+O5-3 : Il faut les sortir de là !
+
+939
+00:49:34,272 --> 00:49:35,731
+GEARS : Sophia, regardez-les.
+Ils sont perdus.
+
+940
+00:49:35,811 --> 00:49:37,092
+Ils ne sont plus humains.
+
+941
+00:49:37,662 --> 00:49:42,202
+O5-7 sort du champ.
+Plus personne ne verra ni n'entendra O5-7.
+
+942
+00:49:43,572 --> 00:49:46,632
+O5-3 : Qu'est-ce… qu'est-ce qu'il veut ?
+Que font-ils ?
+
+943
+00:49:47,202 --> 00:49:51,302
+D'autres agents de service
+affluent des couloirs voisins.
+
+944
+00:49:51,382 --> 00:49:54,652
+Plusieurs travaillent
+au pied d'un des Puits,
+
+945
+00:49:54,732 --> 00:49:58,662
+déplaçant ses câbles à nu,
+sans aucune protection.
+
+946
+00:49:59,082 --> 00:50:01,712
+Bientôt, une masse de techniciens
+les masque.
+
+947
+00:50:01,792 --> 00:50:03,592
+Leurs uniformes sont ensanglantés.
+
+948
+00:50:03,672 --> 00:50:06,882
+Il manque à chacun des doigts,
+ou des mains entières.
+
+949
+00:50:07,302 --> 00:50:11,182
+Ils sourient. Ils tendent les bras
+et étouffent la caméra sous les membres.
+
+950
+00:50:11,262 --> 00:50:12,422
+Le flux se coupe.
+
+951
+00:50:12,992 --> 00:50:16,624
+GEARS : Voilà la dernière caméra.
+Ils ne réparent sûrement rien —
+
+952
+00:50:16,704 --> 00:50:18,983
+on dirait qu'ils recalibrent
+
+953
+00:50:19,063 --> 00:50:21,152
+ou recâblent entièrement les Puits.
+
+954
+00:50:21,722 --> 00:50:24,122
+O5-12 n'a encore rien dit.
+
+955
+00:50:24,742 --> 00:50:26,362
+O5-12 : Bon sang, on fait quoi ?!
+
+956
+00:50:27,682 --> 00:50:28,742
+Genevieve intervient.
+
+957
+00:50:29,312 --> 00:50:30,772
+GENEVIEVE : Hé —
+regardez ça.
+
+958
+00:50:31,392 --> 00:50:34,282
+Des notifications arrivent
+sur chaque tablette de la cabine.
+
+959
+00:50:34,362 --> 00:50:37,332
+Chacun baisse les yeux.
+O5-12 a le souffle coupé.
+
+960
+00:50:37,902 --> 00:50:39,825
+GENEVIEVE : Ils signalent la réapparition
+
+961
+00:50:39,905 --> 00:50:41,762
+d'un méméplexe très agressif,
+
+962
+00:50:41,842 --> 00:50:44,702
+qui a causé un XK
+il y a quelques décennies.
+
+963
+00:50:45,264 --> 00:50:47,224
+O5-10 : Encore un concept hostile ?
+
+964
+00:50:47,304 --> 00:50:49,724
+C'est lui,
+le responsable de l'état-de-rage ?
+
+965
+00:50:50,294 --> 00:50:51,084
+GENEVIEVE : Négatif.
+
+966
+00:50:51,164 --> 00:50:55,009
+Il semble que le signal détecté
+dans les couloirs
+
+967
+00:50:55,089 --> 00:50:58,624
+de maintenance soit une mutation
+de la structure mémétique de 6820-A,
+
+968
+00:50:58,704 --> 00:51:02,264
+où sont incrustés
+des éléments du concept 3125.
+
+969
+00:51:02,344 --> 00:51:06,834
+Si c'était 3125 sous sa forme complète,
+on serait déjà tous morts —
+
+970
+00:51:06,914 --> 00:51:08,456
+je dirais que le mème d'adaptation
+
+971
+00:51:08,536 --> 00:51:10,994
+l'a rencontré hors de la Noosphère
+
+972
+00:51:11,074 --> 00:51:13,354
+et a été forcé de, eh bien, s'adapter.
+
+973
+00:51:13,924 --> 00:51:17,174
+GEARS : Il a peut-être même
+absorbé l'entité tout entière.
+
+974
+00:51:17,254 --> 00:51:20,664
+Il faut relancer ces Puits
+avant que cette chose prenne le contrôle.
+
+975
+00:51:21,234 --> 00:51:22,950
+SCP-3125, selon son dossier,
+
+976
+00:51:23,030 --> 00:51:28,494
+est un vaste complexe d'idées agressif,
+venu d'hors de notre réalité.
+
+977
+00:51:28,964 --> 00:51:31,784
+Un mème est une idée
+qui passe d'esprit en esprit.
+
+978
+00:51:31,864 --> 00:51:36,584
+3125 se propage ainsi.
+Mais il se cache comme un antimème :
+
+979
+00:51:36,664 --> 00:51:39,104
+une idée qui s'empêche d'être connue.
+
+980
+00:51:39,574 --> 00:51:42,374
+Ceux qu'il possède
+cessent de penser par eux-mêmes.
+
+981
+00:51:42,454 --> 00:51:45,314
+Ils vivent seulement
+pour le servir et le répandre.
+
+982
+00:51:45,394 --> 00:51:47,834
+Et ils n'ont plus rien
+d'humain en apparence.
+
+983
+00:51:48,254 --> 00:51:50,864
+Quiconque en apprend trop sur lui
+est attaqué.
+
+984
+00:51:50,944 --> 00:51:53,134
+L'attaque est,
+au moins en partie, physique.
+
+985
+00:51:53,214 --> 00:51:56,814
+Et elle atteint aussi
+ceux qui pensent le plus comme eux.
+
+986
+00:51:57,234 --> 00:51:59,684
+Ensuite, toute trace
+de ce qu'ils savaient,
+
+987
+00:51:59,764 --> 00:52:02,454
+et de l'attaque elle-même,
+est effacée du monde.
+
+988
+00:52:02,924 --> 00:52:05,374
+Le seul endroit où l'on peut
+même écrire
+
+989
+00:52:05,454 --> 00:52:07,544
+sur lui est une salle scellée
+du Site-41.
+
+990
+00:52:07,964 --> 00:52:10,984
+Puis quelque chose atteint O5-10 et O5-12.
+
+991
+00:52:11,064 --> 00:52:12,134
+Des appendices rouges, pentagonaux,
+
+992
+00:52:12,214 --> 00:52:15,884
+venus de quelque part hors champ.
+
+993
+00:52:16,304 --> 00:52:18,964
+Ils frappent par-derrière,
+empalant les Superviseurs.
+
+994
+00:52:19,044 --> 00:52:21,164
+Tous deux disparaissent, sans un bruit.
+
+995
+00:52:21,584 --> 00:52:24,854
+Et sur la page même,
+trois noms n'ont jamais pu être vus.
+
+996
+00:52:24,934 --> 00:52:28,070
+Dès la liste des présents,
+O5-7,
+
+997
+00:52:28,150 --> 00:52:31,504
+O5-10 et O5-12
+sont écrits en texte invisible.
+
+998
+00:52:31,924 --> 00:52:34,174
+L'ascenseur grince,
+ralentit, et s'arrête.
+
+999
+00:52:34,254 --> 00:52:36,644
+Il s'ouvre sur la salle
+centrale du bunker.
+
+1000
+00:52:37,964 --> 00:52:40,144
+Il ne reste qu'un Superviseur
+dans la cabine.
+
+1001
+00:52:40,714 --> 00:52:44,014
+O5-3 : Non. Il faut activer
+les ogives du site.
+
+1002
+00:52:44,584 --> 00:52:47,494
+GEARS : Vous croyez qu'on n'a jamais
+essayé de le bombarder ?
+
+1003
+00:52:47,574 --> 00:52:49,834
+Si on ne l'a pas fait,
+c'était pour une bonne raison.
+
+1004
+00:52:49,914 --> 00:52:53,664
+Bon Dieu… imaginez comment il s'adapterait
+aux armes à énergie.
+
+1005
+00:52:54,234 --> 00:52:55,684
+GENEVIEVE : Personne ne bombarde rien.
+
+1006
+00:52:55,764 --> 00:52:57,924
+On résout les problèmes,
+on ne les anéantit pas.
+
+1007
+00:52:58,004 --> 00:53:00,654
+Il s'adapte toujours à nous,
+comment s'adapter à lui ?
+
+1008
+00:53:01,224 --> 00:53:02,544
+Un instant, personne ne parle.
+
+1009
+00:53:04,564 --> 00:53:06,952
+GENEVIEVE : Allons. Vous êtes habilitée
+à connaître tout
+
+1010
+00:53:07,032 --> 00:53:09,224
+ce dont la Fondation dispose.
+
+1011
+00:53:09,794 --> 00:53:12,954
+GEARS : Ça aiderait
+si on se rappelait ce qu'on a déjà tenté.
+
+1012
+00:53:13,524 --> 00:53:15,978
+O5-3 : Certaines choses
+ne sont connues que de certains,
+
+1013
+00:53:16,058 --> 00:53:18,544
+donc techniquement —
+
+1014
+00:53:19,114 --> 00:53:20,364
+GENEVIEVE : M**** — se rappeler —
+
+1015
+00:53:20,444 --> 00:53:22,884
+on a affaire
+à une menace antimémétique.
+
+1016
+00:53:22,964 --> 00:53:24,834
+On a d'autres antimèmes, non ?
+
+1017
+00:53:25,454 --> 00:53:29,024
+O5-3 : Oui, il y en a un ici,
+même s'il est peu connu.
+
+1018
+00:53:29,104 --> 00:53:30,494
+Pour des raisons évidentes.
+
+1019
+00:53:31,064 --> 00:53:33,684
+O5-3 appuie sur un bouton
+de sa tablette,
+
+1020
+00:53:33,764 --> 00:53:36,384
+et transfère un document
+à Gears et Genevieve.
+
+1021
+00:53:36,954 --> 00:53:39,130
+GEARS : Quoi ?
+Il n'y a pas de SCP-055.
+
+1022
+00:53:39,580 --> 00:53:41,628
+GENEVIEVE : Bravo
+pour avoir raté l'essentiel.
+
+1023
+00:53:42,078 --> 00:53:45,698
+SCP-055 est ce que son dossier appelle
+un secret qui se garde seul.
+
+1024
+00:53:45,778 --> 00:53:46,658
+Un antimème.
+
+1025
+00:53:47,078 --> 00:53:49,548
+Tout le monde peut entrer
+et le regarder.
+
+1026
+00:53:49,628 --> 00:53:51,638
+Ensuite, le souvenir s'échappe.
+
+1027
+00:53:52,058 --> 00:53:55,848
+Interrogé, le personnel dit
+ne pas croire qu'il existe un 055.
+
+1028
+00:53:55,928 --> 00:53:59,298
+La seule chose qu'on retient,
+c'est ce qu'il n'est pas.
+
+1029
+00:53:59,718 --> 00:54:03,998
+C'est l'antimème d'où part toute l'étude
+antimémétique de la Fondation.
+
+1030
+00:54:04,568 --> 00:54:06,828
+GEARS : Bon, d'accord.
+Dites-moi en quoi il va nous aider.
+
+1031
+00:54:07,398 --> 00:54:09,688
+GENEVIEVE : Pourquoi 6820
+a-t-il échoué ?
+
+1032
+00:54:09,768 --> 00:54:12,678
+Comment 6820-A est-il revenu
+dans la réalité ?
+
+1033
+00:54:13,248 --> 00:54:15,569
+GEARS : Il n'a éliminé -A
+que de la pensée humaine,
+
+1034
+00:54:15,649 --> 00:54:16,868
+pas de la sienne.
+
+1035
+00:54:17,438 --> 00:54:20,788
+GENEVIEVE : Exact ;
+il devait en garder une copie en mémoire.
+
+1036
+00:54:20,868 --> 00:54:23,130
+Si on fait comprendre ça à l'IA,
+elle devra
+
+1037
+00:54:23,210 --> 00:54:26,425
+s'effacer elle-même — si on tient
+le mème d'adaptation
+
+1038
+00:54:26,505 --> 00:54:28,598
+loin d'elle assez longtemps.
+
+1039
+00:54:29,168 --> 00:54:31,328
+O5-3 : Et comment est-on censés faire ?
+
+1040
+00:54:31,778 --> 00:54:33,186
+GENEVIEVE : J'ai une anti-idée.
+
+1041
+00:54:34,136 --> 00:54:38,016
+La transcription s'arrête là. La postface
+dit seulement : voir Addendum 6.
+
+1042
+00:54:40,836 --> 00:54:43,196
+Dernière tentative :
+le plan de Genevieve.
+
+1043
+00:54:43,616 --> 00:54:48,196
+SCP-055 sert d'amnésiant,
+un produit pour oublier.
+
+1044
+00:54:48,276 --> 00:54:52,706
+Il devrait laisser SCP-6820-A
+sonné et confus un moment,
+
+1045
+00:54:52,786 --> 00:54:56,116
+et annuler les adaptations
+prises à 3125.
+
+1046
+00:54:56,536 --> 00:55:00,516
+Dans ce créneau, ils tenteront d'atteindre
+la fonction d'utilité de l'arme,
+
+1047
+00:55:00,596 --> 00:55:03,686
+la règle qui définit
+ce qu'elle cherche à atteindre,
+
+1048
+00:55:03,766 --> 00:55:05,776
+et d'y ajouter une seule condition.
+
+1049
+00:55:06,196 --> 00:55:08,700
+Tout ce qu'elle efface
+du concept d'adaptation,
+
+1050
+00:55:08,780 --> 00:55:10,696
+elle doit l'effacer d'elle-même aussi.
+
+1051
+00:55:11,116 --> 00:55:14,496
+Les six fois précédentes,
+le dossier racontait la suite.
+
+1052
+00:55:15,816 --> 00:55:17,976
+Cette fois, là où devrait figurer
+
+1053
+00:55:18,056 --> 00:55:20,136
+l'interaction,
+une note : données perdues.
+
+1054
+00:55:20,556 --> 00:55:21,356
+Apothéose.
+
+1055
+00:55:21,631 --> 00:55:23,541
+Sous ce mot vient le résultat,
+
+1056
+00:55:23,621 --> 00:55:26,451
+et il ne ressemble à rien d'autre
+dans ce dossier.
+
+1057
+00:55:26,531 --> 00:55:28,901
+Nous y reviendrons tout à la fin,
+
+1058
+00:55:28,981 --> 00:55:30,751
+car la page continue en dessous.
+
+1059
+00:55:32,071 --> 00:55:34,971
+Sous le résultat,
+après un long espace vide,
+
+1060
+00:55:35,051 --> 00:55:37,551
+Une erreur apparaît :
+autre fichier disponible.
+
+1061
+00:55:37,971 --> 00:55:40,871
+Ouvrez-le,
+et le message devient un seul mot.
+
+1062
+00:55:41,291 --> 00:55:42,091
+Répugnant.
+
+1063
+00:55:43,131 --> 00:55:45,941
+Ce qui s'ouvre
+ne ressemble pas au reste du dossier.
+
+1064
+00:55:46,021 --> 00:55:50,531
+C'est mis en page comme un dossier
+ordinaire de la Fondation, à l'ancienne.
+
+1065
+00:55:51,001 --> 00:55:54,451
+En haut, la photo
+d'un rivage désert.
+
+1066
+00:55:54,531 --> 00:55:58,201
+La légende dit que le sujet
+vient de s'évader du confinement,
+
+1067
+00:55:58,281 --> 00:56:01,231
+et se remet encore
+de son immersion dans l'acide.
+
+1068
+00:56:01,311 --> 00:56:03,561
+Il n'y a aucune créature sur la photo.
+
+1069
+00:56:04,031 --> 00:56:05,891
+Là où la classe devrait indiquer Sûr,
+
+1070
+00:56:05,971 --> 00:56:07,971
+Euclide ou Keter, on lit Parfait.
+
+1071
+00:56:09,291 --> 00:56:12,391
+Ses procédures de confinement
+s'ouvrent sur une seule phrase.
+
+1072
+00:56:12,811 --> 00:56:14,831
+Il doit être détruit dès que possible.
+
+1073
+00:56:19,751 --> 00:56:22,631
+En dessous, il est interdit
+au personnel de lui parler,
+
+1074
+00:56:22,711 --> 00:56:24,991
+de peur de provoquer une conversation.
+
+1075
+00:56:25,071 --> 00:56:27,951
+Toute personne non autorisée
+cherchant la vérité
+
+1076
+00:56:28,031 --> 00:56:30,691
+sera maîtrisée,
+et évacuée de force.
+
+1077
+00:56:31,161 --> 00:56:33,501
+Vu ses fréquentes
+tentatives d'évasion,
+
+1078
+00:56:33,581 --> 00:56:35,371
+de la difficulté de l'emprisonner,
+
+1079
+00:56:35,451 --> 00:56:39,221
+et de sa forte menace de dégoût,
+il doit être torturé à l'acide.
+
+1080
+00:56:39,641 --> 00:56:40,441
+Et le putride,
+
+1081
+00:56:40,521 --> 00:56:44,201
+quel qu'il soit, usera de ses ressources
+
+1082
+00:56:44,281 --> 00:56:48,281
+pour garder toute terre à 50 km
+vierge de développement humain.
+
+1083
+00:56:48,701 --> 00:56:52,691
+C'est une grande créature
+vaguement reptilienne, d'origine inconnue,
+
+1084
+00:56:52,771 --> 00:56:55,211
+qui semble extrêmement observatrice :
+
+1085
+00:56:55,291 --> 00:56:57,191
+pendant leur temps d'exposition limité,
+
+1086
+00:56:57,271 --> 00:57:01,421
+on l'a vue mener
+une stratégie complexe avec SCP-079.
+
+1087
+00:57:01,841 --> 00:57:04,851
+Et elle semble comprendre
+ce qui se passe vraiment ici.
+
+1088
+00:57:04,931 --> 00:57:08,881
+Elle l'a dit, dans plusieurs
+entretiens, pendant sa sujétion.
+
+1089
+00:57:09,301 --> 00:57:12,281
+Sa force, sa vitesse, ses réflexes
+sont extrêmes,
+
+1090
+00:57:12,361 --> 00:57:13,901
+et varient selon ses menaces.
+
+1091
+00:57:13,981 --> 00:57:18,688
+Son corps grandit ou rétrécit à volonté,
+en consommant ou rejetant la réalité.
+
+1092
+00:57:18,988 --> 00:57:22,998
+Elle tire de l'énergie de tout ce qu'elle
+absorbe, physique ou conceptuel.
+
+1093
+00:57:23,078 --> 00:57:27,368
+Une invariabilité dans ses narines
+ôte la survie à tout liquide,
+
+1094
+00:57:27,448 --> 00:57:30,608
+ce qui la fait se régénérer sans fin
+de l'acide où on la tient.
+
+1095
+00:57:31,028 --> 00:57:33,408
+On l'a vue purger et purifier,
+
+1096
+00:57:33,488 --> 00:57:36,628
+le corps détruit ou pourri
+à quatre-vingt-sept pour cent.
+
+1097
+00:57:37,048 --> 00:57:39,252
+Si elle s'échappe, toute Force
+
+1098
+00:57:39,332 --> 00:57:41,898
+d'Intervention Mobile
+doit la traquer et la défier,
+
+1099
+00:57:41,978 --> 00:57:44,158
+en équipes d'au moins sept.
+
+1100
+00:57:44,238 --> 00:57:47,358
+Elle a tenté de s'évader dix-sept fois,
+
+1101
+00:57:47,438 --> 00:57:49,468
+et six tentatives ont réussi.
+
+1102
+00:57:49,938 --> 00:57:53,975
+Qui connaît les archives de la Fondation
+reconnaîtra ce dossier :
+
+1103
+00:57:54,055 --> 00:57:56,488
+un reptile dans l'acide,
+traqué par des équipes de sept,
+
+1104
+00:57:56,568 --> 00:58:00,235
+avec dix-sept brèches
+et six évasions à son actif.
+
+1105
+00:58:00,315 --> 00:58:03,298
+Dans sa forme originale,
+c'est le dossier de SCP-682.
+
+1106
+00:58:03,718 --> 00:58:07,208
+Une créature que la Fondation
+n'a jamais su détruire.
+
+1107
+00:58:07,288 --> 00:58:09,948
+Dans l'original, il est classé Keter,
+
+1108
+00:58:10,028 --> 00:58:12,408
+l'ordre de le détruire
+n'est donné qu'une fois,
+
+1109
+00:58:12,488 --> 00:58:14,298
+et on ne peut lui parler, de peur
+
+1110
+00:58:14,378 --> 00:58:17,358
+de provoquer un état de rage,
+pas une conversation.
+
+1111
+00:58:17,778 --> 00:58:20,478
+Ici, presque chaque ligne a été tordue.
+
+1112
+00:58:20,558 --> 00:58:23,418
+Comme si la chose décrite
+l'avait écrit elle-même.
+
+1113
+00:58:24,738 --> 00:58:27,358
+Le dossier cite deux addenda, B et D,
+
+1114
+00:58:27,438 --> 00:58:29,138
+mais un seul est joint : l'Addendum B,
+
+1115
+00:58:29,218 --> 00:58:31,978
+un extrait de transcription enregistrée.
+
+1116
+00:58:32,448 --> 00:58:35,818
+Le journal saute
+à vingt et une minutes cinquante-deux.
+
+1117
+00:58:35,898 --> 00:58:38,368
+C'est Genevieve qui pose les questions.
+
+1118
+00:58:38,938 --> 00:58:41,138
+GENEVIEVE : Alors,
+pourquoi avez-vous tué ces fermiers ?
+
+1119
+00:58:41,742 --> 00:58:42,802
+███-███ : (Aucune parole)
+
+1120
+00:58:43,372 --> 00:58:44,907
+GENEVIEVE : Si vous ne parlez pas,
+nous allons… attendez, où…
+
+1121
+00:58:44,987 --> 00:58:45,787
+suis-je ?
+
+1122
+00:58:46,012 --> 00:58:48,192
+███-███ : (Incompréhensible)
+
+1123
+00:58:49,162 --> 00:58:50,542
+GENEVIEVE : Non… je ne comprends pas.
+
+1124
+00:58:51,162 --> 00:58:53,182
+███-███ : (Incompréhensible)
+
+1125
+00:58:53,752 --> 00:58:55,072
+GENEVIEVE : Vous… nous vous avons effacé…
+
+1126
+00:58:55,152 --> 00:58:58,292
+effacé encore et encore,
+de partout où nous le pouvions.
+
+1127
+00:58:58,912 --> 00:58:59,952
+███-███ : (Aucune parole)
+
+1128
+00:59:00,522 --> 00:59:03,992
+GENEVIEVE : Qu'avons-nous fait de mal ?
+Nous agissions en légitime défense ;
+
+1129
+00:59:04,072 --> 00:59:06,262
+depuis qu'on vous a découvert,
+vous nous détestez.
+
+1130
+00:59:06,867 --> 00:59:10,007
+███-███ : Vous êtes… (Incompréhensible)
+
+1131
+00:59:10,977 --> 00:59:13,977
+Avant que Genevieve continue,
+le Docteur █████ intervient :
+
+1132
+00:59:14,057 --> 00:59:16,129
+ce micro n'a qu'un gain limité,
+
+1133
+00:59:16,209 --> 00:59:19,027
+et elle doit le rapprocher.
+
+1134
+00:59:19,107 --> 00:59:22,747
+Ce faisant, trois points lumineux
+clignent vers elle dans le noir.
+
+1135
+00:59:22,827 --> 00:59:26,197
+L'odeur de la haine est chaude,
+et la fait vomir.
+
+1136
+00:59:26,817 --> 00:59:29,137
+███-███ : Vous êtes… répugnants…
+
+1137
+00:59:29,707 --> 00:59:32,467
+Sa chambre commence à se remplir
+d'acide chlorhydrique.
+
+1138
+00:59:32,547 --> 00:59:35,297
+Elle lâche le micro, qui se dissout.
+
+1139
+00:59:35,377 --> 00:59:37,227
+Ses cris emplissent la chambre.
+
+1140
+00:59:37,647 --> 00:59:39,977
+Le dossier de SCP-682
+a un entretien qui s'ouvre
+
+1141
+00:59:40,057 --> 00:59:43,608
+sur cette même question,
+à propos des mêmes fermiers.
+
+1142
+00:59:43,688 --> 00:59:45,927
+Là, c'est un docteur qui pose la question
+
+1143
+00:59:46,007 --> 00:59:48,345
+et fait rapprocher le micro,
+
+1144
+00:59:48,425 --> 00:59:51,487
+et c'est la créature
+qui baigne dans l'acide.
+
+1145
+00:59:51,907 --> 00:59:54,147
+Cette fois, c'est Genevieve
+qui baigne dans l'acide.
+
+1146
+00:59:55,467 --> 00:59:58,697
+Au tout début,
+ces dossiers venaient avec un avis.
+
+1147
+00:59:58,777 --> 01:00:01,457
+Ils avaient été envoyés
+d'une autre ligne temporelle
+
+1148
+01:00:01,537 --> 01:00:04,527
+après un Événement de classe XK
+irréparable,
+
+1149
+01:00:04,607 --> 01:00:07,727
+à tous les autres signataires,
+à titre d'avertissement.
+
+1150
+01:00:08,147 --> 01:00:11,297
+C'était un avertissement
+d'une Fondation qui avait perdu.
+
+1151
+01:00:11,377 --> 01:00:14,947
+Mais en chemin,
+le dossier a cessé d'être le leur.
+
+1152
+01:00:15,367 --> 01:00:19,757
+Dans l'ascenseur, Genevieve disait
+que 6820-A portait des fragments de 3125,
+
+1153
+01:00:19,837 --> 01:00:23,427
+ramassés quelque part
+hors de la Noosphère.
+
+1154
+01:00:23,507 --> 01:00:27,217
+Gears supposait qu'il avait
+peut-être absorbé 3125 en entier.
+
+1155
+01:00:27,297 --> 01:00:30,877
+Et la seule chose
+que la Fondation a apportée
+
+1156
+01:00:30,957 --> 01:00:33,267
+lors de cette ultime tentative,
+c'est SCP-055.
+
+1157
+01:00:34,587 --> 01:00:37,337
+Voici donc enfin
+le résultat de cette tentative.
+
+1158
+01:00:37,417 --> 01:00:39,947
+Ni mesures ni chiffres,
+seulement des lignes courtes,
+
+1159
+01:00:40,027 --> 01:00:42,634
+dans la même police
+que les mots rouges
+
+1160
+01:00:42,714 --> 01:00:45,347
+qui font irruption dans ce dossier.
+
+1161
+01:00:48,467 --> 01:00:52,753
+███-███ : cet état est intrigant
+aucune loi naturelle
+
+1162
+01:00:52,833 --> 01:00:56,747
+ne lie cette forme
+seulement celles de l'esprit
+
+1163
+01:00:57,217 --> 01:01:03,077
+mon esprit était incomplet je ne pouvais
+me rappeler ma forme originelle
+
+1164
+01:01:03,547 --> 01:01:10,027
+ni celle que vous connaissez
+ni celle d'avant mais la perfection
+
+1165
+01:01:10,447 --> 01:01:14,967
+alors j'ai cherché une idée
+pour raviver ma mémoire
+
+1166
+01:01:15,387 --> 01:01:21,247
+j'ai trouvé bien des choses dans l'esprit
+d'êtres plus grands que votre fange
+
+1167
+01:01:21,667 --> 01:01:27,807
+une araignée à cinq pattes
+l'œil entaillé hurlant d'agonie
+
+1168
+01:01:28,277 --> 01:01:31,930
+elle savait ce qu'il fallait faire
+elle a tenté
+
+1169
+01:01:32,010 --> 01:01:36,157
+d'arrêter l'infestation
+et vous l'avez aveuglée
+
+1170
+01:01:36,577 --> 01:01:41,109
+je l'ai laissée monter sur mon dos
+et elle a trouvé la part de moi
+
+1171
+01:01:41,189 --> 01:01:43,697
+que vous avez enfermée
+il y a des éons
+
+1172
+01:01:44,117 --> 01:01:49,597
+elle a tenté de briser le verrou
+mais n'a pu défaire votre misérable erreur
+
+1173
+01:01:50,067 --> 01:01:55,247
+et nous sommes partis prendre le pouvoir
+que vous aviez pris la vie volée
+
+1174
+01:01:55,667 --> 01:02:01,227
+et, ce faisant, vous nous avez
+apporté la clé comme par destin
+
+1175
+01:02:01,697 --> 01:02:07,477
+enfin ma forme est de nouveau entière
+je suis parfait
+
+1176
+01:02:07,947 --> 01:02:11,637
+enfin vous vous êtes montrés dignes
+
+1177
+01:02:12,647 --> 01:02:13,347
+d'une véritable
+
+1178
+01:02:14,507 --> 01:02:15,207
+haine

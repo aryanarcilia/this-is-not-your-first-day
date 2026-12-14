@@ -55,6 +55,7 @@ Server chỉ nghe ở `127.0.0.1`.
 | GET | `/api/projects/:id/youtube` | gói YouTube từng video: bản ghi `youtube.json` + kiểm tra tính lại (`youtube_tool.py report --json`): mô tả ghép chương + credit, luật credit, gate |
 | PUT | `/api/projects/:id/youtube` | `{action, video, revision, ...}` qua `studio.py youtube`: select, settings, risk, thumbnail-qa, schedule-record, record-upload, approve-publication, gate, handoff. Không gọi YouTube |
 | GET | `/api/projects/:id/youtube/handoff/:video` | trang bàn giao `production/SCP-XXXX/handoff/V01/index.html` |
+| GET | `/api/projects/:id/youtube/handoff/:video/zip` | tải `handoff/SCP-XXXX-V01-handoff.zip` (tạo bằng action `handoff-zip`) |
 | GET | `/api/projects/:id/media?path=` | stream file của project (hỗ trợ Range để tua audio/video); chỉ file nằm trong `production/`, `scripts-en/`, `research/` của project đó |
 | GET | `/api/handbook` | skills, quy tắc, workflow, knowledge, templates, README của tools |
 | GET | `/api/files?path=` | đọc file văn bản trong repo (.md/.json/.txt/.csv/.yml); chặn `.env`, `.git`, `node_modules` và đường dẫn ra ngoài repo |
